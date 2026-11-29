@@ -309,6 +309,20 @@
       <stop offset="0%" stop-color="#FF0055"/>
       <stop offset="100%" stop-color="#FF8A80"/>
     </linearGradient>
+    <linearGradient id="sc-web-ring" x1="3" y1="3" x2="21" y2="21" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="55%" stop-color="#818CF8"/>
+      <stop offset="100%" stop-color="#E879F9"/>
+    </linearGradient>
+    <radialGradient id="sc-web-glow" cx="11.5" cy="12.5" r="8.5" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.24"/>
+      <stop offset="70%" stop-color="#818CF8" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#090A0F" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sc-web-gold" x1="16" y1="3" x2="22" y2="9" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFF176"/>
+      <stop offset="100%" stop-color="#F5C451"/>
+    </linearGradient>
   </defs>
   <symbol id="sc-radio-icon" viewBox="10 10 88 88">
     <rect x="10" y="10" width="88" height="88" rx="22" fill="url(#sc-rf-bg)"/>
@@ -321,6 +335,16 @@
     <line x1="54" y1="64" x2="54" y2="78" stroke="url(#sc-rf-wc)" stroke-width="5" stroke-linecap="round"/>
     <line x1="68" y1="45" x2="68" y2="63" stroke="url(#sc-rf-wr)" stroke-width="5" stroke-linecap="round"/>
     <rect x="11" y="11" width="86" height="86" rx="21" fill="none" stroke="rgba(148,163,184,0.34)" stroke-width="1.6"/>
+  </symbol>
+  <symbol id="sc-web-icon" viewBox="0 0 24 24">
+    <circle cx="11.5" cy="12.5" r="8.4" fill="url(#sc-web-glow)"/>
+    <circle cx="11.5" cy="12.5" r="8.4" fill="none" stroke="url(#sc-web-ring)" stroke-width="1.75"/>
+    <ellipse cx="11.5" cy="12.5" rx="3.8" ry="8.4" fill="none" stroke="url(#sc-web-ring)" stroke-width="1.35" stroke-opacity="0.90"/>
+    <path d="M3.6 10.2 Q11.5 11.9 19.4 10.2" fill="none" stroke="url(#sc-web-ring)" stroke-width="1.25" stroke-linecap="round" stroke-opacity="0.82"/>
+    <path d="M3.6 14.8 Q11.5 13.1 19.4 14.8" fill="none" stroke="url(#sc-web-ring)" stroke-width="1.25" stroke-linecap="round" stroke-opacity="0.82"/>
+    <circle cx="18.6" cy="5.4" r="3.9" fill="#0E1320"/>
+    <circle cx="18.6" cy="5.4" r="3.4" fill="none" stroke="#F5C451" stroke-width="1.15" stroke-opacity="0.48"/>
+    <circle cx="18.6" cy="5.4" r="2.0" fill="url(#sc-web-gold)"/>
   </symbol>
   <symbol id="i-shield" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M12 2.8 4.8 5.8v5.6c0 5 3.1 8.5 7.2 9.8 4.1-1.3 7.2-4.8 7.2-9.8V5.8z"/></symbol>
 </svg>
@@ -566,14 +590,25 @@
       </div>
     </div>
     <div class="drawer-studio-foot">
-      <a class="drawer-studio-link" data-radio-promo="true" href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;hl=pt-BR&amp;referrer=utm_source%3Dsupercode_web%26utm_medium%3Dpt%26utm_campaign%3Dhifi_radio_showcase%26utm_content%3Dsitemap_drawer" target="_blank" rel="noopener">
-        <svg class="drawer-studio-icon" aria-hidden="true"><use href="#sc-radio-icon"/></svg>
-        <span class="drawer-studio-meta">
-          <span class="drawer-studio-name">FM Radio: HiFi Radio AM FM</span>
-          <span class="drawer-studio-sub" data-i18n="radio_subtitle">Legendas bilíngues ao vivo · DSP HiFi de 32 Bandas</span>
-        </span>
-        <span class="drawer-studio-go"><span data-i18n="nav_cta">Google Play</span> &#8599;</span>
-      </a>
+      <div class="drawer-studio-bar">
+        <a class="drawer-studio-main" data-radio-promo="true" href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;hl=pt-BR&amp;referrer=utm_source%3Dsupercode_web%26utm_medium%3Dpt%26utm_campaign%3Dhifi_radio_showcase%26utm_content%3Dsitemap_drawer" target="_blank" rel="noopener" aria-label="FM Radio: HiFi Radio AM FM — Legendas bilíngues ao vivo · DSP HiFi de 32 Bandas">
+          <svg class="drawer-studio-icon" aria-hidden="true"><use href="#sc-radio-icon"/></svg>
+          <span class="drawer-studio-meta">
+            <span class="drawer-studio-name">FM Radio: HiFi Radio AM FM</span>
+            <span class="drawer-studio-sub" data-i18n="radio_subtitle">Legendas bilíngues ao vivo · DSP HiFi de 32 Bandas</span>
+          </span>
+        </a>
+        <div class="drawer-studio-actions">
+          <a class="drawer-studio-web" data-radio-web="true" href="https://fm-radio-hifi.github.io/pt/" target="_blank" rel="noopener" aria-label="Site oficial — FM Radio: HiFi Radio AM FM" title="Site oficial">
+            <svg class="sc-web-icon" aria-hidden="true"><use href="#sc-web-icon"/></svg>
+            <span class="drawer-web-label" data-i18n="radio_official_site">Site oficial</span>
+          </a>
+          <a class="drawer-studio-go" data-radio-promo="true" href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;hl=pt-BR&amp;referrer=utm_source%3Dsupercode_web%26utm_medium%3Dpt%26utm_campaign%3Dhifi_radio_showcase%26utm_content%3Dsitemap_drawer" target="_blank" rel="noopener" aria-label="Google Play — FM Radio: HiFi Radio AM FM" title="Google Play">
+            <svg class="gp-prism" aria-hidden="true"><use href="#gp-prism"/></svg>
+            <span data-i18n="nav_cta">Google Play</span>
+          </a>
+        </div>
+      </div>
     </div>
   </nav>
 </div>
@@ -1188,22 +1223,28 @@
     </div>
 
     <div class="studio-ecosystem">
-      <a class="studio-promo-card" data-radio-promo="true" href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;hl=pt-BR&amp;referrer=utm_source%3Dsupercode_web%26utm_medium%3Dpt%26utm_campaign%3Dhifi_radio_showcase%26utm_content%3Dfooter_showcase" target="_blank" rel="noopener" aria-label="FM Radio: HiFi Radio AM FM — Legendas bilíngues ao vivo · DSP HiFi de 32 Bandas">
-        <svg class="studio-promo-icon" aria-hidden="true"><use href="#sc-radio-icon"/></svg>
-        <span class="studio-promo-meta">
-          <span class="studio-promo-eyebrow" data-i18n="radio_eyebrow">DE PHOENIX GLOBAL STUDIOS</span>
-          <span class="studio-promo-title">FM Radio: HiFi Radio AM FM</span>
-          <span class="studio-promo-sub" data-i18n="radio_subtitle">Legendas bilíngues ao vivo · DSP HiFi de 32 Bandas</span>
-        </span>
-        <span class="studio-promo-cta">
-          <svg class="gp-prism" aria-hidden="true"><use href="#gp-prism"/></svg>
-          <span data-i18n="nav_cta">Google Play</span>
-          <svg class="icon-ne" aria-hidden="true"><use href="#i-ne"/></svg>
-        </span>
-        <span class="studio-promo-arrow-mini" aria-hidden="true">
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
-        </span>
-      </a>
+      <div class="studio-promo-card">
+        <a class="studio-promo-main" data-radio-promo="true" href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;hl=pt-BR&amp;referrer=utm_source%3Dsupercode_web%26utm_medium%3Dpt%26utm_campaign%3Dhifi_radio_showcase%26utm_content%3Dfooter_showcase" target="_blank" rel="noopener" aria-label="FM Radio: HiFi Radio AM FM — Legendas bilíngues ao vivo · DSP HiFi de 32 Bandas">
+          <svg class="studio-promo-icon" aria-hidden="true"><use href="#sc-radio-icon"/></svg>
+          <span class="studio-promo-meta">
+            <span class="studio-promo-eyebrow" data-i18n="radio_eyebrow">DE PHOENIX GLOBAL STUDIOS</span>
+            <span class="studio-promo-title">FM Radio: HiFi Radio AM FM</span>
+            <span class="studio-promo-sub" data-i18n="radio_subtitle">Legendas bilíngues ao vivo · DSP HiFi de 32 Bandas</span>
+          </span>
+        </a>
+        <div class="studio-promo-actions">
+          <a class="studio-promo-web" data-radio-web="true" href="https://fm-radio-hifi.github.io/pt/" target="_blank" rel="noopener" aria-label="Site oficial — FM Radio: HiFi Radio AM FM" title="Site oficial">
+            <svg class="sc-web-icon" aria-hidden="true"><use href="#sc-web-icon"/></svg>
+            <span class="studio-web-label" data-i18n="radio_official_site">Site oficial</span>
+            <svg class="icon-ne" aria-hidden="true"><use href="#i-ne"/></svg>
+          </a>
+          <a class="studio-promo-cta" data-radio-promo="true" href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;hl=pt-BR&amp;referrer=utm_source%3Dsupercode_web%26utm_medium%3Dpt%26utm_campaign%3Dhifi_radio_showcase%26utm_content%3Dfooter_showcase" target="_blank" rel="noopener" aria-label="Google Play — FM Radio: HiFi Radio AM FM" title="Google Play">
+            <svg class="gp-prism" aria-hidden="true"><use href="#gp-prism"/></svg>
+            <span data-i18n="nav_cta">Google Play</span>
+            <svg class="icon-ne" aria-hidden="true"><use href="#i-ne"/></svg>
+          </a>
+        </div>
+      </div>
     </div>
 
     <div class="footer-legal">

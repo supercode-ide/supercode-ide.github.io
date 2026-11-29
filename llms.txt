@@ -95,4 +95,5 @@
 - [Kotlin Collections, OOP & DSA Practice](https://supercode-ide.github.io/kotlin-coroutines-collections-dsa-android.html): Practice Kotlin data classes, sealed interfaces, null-safety (?. ?:), collection pipelines, and LeetCode algorithms on Android with offline AST completion, 21-key Kotlin symbol bar, and 1-tap formatter.
 
 ## Sister Flagship App by Phoenix Global Studios
-- [FM Radio: HiFi Radio AM FM](https://play.google.com/store/apps/details?id=com.hifiradio.fmradio): Live bilingual radio captions & 32-Band HiFi DSP audio studio for Android by Phoenix Global Studios (`com.hifiradio.fmradio`).
+- [FM Radio: HiFi Radio AM FM Official Website](https://fm-radio-hifi.github.io/): Official web portal for Phoenix Global Studios' live bilingual radio captions & 32-Band HiFi DSP audio studio.
+- [FM Radio: HiFi Radio AM FM on Google Play](https://play.google.com/store/apps/details?id=com.hifiradio.fmradio): Live bilingual radio captions & 32-Band HiFi DSP audio studio for Android by Phoenix Global Studios (`com.hifiradio.fmradio`).
