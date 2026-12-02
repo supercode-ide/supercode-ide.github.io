@@ -304,7 +304,8 @@
     return false;
   }
 
-  // Google Search Central compliant non-intrusive language suggestion pill for subpages / cross-locale links
+  // Google Search Central compliant non-intrusive language suggestion pill for cross-locale visits
+  // Waits until user scrolls past initial first-fold hero so it never obscures the video card at y=0
   function maybeShowLanguageSuggestion() {
     if (window.location.protocol.indexOf('http') !== 0) { return; }
     try {
@@ -315,36 +316,50 @@
     if (!pref || pref === currentStatic) { return; }
     var targetName = NATIVE_LANG_NAMES[pref];
     if (!targetName) { return; }
-    var info = getCurrentPageInfo();
-    var targetHref = buildStaticTargetPath(info, pref);
-    var pill = document.createElement('aside');
-    pill.className = 'sc-lang-suggest';
-    pill.setAttribute('aria-label', 'Language suggestion');
-    var label = document.createElement('span');
-    label.textContent = targetName;
-    var go = document.createElement('a');
-    go.className = 'sc-lang-suggest__go';
-    go.href = targetHref;
-    go.textContent = (pref === 'zh') ? '切换中文 →' : ((pref === 'zh-tw') ? '切換繁中 →' : ('Switch →'));
-    go.addEventListener('click', function () {
-      try { window.localStorage.setItem(STORAGE_KEY, pref); } catch (e) {}
-    });
-    var closeBtn = document.createElement('button');
-    closeBtn.type = 'button';
-    closeBtn.className = 'sc-lang-suggest__close';
-    closeBtn.setAttribute('aria-label', 'Dismiss');
-    closeBtn.textContent = '×';
-    closeBtn.addEventListener('click', function () {
-      pill.remove();
-      try {
-        if (window.sessionStorage) { window.sessionStorage.setItem('sc_lang_suggest_dismissed', '1'); }
-        window.localStorage.setItem(STORAGE_KEY, currentStatic);
-      } catch (e) {}
-    });
-    pill.appendChild(label);
-    pill.appendChild(go);
-    pill.appendChild(closeBtn);
-    document.body.appendChild(pill);
+    var shown = false;
+    function showPill() {
+      if (shown) { return; }
+      shown = true;
+      window.removeEventListener('scroll', onScroll);
+      var info = getCurrentPageInfo();
+      var targetHref = buildStaticTargetPath(info, pref);
+      var pill = document.createElement('aside');
+      pill.className = 'sc-lang-suggest';
+      pill.setAttribute('aria-label', 'Language suggestion');
+      var label = document.createElement('span');
+      label.textContent = targetName;
+      var go = document.createElement('a');
+      go.className = 'sc-lang-suggest__go';
+      go.href = targetHref;
+      go.textContent = (pref === 'zh') ? '切换中文 →' : ((pref === 'zh-tw') ? '切換繁中 →' : ('Switch →'));
+      go.addEventListener('click', function () {
+        try { window.localStorage.setItem(STORAGE_KEY, pref); } catch (e) {}
+      });
+      var closeBtn = document.createElement('button');
+      closeBtn.type = 'button';
+      closeBtn.className = 'sc-lang-suggest__close';
+      closeBtn.setAttribute('aria-label', 'Dismiss');
+      closeBtn.textContent = '×';
+      closeBtn.addEventListener('click', function () {
+        pill.remove();
+        try {
+          if (window.sessionStorage) { window.sessionStorage.setItem('sc_lang_suggest_dismissed', '1'); }
+          window.localStorage.setItem(STORAGE_KEY, currentStatic);
+        } catch (e) {}
+      });
+      pill.appendChild(label);
+      pill.appendChild(go);
+      pill.appendChild(closeBtn);
+      document.body.appendChild(pill);
+    }
+    function onScroll() {
+      if ((window.scrollY || window.pageYOffset || 0) > 140) { showPill(); }
+    }
+    if ((window.scrollY || window.pageYOffset || 0) > 140) {
+      showPill();
+    } else {
+      window.addEventListener('scroll', onScroll, { passive: true });
+    }
   }
 
   function applyUniversalLanguage(lang, isManual) {
@@ -352,12 +367,12 @@
     var validLang = normalizeLangCode(lang) || 'en';
     var currentStatic = normalizeLangCode(window.__SUPERCODE_STATIC_LANG__) || 'en';
 
-    if (isManual) {
+    var hasLangQuery = (new URLSearchParams(window.location.search)).has('lang');
+    if (isManual || hasLangQuery) {
       try { window.localStorage.setItem(STORAGE_KEY, validLang); } catch (e) {}
     }
 
     // Only navigate when explicitly requested (manual click or explicit legacy ?lang=xx query param)
-    var hasLangQuery = (new URLSearchParams(window.location.search)).has('lang');
     if (window.location.protocol.indexOf('http') === 0 && (isManual || hasLangQuery)) {
       if (currentStatic !== validLang || window.location.search) {
         if (navigateToStaticLang(info, validLang, !isManual)) { return; }
