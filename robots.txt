@@ -29,5 +29,4 @@ Allow: /
 Allow: /.well-known/
 Disallow: /index-blueprint.html
 
-Sitemap: https://supercode-ide.github.io/sitemap-index.xml
 Sitemap: https://supercode-ide.github.io/sitemap.xml

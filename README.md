@@ -4,6 +4,7 @@ Official documentation and interactive product hub for **Code Editor: SuperCode 
 
 - **Google Play Store**: [https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor](https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor)
 - **Official Website**: [https://supercode-ide.github.io/](https://supercode-ide.github.io/)
+- **Official Video Walkthrough**: [https://www.youtube.com/watch?v=C4AcQIV2sk4](https://www.youtube.com/watch?v=C4AcQIV2sk4)
 
 ## 14 Specialized Engineering Workspaces
 
@@ -64,19 +65,41 @@ Official documentation and interactive product hub for **Code Editor: SuperCode 
 - **SH-03 · [Kotlin Coding App & .kt/.kts Runner](https://supercode-ide.github.io/kotlin-coding-app-compiler-android.html)** — Write, format, and compile Kotlin (.kt and .kts) on your Android phone or tablet. Features offline AST completion, a 21-key -> / ?: / ?. symbol bar, 1-tap Kotlin formatter, multiline stdin, and fast execution.
 - **SH-04 · [Pocket Linux DevOps: Shell + SFTP + Git](https://supercode-ide.github.io/linux-devops-shell-sftp-git-android.html)** — Handle on-call Linux sysadmin & DevOps tasks from Android. Test .sh pipelines locally, inspect multi-GB server logs, commit via Visual Git, and edit remote scripts over SFTP preserving POSIX 0755 permissions.
 
-## 10-Language Localized Hubs
+## 32-Language Localized Hubs
 
 | Language | Hub URL |
 | :--- | :--- |
-| English | [https://supercode-ide.github.io/](https://supercode-ide.github.io/) |
-| 简体中文 | [https://supercode-ide.github.io/zh/](https://supercode-ide.github.io/zh/) |
-| Español | [https://supercode-ide.github.io/es/](https://supercode-ide.github.io/es/) |
-| 日本語 | [https://supercode-ide.github.io/ja/](https://supercode-ide.github.io/ja/) |
-| Deutsch | [https://supercode-ide.github.io/de/](https://supercode-ide.github.io/de/) |
-| Français | [https://supercode-ide.github.io/fr/](https://supercode-ide.github.io/fr/) |
-| 한국어 | [https://supercode-ide.github.io/ko/](https://supercode-ide.github.io/ko/) |
-| Português | [https://supercode-ide.github.io/pt/](https://supercode-ide.github.io/pt/) |
-| हिन्दी | [https://supercode-ide.github.io/hi/](https://supercode-ide.github.io/hi/) |
-| Русский | [https://supercode-ide.github.io/ru/](https://supercode-ide.github.io/ru/) |
+| English (`en`) | [https://supercode-ide.github.io/](https://supercode-ide.github.io/) |
+| 简体中文 (`zh`) | [https://supercode-ide.github.io/zh/](https://supercode-ide.github.io/zh/) |
+| 繁體中文 (`zh-tw`) | [https://supercode-ide.github.io/zh-tw/](https://supercode-ide.github.io/zh-tw/) |
+| Español (`es`) | [https://supercode-ide.github.io/es/](https://supercode-ide.github.io/es/) |
+| Português (`pt`) | [https://supercode-ide.github.io/pt/](https://supercode-ide.github.io/pt/) |
+| 日本語 (`ja`) | [https://supercode-ide.github.io/ja/](https://supercode-ide.github.io/ja/) |
+| 한국어 (`ko`) | [https://supercode-ide.github.io/ko/](https://supercode-ide.github.io/ko/) |
+| Deutsch (`de`) | [https://supercode-ide.github.io/de/](https://supercode-ide.github.io/de/) |
+| Français (`fr`) | [https://supercode-ide.github.io/fr/](https://supercode-ide.github.io/fr/) |
+| Русский (`ru`) | [https://supercode-ide.github.io/ru/](https://supercode-ide.github.io/ru/) |
+| हिन्दी (`hi`) | [https://supercode-ide.github.io/hi/](https://supercode-ide.github.io/hi/) |
+| Bahasa Indonesia (`id`) | [https://supercode-ide.github.io/id/](https://supercode-ide.github.io/id/) |
+| Italiano (`it`) | [https://supercode-ide.github.io/it/](https://supercode-ide.github.io/it/) |
+| Tiếng Việt (`vi`) | [https://supercode-ide.github.io/vi/](https://supercode-ide.github.io/vi/) |
+| ไทย (`th`) | [https://supercode-ide.github.io/th/](https://supercode-ide.github.io/th/) |
+| Türkçe (`tr`) | [https://supercode-ide.github.io/tr/](https://supercode-ide.github.io/tr/) |
+| العربية (`ar`) | [https://supercode-ide.github.io/ar/](https://supercode-ide.github.io/ar/) |
+| Polski (`pl`) | [https://supercode-ide.github.io/pl/](https://supercode-ide.github.io/pl/) |
+| Nederlands (`nl`) | [https://supercode-ide.github.io/nl/](https://supercode-ide.github.io/nl/) |
+| Svenska (`sv`) | [https://supercode-ide.github.io/sv/](https://supercode-ide.github.io/sv/) |
+| Norsk (`nb`) | [https://supercode-ide.github.io/nb/](https://supercode-ide.github.io/nb/) |
+| Dansk (`da`) | [https://supercode-ide.github.io/da/](https://supercode-ide.github.io/da/) |
+| Suomi (`fi`) | [https://supercode-ide.github.io/fi/](https://supercode-ide.github.io/fi/) |
+| Čeština (`cs`) | [https://supercode-ide.github.io/cs/](https://supercode-ide.github.io/cs/) |
+| Українська (`uk`) | [https://supercode-ide.github.io/uk/](https://supercode-ide.github.io/uk/) |
+| Română (`ro`) | [https://supercode-ide.github.io/ro/](https://supercode-ide.github.io/ro/) |
+| Magyar (`hu`) | [https://supercode-ide.github.io/hu/](https://supercode-ide.github.io/hu/) |
+| Ελληνικά (`el`) | [https://supercode-ide.github.io/el/](https://supercode-ide.github.io/el/) |
+| עברית (`he`) | [https://supercode-ide.github.io/he/](https://supercode-ide.github.io/he/) |
+| Bahasa Melayu (`ms`) | [https://supercode-ide.github.io/ms/](https://supercode-ide.github.io/ms/) |
+| Filipino (`tl`) | [https://supercode-ide.github.io/tl/](https://supercode-ide.github.io/tl/) |
+| বাংলা (`bn`) | [https://supercode-ide.github.io/bn/](https://supercode-ide.github.io/bn/) |
 
 © 2026 Phoenix Global Studios. All rights reserved.
