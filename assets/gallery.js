@@ -19,6 +19,22 @@
     function getItems() {
       return getAllItems().filter(function (el) { return !el.classList.contains('is-filtered-out'); });
     }
+    // Smooth shimmer-to-crisp WebP hydration (eliminates blank dark boxes on scroll)
+    (function hydrateGalleryImages() {
+      var cards = getAllItems();
+      for (var c = 0; c < cards.length; c++) {
+        (function (card) {
+          var img = card.querySelector('img');
+          if (!img) { card.classList.add('is-loaded'); return; }
+          if (img.complete && img.naturalWidth > 0) {
+            card.classList.add('is-loaded');
+          } else {
+            img.addEventListener('load', function () { card.classList.add('is-loaded'); }, { once: true });
+            img.addEventListener('error', function () { card.classList.add('is-loaded'); }, { once: true });
+          }
+        })(cards[c]);
+      }
+    })();
     var tabsWrap = document.getElementById('scGpTabs');
     if (tabsWrap) {
       tabsWrap.addEventListener('click', function (e) {

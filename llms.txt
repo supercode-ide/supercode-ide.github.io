@@ -1,8 +1,9 @@
 # Code Editor: SuperCode IDE (Android)
 
-> Native offline code editor and full-stack mobile IDE for Android (8.0+) by Phoenix Global Studios (Google Play 4.9/5 · 60 MB · v1.55.11).
+> Native offline code editor and full-stack mobile IDE for Android (8.0+) by Phoenix Global Studios (Google Play 4.9/5 · 45 MB Download · v1.55.11).
 > Google Play: https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor
 > Official Website: https://supercode-ide.github.io/
+> Official Video Demo: https://www.youtube.com/watch?v=C4AcQIV2sk4
 > Sitemap Index (1,952 URLs): https://supercode-ide.github.io/sitemap.xml
 > RSS Feed: https://supercode-ide.github.io/feed.xml
 

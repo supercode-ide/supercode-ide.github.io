@@ -315,9 +315,27 @@
     @media (min-width: 820px) {
       .topbar__play { display: inline-flex; }
     }
-    @media (min-width: 1220px) {
-      .nav { display: flex; }
+    /* Progressive zero-clipping desktop navigation across 1024px, 1280px, and 1480px+ */
+    @media (min-width: 1024px) {
+      .nav { display: flex; overflow: hidden; gap: 2px; }
       .topbar__actions { margin-left: 0; }
+      .nav a { display: none; padding: 5px 9px; font-size: 0.80rem; }
+      /* Core 6 flagship links (always fit 1024px-1279px with zero clipping in all 32 languages) */
+      .nav a:nth-child(1),
+      .nav a:nth-child(3),
+      .nav a:nth-child(5),
+      .nav a:nth-child(6),
+      .nav a:nth-child(8),
+      .nav a:nth-child(9) { display: inline-flex; align-items: center; }
+    }
+    @media (min-width: 1280px) {
+      /* 8 flagship links at 1280px-1479px: adds C17 Compiler & Visual Git cleanly */
+      .nav a:nth-child(4),
+      .nav a:nth-child(10) { display: inline-flex; align-items: center; }
+    }
+    @media (min-width: 1480px) {
+      /* Full 11 links on wide displays */
+      .nav a { display: inline-flex; align-items: center; }
     }
 
     /* Universal 14-Page Categorized Slide-Down Mega-Drawer (Works on Mobile & Desktop!) */
@@ -2519,3 +2537,101 @@
   html[dir="rtl"] .studio-promo-web:hover .icon-ne,
   html[dir="rtl"] .studio-promo-cta:hover .icon-ne { transform: scaleX(-1) translate(1.5px, -1.5px); }
   html[dir="rtl"] .sc-gp-dev-badge { left: auto; right: 10px; letter-spacing: 0; }
+
+  /* ==================== INDUSTRIAL UI POLISH: GALLERY SHIMMER + CLS=0 + LANG PILL ==================== */
+  @keyframes scShimmer {
+    0% { background-position: 200% 0; }
+    100% { background-position: -200% 0; }
+  }
+  .sc-gp-item--feature { aspect-ratio: 1024 / 500; }
+  .sc-gp-item--shot { aspect-ratio: 9 / 16; }
+  .sc-gp-item--wide { aspect-ratio: 16 / 9; }
+  .sc-gp-item:not(.is-loaded) {
+    background: linear-gradient(110deg, #0D121F 8%, #18233C 22%, #0D121F 36%);
+    background-size: 200% 100%;
+    animation: scShimmer 1.6s ease-in-out infinite;
+  }
+  .sc-gp-item img {
+    opacity: 0.96;
+    transition: opacity 0.24s ease;
+  }
+  .sc-gp-item.is-loaded img { opacity: 1; }
+  .sc-gp-all-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    margin-left: auto;
+    padding: 5px 12px;
+    border-radius: 999px;
+    font-size: 0.78rem;
+    font-weight: 600;
+    color: var(--gold);
+    background: rgba(245, 196, 81, 0.08);
+    border: 1px solid rgba(245, 196, 81, 0.30);
+    text-decoration: none;
+    white-space: nowrap;
+    transition: background 0.18s ease, border-color 0.18s ease;
+  }
+  .sc-gp-all-link:hover {
+    background: rgba(245, 196, 81, 0.18);
+    border-color: rgba(245, 196, 81, 0.65);
+  }
+  /* Google-Compliant Non-Intrusive Language Suggestion Pill (Zero Auto-Redirect, Zero CLS) */
+  .sc-lang-suggest {
+    position: fixed;
+    right: 16px;
+    bottom: 20px;
+    z-index: 88;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 9px 12px 9px 14px;
+    border-radius: 999px;
+    background: rgba(13, 17, 28, 0.94);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    border: 1px solid rgba(245, 196, 81, 0.36);
+    box-shadow: 0 14px 36px rgba(0, 0, 0, 0.62);
+    color: #F1F5F9;
+    font-size: 0.80rem;
+    line-height: 1.25;
+    max-width: calc(100vw - 32px);
+    animation: scLangSlide 0.28s cubic-bezier(.22, 1, .36, 1);
+  }
+  html[dir="rtl"] .sc-lang-suggest { right: auto; left: 16px; }
+  @keyframes scLangSlide {
+    from { opacity: 0; transform: translateY(12px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  .sc-lang-suggest__go {
+    display: inline-flex;
+    align-items: center;
+    padding: 4px 11px;
+    border-radius: 999px;
+    background: var(--gold);
+    color: #0B0F19;
+    font-weight: 700;
+    font-size: 0.76rem;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+  .sc-lang-suggest__go:hover { filter: brightness(1.08); }
+  .sc-lang-suggest__close {
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    border: none;
+    background: rgba(148, 163, 184, 0.14);
+    color: #CBD5E1;
+    font-size: 15px;
+    line-height: 1;
+    cursor: pointer;
+    display: grid;
+    place-items: center;
+    padding: 0;
+  }
+  .sc-lang-suggest__close:hover { background: rgba(148, 163, 184, 0.28); color: #FFF; }
+  @media (max-width: 760px) {
+    .sc-lang-suggest { bottom: 74px; right: 12px; font-size: 0.75rem; padding: 7px 10px 7px 12px; }
+    html[dir="rtl"] .sc-lang-suggest { left: 12px; }
+  }
