@@ -2887,3 +2887,157 @@
       background-image: linear-gradient(90deg, transparent 88%, rgba(245, 196, 81, 0.07) 100%);
     }
   }
+
+  /* ==================== WAVE-3 EDITORIAL TYPOGRAPHY HIERARCHY & UNIFIED DESIGN SYSTEM ==================== */
+  /* 1. Homepage 2-Tier Sculptural Display H1: Dedicated Brand Line + Stepped-Down Value Proposition */
+  .hero-h1--home {
+    margin-top: 18px;
+    line-height: 1.1;
+  }
+  .hero-h1__brand {
+    display: block;
+    font-size: clamp(2.25rem, 4.85vw, 3.55rem);
+    font-weight: 700;
+    letter-spacing: -0.036em;
+    line-height: 1.06;
+    color: #FFF4D2;
+  }
+  .hero-h1__sub {
+    display: block;
+    margin-top: 10px;
+    font-size: clamp(1.26rem, 2.25vw, 1.92rem);
+    font-weight: 600;
+    letter-spacing: -0.02em;
+    line-height: 1.28;
+    color: rgba(241, 245, 249, 0.92);
+  }
+  html[lang^="zh"] .hero-h1__sub,
+  html[lang="ja"] .hero-h1__sub,
+  html[lang="ko"] .hero-h1__sub {
+    letter-spacing: -0.01em;
+    line-height: 1.34;
+    font-size: clamp(1.24rem, 2.2vw, 1.88rem);
+  }
+
+  /* 2. Unified Inner-Page H1 Scale (harmonious hierarchy under Homepage Brand Crown across all 1,920 inner pages) */
+  .hero-h1:not(.hero-h1--home) {
+    margin-top: 18px;
+    font-size: clamp(1.85rem, 3.5vw, 2.75rem);
+    font-weight: 650;
+    letter-spacing: -0.028em;
+    line-height: 1.16;
+  }
+  html[lang^="zh"] .hero-h1:not(.hero-h1--home),
+  html[lang="ja"] .hero-h1:not(.hero-h1--home),
+  html[lang="ko"] .hero-h1:not(.hero-h1--home) {
+    line-height: 1.26;
+    letter-spacing: -0.012em;
+  }
+
+  /* 3. Unified Refined Hero Lead Paragraph (stepped down 1 crisp notch globally for editorial luxury & readability) */
+  .hero-lead {
+    margin-top: 16px;
+    max-width: 58ch;
+    font-size: clamp(0.915rem, 1.04vw, 0.985rem) !important;
+    line-height: 1.68 !important;
+    color: rgba(203, 213, 225, 0.85);
+  }
+  .hero-lead strong {
+    color: #F8FAFC;
+    font-weight: 600;
+  }
+  html[lang^="zh"] .hero-lead,
+  html[lang="ja"] .hero-lead,
+  html[lang="ko"] .hero-lead {
+    line-height: 1.78 !important;
+    font-size: clamp(0.91rem, 1.02vw, 0.97rem) !important;
+  }
+
+  /* 4. Code Editor & Inner Hub Real-Device Preview Card (.sc-hero-preview, mirrors Homepage .sc-hero-video) */
+  .sc-hero-preview {
+    position: relative;
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    border-radius: 16px;
+    overflow: hidden;
+    border: 1px solid rgba(56, 189, 248, 0.28);
+    background: #0A0E18;
+    box-shadow:
+      0 22px 54px rgba(0, 0, 0, 0.62),
+      0 0 0 1px rgba(255, 255, 255, 0.05) inset,
+      0 0 36px rgba(56, 189, 248, 0.08);
+    text-decoration: none;
+    transition: transform 0.24s cubic-bezier(.22, 1, .36, 1), border-color 0.24s ease, box-shadow 0.24s ease;
+  }
+  .sc-hero-preview:hover,
+  .sc-hero-preview:focus-visible {
+    transform: translateY(-3px);
+    border-color: rgba(245, 196, 81, 0.65);
+    box-shadow:
+      0 28px 66px rgba(0, 0, 0, 0.74),
+      0 0 0 1px rgba(245, 196, 81, 0.16) inset,
+      0 0 44px rgba(245, 196, 81, 0.14);
+    outline: none;
+  }
+  .sc-hero-preview__img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.45s cubic-bezier(.22, 1, .36, 1);
+  }
+  .sc-hero-preview:hover .sc-hero-preview__img { transform: scale(1.025); }
+  .sc-hero-preview__scrim {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, rgba(7, 10, 18, 0.04) 48%, rgba(7, 10, 18, 0.86) 100%);
+    pointer-events: none;
+  }
+  .sc-hero-preview__bar {
+    position: absolute;
+    left: 12px;
+    right: 12px;
+    bottom: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    pointer-events: none;
+  }
+  .sc-hero-preview__label {
+    font-size: 0.76rem;
+    font-weight: 600;
+    color: #F8FAFC;
+    text-shadow: 0 1px 6px rgba(0, 0, 0, 0.7);
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+  .sc-hero-preview__badge {
+    flex: none;
+    padding: 2px 8px;
+    border-radius: 999px;
+    background: rgba(15, 23, 42, 0.86);
+    border: 1px solid rgba(56, 189, 248, 0.36);
+    color: #BAE6FD;
+    font-family: var(--font-mono);
+    font-size: 10.5px;
+    font-weight: 600;
+  }
+
+  /* 5. Tactile VS Code / Cursor-Style Authentic Language Accent Dots on Workbench Tabs */
+  .ide-tab[data-tab="py"] i { background: #38BDF8; }
+  .ide-tab[data-tab="c"] i { background: #94A3B8; }
+  .ide-tab[data-tab="cpp"] i { background: #818CF8; }
+  .ide-tab[data-tab="java"] i { background: #FB923C; }
+  .ide-tab[data-tab="js"] i { background: #FACC15; }
+  .ide-tab[data-tab="lua"] i { background: #60A5FA; }
+  .ide-tab[data-tab="sql"] i { background: #34D399; }
+  .ide-tab[data-tab="php"] i { background: #C084FC; }
+  .ide-tab[data-tab="git"] i { background: #2DD4BF; }
+  .ide-tab[data-tab="ast"] i { background: #38BDF8; }
+  .ide-tab[data-tab="fmt"] i { background: #F5C451; }
+  .ide-tab[data-tab="radar"] i { background: #F87171; }
+  .ide-tab[data-tab="stats"] i { background: #34D399; }
+  .ide-tab.active i { box-shadow: 0 0 8px currentColor; }
