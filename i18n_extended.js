@@ -282,7 +282,29 @@
     return true;
   }
 
-  // Google Search Central compliant non-intrusive language suggestion pill (zero auto-redirect, zero bot cloaking)
+  // Zero-cloaking smart root language entry (identical code for all clients & crawlers — ZERO UA sniffing!):
+  // - Only activates on bare English root '/' when user has NOT explicitly pinned 'en' in localStorage.
+  // - Googlebot US (navigator.language='en-US') & English browsers stay on '/' with 0 redirect.
+  // - Non-English browsers (e.g. zh-CN, ja, ko, es, ru) opening bare '/' seamlessly enter '/zh/', '/ja/', etc.
+  // - Never redirects away from any localized '/<lang>/' subdirectory (100% safe for cross-locale crawling).
+  function trySmartRootLocaleEntry() {
+    if (window.location.protocol.indexOf('http') !== 0) { return false; }
+    if (window.__SUPERCODE_STATIC_LANG__) { return false; }
+    var path = window.location.pathname || '/';
+    if (path !== '/' && path !== '/index.html') { return false; }
+    var params = new URLSearchParams(window.location.search);
+    if (params.has('lang')) { return false; }
+    var saved = '';
+    try { saved = normalizeLangCode(window.localStorage.getItem(STORAGE_KEY)); } catch (e) {}
+    if (saved === 'en') { return false; }
+    var targetLang = saved || detectBrowserPreferredLang();
+    if (targetLang && targetLang !== 'en') {
+      return navigateToStaticLang({ filename: 'index.html', pageKey: 'index' }, targetLang, true);
+    }
+    return false;
+  }
+
+  // Google Search Central compliant non-intrusive language suggestion pill for subpages / cross-locale links
   function maybeShowLanguageSuggestion() {
     if (window.location.protocol.indexOf('http') !== 0) { return; }
     try {
@@ -467,6 +489,7 @@
   }
 
   function bootRouter() {
+    if (trySmartRootLocaleEntry()) { return; }
     var initialLang = detectInitialLanguage();
     injectSeo20Booster();
     bindAndroidTutorialDeepLinks(initialLang);
