@@ -2635,3 +2635,255 @@
     .sc-lang-suggest { bottom: 74px; right: 12px; font-size: 0.75rem; padding: 7px 10px 7px 12px; }
     html[dir="rtl"] .sc-lang-suggest { left: 12px; }
   }
+
+  /* ==================== WAVE-2 LUXURY VISUAL CRAFT & RESPONSIVE PERFECTION ==================== */
+  /* 1. Ambient architectural mesh lighting + subtle studio grid fade in Hero */
+  .hero::before {
+    background:
+      radial-gradient(52% 54% at 78% 4%, rgba(245, 196, 81, 0.095), transparent 68%),
+      radial-gradient(44% 46% at 12% 18%, rgba(56, 189, 248, 0.065), transparent 72%);
+  }
+
+  /* 2. Hero Right-Column Balanced Composition (.hero__aside + Official 4K Demo Video Facade) */
+  .hero__aside {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    min-width: 0;
+  }
+  .sc-hero-video {
+    position: relative;
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    padding: 0;
+    border-radius: 16px;
+    overflow: hidden;
+    border: 1px solid rgba(245, 196, 81, 0.30);
+    background: #0A0E18;
+    box-shadow:
+      0 22px 54px rgba(0, 0, 0, 0.62),
+      0 0 0 1px rgba(255, 255, 255, 0.05) inset,
+      0 0 38px rgba(245, 196, 81, 0.08);
+    cursor: pointer;
+    text-align: left;
+    transition: transform 0.24s cubic-bezier(.22, 1, .36, 1), border-color 0.24s ease, box-shadow 0.24s ease;
+  }
+  .sc-hero-video:hover,
+  .sc-hero-video:focus-visible {
+    transform: translateY(-3px);
+    border-color: rgba(245, 196, 81, 0.72);
+    box-shadow:
+      0 28px 66px rgba(0, 0, 0, 0.74),
+      0 0 0 1px rgba(245, 196, 81, 0.16) inset,
+      0 0 48px rgba(245, 196, 81, 0.16);
+    outline: none;
+  }
+  .sc-hero-video__poster {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: brightness(0.84) contrast(1.04);
+    transition: transform 0.45s cubic-bezier(.22, 1, .36, 1), filter 0.3s ease;
+  }
+  .sc-hero-video:hover .sc-hero-video__poster {
+    transform: scale(1.03);
+    filter: brightness(0.95) contrast(1.06);
+  }
+  .sc-hero-video__scrim {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, rgba(7, 10, 18, 0.14) 0%, rgba(7, 10, 18, 0.32) 55%, rgba(7, 10, 18, 0.86) 100%);
+    pointer-events: none;
+  }
+  .sc-hero-video__play {
+    position: absolute;
+    top: 44%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 58px;
+    height: 58px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, rgba(245, 196, 81, 0.96) 0%, rgba(234, 154, 42, 0.96) 100%);
+    color: #090C14;
+    display: grid;
+    place-items: center;
+    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.56), 0 0 0 6px rgba(245, 196, 81, 0.18);
+    transition: transform 0.22s cubic-bezier(.22, 1, .36, 1), box-shadow 0.22s ease;
+    pointer-events: none;
+  }
+  .sc-hero-video:hover .sc-hero-video__play {
+    transform: translate(-50%, -50%) scale(1.08);
+    box-shadow: 0 14px 36px rgba(0, 0, 0, 0.65), 0 0 0 10px rgba(245, 196, 81, 0.24);
+  }
+  .sc-hero-video__bar {
+    position: absolute;
+    left: 12px;
+    right: 12px;
+    bottom: 11px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    pointer-events: none;
+  }
+  .sc-hero-video__label {
+    font-size: 0.77rem;
+    font-weight: 600;
+    color: #F8FAFC;
+    letter-spacing: 0.01em;
+    text-shadow: 0 1px 6px rgba(0, 0, 0, 0.7);
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+  .sc-hero-video__badge {
+    flex: none;
+    padding: 2px 8px;
+    border-radius: 999px;
+    background: rgba(15, 23, 42, 0.84);
+    border: 1px solid rgba(148, 163, 184, 0.34);
+    color: #E2E8F0;
+    font-family: var(--font-mono);
+    font-size: 10.5px;
+    font-weight: 600;
+  }
+  .sc-hero-video__iframe {
+    width: 100%;
+    height: 100%;
+    border: 0;
+    display: block;
+  }
+  .sc-hero-platforms {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-top: 16px;
+  }
+  .sc-hero-platforms span {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    padding: 3px 10px;
+    border-radius: 999px;
+    font-family: var(--font-mono);
+    font-size: 11px;
+    color: var(--fg-3);
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(148, 163, 184, 0.16);
+  }
+  .sc-hero-platforms span::before {
+    content: "";
+    width: 5px;
+    height: 5px;
+    border-radius: 50%;
+    background: #34D399;
+    box-shadow: 0 0 6px rgba(52, 211, 153, 0.7);
+  }
+
+  /* Desktop Hero Alignment & Glass Spec Frame (eliminates top-right black void on Home & Inner Hubs) */
+  @media (min-width: 960px) {
+    .hero__grid {
+      align-items: center !important;
+      gap: 44px;
+    }
+    .hero__grid > .specs,
+    .hero__aside .specs {
+      background: linear-gradient(180deg, rgba(255, 255, 255, 0.032) 0%, rgba(255, 255, 255, 0.012) 100%);
+      border: 1px solid rgba(148, 163, 184, 0.18);
+      border-radius: 14px;
+      padding: 4px 20px;
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.06), 0 12px 32px rgba(0, 0, 0, 0.34);
+    }
+    .hero__grid > .specs .spec:nth-last-child(-n+2),
+    .hero__aside .specs .spec:nth-last-child(-n+2) {
+      border-bottom: 0;
+    }
+  }
+
+  /* 3. Mobile <= 540px Spec Grid -> Clean 2x2 Architectural Grid (ZERO '...' Label Truncation!) */
+  @media (max-width: 540px) {
+    .specs {
+      grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+      gap: 0 !important;
+      padding-block: 0 !important;
+      border: 1px solid var(--line) !important;
+      border-radius: 12px;
+      background: rgba(255, 255, 255, 0.02);
+      overflow: hidden;
+    }
+    .spec {
+      padding: 12px 14px !important;
+      border-left: 0 !important;
+      border-bottom: 1px solid var(--line);
+    }
+    .spec:nth-child(even) {
+      border-left: 1px solid var(--line) !important;
+    }
+    .spec:nth-last-child(-n+2) {
+      border-bottom: 0;
+    }
+    .spec dd {
+      white-space: normal !important;
+      overflow: visible !important;
+      text-overflow: clip !important;
+      font-size: 0.76rem;
+      line-height: 1.3;
+    }
+    .sc-hero-video__play { width: 48px; height: 48px; }
+  }
+
+  /* 4. Tactile Luxury Glass Bevels on Cards, Buttons & Workbench */
+  .btn--gold {
+    box-shadow:
+      inset 0 1px 0 rgba(255, 248, 220, 0.42),
+      0 6px 20px rgba(245, 196, 81, 0.16);
+  }
+  .btn--gold:hover {
+    box-shadow:
+      inset 0 1px 0 rgba(255, 248, 220, 0.55),
+      0 10px 28px rgba(245, 196, 81, 0.28);
+  }
+  .card, .feature-card {
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.055), 0 8px 26px rgba(0, 0, 0, 0.28);
+  }
+  .card:hover, .feature-card:hover {
+    box-shadow: inset 0 1px 0 rgba(245, 196, 81, 0.22), 0 16px 40px rgba(0, 0, 0, 0.46);
+  }
+  .ide-workbench {
+    box-shadow:
+      inset 0 1px 0 rgba(255, 255, 255, 0.08),
+      0 24px 64px rgba(0, 0, 0, 0.58);
+  }
+
+  /* 5. Workspaces Bento Card Density Parity + Zero Ugly Scrollbar in Card 02.08 */
+  @media (min-width: 768px) {
+    .bento { align-items: start; }
+  }
+  .specimen pre {
+    overflow-x: auto;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+  }
+  .specimen pre::-webkit-scrollbar { display: none; }
+
+  /* 6. Mobile Comparison Table Caption Wrap (fixes 'COMPARI' clip) + Right Scroll Fade Cue */
+  .table-wrap {
+    position: relative;
+  }
+  .obsidian-benchmark-table caption {
+    white-space: normal !important;
+    word-break: break-word;
+    line-height: 1.45;
+  }
+  @media (max-width: 760px) {
+    .obsidian-benchmark-table caption {
+      position: sticky;
+      left: 0;
+      max-width: calc(100vw - 44px);
+    }
+    .table-wrap {
+      background-image: linear-gradient(90deg, transparent 88%, rgba(245, 196, 81, 0.07) 100%);
+    }
+  }

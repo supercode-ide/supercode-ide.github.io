@@ -36,11 +36,42 @@
       }
     })();
     var tabsWrap = document.getElementById('scGpTabs');
+    var preloadedFilters = {};
+    function preloadTabImages(filter) {
+      if (preloadedFilters[filter]) { return; }
+      preloadedFilters[filter] = true;
+      var allItems = getAllItems();
+      var loaded = 0;
+      for (var i = 0; i < allItems.length && loaded < 3; i++) {
+        var dev = allItems[i].getAttribute('data-device') || 'phone';
+        if (filter === 'all' || dev === filter) {
+          var img = allItems[i].querySelector('img');
+          if (img) {
+            img.setAttribute('loading', 'eager');
+            if (!img.complete) {
+              var pre = new Image();
+              pre.decoding = 'async';
+              pre.src = img.getAttribute('src') || img.src;
+            }
+            loaded++;
+          }
+        }
+      }
+    }
     if (tabsWrap) {
+      tabsWrap.addEventListener('pointerenter', function (e) {
+        var tab = e.target.closest ? e.target.closest('.sc-gp-tab') : null;
+        if (tab) { preloadTabImages(tab.getAttribute('data-device-filter') || 'all'); }
+      }, true);
+      tabsWrap.addEventListener('focusin', function (e) {
+        var tab = e.target.closest ? e.target.closest('.sc-gp-tab') : null;
+        if (tab) { preloadTabImages(tab.getAttribute('data-device-filter') || 'all'); }
+      });
       tabsWrap.addEventListener('click', function (e) {
         var tab = e.target.closest ? e.target.closest('.sc-gp-tab') : null;
         if (!tab) { return; }
         var filter = tab.getAttribute('data-device-filter') || 'all';
+        preloadTabImages(filter);
         var allTabs = tabsWrap.querySelectorAll('.sc-gp-tab');
         for (var t = 0; t < allTabs.length; t++) {
           var active = allTabs[t] === tab;
@@ -56,6 +87,37 @@
         rail.scrollLeft = 0;
         setTimeout(updateArrows, 30);
       });
+      // Idle warm-preload first 2 shots of Tablet, Chromebook & XR so tab switches feel instant (0ms)
+      var idleWarm = function () {
+        preloadTabImages('tablet');
+        preloadTabImages('chromebook');
+        preloadTabImages('xr');
+      };
+      if (window.requestIdleCallback) {
+        window.requestIdleCallback(idleWarm, { timeout: 2200 });
+      } else {
+        setTimeout(idleWarm, 1200);
+      }
+    }
+    // Zero-JS-overhead official YouTube video facade click-to-play handler
+    var vidCards = document.querySelectorAll('.sc-hero-video[data-yt-id]');
+    for (var v = 0; v < vidCards.length; v++) {
+      (function (card) {
+        card.addEventListener('click', function () {
+          if (card.classList.contains('is-playing')) { return; }
+          var ytId = card.getAttribute('data-yt-id');
+          if (!ytId) { return; }
+          card.classList.add('is-playing');
+          var frame = document.createElement('iframe');
+          frame.src = 'https://www.youtube-nocookie.com/embed/' + encodeURIComponent(ytId) + '?autoplay=1&rel=0&modestbranding=1';
+          frame.title = card.getAttribute('aria-label') || 'SuperCode IDE Official Demo';
+          frame.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+          frame.allowFullscreen = true;
+          frame.className = 'sc-hero-video__iframe';
+          card.innerHTML = '';
+          card.appendChild(frame);
+        });
+      })(vidCards[v]);
     }
     function updateArrows() {
       if (!prevBtn || !nextBtn) { return; }
