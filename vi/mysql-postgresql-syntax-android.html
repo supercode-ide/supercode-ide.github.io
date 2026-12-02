@@ -88,12 +88,12 @@
         "Practice MySQL & PostgreSQL Offline Phone",
         "MySQL Stored Procedures App Android"
       ],
-      "operatingSystem": "Android 8.0+",
+      "operatingSystem": "Android 8.0+, ChromeOS (Chromebook), Android XR",
       "applicationCategory": "DeveloperApplication",
       "applicationSubCategory": "MySQL 8.0 & PostgreSQL Dialect Compatibility Runner for Android",
       "inLanguage": "vi",
       "fileSize": "40.2MB",
-      "softwareVersion": "1.55.05",
+      "softwareVersion": "1.55.07",
       "installUrl": "https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor&hl=vi&listing=sql-sqlite-studio",
       "downloadUrl": "https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor&hl=vi&listing=sql-sqlite-studio",
       "sameAs": [
@@ -130,7 +130,12 @@
         "https://supercode-ide.github.io/assets/gallery/vi/04_file_manager_tree.webp",
         "https://supercode-ide.github.io/assets/gallery/vi/06_java17_ide.webp",
         "https://supercode-ide.github.io/assets/gallery/vi/07_visual_git_timemachine.webp",
-        "https://supercode-ide.github.io/assets/gallery/vi/08_symbol_keyboard_themes.webp"
+        "https://supercode-ide.github.io/assets/gallery/vi/08_symbol_keyboard_themes.webp",
+        "https://supercode-ide.github.io/assets/gallery/vi/09_tablet_python_split.webp",
+        "https://supercode-ide.github.io/assets/gallery/vi/10_tablet_themes_3x3.webp",
+        "https://supercode-ide.github.io/assets/gallery/vi/11_chromebook_ide.webp",
+        "https://supercode-ide.github.io/assets/gallery/vi/12_chromebook_sql_split.webp",
+        "https://supercode-ide.github.io/assets/gallery/vi/13_android_xr_studio.webp"
       ],
       "author": {
         "@type": "Organization",
@@ -156,10 +161,12 @@
         "PostgreSQL-style case-insensitive ILIKE matching plus ANSI/Postgres string and regex query idioms",
         "50+ built-in MySQL/Postgres scalar functions offline: UUID(), SHA256(), HMAC, REGEXP_REPLACE(), CONCAT_WS(), DATEDIFF(), DATE_FORMAT(), LPAD()",
         "Seamless on-demand Cloud MySQL 8.0 execution for CREATE PROCEDURE, CREATE FUNCTION, DELIMITER blocks, CALL, and MySQL JSON_TABLE",
-        "Ideal for university DBMS assignments — run 95% of textbook MySQL/Postgres coursework offline and burst to MySQL 8.0 for stored routines"
+        "Ideal for university DBMS assignments — run 95% of textbook MySQL/Postgres coursework offline and burst to MySQL 8.0 for stored routines",
+        "Adaptive 3-pane workstation for Android Tablets, Chromebooks (ChromeOS), Android Desktop & Android XR with hardware keyboard shortcuts & LCD-calibrated themes",
+        "Offline Python local web backend server (http.server / Flask / Bottle on 127.0.0.1) with 1-tap WebRunActivity DevTools preview"
       ],
       "image": "https://supercode-ide.github.io/assets/media/og-hero-vi.png",
-      "dateModified": "2026-11-28"
+      "dateModified": "2026-12-01"
     },
     {
       "@type": "BreadcrumbList",
@@ -263,7 +270,7 @@
     }
   ]
 }
-  </script>
+</script>
 
   <link rel="stylesheet" href="../assets/site.css">
 </head>
@@ -721,7 +728,7 @@
     <div class="container">
       <div class="sc-gp-head">
         <div class="sc-gp-head-left">
-          <div class="sc-gp-eyebrow" data-i18n="gal_eyebrow">ẢNH CHỤP ANDROID THỰC TẾ</div>
+          <div class="sc-gp-eyebrow" data-i18n="gal_eyebrow">ĐIỆN THOẠI · TABLET · CHROMEBOOK · ANDROID XR</div>
           <h2 class="sc-gp-title" data-i18n="gal_title">Xem trước & Ảnh màn hình</h2>
           <p class="sc-gp-short" data-i18n="gal_short_desc">Trình soạn thảo code & IDE ngoại tuyến: Python, C/C++, Java, HTML, SQL, PHP, Git</p>
         </div>
@@ -736,45 +743,77 @@
           </span>
         </a>
       </div>
+      <div class="sc-gp-tabs" id="scGpTabs" role="tablist">
+        <button type="button" class="sc-gp-tab is-active" data-device-filter="all" role="tab" aria-selected="true" data-i18n="gal_tab_all">Tất cả (14)</button>
+        <button type="button" class="sc-gp-tab" data-device-filter="phone" role="tab" aria-selected="false" data-i18n="gal_tab_phone">Điện thoại</button>
+        <button type="button" class="sc-gp-tab" data-device-filter="tablet" role="tab" aria-selected="false" data-i18n="gal_tab_tablet">Tablet</button>
+        <button type="button" class="sc-gp-tab" data-device-filter="chromebook" role="tab" aria-selected="false" data-i18n="gal_tab_chromebook">Chromebook</button>
+        <button type="button" class="sc-gp-tab" data-device-filter="xr" role="tab" aria-selected="false" data-i18n="gal_tab_xr">Android XR</button>
+      </div>
       <div class="sc-gp-stage">
         <button type="button" class="sc-gp-nav sc-gp-nav--prev is-hidden" id="scGpPrev" aria-label="Ảnh trước">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
         </button>
         <div class="sc-gp-rail" id="scGpRail">
-          <button type="button" class="sc-gp-item sc-gp-item--feature" aria-label="Trình sửa mã: SuperCode IDE — IDE di động ngoại tuyến">
+          <button type="button" class="sc-gp-item sc-gp-item--feature" data-device="phone" aria-label="Trình sửa mã: SuperCode IDE — IDE di động ngoại tuyến">
             <img src="../assets/gallery/vi/00_feature_graphic.webp" data-sc-file="00_feature_graphic.webp" data-sc-prefix="../" data-sc-cap-key="gal_cap_0" data-cap="Trình sửa mã: SuperCode IDE — IDE di động ngoại tuyến" alt="Trình sửa mã: SuperCode IDE — IDE di động ngoại tuyến" width="1024" height="500" loading="eager" decoding="async">
             <span class="sc-gp-zoom-cue" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg></span>
           </button>
-          <button type="button" class="sc-gp-item sc-gp-item--shot" aria-label="SQLite 3.54 Studio ngoại tuyến &amp; Trình kiểm tra .db">
+          <button type="button" class="sc-gp-item sc-gp-item--shot" data-device="phone" aria-label="SQLite 3.54 Studio ngoại tuyến &amp; Trình kiểm tra .db">
             <img src="../assets/gallery/vi/05_sql_sqlite_studio.webp" data-sc-file="05_sql_sqlite_studio.webp" data-sc-prefix="../" data-sc-cap-key="gal_cap_5" data-cap="SQLite 3.54 Studio ngoại tuyến &amp; Trình kiểm tra .db" alt="SQLite 3.54 Studio ngoại tuyến &amp; Trình kiểm tra .db" width="720" height="1280" loading="eager" decoding="async">
             <span class="sc-gp-zoom-cue" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg></span>
           </button>
-          <button type="button" class="sc-gp-item sc-gp-item--shot" aria-label="Python 3.11 / 3.12 IDE ngoại tuyến &amp; Bảng điều khiển chia đôi">
+          <button type="button" class="sc-gp-item sc-gp-item--shot" data-device="phone" aria-label="Python 3.11 / 3.12 IDE ngoại tuyến &amp; Bảng điều khiển chia đôi">
             <img src="../assets/gallery/vi/01_python_ide.webp" data-sc-file="01_python_ide.webp" data-sc-prefix="../" data-sc-cap-key="gal_cap_1" data-cap="Python 3.11 / 3.12 IDE ngoại tuyến &amp; Bảng điều khiển chia đôi" alt="Python 3.11 / 3.12 IDE ngoại tuyến &amp; Bảng điều khiển chia đôi" width="720" height="1280" loading="eager" decoding="async">
             <span class="sc-gp-zoom-cue" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg></span>
           </button>
-          <button type="button" class="sc-gp-item sc-gp-item--shot" aria-label="Trình biên dịch đa tệp C17 &amp; C++20 cục bộ">
+          <button type="button" class="sc-gp-item sc-gp-item--shot" data-device="phone" aria-label="Trình biên dịch đa tệp C17 &amp; C++20 cục bộ">
             <img src="../assets/gallery/vi/02_cpp20_compiler.webp" data-sc-file="02_cpp20_compiler.webp" data-sc-prefix="../" data-sc-cap-key="gal_cap_2" data-cap="Trình biên dịch đa tệp C17 &amp; C++20 cục bộ" alt="Trình biên dịch đa tệp C17 &amp; C++20 cục bộ" width="720" height="1280" loading="eager" decoding="async">
             <span class="sc-gp-zoom-cue" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg></span>
           </button>
-          <button type="button" class="sc-gp-item sc-gp-item--shot" aria-label="Máy chủ Web cục bộ, PHP ngoại tuyến &amp; DevTools">
+          <button type="button" class="sc-gp-item sc-gp-item--shot" data-device="phone" aria-label="Máy chủ Web cục bộ, PHP ngoại tuyến &amp; DevTools">
             <img src="../assets/gallery/vi/03_web_php_devtools.webp" data-sc-file="03_web_php_devtools.webp" data-sc-prefix="../" data-sc-cap-key="gal_cap_3" data-cap="Máy chủ Web cục bộ, PHP ngoại tuyến &amp; DevTools" alt="Máy chủ Web cục bộ, PHP ngoại tuyến &amp; DevTools" width="720" height="1280" loading="lazy" decoding="async">
             <span class="sc-gp-zoom-cue" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg></span>
           </button>
-          <button type="button" class="sc-gp-item sc-gp-item--shot" aria-label="Cây tệp toàn cục &amp; Trình quản lý tệp cục bộ (SAF)">
+          <button type="button" class="sc-gp-item sc-gp-item--shot" data-device="phone" aria-label="Cây tệp toàn cục &amp; Trình quản lý tệp cục bộ (SAF)">
             <img src="../assets/gallery/vi/04_file_manager_tree.webp" data-sc-file="04_file_manager_tree.webp" data-sc-prefix="../" data-sc-cap-key="gal_cap_4" data-cap="Cây tệp toàn cục &amp; Trình quản lý tệp cục bộ (SAF)" alt="Cây tệp toàn cục &amp; Trình quản lý tệp cục bộ (SAF)" width="720" height="1280" loading="lazy" decoding="async">
             <span class="sc-gp-zoom-cue" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg></span>
           </button>
-          <button type="button" class="sc-gp-item sc-gp-item--shot" aria-label="Java 17 IDE ngoại tuyến &amp; SQLite JDBC">
+          <button type="button" class="sc-gp-item sc-gp-item--shot" data-device="phone" aria-label="Java 17 IDE ngoại tuyến &amp; SQLite JDBC">
             <img src="../assets/gallery/vi/06_java17_ide.webp" data-sc-file="06_java17_ide.webp" data-sc-prefix="../" data-sc-cap-key="gal_cap_6" data-cap="Java 17 IDE ngoại tuyến &amp; SQLite JDBC" alt="Java 17 IDE ngoại tuyến &amp; SQLite JDBC" width="720" height="1280" loading="lazy" decoding="async">
             <span class="sc-gp-zoom-cue" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg></span>
           </button>
-          <button type="button" class="sc-gp-item sc-gp-item--shot" aria-label="Trình khách Git trực quan, Time Machine &amp; SFTP">
+          <button type="button" class="sc-gp-item sc-gp-item--shot" data-device="phone" aria-label="Trình khách Git trực quan, Time Machine &amp; SFTP">
             <img src="../assets/gallery/vi/07_visual_git_timemachine.webp" data-sc-file="07_visual_git_timemachine.webp" data-sc-prefix="../" data-sc-cap-key="gal_cap_7" data-cap="Trình khách Git trực quan, Time Machine &amp; SFTP" alt="Trình khách Git trực quan, Time Machine &amp; SFTP" width="720" height="1280" loading="lazy" decoding="async">
             <span class="sc-gp-zoom-cue" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg></span>
           </button>
-          <button type="button" class="sc-gp-item sc-gp-item--shot" aria-label="Thanh ký tự 21 phím &amp; 8 Giao diện IDE tinh chỉnh">
+          <button type="button" class="sc-gp-item sc-gp-item--shot" data-device="phone" aria-label="Thanh ký tự 21 phím &amp; 8 Giao diện IDE tinh chỉnh">
             <img src="../assets/gallery/vi/08_symbol_keyboard_themes.webp" data-sc-file="08_symbol_keyboard_themes.webp" data-sc-prefix="../" data-sc-cap-key="gal_cap_8" data-cap="Thanh ký tự 21 phím &amp; 8 Giao diện IDE tinh chỉnh" alt="Thanh ký tự 21 phím &amp; 8 Giao diện IDE tinh chỉnh" width="720" height="1280" loading="lazy" decoding="async">
+            <span class="sc-gp-zoom-cue" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg></span>
+          </button>
+          <button type="button" class="sc-gp-item sc-gp-item--wide" data-device="tablet" aria-label="IDE Tablet Android 3 khung · Python 3.11 &amp; Console">
+            <img src="../assets/gallery/vi/09_tablet_python_split.webp" data-sc-file="09_tablet_python_split.webp" data-sc-prefix="../" data-sc-cap-key="gal_cap_9" data-cap="IDE Tablet Android 3 khung · Python 3.11 &amp; Console" alt="IDE Tablet Android 3 khung · Python 3.11 &amp; Console" width="1280" height="720" loading="lazy" decoding="async">
+            <span class="sc-gp-dev-badge" data-i18n="badge_tablet">Tablet</span>
+            <span class="sc-gp-zoom-cue" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg></span>
+          </button>
+          <button type="button" class="sc-gp-item sc-gp-item--wide" data-device="tablet" aria-label="Bộ sưu tập 3×3 Chủ đề · 8 Giao diện Quang học + Tự động">
+            <img src="../assets/gallery/vi/10_tablet_themes_3x3.webp" data-sc-file="10_tablet_themes_3x3.webp" data-sc-prefix="../" data-sc-cap-key="gal_cap_10" data-cap="Bộ sưu tập 3×3 Chủ đề · 8 Giao diện Quang học + Tự động" alt="Bộ sưu tập 3×3 Chủ đề · 8 Giao diện Quang học + Tự động" width="1280" height="720" loading="lazy" decoding="async">
+            <span class="sc-gp-dev-badge" data-i18n="badge_tablet">Tablet</span>
+            <span class="sc-gp-zoom-cue" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg></span>
+          </button>
+          <button type="button" class="sc-gp-item sc-gp-item--wide" data-device="chromebook" aria-label="Chromebook (ChromeOS) tối ưu LCD · Phím tắt &amp; Chuột">
+            <img src="../assets/gallery/vi/11_chromebook_ide.webp" data-sc-file="11_chromebook_ide.webp" data-sc-prefix="../" data-sc-cap-key="gal_cap_11" data-cap="Chromebook (ChromeOS) tối ưu LCD · Phím tắt &amp; Chuột" alt="Chromebook (ChromeOS) tối ưu LCD · Phím tắt &amp; Chuột" width="1280" height="720" loading="lazy" decoding="async">
+            <span class="sc-gp-dev-badge" data-i18n="badge_chromebook">Chromebook</span>
+            <span class="sc-gp-zoom-cue" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg></span>
+          </button>
+          <button type="button" class="sc-gp-item sc-gp-item--wide" data-device="chromebook" aria-label="Chromebook 3 khung SQLite 3.54 &amp; Hàm Cửa sổ">
+            <img src="../assets/gallery/vi/12_chromebook_sql_split.webp" data-sc-file="12_chromebook_sql_split.webp" data-sc-prefix="../" data-sc-cap-key="gal_cap_12" data-cap="Chromebook 3 khung SQLite 3.54 &amp; Hàm Cửa sổ" alt="Chromebook 3 khung SQLite 3.54 &amp; Hàm Cửa sổ" width="1280" height="720" loading="lazy" decoding="async">
+            <span class="sc-gp-dev-badge" data-i18n="badge_chromebook">Chromebook</span>
+            <span class="sc-gp-zoom-cue" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg></span>
+          </button>
+          <button type="button" class="sc-gp-item sc-gp-item--wide" data-device="xr" aria-label="Studio Lập trình Không gian Màn hình rộng Android XR">
+            <img src="../assets/gallery/vi/13_android_xr_studio.webp" data-sc-file="13_android_xr_studio.webp" data-sc-prefix="../" data-sc-cap-key="gal_cap_13" data-cap="Studio Lập trình Không gian Màn hình rộng Android XR" alt="Studio Lập trình Không gian Màn hình rộng Android XR" width="1280" height="720" loading="lazy" decoding="async">
+            <span class="sc-gp-dev-badge" data-i18n="badge_xr">Android XR</span>
             <span class="sc-gp-zoom-cue" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg></span>
           </button>
         </div>

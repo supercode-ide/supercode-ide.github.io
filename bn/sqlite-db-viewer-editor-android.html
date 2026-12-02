@@ -88,12 +88,12 @@
         "SQLite Viewer & Query Editor Android",
         "CSV JSON to SQLite Converter Android"
       ],
-      "operatingSystem": "Android 8.0+",
+      "operatingSystem": "Android 8.0+, ChromeOS (Chromebook), Android XR",
       "applicationCategory": "DeveloperApplication",
       "applicationSubCategory": "Offline SQLite 3.54.1 Database Viewer, .db Editor & CSV/JSON Importer for Android",
       "inLanguage": "bn",
       "fileSize": "40.2MB",
-      "softwareVersion": "1.55.05",
+      "softwareVersion": "1.55.07",
       "installUrl": "https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor&hl=bn-BD&listing=sql-sqlite-studio",
       "downloadUrl": "https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor&hl=bn-BD&listing=sql-sqlite-studio",
       "sameAs": [
@@ -130,7 +130,12 @@
         "https://supercode-ide.github.io/assets/gallery/bn/04_file_manager_tree.webp",
         "https://supercode-ide.github.io/assets/gallery/bn/06_java17_ide.webp",
         "https://supercode-ide.github.io/assets/gallery/bn/07_visual_git_timemachine.webp",
-        "https://supercode-ide.github.io/assets/gallery/bn/08_symbol_keyboard_themes.webp"
+        "https://supercode-ide.github.io/assets/gallery/bn/08_symbol_keyboard_themes.webp",
+        "https://supercode-ide.github.io/assets/gallery/bn/09_tablet_python_split.webp",
+        "https://supercode-ide.github.io/assets/gallery/bn/10_tablet_themes_3x3.webp",
+        "https://supercode-ide.github.io/assets/gallery/bn/11_chromebook_ide.webp",
+        "https://supercode-ide.github.io/assets/gallery/bn/12_chromebook_sql_split.webp",
+        "https://supercode-ide.github.io/assets/gallery/bn/13_android_xr_studio.webp"
       ],
       "author": {
         "@type": "Organization",
@@ -156,10 +161,12 @@
         "9 switchable .mode output formats: box (Unicode grid), table, markdown, json, csv, tabs, insert, line, and list",
         "Zero-DDL .import --csv, --tsv, and --json dataset loader that auto-creates relational tables up to 8 MB offline",
         "Automatic workspace .db mounting so standalone .sql scripts query and persist directly to your project database",
-        "1-step .once file export writing formatted Markdown tables, JSON payloads, CSV sheets, or SQL INSERT dumps to disk"
+        "1-step .once file export writing formatted Markdown tables, JSON payloads, CSV sheets, or SQL INSERT dumps to disk",
+        "Adaptive 3-pane workstation for Android Tablets, Chromebooks (ChromeOS), Android Desktop & Android XR with hardware keyboard shortcuts & LCD-calibrated themes",
+        "Offline Python local web backend server (http.server / Flask / Bottle on 127.0.0.1) with 1-tap WebRunActivity DevTools preview"
       ],
       "image": "https://supercode-ide.github.io/assets/media/og-hero-bn.png",
-      "dateModified": "2026-11-28"
+      "dateModified": "2026-12-01"
     },
     {
       "@type": "BreadcrumbList",
@@ -263,7 +270,7 @@
     }
   ]
 }
-  </script>
+</script>
 
   <link rel="stylesheet" href="../assets/site.css">
 </head>
@@ -721,7 +728,7 @@
     <div class="container">
       <div class="sc-gp-head">
         <div class="sc-gp-head-left">
-          <div class="sc-gp-eyebrow" data-i18n="gal_eyebrow">বাস্তব Android স্ক্রিনশট</div>
+          <div class="sc-gp-eyebrow" data-i18n="gal_eyebrow">ফোন · ট্যাবলেট · Chromebook · Android XR</div>
           <h2 class="sc-gp-title" data-i18n="gal_title">অ্যাপ প্রিভিউ ও স্ক্রিনশট</h2>
           <p class="sc-gp-short" data-i18n="gal_short_desc">অফলাইন কোড এডিটর (Code Editor) & IDE: Python, C/C++, Java, HTML, SQL, PHP, Git</p>
         </div>
@@ -736,45 +743,77 @@
           </span>
         </a>
       </div>
+      <div class="sc-gp-tabs" id="scGpTabs" role="tablist">
+        <button type="button" class="sc-gp-tab is-active" data-device-filter="all" role="tab" aria-selected="true" data-i18n="gal_tab_all">সব (14)</button>
+        <button type="button" class="sc-gp-tab" data-device-filter="phone" role="tab" aria-selected="false" data-i18n="gal_tab_phone">ফোন</button>
+        <button type="button" class="sc-gp-tab" data-device-filter="tablet" role="tab" aria-selected="false" data-i18n="gal_tab_tablet">ট্যাবলেট</button>
+        <button type="button" class="sc-gp-tab" data-device-filter="chromebook" role="tab" aria-selected="false" data-i18n="gal_tab_chromebook">Chromebook</button>
+        <button type="button" class="sc-gp-tab" data-device-filter="xr" role="tab" aria-selected="false" data-i18n="gal_tab_xr">Android XR</button>
+      </div>
       <div class="sc-gp-stage">
         <button type="button" class="sc-gp-nav sc-gp-nav--prev is-hidden" id="scGpPrev" aria-label="আগের ছবি">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
         </button>
         <div class="sc-gp-rail" id="scGpRail">
-          <button type="button" class="sc-gp-item sc-gp-item--feature" aria-label="কোড এডিটর: SuperCode IDE — অফলাইন মোবাইল IDE">
+          <button type="button" class="sc-gp-item sc-gp-item--feature" data-device="phone" aria-label="কোড এডিটর: SuperCode IDE — অফলাইন মোবাইল IDE">
             <img src="../assets/gallery/bn/00_feature_graphic.webp" data-sc-file="00_feature_graphic.webp" data-sc-prefix="../" data-sc-cap-key="gal_cap_0" data-cap="কোড এডিটর: SuperCode IDE — অফলাইন মোবাইল IDE" alt="কোড এডিটর: SuperCode IDE — অফলাইন মোবাইল IDE" width="1024" height="500" loading="eager" decoding="async">
             <span class="sc-gp-zoom-cue" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg></span>
           </button>
-          <button type="button" class="sc-gp-item sc-gp-item--shot" aria-label="অফলাইন SQLite 3.54 স্টুডিও ও .db ইন্সপেক্টর">
+          <button type="button" class="sc-gp-item sc-gp-item--shot" data-device="phone" aria-label="অফলাইন SQLite 3.54 স্টুডিও ও .db ইন্সপেক্টর">
             <img src="../assets/gallery/bn/05_sql_sqlite_studio.webp" data-sc-file="05_sql_sqlite_studio.webp" data-sc-prefix="../" data-sc-cap-key="gal_cap_5" data-cap="অফলাইন SQLite 3.54 স্টুডিও ও .db ইন্সপেক্টর" alt="অফলাইন SQLite 3.54 স্টুডিও ও .db ইন্সপেক্টর" width="720" height="1280" loading="eager" decoding="async">
             <span class="sc-gp-zoom-cue" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg></span>
           </button>
-          <button type="button" class="sc-gp-item sc-gp-item--shot" aria-label="অফলাইন Python 3.11 / 3.12 IDE ও স্প্লিট কনসোল">
+          <button type="button" class="sc-gp-item sc-gp-item--shot" data-device="phone" aria-label="অফলাইন Python 3.11 / 3.12 IDE ও স্প্লিট কনসোল">
             <img src="../assets/gallery/bn/01_python_ide.webp" data-sc-file="01_python_ide.webp" data-sc-prefix="../" data-sc-cap-key="gal_cap_1" data-cap="অফলাইন Python 3.11 / 3.12 IDE ও স্প্লিট কনসোল" alt="অফলাইন Python 3.11 / 3.12 IDE ও স্প্লিট কনসোল" width="720" height="1280" loading="eager" decoding="async">
             <span class="sc-gp-zoom-cue" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg></span>
           </button>
-          <button type="button" class="sc-gp-item sc-gp-item--shot" aria-label="লোকাল C17 ও C++20 মাল্টি-ফাইল কম্পাইলার">
+          <button type="button" class="sc-gp-item sc-gp-item--shot" data-device="phone" aria-label="লোকাল C17 ও C++20 মাল্টি-ফাইল কম্পাইলার">
             <img src="../assets/gallery/bn/02_cpp20_compiler.webp" data-sc-file="02_cpp20_compiler.webp" data-sc-prefix="../" data-sc-cap-key="gal_cap_2" data-cap="লোকাল C17 ও C++20 মাল্টি-ফাইল কম্পাইলার" alt="লোকাল C17 ও C++20 মাল্টি-ফাইল কম্পাইলার" width="720" height="1280" loading="eager" decoding="async">
             <span class="sc-gp-zoom-cue" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg></span>
           </button>
-          <button type="button" class="sc-gp-item sc-gp-item--shot" aria-label="লোকাল ওয়েব সার্ভার, অফলাইন PHP ও DevTools">
+          <button type="button" class="sc-gp-item sc-gp-item--shot" data-device="phone" aria-label="লোকাল ওয়েব সার্ভার, অফলাইন PHP ও DevTools">
             <img src="../assets/gallery/bn/03_web_php_devtools.webp" data-sc-file="03_web_php_devtools.webp" data-sc-prefix="../" data-sc-cap-key="gal_cap_3" data-cap="লোকাল ওয়েব সার্ভার, অফলাইন PHP ও DevTools" alt="লোকাল ওয়েব সার্ভার, অফলাইন PHP ও DevTools" width="720" height="1280" loading="lazy" decoding="async">
             <span class="sc-gp-zoom-cue" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg></span>
           </button>
-          <button type="button" class="sc-gp-item sc-gp-item--shot" aria-label="গ্লোবাল ফাইল ট্রি ও লোকাল ফাইল ম্যানেজার (SAF)">
+          <button type="button" class="sc-gp-item sc-gp-item--shot" data-device="phone" aria-label="গ্লোবাল ফাইল ট্রি ও লোকাল ফাইল ম্যানেজার (SAF)">
             <img src="../assets/gallery/bn/04_file_manager_tree.webp" data-sc-file="04_file_manager_tree.webp" data-sc-prefix="../" data-sc-cap-key="gal_cap_4" data-cap="গ্লোবাল ফাইল ট্রি ও লোকাল ফাইল ম্যানেজার (SAF)" alt="গ্লোবাল ফাইল ট্রি ও লোকাল ফাইল ম্যানেজার (SAF)" width="720" height="1280" loading="lazy" decoding="async">
             <span class="sc-gp-zoom-cue" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg></span>
           </button>
-          <button type="button" class="sc-gp-item sc-gp-item--shot" aria-label="অফলাইন Java 17 IDE ও SQLite JDBC">
+          <button type="button" class="sc-gp-item sc-gp-item--shot" data-device="phone" aria-label="অফলাইন Java 17 IDE ও SQLite JDBC">
             <img src="../assets/gallery/bn/06_java17_ide.webp" data-sc-file="06_java17_ide.webp" data-sc-prefix="../" data-sc-cap-key="gal_cap_6" data-cap="অফলাইন Java 17 IDE ও SQLite JDBC" alt="অফলাইন Java 17 IDE ও SQLite JDBC" width="720" height="1280" loading="lazy" decoding="async">
             <span class="sc-gp-zoom-cue" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg></span>
           </button>
-          <button type="button" class="sc-gp-item sc-gp-item--shot" aria-label="ভিজ্যুয়াল Git ক্লায়েন্ট, টাইম মেশিন ও SFTP">
+          <button type="button" class="sc-gp-item sc-gp-item--shot" data-device="phone" aria-label="ভিজ্যুয়াল Git ক্লায়েন্ট, টাইম মেশিন ও SFTP">
             <img src="../assets/gallery/bn/07_visual_git_timemachine.webp" data-sc-file="07_visual_git_timemachine.webp" data-sc-prefix="../" data-sc-cap-key="gal_cap_7" data-cap="ভিজ্যুয়াল Git ক্লায়েন্ট, টাইম মেশিন ও SFTP" alt="ভিজ্যুয়াল Git ক্লায়েন্ট, টাইম মেশিন ও SFTP" width="720" height="1280" loading="lazy" decoding="async">
             <span class="sc-gp-zoom-cue" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg></span>
           </button>
-          <button type="button" class="sc-gp-item sc-gp-item--shot" aria-label="২১-কী সিম্বল বার ও ৮টি নিখুঁত IDE থিম">
+          <button type="button" class="sc-gp-item sc-gp-item--shot" data-device="phone" aria-label="২১-কী সিম্বল বার ও ৮টি নিখুঁত IDE থিম">
             <img src="../assets/gallery/bn/08_symbol_keyboard_themes.webp" data-sc-file="08_symbol_keyboard_themes.webp" data-sc-prefix="../" data-sc-cap-key="gal_cap_8" data-cap="২১-কী সিম্বল বার ও ৮টি নিখুঁত IDE থিম" alt="২১-কী সিম্বল বার ও ৮টি নিখুঁত IDE থিম" width="720" height="1280" loading="lazy" decoding="async">
+            <span class="sc-gp-zoom-cue" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg></span>
+          </button>
+          <button type="button" class="sc-gp-item sc-gp-item--wide" data-device="tablet" aria-label="Android ট্যাবলেট ৩-প্যান স্প্লিট IDE · Python 3.11 ও কনসোল">
+            <img src="../assets/gallery/bn/09_tablet_python_split.webp" data-sc-file="09_tablet_python_split.webp" data-sc-prefix="../" data-sc-cap-key="gal_cap_9" data-cap="Android ট্যাবলেট ৩-প্যান স্প্লিট IDE · Python 3.11 ও কনসোল" alt="Android ট্যাবলেট ৩-প্যান স্প্লিট IDE · Python 3.11 ও কনসোল" width="1280" height="720" loading="lazy" decoding="async">
+            <span class="sc-gp-dev-badge" data-i18n="badge_tablet">ট্যাবলেট</span>
+            <span class="sc-gp-zoom-cue" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg></span>
+          </button>
+          <button type="button" class="sc-gp-item sc-gp-item--wide" data-device="tablet" aria-label="ট্যাবলেট ও ডেস্কটপ ৩×৩ থিম স্টুডিও · ৮টি অপটিক্যাল থিম">
+            <img src="../assets/gallery/bn/10_tablet_themes_3x3.webp" data-sc-file="10_tablet_themes_3x3.webp" data-sc-prefix="../" data-sc-cap-key="gal_cap_10" data-cap="ট্যাবলেট ও ডেস্কটপ ৩×৩ থিম স্টুডিও · ৮টি অপটিক্যাল থিম" alt="ট্যাবলেট ও ডেস্কটপ ৩×৩ থিম স্টুডিও · ৮টি অপটিক্যাল থিম" width="1280" height="720" loading="lazy" decoding="async">
+            <span class="sc-gp-dev-badge" data-i18n="badge_tablet">ট্যাবলেট</span>
+            <span class="sc-gp-zoom-cue" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg></span>
+          </button>
+          <button type="button" class="sc-gp-item sc-gp-item--wide" data-device="chromebook" aria-label="Chromebook (ChromeOS) LCD ক্যালিব্রেটেড IDE · কীবোর্ড ও মাউস">
+            <img src="../assets/gallery/bn/11_chromebook_ide.webp" data-sc-file="11_chromebook_ide.webp" data-sc-prefix="../" data-sc-cap-key="gal_cap_11" data-cap="Chromebook (ChromeOS) LCD ক্যালিব্রেটেড IDE · কীবোর্ড ও মাউস" alt="Chromebook (ChromeOS) LCD ক্যালিব্রেটেড IDE · কীবোর্ড ও মাউস" width="1280" height="720" loading="lazy" decoding="async">
+            <span class="sc-gp-dev-badge" data-i18n="badge_chromebook">Chromebook</span>
+            <span class="sc-gp-zoom-cue" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg></span>
+          </button>
+          <button type="button" class="sc-gp-item sc-gp-item--wide" data-device="chromebook" aria-label="Chromebook ৩-প্যান SQLite 3.54 অ্যানালিটিক্স">
+            <img src="../assets/gallery/bn/12_chromebook_sql_split.webp" data-sc-file="12_chromebook_sql_split.webp" data-sc-prefix="../" data-sc-cap-key="gal_cap_12" data-cap="Chromebook ৩-প্যান SQLite 3.54 অ্যানালিটিক্স" alt="Chromebook ৩-প্যান SQLite 3.54 অ্যানালিটিক্স" width="1280" height="720" loading="lazy" decoding="async">
+            <span class="sc-gp-dev-badge" data-i18n="badge_chromebook">Chromebook</span>
+            <span class="sc-gp-zoom-cue" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg></span>
+          </button>
+          <button type="button" class="sc-gp-item sc-gp-item--wide" data-device="xr" aria-label="Android XR ওয়াইড-ক্যানভাস মাল্টি-ফাইল কোডিং স্টুডিও">
+            <img src="../assets/gallery/bn/13_android_xr_studio.webp" data-sc-file="13_android_xr_studio.webp" data-sc-prefix="../" data-sc-cap-key="gal_cap_13" data-cap="Android XR ওয়াইড-ক্যানভাস মাল্টি-ফাইল কোডিং স্টুডিও" alt="Android XR ওয়াইড-ক্যানভাস মাল্টি-ফাইল কোডিং স্টুডিও" width="1280" height="720" loading="lazy" decoding="async">
+            <span class="sc-gp-dev-badge" data-i18n="badge_xr">Android XR</span>
             <span class="sc-gp-zoom-cue" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg></span>
           </button>
         </div>

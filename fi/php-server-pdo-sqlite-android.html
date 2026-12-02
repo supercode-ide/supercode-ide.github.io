@@ -88,12 +88,12 @@
         "Mobile PHP & PDO SQLite Server App",
         "SuperCode PHP Studio"
       ],
-      "operatingSystem": "Android 8.0+",
+      "operatingSystem": "Android 8.0+, ChromeOS (Chromebook), Android XR",
       "applicationCategory": "DeveloperApplication",
       "applicationSubCategory": "Offline PHP 8.2 Server, PDO SQLite Backend & Web IDE for Android",
       "inLanguage": "fi",
       "fileSize": "40.2MB",
-      "softwareVersion": "1.55.05",
+      "softwareVersion": "1.55.07",
       "installUrl": "https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor&hl=fi-FI&listing=web-php-studio",
       "downloadUrl": "https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor&hl=fi-FI&listing=web-php-studio",
       "sameAs": [
@@ -130,7 +130,12 @@
         "https://supercode-ide.github.io/assets/gallery/fi/05_sql_sqlite_studio.webp",
         "https://supercode-ide.github.io/assets/gallery/fi/06_java17_ide.webp",
         "https://supercode-ide.github.io/assets/gallery/fi/07_visual_git_timemachine.webp",
-        "https://supercode-ide.github.io/assets/gallery/fi/08_symbol_keyboard_themes.webp"
+        "https://supercode-ide.github.io/assets/gallery/fi/08_symbol_keyboard_themes.webp",
+        "https://supercode-ide.github.io/assets/gallery/fi/09_tablet_python_split.webp",
+        "https://supercode-ide.github.io/assets/gallery/fi/10_tablet_themes_3x3.webp",
+        "https://supercode-ide.github.io/assets/gallery/fi/11_chromebook_ide.webp",
+        "https://supercode-ide.github.io/assets/gallery/fi/12_chromebook_sql_split.webp",
+        "https://supercode-ide.github.io/assets/gallery/fi/13_android_xr_studio.webp"
       ],
       "author": {
         "@type": "Organization",
@@ -156,10 +161,12 @@
         "Persistent $_SESSION and $_COOKIE state across navigations with bcrypt password_hash()/password_verify(), mbstring, and PCRE preg_* regular expressions",
         "Multipart $_FILES camera and storage uploads up to 24 MB via move_uploaded_file() straight into your local project directory",
         "Built-in new PDO('sqlite:app.db') and SQLite3 drivers with positional/named prepared statements and ACID transactions out of the box",
-        "Instant project-root mounting on Run with zero background daemon battery drain, zero port conflicts, and zero manual php.ini editing"
+        "Instant project-root mounting on Run with zero background daemon battery drain, zero port conflicts, and zero manual php.ini editing",
+        "Adaptive 3-pane workstation for Android Tablets, Chromebooks (ChromeOS), Android Desktop & Android XR with hardware keyboard shortcuts & LCD-calibrated themes",
+        "Offline Python local web backend server (http.server / Flask / Bottle on 127.0.0.1) with 1-tap WebRunActivity DevTools preview"
       ],
       "image": "https://supercode-ide.github.io/assets/media/og-hero-fi.png",
-      "dateModified": "2026-11-28"
+      "dateModified": "2026-12-01"
     },
     {
       "@type": "BreadcrumbList",
@@ -263,7 +270,7 @@
     }
   ]
 }
-  </script>
+</script>
 
   <link rel="stylesheet" href="../assets/site.css">
 </head>
@@ -721,7 +728,7 @@
     <div class="container">
       <div class="sc-gp-head">
         <div class="sc-gp-head-left">
-          <div class="sc-gp-eyebrow" data-i18n="gal_eyebrow">AIDOT ANDROID-KUVAKAAPPAUKSET</div>
+          <div class="sc-gp-eyebrow" data-i18n="gal_eyebrow">PUHELIN · TABLETTI · CHROMEBOOK · ANDROID XR</div>
           <h2 class="sc-gp-title" data-i18n="gal_title">Sovelluksen esikatselu ja kuvakaappaukset</h2>
           <p class="sc-gp-short" data-i18n="gal_short_desc">Offline koodieditori & IDE: Python, C/C++, Java, HTML, SQL, PHP kääntäjä ja Git</p>
         </div>
@@ -736,45 +743,77 @@
           </span>
         </a>
       </div>
+      <div class="sc-gp-tabs" id="scGpTabs" role="tablist">
+        <button type="button" class="sc-gp-tab is-active" data-device-filter="all" role="tab" aria-selected="true" data-i18n="gal_tab_all">Kaikki (14)</button>
+        <button type="button" class="sc-gp-tab" data-device-filter="phone" role="tab" aria-selected="false" data-i18n="gal_tab_phone">Puhelin</button>
+        <button type="button" class="sc-gp-tab" data-device-filter="tablet" role="tab" aria-selected="false" data-i18n="gal_tab_tablet">Tabletti</button>
+        <button type="button" class="sc-gp-tab" data-device-filter="chromebook" role="tab" aria-selected="false" data-i18n="gal_tab_chromebook">Chromebook</button>
+        <button type="button" class="sc-gp-tab" data-device-filter="xr" role="tab" aria-selected="false" data-i18n="gal_tab_xr">Android XR</button>
+      </div>
       <div class="sc-gp-stage">
         <button type="button" class="sc-gp-nav sc-gp-nav--prev is-hidden" id="scGpPrev" aria-label="Edellinen kuva">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
         </button>
         <div class="sc-gp-rail" id="scGpRail">
-          <button type="button" class="sc-gp-item sc-gp-item--feature" aria-label="Koodieditori: SuperCode IDE — Offline-mobiili-IDE">
+          <button type="button" class="sc-gp-item sc-gp-item--feature" data-device="phone" aria-label="Koodieditori: SuperCode IDE — Offline-mobiili-IDE">
             <img src="../assets/gallery/fi/00_feature_graphic.webp" data-sc-file="00_feature_graphic.webp" data-sc-prefix="../" data-sc-cap-key="gal_cap_0" data-cap="Koodieditori: SuperCode IDE — Offline-mobiili-IDE" alt="Koodieditori: SuperCode IDE — Offline-mobiili-IDE" width="1024" height="500" loading="eager" decoding="async">
             <span class="sc-gp-zoom-cue" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg></span>
           </button>
-          <button type="button" class="sc-gp-item sc-gp-item--shot" aria-label="Paikallinen web-palvelin, offline-PHP ja DevTools">
+          <button type="button" class="sc-gp-item sc-gp-item--shot" data-device="phone" aria-label="Paikallinen web-palvelin, offline-PHP ja DevTools">
             <img src="../assets/gallery/fi/03_web_php_devtools.webp" data-sc-file="03_web_php_devtools.webp" data-sc-prefix="../" data-sc-cap-key="gal_cap_3" data-cap="Paikallinen web-palvelin, offline-PHP ja DevTools" alt="Paikallinen web-palvelin, offline-PHP ja DevTools" width="720" height="1280" loading="eager" decoding="async">
             <span class="sc-gp-zoom-cue" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg></span>
           </button>
-          <button type="button" class="sc-gp-item sc-gp-item--shot" aria-label="Offline Python 3.11 / 3.12 IDE ja jaettu konsoli">
+          <button type="button" class="sc-gp-item sc-gp-item--shot" data-device="phone" aria-label="Offline Python 3.11 / 3.12 IDE ja jaettu konsoli">
             <img src="../assets/gallery/fi/01_python_ide.webp" data-sc-file="01_python_ide.webp" data-sc-prefix="../" data-sc-cap-key="gal_cap_1" data-cap="Offline Python 3.11 / 3.12 IDE ja jaettu konsoli" alt="Offline Python 3.11 / 3.12 IDE ja jaettu konsoli" width="720" height="1280" loading="eager" decoding="async">
             <span class="sc-gp-zoom-cue" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg></span>
           </button>
-          <button type="button" class="sc-gp-item sc-gp-item--shot" aria-label="Paikallinen C17- ja C++20-monitiedostokääntäjä">
+          <button type="button" class="sc-gp-item sc-gp-item--shot" data-device="phone" aria-label="Paikallinen C17- ja C++20-monitiedostokääntäjä">
             <img src="../assets/gallery/fi/02_cpp20_compiler.webp" data-sc-file="02_cpp20_compiler.webp" data-sc-prefix="../" data-sc-cap-key="gal_cap_2" data-cap="Paikallinen C17- ja C++20-monitiedostokääntäjä" alt="Paikallinen C17- ja C++20-monitiedostokääntäjä" width="720" height="1280" loading="eager" decoding="async">
             <span class="sc-gp-zoom-cue" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg></span>
           </button>
-          <button type="button" class="sc-gp-item sc-gp-item--shot" aria-label="Globaali tiedostopuu ja paikallinen tiedostonhallinta (SAF)">
+          <button type="button" class="sc-gp-item sc-gp-item--shot" data-device="phone" aria-label="Globaali tiedostopuu ja paikallinen tiedostonhallinta (SAF)">
             <img src="../assets/gallery/fi/04_file_manager_tree.webp" data-sc-file="04_file_manager_tree.webp" data-sc-prefix="../" data-sc-cap-key="gal_cap_4" data-cap="Globaali tiedostopuu ja paikallinen tiedostonhallinta (SAF)" alt="Globaali tiedostopuu ja paikallinen tiedostonhallinta (SAF)" width="720" height="1280" loading="lazy" decoding="async">
             <span class="sc-gp-zoom-cue" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg></span>
           </button>
-          <button type="button" class="sc-gp-item sc-gp-item--shot" aria-label="Offline SQLite 3.54 Studio ja .db-tarkastaja">
+          <button type="button" class="sc-gp-item sc-gp-item--shot" data-device="phone" aria-label="Offline SQLite 3.54 Studio ja .db-tarkastaja">
             <img src="../assets/gallery/fi/05_sql_sqlite_studio.webp" data-sc-file="05_sql_sqlite_studio.webp" data-sc-prefix="../" data-sc-cap-key="gal_cap_5" data-cap="Offline SQLite 3.54 Studio ja .db-tarkastaja" alt="Offline SQLite 3.54 Studio ja .db-tarkastaja" width="720" height="1280" loading="lazy" decoding="async">
             <span class="sc-gp-zoom-cue" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg></span>
           </button>
-          <button type="button" class="sc-gp-item sc-gp-item--shot" aria-label="Offline Java 17 IDE ja SQLite JDBC">
+          <button type="button" class="sc-gp-item sc-gp-item--shot" data-device="phone" aria-label="Offline Java 17 IDE ja SQLite JDBC">
             <img src="../assets/gallery/fi/06_java17_ide.webp" data-sc-file="06_java17_ide.webp" data-sc-prefix="../" data-sc-cap-key="gal_cap_6" data-cap="Offline Java 17 IDE ja SQLite JDBC" alt="Offline Java 17 IDE ja SQLite JDBC" width="720" height="1280" loading="lazy" decoding="async">
             <span class="sc-gp-zoom-cue" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg></span>
           </button>
-          <button type="button" class="sc-gp-item sc-gp-item--shot" aria-label="Visuaalinen Git-asiakas, aikakone ja SFTP">
+          <button type="button" class="sc-gp-item sc-gp-item--shot" data-device="phone" aria-label="Visuaalinen Git-asiakas, aikakone ja SFTP">
             <img src="../assets/gallery/fi/07_visual_git_timemachine.webp" data-sc-file="07_visual_git_timemachine.webp" data-sc-prefix="../" data-sc-cap-key="gal_cap_7" data-cap="Visuaalinen Git-asiakas, aikakone ja SFTP" alt="Visuaalinen Git-asiakas, aikakone ja SFTP" width="720" height="1280" loading="lazy" decoding="async">
             <span class="sc-gp-zoom-cue" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg></span>
           </button>
-          <button type="button" class="sc-gp-item sc-gp-item--shot" aria-label="21 näppäimen symbolipalkki ja 8 hiottua IDE-teemaa">
+          <button type="button" class="sc-gp-item sc-gp-item--shot" data-device="phone" aria-label="21 näppäimen symbolipalkki ja 8 hiottua IDE-teemaa">
             <img src="../assets/gallery/fi/08_symbol_keyboard_themes.webp" data-sc-file="08_symbol_keyboard_themes.webp" data-sc-prefix="../" data-sc-cap-key="gal_cap_8" data-cap="21 näppäimen symbolipalkki ja 8 hiottua IDE-teemaa" alt="21 näppäimen symbolipalkki ja 8 hiottua IDE-teemaa" width="720" height="1280" loading="lazy" decoding="async">
+            <span class="sc-gp-zoom-cue" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg></span>
+          </button>
+          <button type="button" class="sc-gp-item sc-gp-item--wide" data-device="tablet" aria-label="Android-tabletin 3-paneelin IDE · Python 3.11 &amp; Konsoli">
+            <img src="../assets/gallery/fi/09_tablet_python_split.webp" data-sc-file="09_tablet_python_split.webp" data-sc-prefix="../" data-sc-cap-key="gal_cap_9" data-cap="Android-tabletin 3-paneelin IDE · Python 3.11 &amp; Konsoli" alt="Android-tabletin 3-paneelin IDE · Python 3.11 &amp; Konsoli" width="1280" height="720" loading="lazy" decoding="async">
+            <span class="sc-gp-dev-badge" data-i18n="badge_tablet">Tabletti</span>
+            <span class="sc-gp-zoom-cue" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg></span>
+          </button>
+          <button type="button" class="sc-gp-item sc-gp-item--wide" data-device="tablet" aria-label="3×3 Teemastudio · 8 Optista Teemaa + Auto">
+            <img src="../assets/gallery/fi/10_tablet_themes_3x3.webp" data-sc-file="10_tablet_themes_3x3.webp" data-sc-prefix="../" data-sc-cap-key="gal_cap_10" data-cap="3×3 Teemastudio · 8 Optista Teemaa + Auto" alt="3×3 Teemastudio · 8 Optista Teemaa + Auto" width="1280" height="720" loading="lazy" decoding="async">
+            <span class="sc-gp-dev-badge" data-i18n="badge_tablet">Tabletti</span>
+            <span class="sc-gp-zoom-cue" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg></span>
+          </button>
+          <button type="button" class="sc-gp-item sc-gp-item--wide" data-device="chromebook" aria-label="Chromebook (ChromeOS) LCD-kalibroitu · Näppäimistö &amp; Hiiri">
+            <img src="../assets/gallery/fi/11_chromebook_ide.webp" data-sc-file="11_chromebook_ide.webp" data-sc-prefix="../" data-sc-cap-key="gal_cap_11" data-cap="Chromebook (ChromeOS) LCD-kalibroitu · Näppäimistö &amp; Hiiri" alt="Chromebook (ChromeOS) LCD-kalibroitu · Näppäimistö &amp; Hiiri" width="1280" height="720" loading="lazy" decoding="async">
+            <span class="sc-gp-dev-badge" data-i18n="badge_chromebook">Chromebook</span>
+            <span class="sc-gp-zoom-cue" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg></span>
+          </button>
+          <button type="button" class="sc-gp-item sc-gp-item--wide" data-device="chromebook" aria-label="Chromebook 3-paneelin SQLite 3.54 &amp; Ikkunafunktiot">
+            <img src="../assets/gallery/fi/12_chromebook_sql_split.webp" data-sc-file="12_chromebook_sql_split.webp" data-sc-prefix="../" data-sc-cap-key="gal_cap_12" data-cap="Chromebook 3-paneelin SQLite 3.54 &amp; Ikkunafunktiot" alt="Chromebook 3-paneelin SQLite 3.54 &amp; Ikkunafunktiot" width="1280" height="720" loading="lazy" decoding="async">
+            <span class="sc-gp-dev-badge" data-i18n="badge_chromebook">Chromebook</span>
+            <span class="sc-gp-zoom-cue" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg></span>
+          </button>
+          <button type="button" class="sc-gp-item sc-gp-item--wide" data-device="xr" aria-label="Android XR Laajakangas-koodausstudio">
+            <img src="../assets/gallery/fi/13_android_xr_studio.webp" data-sc-file="13_android_xr_studio.webp" data-sc-prefix="../" data-sc-cap-key="gal_cap_13" data-cap="Android XR Laajakangas-koodausstudio" alt="Android XR Laajakangas-koodausstudio" width="1280" height="720" loading="lazy" decoding="async">
+            <span class="sc-gp-dev-badge" data-i18n="badge_xr">Android XR</span>
             <span class="sc-gp-zoom-cue" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg></span>
           </button>
         </div>

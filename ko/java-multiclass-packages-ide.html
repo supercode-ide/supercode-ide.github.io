@@ -88,12 +88,12 @@
         "Run JAR Library Java Android",
         "Offline Java Package Builder"
       ],
-      "operatingSystem": "Android 8.0+",
+      "operatingSystem": "Android 8.0+, ChromeOS (Chromebook), Android XR",
       "applicationCategory": "DeveloperApplication",
       "applicationSubCategory": "Android Multi-Class Java IDE with Custom .jar Classpath & 0ms Bytecode Cache",
       "inLanguage": "ko",
       "fileSize": "40.2MB",
-      "softwareVersion": "1.55.05",
+      "softwareVersion": "1.55.07",
       "installUrl": "https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor&hl=ko-KR&listing=java-ide",
       "downloadUrl": "https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor&hl=ko-KR&listing=java-ide",
       "sameAs": [
@@ -130,7 +130,12 @@
         "https://supercode-ide.github.io/assets/gallery/ko/04_file_manager_tree.webp",
         "https://supercode-ide.github.io/assets/gallery/ko/05_sql_sqlite_studio.webp",
         "https://supercode-ide.github.io/assets/gallery/ko/07_visual_git_timemachine.webp",
-        "https://supercode-ide.github.io/assets/gallery/ko/08_symbol_keyboard_themes.webp"
+        "https://supercode-ide.github.io/assets/gallery/ko/08_symbol_keyboard_themes.webp",
+        "https://supercode-ide.github.io/assets/gallery/ko/09_tablet_python_split.webp",
+        "https://supercode-ide.github.io/assets/gallery/ko/10_tablet_themes_3x3.webp",
+        "https://supercode-ide.github.io/assets/gallery/ko/11_chromebook_ide.webp",
+        "https://supercode-ide.github.io/assets/gallery/ko/12_chromebook_sql_split.webp",
+        "https://supercode-ide.github.io/assets/gallery/ko/13_android_xr_studio.webp"
       ],
       "author": {
         "@type": "Organization",
@@ -156,10 +161,12 @@
         "Classpath resource packaging for resources/ and src/main/resources/ via Class.getResourceAsStream()",
         "Smart main() entry-class arbitrator when pressing Run from an interface, record, enum, or service tab",
         "SHA-256 transitive closure cache delivering near-0ms instant ⚡ Cache re-runs on unchanged sources",
-        "Live overlay of unsaved open editor tabs during multi-file compilation plus built-in Visual Git"
+        "Live overlay of unsaved open editor tabs during multi-file compilation plus built-in Visual Git",
+        "Adaptive 3-pane workstation for Android Tablets, Chromebooks (ChromeOS), Android Desktop & Android XR with hardware keyboard shortcuts & LCD-calibrated themes",
+        "Offline Python local web backend server (http.server / Flask / Bottle on 127.0.0.1) with 1-tap WebRunActivity DevTools preview"
       ],
       "image": "https://supercode-ide.github.io/assets/media/og-hero-ko.png",
-      "dateModified": "2026-11-28"
+      "dateModified": "2026-12-01"
     },
     {
       "@type": "BreadcrumbList",
@@ -263,7 +270,7 @@
     }
   ]
 }
-  </script>
+</script>
 
   <link rel="stylesheet" href="../assets/site.css">
 </head>
@@ -721,7 +728,7 @@
     <div class="container">
       <div class="sc-gp-head">
         <div class="sc-gp-head-left">
-          <div class="sc-gp-eyebrow" data-i18n="gal_eyebrow">실제 ANDROID 기기 스크린샷</div>
+          <div class="sc-gp-eyebrow" data-i18n="gal_eyebrow">스마트폰 · 태블릿 · Chromebook · Android XR 실기기</div>
           <h2 class="sc-gp-title" data-i18n="gal_title">앱 미리보기 및 스크린샷</h2>
           <p class="sc-gp-short" data-i18n="gal_short_desc">오프라인 코드 에디터·코딩 IDE: Python, C/C++, Java, HTML, SQL, PHP 로컬 컴파일 및 Git/SFTP</p>
         </div>
@@ -736,45 +743,77 @@
           </span>
         </a>
       </div>
+      <div class="sc-gp-tabs" id="scGpTabs" role="tablist">
+        <button type="button" class="sc-gp-tab is-active" data-device-filter="all" role="tab" aria-selected="true" data-i18n="gal_tab_all">전체 (14)</button>
+        <button type="button" class="sc-gp-tab" data-device-filter="phone" role="tab" aria-selected="false" data-i18n="gal_tab_phone">스마트폰</button>
+        <button type="button" class="sc-gp-tab" data-device-filter="tablet" role="tab" aria-selected="false" data-i18n="gal_tab_tablet">태블릿</button>
+        <button type="button" class="sc-gp-tab" data-device-filter="chromebook" role="tab" aria-selected="false" data-i18n="gal_tab_chromebook">Chromebook</button>
+        <button type="button" class="sc-gp-tab" data-device-filter="xr" role="tab" aria-selected="false" data-i18n="gal_tab_xr">Android XR</button>
+      </div>
       <div class="sc-gp-stage">
         <button type="button" class="sc-gp-nav sc-gp-nav--prev is-hidden" id="scGpPrev" aria-label="이전 이미지">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
         </button>
         <div class="sc-gp-rail" id="scGpRail">
-          <button type="button" class="sc-gp-item sc-gp-item--feature" aria-label="Code Editor: SuperCode IDE — 오프라인 모바일 IDE">
+          <button type="button" class="sc-gp-item sc-gp-item--feature" data-device="phone" aria-label="Code Editor: SuperCode IDE — 오프라인 모바일 IDE">
             <img src="../assets/gallery/ko/00_feature_graphic.webp" data-sc-file="00_feature_graphic.webp" data-sc-prefix="../" data-sc-cap-key="gal_cap_0" data-cap="Code Editor: SuperCode IDE — 오프라인 모바일 IDE" alt="Code Editor: SuperCode IDE — 오프라인 모바일 IDE" width="1024" height="500" loading="eager" decoding="async">
             <span class="sc-gp-zoom-cue" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg></span>
           </button>
-          <button type="button" class="sc-gp-item sc-gp-item--shot" aria-label="오프라인 Java 17 IDE 및 SQLite JDBC">
+          <button type="button" class="sc-gp-item sc-gp-item--shot" data-device="phone" aria-label="오프라인 Java 17 IDE 및 SQLite JDBC">
             <img src="../assets/gallery/ko/06_java17_ide.webp" data-sc-file="06_java17_ide.webp" data-sc-prefix="../" data-sc-cap-key="gal_cap_6" data-cap="오프라인 Java 17 IDE 및 SQLite JDBC" alt="오프라인 Java 17 IDE 및 SQLite JDBC" width="720" height="1280" loading="eager" decoding="async">
             <span class="sc-gp-zoom-cue" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg></span>
           </button>
-          <button type="button" class="sc-gp-item sc-gp-item--shot" aria-label="오프라인 Python 3.11 / 3.12 IDE 및 분할 콘솔">
+          <button type="button" class="sc-gp-item sc-gp-item--shot" data-device="phone" aria-label="오프라인 Python 3.11 / 3.12 IDE 및 분할 콘솔">
             <img src="../assets/gallery/ko/01_python_ide.webp" data-sc-file="01_python_ide.webp" data-sc-prefix="../" data-sc-cap-key="gal_cap_1" data-cap="오프라인 Python 3.11 / 3.12 IDE 및 분할 콘솔" alt="오프라인 Python 3.11 / 3.12 IDE 및 분할 콘솔" width="720" height="1280" loading="eager" decoding="async">
             <span class="sc-gp-zoom-cue" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg></span>
           </button>
-          <button type="button" class="sc-gp-item sc-gp-item--shot" aria-label="로컬 C17 &amp; C++20 다중 파일 컴파일러">
+          <button type="button" class="sc-gp-item sc-gp-item--shot" data-device="phone" aria-label="로컬 C17 &amp; C++20 다중 파일 컴파일러">
             <img src="../assets/gallery/ko/02_cpp20_compiler.webp" data-sc-file="02_cpp20_compiler.webp" data-sc-prefix="../" data-sc-cap-key="gal_cap_2" data-cap="로컬 C17 &amp; C++20 다중 파일 컴파일러" alt="로컬 C17 &amp; C++20 다중 파일 컴파일러" width="720" height="1280" loading="eager" decoding="async">
             <span class="sc-gp-zoom-cue" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg></span>
           </button>
-          <button type="button" class="sc-gp-item sc-gp-item--shot" aria-label="로컬 웹 서버, 오프라인 PHP 및 DevTools">
+          <button type="button" class="sc-gp-item sc-gp-item--shot" data-device="phone" aria-label="로컬 웹 서버, 오프라인 PHP 및 DevTools">
             <img src="../assets/gallery/ko/03_web_php_devtools.webp" data-sc-file="03_web_php_devtools.webp" data-sc-prefix="../" data-sc-cap-key="gal_cap_3" data-cap="로컬 웹 서버, 오프라인 PHP 및 DevTools" alt="로컬 웹 서버, 오프라인 PHP 및 DevTools" width="720" height="1280" loading="lazy" decoding="async">
             <span class="sc-gp-zoom-cue" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg></span>
           </button>
-          <button type="button" class="sc-gp-item sc-gp-item--shot" aria-label="로컬 파일 관리자 및 글로벌 파일 트리 (SAF)">
+          <button type="button" class="sc-gp-item sc-gp-item--shot" data-device="phone" aria-label="로컬 파일 관리자 및 글로벌 파일 트리 (SAF)">
             <img src="../assets/gallery/ko/04_file_manager_tree.webp" data-sc-file="04_file_manager_tree.webp" data-sc-prefix="../" data-sc-cap-key="gal_cap_4" data-cap="로컬 파일 관리자 및 글로벌 파일 트리 (SAF)" alt="로컬 파일 관리자 및 글로벌 파일 트리 (SAF)" width="720" height="1280" loading="lazy" decoding="async">
             <span class="sc-gp-zoom-cue" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg></span>
           </button>
-          <button type="button" class="sc-gp-item sc-gp-item--shot" aria-label="오프라인 SQLite 3.54 스튜디오 및 .db 뷰어">
+          <button type="button" class="sc-gp-item sc-gp-item--shot" data-device="phone" aria-label="오프라인 SQLite 3.54 스튜디오 및 .db 뷰어">
             <img src="../assets/gallery/ko/05_sql_sqlite_studio.webp" data-sc-file="05_sql_sqlite_studio.webp" data-sc-prefix="../" data-sc-cap-key="gal_cap_5" data-cap="오프라인 SQLite 3.54 스튜디오 및 .db 뷰어" alt="오프라인 SQLite 3.54 스튜디오 및 .db 뷰어" width="720" height="1280" loading="lazy" decoding="async">
             <span class="sc-gp-zoom-cue" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg></span>
           </button>
-          <button type="button" class="sc-gp-item sc-gp-item--shot" aria-label="비주얼 Git 타임머신 및 암호화 SFTP/FTPS">
+          <button type="button" class="sc-gp-item sc-gp-item--shot" data-device="phone" aria-label="비주얼 Git 타임머신 및 암호화 SFTP/FTPS">
             <img src="../assets/gallery/ko/07_visual_git_timemachine.webp" data-sc-file="07_visual_git_timemachine.webp" data-sc-prefix="../" data-sc-cap-key="gal_cap_7" data-cap="비주얼 Git 타임머신 및 암호화 SFTP/FTPS" alt="비주얼 Git 타임머신 및 암호화 SFTP/FTPS" width="720" height="1280" loading="lazy" decoding="async">
             <span class="sc-gp-zoom-cue" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg></span>
           </button>
-          <button type="button" class="sc-gp-item sc-gp-item--shot" aria-label="21키 기호 키보드 및 8가지 IDE 테마">
+          <button type="button" class="sc-gp-item sc-gp-item--shot" data-device="phone" aria-label="21키 기호 키보드 및 8가지 IDE 테마">
             <img src="../assets/gallery/ko/08_symbol_keyboard_themes.webp" data-sc-file="08_symbol_keyboard_themes.webp" data-sc-prefix="../" data-sc-cap-key="gal_cap_8" data-cap="21키 기호 키보드 및 8가지 IDE 테마" alt="21키 기호 키보드 및 8가지 IDE 테마" width="720" height="1280" loading="lazy" decoding="async">
+            <span class="sc-gp-zoom-cue" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg></span>
+          </button>
+          <button type="button" class="sc-gp-item sc-gp-item--wide" data-device="tablet" aria-label="Android 태블릿 3분할 IDE · 오프라인 Python 3.11 및 콘솔">
+            <img src="../assets/gallery/ko/09_tablet_python_split.webp" data-sc-file="09_tablet_python_split.webp" data-sc-prefix="../" data-sc-cap-key="gal_cap_9" data-cap="Android 태블릿 3분할 IDE · 오프라인 Python 3.11 및 콘솔" alt="Android 태블릿 3분할 IDE · 오프라인 Python 3.11 및 콘솔" width="1280" height="720" loading="lazy" decoding="async">
+            <span class="sc-gp-dev-badge" data-i18n="badge_tablet">태블릿</span>
+            <span class="sc-gp-zoom-cue" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg></span>
+          </button>
+          <button type="button" class="sc-gp-item sc-gp-item--wide" data-device="tablet" aria-label="태블릿/데스크톱 3×3 테마 스튜디오 · 8가지 광학 테마">
+            <img src="../assets/gallery/ko/10_tablet_themes_3x3.webp" data-sc-file="10_tablet_themes_3x3.webp" data-sc-prefix="../" data-sc-cap-key="gal_cap_10" data-cap="태블릿/데스크톱 3×3 테마 스튜디오 · 8가지 광학 테마" alt="태블릿/데스크톱 3×3 테마 스튜디오 · 8가지 광학 테마" width="1280" height="720" loading="lazy" decoding="async">
+            <span class="sc-gp-dev-badge" data-i18n="badge_tablet">태블릿</span>
+            <span class="sc-gp-zoom-cue" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg></span>
+          </button>
+          <button type="button" class="sc-gp-item sc-gp-item--wide" data-device="chromebook" aria-label="Chromebook (ChromeOS) 데스크톱 LCD 캘리브레이션 · 키보드 단축키">
+            <img src="../assets/gallery/ko/11_chromebook_ide.webp" data-sc-file="11_chromebook_ide.webp" data-sc-prefix="../" data-sc-cap-key="gal_cap_11" data-cap="Chromebook (ChromeOS) 데스크톱 LCD 캘리브레이션 · 키보드 단축키" alt="Chromebook (ChromeOS) 데스크톱 LCD 캘리브레이션 · 키보드 단축키" width="1280" height="720" loading="lazy" decoding="async">
+            <span class="sc-gp-dev-badge" data-i18n="badge_chromebook">Chromebook</span>
+            <span class="sc-gp-zoom-cue" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg></span>
+          </button>
+          <button type="button" class="sc-gp-item sc-gp-item--wide" data-device="chromebook" aria-label="Chromebook 3분할 SQLite 3.54 윈도우 함수 분석">
+            <img src="../assets/gallery/ko/12_chromebook_sql_split.webp" data-sc-file="12_chromebook_sql_split.webp" data-sc-prefix="../" data-sc-cap-key="gal_cap_12" data-cap="Chromebook 3분할 SQLite 3.54 윈도우 함수 분석" alt="Chromebook 3분할 SQLite 3.54 윈도우 함수 분석" width="1280" height="720" loading="lazy" decoding="async">
+            <span class="sc-gp-dev-badge" data-i18n="badge_chromebook">Chromebook</span>
+            <span class="sc-gp-zoom-cue" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg></span>
+          </button>
+          <button type="button" class="sc-gp-item sc-gp-item--wide" data-device="xr" aria-label="Android XR 공간 와이드 캔버스 멀티파일 코딩 스튜디오">
+            <img src="../assets/gallery/ko/13_android_xr_studio.webp" data-sc-file="13_android_xr_studio.webp" data-sc-prefix="../" data-sc-cap-key="gal_cap_13" data-cap="Android XR 공간 와이드 캔버스 멀티파일 코딩 스튜디오" alt="Android XR 공간 와이드 캔버스 멀티파일 코딩 스튜디오" width="1280" height="720" loading="lazy" decoding="async">
+            <span class="sc-gp-dev-badge" data-i18n="badge_xr">Android XR</span>
             <span class="sc-gp-zoom-cue" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg></span>
           </button>
         </div>

@@ -15,7 +15,32 @@
     var lbNext = document.getElementById('scLbNext');
     if (!rail || !modal) { return; }
 
-    function getItems() { return Array.prototype.slice.call(rail.querySelectorAll('.sc-gp-item')); }
+    function getAllItems() { return Array.prototype.slice.call(rail.querySelectorAll('.sc-gp-item')); }
+    function getItems() {
+      return getAllItems().filter(function (el) { return !el.classList.contains('is-filtered-out'); });
+    }
+    var tabsWrap = document.getElementById('scGpTabs');
+    if (tabsWrap) {
+      tabsWrap.addEventListener('click', function (e) {
+        var tab = e.target.closest ? e.target.closest('.sc-gp-tab') : null;
+        if (!tab) { return; }
+        var filter = tab.getAttribute('data-device-filter') || 'all';
+        var allTabs = tabsWrap.querySelectorAll('.sc-gp-tab');
+        for (var t = 0; t < allTabs.length; t++) {
+          var active = allTabs[t] === tab;
+          allTabs[t].classList.toggle('is-active', active);
+          allTabs[t].setAttribute('aria-selected', active ? 'true' : 'false');
+        }
+        var allItems = getAllItems();
+        for (var i = 0; i < allItems.length; i++) {
+          var dev = allItems[i].getAttribute('data-device') || 'phone';
+          var show = (filter === 'all') || (dev === filter);
+          allItems[i].classList.toggle('is-filtered-out', !show);
+        }
+        rail.scrollLeft = 0;
+        setTimeout(updateArrows, 30);
+      });
+    }
     function updateArrows() {
       if (!prevBtn || !nextBtn) { return; }
       prevBtn.classList.toggle('is-hidden', rail.scrollLeft <= 6);

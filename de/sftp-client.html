@@ -88,12 +88,12 @@
         "FTPS TLS 1.3 & FTP Client IDE",
         "Android SSH Key Remote File Editor"
       ],
-      "operatingSystem": "Android 8.0+",
+      "operatingSystem": "Android 8.0+, ChromeOS (Chromebook), Android XR",
       "applicationCategory": "DeveloperApplication",
       "applicationSubCategory": "Android SFTP, FTPS & FTP Remote Server Code Editor",
       "inLanguage": "de",
       "fileSize": "40.2MB",
-      "softwareVersion": "1.55.05",
+      "softwareVersion": "1.55.07",
       "installUrl": "https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor&hl=de-DE&listing=git-sftp-devops",
       "downloadUrl": "https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor&hl=de-DE&listing=git-sftp-devops",
       "sameAs": [
@@ -130,7 +130,12 @@
         "https://supercode-ide.github.io/assets/gallery/de/04_file_manager_tree.webp",
         "https://supercode-ide.github.io/assets/gallery/de/05_sql_sqlite_studio.webp",
         "https://supercode-ide.github.io/assets/gallery/de/06_java17_ide.webp",
-        "https://supercode-ide.github.io/assets/gallery/de/08_symbol_keyboard_themes.webp"
+        "https://supercode-ide.github.io/assets/gallery/de/08_symbol_keyboard_themes.webp",
+        "https://supercode-ide.github.io/assets/gallery/de/09_tablet_python_split.webp",
+        "https://supercode-ide.github.io/assets/gallery/de/10_tablet_themes_3x3.webp",
+        "https://supercode-ide.github.io/assets/gallery/de/11_chromebook_ide.webp",
+        "https://supercode-ide.github.io/assets/gallery/de/12_chromebook_sql_split.webp",
+        "https://supercode-ide.github.io/assets/gallery/de/13_android_xr_studio.webp"
       ],
       "author": {
         "@type": "Organization",
@@ -156,10 +161,12 @@
         "Android KeyStore AES-256-GCM hardware credential vault + TOFU SHA256 SSH host-key MITM guard",
         "Live Test Handshake diagnostic console & self-healing 3-channel multiplexed connection pool",
         "Direct remote tab editing with 3-Phase Atomic Remote Save (zero 0-byte corruption + POSIX permission preservation)",
-        "4-stream concurrent upload/download queue with live MB/s speed & byte-offset interrupted transfer resume"
+        "4-stream concurrent upload/download queue with live MB/s speed & byte-offset interrupted transfer resume",
+        "Adaptive 3-pane workstation for Android Tablets, Chromebooks (ChromeOS), Android Desktop & Android XR with hardware keyboard shortcuts & LCD-calibrated themes",
+        "Offline Python local web backend server (http.server / Flask / Bottle on 127.0.0.1) with 1-tap WebRunActivity DevTools preview"
       ],
       "image": "https://supercode-ide.github.io/assets/media/og-hero-de.png",
-      "dateModified": "2026-11-28"
+      "dateModified": "2026-12-01"
     },
     {
       "@type": "BreadcrumbList",
@@ -257,7 +264,7 @@
     }
   ]
 }
-  </script>
+</script>
 
   <link rel="stylesheet" href="../assets/site.css">
 </head>
@@ -714,7 +721,7 @@
     <div class="container">
       <div class="sc-gp-head">
         <div class="sc-gp-head-left">
-          <div class="sc-gp-eyebrow" data-i18n="gal_eyebrow">ECHTE ANDROID-AUFNAHMEN</div>
+          <div class="sc-gp-eyebrow" data-i18n="gal_eyebrow">SMARTPHONE · TABLET · CHROMEBOOK · ANDROID XR</div>
           <h2 class="sc-gp-title" data-i18n="gal_title">App-Vorschau & Screenshots</h2>
           <p class="sc-gp-short" data-i18n="gal_short_desc">Offline Code-Editor & IDE: Python, C/C++, Java, JS, HTML, SQL, PHP Compiler, Git</p>
         </div>
@@ -729,45 +736,77 @@
           </span>
         </a>
       </div>
+      <div class="sc-gp-tabs" id="scGpTabs" role="tablist">
+        <button type="button" class="sc-gp-tab is-active" data-device-filter="all" role="tab" aria-selected="true" data-i18n="gal_tab_all">Alle (14)</button>
+        <button type="button" class="sc-gp-tab" data-device-filter="phone" role="tab" aria-selected="false" data-i18n="gal_tab_phone">Handy</button>
+        <button type="button" class="sc-gp-tab" data-device-filter="tablet" role="tab" aria-selected="false" data-i18n="gal_tab_tablet">Tablet</button>
+        <button type="button" class="sc-gp-tab" data-device-filter="chromebook" role="tab" aria-selected="false" data-i18n="gal_tab_chromebook">Chromebook</button>
+        <button type="button" class="sc-gp-tab" data-device-filter="xr" role="tab" aria-selected="false" data-i18n="gal_tab_xr">Android XR</button>
+      </div>
       <div class="sc-gp-stage">
         <button type="button" class="sc-gp-nav sc-gp-nav--prev is-hidden" id="scGpPrev" aria-label="Vorheriges Bild">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
         </button>
         <div class="sc-gp-rail" id="scGpRail">
-          <button type="button" class="sc-gp-item sc-gp-item--feature" aria-label="Code Editor: SuperCode IDE — Offline-IDE für Android">
+          <button type="button" class="sc-gp-item sc-gp-item--feature" data-device="phone" aria-label="Code Editor: SuperCode IDE — Offline-IDE für Android">
             <img src="../assets/gallery/de/00_feature_graphic.webp" data-sc-file="00_feature_graphic.webp" data-sc-prefix="../" data-sc-cap-key="gal_cap_0" data-cap="Code Editor: SuperCode IDE — Offline-IDE für Android" alt="Code Editor: SuperCode IDE — Offline-IDE für Android" width="1024" height="500" loading="eager" decoding="async">
             <span class="sc-gp-zoom-cue" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg></span>
           </button>
-          <button type="button" class="sc-gp-item sc-gp-item--shot" aria-label="Visueller Git-Client, Verlauf &amp; SFTP/FTPS">
+          <button type="button" class="sc-gp-item sc-gp-item--shot" data-device="phone" aria-label="Visueller Git-Client, Verlauf &amp; SFTP/FTPS">
             <img src="../assets/gallery/de/07_visual_git_timemachine.webp" data-sc-file="07_visual_git_timemachine.webp" data-sc-prefix="../" data-sc-cap-key="gal_cap_7" data-cap="Visueller Git-Client, Verlauf &amp; SFTP/FTPS" alt="Visueller Git-Client, Verlauf &amp; SFTP/FTPS" width="720" height="1280" loading="eager" decoding="async">
             <span class="sc-gp-zoom-cue" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg></span>
           </button>
-          <button type="button" class="sc-gp-item sc-gp-item--shot" aria-label="Offline Python 3.11 / 3.12 IDE &amp; Split-Konsole">
+          <button type="button" class="sc-gp-item sc-gp-item--shot" data-device="phone" aria-label="Offline Python 3.11 / 3.12 IDE &amp; Split-Konsole">
             <img src="../assets/gallery/de/01_python_ide.webp" data-sc-file="01_python_ide.webp" data-sc-prefix="../" data-sc-cap-key="gal_cap_1" data-cap="Offline Python 3.11 / 3.12 IDE &amp; Split-Konsole" alt="Offline Python 3.11 / 3.12 IDE &amp; Split-Konsole" width="720" height="1280" loading="eager" decoding="async">
             <span class="sc-gp-zoom-cue" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg></span>
           </button>
-          <button type="button" class="sc-gp-item sc-gp-item--shot" aria-label="Lokaler C17 &amp; C++20 Mehrdatei-Compiler">
+          <button type="button" class="sc-gp-item sc-gp-item--shot" data-device="phone" aria-label="Lokaler C17 &amp; C++20 Mehrdatei-Compiler">
             <img src="../assets/gallery/de/02_cpp20_compiler.webp" data-sc-file="02_cpp20_compiler.webp" data-sc-prefix="../" data-sc-cap-key="gal_cap_2" data-cap="Lokaler C17 &amp; C++20 Mehrdatei-Compiler" alt="Lokaler C17 &amp; C++20 Mehrdatei-Compiler" width="720" height="1280" loading="eager" decoding="async">
             <span class="sc-gp-zoom-cue" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg></span>
           </button>
-          <button type="button" class="sc-gp-item sc-gp-item--shot" aria-label="Lokaler Web- &amp; Offline-PHP-Server + DevTools">
+          <button type="button" class="sc-gp-item sc-gp-item--shot" data-device="phone" aria-label="Lokaler Web- &amp; Offline-PHP-Server + DevTools">
             <img src="../assets/gallery/de/03_web_php_devtools.webp" data-sc-file="03_web_php_devtools.webp" data-sc-prefix="../" data-sc-cap-key="gal_cap_3" data-cap="Lokaler Web- &amp; Offline-PHP-Server + DevTools" alt="Lokaler Web- &amp; Offline-PHP-Server + DevTools" width="720" height="1280" loading="lazy" decoding="async">
             <span class="sc-gp-zoom-cue" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg></span>
           </button>
-          <button type="button" class="sc-gp-item sc-gp-item--shot" aria-label="Lokaler Dateimanager &amp; Projekt-Dateibaum (SAF)">
+          <button type="button" class="sc-gp-item sc-gp-item--shot" data-device="phone" aria-label="Lokaler Dateimanager &amp; Projekt-Dateibaum (SAF)">
             <img src="../assets/gallery/de/04_file_manager_tree.webp" data-sc-file="04_file_manager_tree.webp" data-sc-prefix="../" data-sc-cap-key="gal_cap_4" data-cap="Lokaler Dateimanager &amp; Projekt-Dateibaum (SAF)" alt="Lokaler Dateimanager &amp; Projekt-Dateibaum (SAF)" width="720" height="1280" loading="lazy" decoding="async">
             <span class="sc-gp-zoom-cue" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg></span>
           </button>
-          <button type="button" class="sc-gp-item sc-gp-item--shot" aria-label="Offline SQLite 3.54 Studio &amp; .db-Inspektor">
+          <button type="button" class="sc-gp-item sc-gp-item--shot" data-device="phone" aria-label="Offline SQLite 3.54 Studio &amp; .db-Inspektor">
             <img src="../assets/gallery/de/05_sql_sqlite_studio.webp" data-sc-file="05_sql_sqlite_studio.webp" data-sc-prefix="../" data-sc-cap-key="gal_cap_5" data-cap="Offline SQLite 3.54 Studio &amp; .db-Inspektor" alt="Offline SQLite 3.54 Studio &amp; .db-Inspektor" width="720" height="1280" loading="lazy" decoding="async">
             <span class="sc-gp-zoom-cue" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg></span>
           </button>
-          <button type="button" class="sc-gp-item sc-gp-item--shot" aria-label="Offline Java 17 IDE &amp; SQLite JDBC">
+          <button type="button" class="sc-gp-item sc-gp-item--shot" data-device="phone" aria-label="Offline Java 17 IDE &amp; SQLite JDBC">
             <img src="../assets/gallery/de/06_java17_ide.webp" data-sc-file="06_java17_ide.webp" data-sc-prefix="../" data-sc-cap-key="gal_cap_6" data-cap="Offline Java 17 IDE &amp; SQLite JDBC" alt="Offline Java 17 IDE &amp; SQLite JDBC" width="720" height="1280" loading="lazy" decoding="async">
             <span class="sc-gp-zoom-cue" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg></span>
           </button>
-          <button type="button" class="sc-gp-item sc-gp-item--shot" aria-label="21-Tasten-Symbole &amp; 8 Design-IDE-Themes">
+          <button type="button" class="sc-gp-item sc-gp-item--shot" data-device="phone" aria-label="21-Tasten-Symbole &amp; 8 Design-IDE-Themes">
             <img src="../assets/gallery/de/08_symbol_keyboard_themes.webp" data-sc-file="08_symbol_keyboard_themes.webp" data-sc-prefix="../" data-sc-cap-key="gal_cap_8" data-cap="21-Tasten-Symbole &amp; 8 Design-IDE-Themes" alt="21-Tasten-Symbole &amp; 8 Design-IDE-Themes" width="720" height="1280" loading="lazy" decoding="async">
+            <span class="sc-gp-zoom-cue" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg></span>
+          </button>
+          <button type="button" class="sc-gp-item sc-gp-item--wide" data-device="tablet" aria-label="Android-Tablet 3-Spalten-IDE · Python 3.11 &amp; Split-Konsole">
+            <img src="../assets/gallery/de/09_tablet_python_split.webp" data-sc-file="09_tablet_python_split.webp" data-sc-prefix="../" data-sc-cap-key="gal_cap_9" data-cap="Android-Tablet 3-Spalten-IDE · Python 3.11 &amp; Split-Konsole" alt="Android-Tablet 3-Spalten-IDE · Python 3.11 &amp; Split-Konsole" width="1280" height="720" loading="lazy" decoding="async">
+            <span class="sc-gp-dev-badge" data-i18n="badge_tablet">Tablet</span>
+            <span class="sc-gp-zoom-cue" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg></span>
+          </button>
+          <button type="button" class="sc-gp-item sc-gp-item--wide" data-device="tablet" aria-label="Tablet &amp; Desktop 3×3 Theme-Studio · 8 Optische Themes">
+            <img src="../assets/gallery/de/10_tablet_themes_3x3.webp" data-sc-file="10_tablet_themes_3x3.webp" data-sc-prefix="../" data-sc-cap-key="gal_cap_10" data-cap="Tablet &amp; Desktop 3×3 Theme-Studio · 8 Optische Themes" alt="Tablet &amp; Desktop 3×3 Theme-Studio · 8 Optische Themes" width="1280" height="720" loading="lazy" decoding="async">
+            <span class="sc-gp-dev-badge" data-i18n="badge_tablet">Tablet</span>
+            <span class="sc-gp-zoom-cue" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg></span>
+          </button>
+          <button type="button" class="sc-gp-item sc-gp-item--wide" data-device="chromebook" aria-label="Chromebook (ChromeOS) LCD-IDE · Tastaturkürzel &amp; Maus">
+            <img src="../assets/gallery/de/11_chromebook_ide.webp" data-sc-file="11_chromebook_ide.webp" data-sc-prefix="../" data-sc-cap-key="gal_cap_11" data-cap="Chromebook (ChromeOS) LCD-IDE · Tastaturkürzel &amp; Maus" alt="Chromebook (ChromeOS) LCD-IDE · Tastaturkürzel &amp; Maus" width="1280" height="720" loading="lazy" decoding="async">
+            <span class="sc-gp-dev-badge" data-i18n="badge_chromebook">Chromebook</span>
+            <span class="sc-gp-zoom-cue" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg></span>
+          </button>
+          <button type="button" class="sc-gp-item sc-gp-item--wide" data-device="chromebook" aria-label="Chromebook 3-Spalten SQLite 3.54 Analyse &amp; Window Functions">
+            <img src="../assets/gallery/de/12_chromebook_sql_split.webp" data-sc-file="12_chromebook_sql_split.webp" data-sc-prefix="../" data-sc-cap-key="gal_cap_12" data-cap="Chromebook 3-Spalten SQLite 3.54 Analyse &amp; Window Functions" alt="Chromebook 3-Spalten SQLite 3.54 Analyse &amp; Window Functions" width="1280" height="720" loading="lazy" decoding="async">
+            <span class="sc-gp-dev-badge" data-i18n="badge_chromebook">Chromebook</span>
+            <span class="sc-gp-zoom-cue" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg></span>
+          </button>
+          <button type="button" class="sc-gp-item sc-gp-item--wide" data-device="xr" aria-label="Android XR Spatial Breitbild-Coding-Studio">
+            <img src="../assets/gallery/de/13_android_xr_studio.webp" data-sc-file="13_android_xr_studio.webp" data-sc-prefix="../" data-sc-cap-key="gal_cap_13" data-cap="Android XR Spatial Breitbild-Coding-Studio" alt="Android XR Spatial Breitbild-Coding-Studio" width="1280" height="720" loading="lazy" decoding="async">
+            <span class="sc-gp-dev-badge" data-i18n="badge_xr">Android XR</span>
             <span class="sc-gp-zoom-cue" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg></span>
           </button>
         </div>
