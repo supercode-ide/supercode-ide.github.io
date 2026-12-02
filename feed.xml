@@ -6,7 +6,15 @@
     <atom:link href="https://supercode-ide.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Official offline Android IDE guides across Python, C17, C++20, Java 17, JavaScript ES2024, Web/PHP 8.2, SQLite 3.54, Lua 5.4, Linux Shell, Kotlin, Visual Git, and SFTP — available in 32 languages.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 29 Nov 2026 05:40:06 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 17:15:00 +0000</lastBuildDate>
+    <item>
+      <title>SuperCode IDE v1.55.07 — Android Tablet, Chromebook (ChromeOS) &amp; Android XR + Offline Python 127.0.0.1 Web Backend</title>
+      <link>https://supercode-ide.github.io/#screenshots</link>
+      <guid isPermaLink="false">supercode-ide-v1-55-07-large-screen-xr</guid>
+      <category>Major Release</category>
+      <pubDate>Tue, 01 Dec 2026 17:15:00 +0000</pubDate>
+      <description>Full adaptive 3-pane workstation for Android Tablets, Chromebooks (ChromeOS), Android Desktop &amp; Android XR with hardware keyboard shortcuts (Ctrl+S/F/Z, F5), Desktop LCD-calibrated high-contrast dark themes, 3x3 Flagship Theme Studio, offline Python http.server/Flask/Bottle local backends (127.0.0.1) with 1-tap WebRunActivity DevTools preview, and 4 built-in multi-file PHP 8.2 + PDO SQLite templates.</description>
+    </item>
     <item>
       <title>C Data Structures, Algorithms &amp; Bitwise Compiler for Android | SuperCode</title>
       <link>https://supercode-ide.github.io/c-algorithms-data-structures-android.html</link>

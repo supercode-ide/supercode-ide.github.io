@@ -2518,3 +2518,4 @@
   html[dir="rtl"] .studio-promo-cta .icon-ne { transform: scaleX(-1); }
   html[dir="rtl"] .studio-promo-web:hover .icon-ne,
   html[dir="rtl"] .studio-promo-cta:hover .icon-ne { transform: scaleX(-1) translate(1.5px, -1.5px); }
+  html[dir="rtl"] .sc-gp-dev-badge { left: auto; right: 10px; letter-spacing: 0; }
