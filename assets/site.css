@@ -2949,6 +2949,10 @@
     0% { transform: translate3d(0, 0, 0); }
     100% { transform: translate3d(-50%, 0, 0); }
   }
+  @keyframes scMarqueeRtl {
+    0% { transform: translate3d(0, 0, 0); }
+    100% { transform: translate3d(50%, 0, 0); }
+  }
   .sc-hero-marquee {
     position: relative;
     margin-top: 22px;
@@ -2971,7 +2975,8 @@
     animation-play-state: paused;
   }
   html[dir="rtl"] .sc-hero-marquee__track {
-    animation-direction: reverse;
+    animation-name: scMarqueeRtl;
+    animation-direction: normal;
   }
   .sc-hero-marquee__group {
     display: inline-flex;
@@ -2979,6 +2984,10 @@
     flex: none;
     gap: 10px;
     padding-right: 10px;
+  }
+  html[dir="rtl"] .sc-hero-marquee__group {
+    padding-right: 0;
+    padding-left: 10px;
   }
   .sc-hero-marquee__group span {
     display: inline-flex;
@@ -3007,71 +3016,78 @@
     .sc-hero-marquee__track { animation: none; }
   }
 
-  /* 4. WAVE-6 MOBILE FIRST-FOLD PERFECTION (32-Language Zero-Clip Video Card Framing on Phones) */
+  /* 4. WAVE-6B MOBILE FIRST-FOLD PERFECTION (32-Language Zero-Clip + Zero-Peek Framing on Phones) */
+  html[lang="ko"] .hero-h1__sub,
+  html[lang="ko"] .hero-lead {
+    word-break: keep-all;
+  }
   @media (max-width: 959px) {
     body[data-page="index"] .hero {
-      padding-top: 20px;
+      padding-top: 28px;
     }
     body[data-page="index"] .hero__grid {
-      gap: 18px;
+      gap: 24px;
     }
     body[data-page="index"] .hero__aside {
-      gap: 56px;
+      gap: 76px;
     }
     body[data-page="index"] .trust-pill {
-      padding: 3px 11px 3px 4px;
-      gap: 7px;
+      padding: 4px 12px 4px 5px;
+      gap: 8px;
       font-size: 11.5px;
     }
     body[data-page="index"] .hero-h1--home {
-      margin-top: 13px;
+      margin-top: 18px;
     }
     body[data-page="index"] .hero-h1__brand {
-      font-size: clamp(2.28rem, 9.6vw, 2.90rem);
+      font-size: clamp(2.42rem, 10.2vw, 3.05rem);
       line-height: 1.04;
     }
     body[data-page="index"] .hero-h1__sub {
-      margin-top: 6px;
-      font-size: clamp(0.90rem, 3.85vw, 1.22rem);
+      margin-top: 8px;
+      font-size: clamp(0.89rem, 3.85vw, 1.22rem);
       line-height: 1.24;
       text-wrap: balance;
     }
-    html[lang^="zh"] body[data-page="index"] .hero-h1__sub,
+    html[lang^="zh"] body[data-page="index"] .hero-h1__sub {
+      font-size: clamp(0.98rem, 4.35vw, 1.28rem);
+      line-height: 1.26;
+    }
     html[lang="ko"] body[data-page="index"] .hero-h1__sub {
-      font-size: clamp(0.98rem, 4.3vw, 1.28rem);
+      font-size: clamp(0.88rem, 3.85vw, 1.22rem);
       line-height: 1.26;
     }
     html[lang="ja"] body[data-page="index"] .hero-h1__sub {
-      font-size: clamp(0.88rem, 3.75vw, 1.18rem);
-      line-height: 1.28;
+      font-size: clamp(0.85rem, 3.7vw, 1.16rem);
+      line-height: 1.26;
     }
     body[data-page="index"] .hero-lead {
-      margin-top: 12px;
-      font-size: clamp(0.855rem, 3.7vw, 0.96rem);
-      line-height: 1.54;
+      margin-top: 15px;
+      font-size: clamp(0.88rem, 3.82vw, 0.98rem);
+      line-height: 1.60;
     }
     html[lang="ar"] body[data-page="index"] .hero-lead,
     html[lang="he"] body[data-page="index"] .hero-lead,
     html[lang="th"] body[data-page="index"] .hero-lead,
     html[lang="hi"] body[data-page="index"] .hero-lead,
     html[lang="bn"] body[data-page="index"] .hero-lead {
-      line-height: 1.60;
+      line-height: 1.66;
     }
     body[data-page="index"] .sc-hero-marquee {
-      margin-top: 15px;
-      padding: 6px 0;
+      margin-top: 20px;
+      padding: 8px 0;
     }
     body[data-page="index"] .sc-hero-marquee__group span {
-      padding: 3.5px 11px;
+      padding: 4px 11px;
       font-size: 11px;
     }
     body[data-page="index"] .sc-hero-video {
-      border-radius: 14px;
+      border-radius: 15px;
     }
     body[data-page="index"] .sc-hero-video__bar {
-      left: 10px;
-      right: 10px;
-      bottom: 9px;
+      left: 11px;
+      right: 11px;
+      bottom: 10px;
     }
     body[data-page="index"] .sc-hero-video__label {
       font-size: 0.74rem;
