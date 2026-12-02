@@ -2903,3 +2903,106 @@
   .ide-tab[data-tab="fmt"] i { background: #F5C451; }
   .ide-tab[data-tab="radar"] i { background: #F87171; }
   .ide-tab[data-tab="stats"] i { background: #34D399; }
+
+  /* ==================== WAVE-5 HOMEPAGE HERO PRECISION POLISH (HOMEPAGE ONLY) ==================== */
+  /* 1. SuperCode IDE dedicated commanding line (+2 steps larger) + crisp 1-line subtitle */
+  .hero-h1--home {
+    margin-top: 18px;
+    line-height: 1.08;
+  }
+  .hero-h1__brand {
+    display: block;
+    white-space: nowrap;
+    font-size: clamp(2.45rem, 5.6vw, 4.25rem);
+    font-weight: 800;
+    letter-spacing: -0.036em;
+    line-height: 1.05;
+    color: #FFF4D2;
+  }
+  .hero-h1__sub {
+    display: block;
+    margin-top: 10px;
+    font-size: clamp(1.06rem, 2.25vw, 1.98rem);
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    line-height: 1.24;
+    color: #F8FAFC;
+  }
+  html[lang^="zh"] .hero-h1__sub,
+  html[lang="ja"] .hero-h1__sub,
+  html[lang="ko"] .hero-h1__sub {
+    font-size: clamp(1.08rem, 2.6vw, 2.18rem);
+    letter-spacing: -0.012em;
+    line-height: 1.28;
+  }
+
+  /* 2. Homepage lead paragraph stepped down exactly 1 notch cleanly (no inner-page impact) */
+  body[data-page="index"] .hero-lead {
+    margin-top: 18px;
+    font-size: clamp(0.95rem, 0.92rem + 0.22vw, 1.08rem);
+    line-height: 1.66;
+    color: var(--fg-2);
+  }
+
+  /* 3. Single-row seamless scrolling platform ticker (Android Phone · Tablet · Chromebook · Android XR) */
+  @keyframes scMarquee {
+    0% { transform: translate3d(0, 0, 0); }
+    100% { transform: translate3d(-50%, 0, 0); }
+  }
+  .sc-hero-marquee {
+    position: relative;
+    margin-top: 22px;
+    width: 100%;
+    max-width: 100%;
+    overflow: hidden;
+    padding: 8px 0;
+    border-top: 1px solid rgba(148, 163, 184, 0.14);
+    border-bottom: 1px solid rgba(148, 163, 184, 0.14);
+    -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 7%, #000 93%, transparent 100%);
+    mask-image: linear-gradient(90deg, transparent 0%, #000 7%, #000 93%, transparent 100%);
+  }
+  .sc-hero-marquee__track {
+    display: flex;
+    width: max-content;
+    will-change: transform;
+    animation: scMarquee 18s linear infinite;
+  }
+  .sc-hero-marquee:hover .sc-hero-marquee__track {
+    animation-play-state: paused;
+  }
+  html[dir="rtl"] .sc-hero-marquee__track {
+    animation-direction: reverse;
+  }
+  .sc-hero-marquee__group {
+    display: inline-flex;
+    align-items: center;
+    flex: none;
+    gap: 10px;
+    padding-right: 10px;
+  }
+  .sc-hero-marquee__group span {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    flex: none;
+    white-space: nowrap;
+    padding: 4px 12px;
+    border-radius: 999px;
+    font-family: var(--font-mono);
+    font-size: 11.5px;
+    font-weight: 500;
+    color: #CBD5E1;
+    background: rgba(255, 255, 255, 0.035);
+    border: 1px solid rgba(148, 163, 184, 0.20);
+  }
+  .sc-hero-marquee__group span::before {
+    content: "";
+    width: 5px;
+    height: 5px;
+    border-radius: 50%;
+    background: #34D399;
+    box-shadow: 0 0 6px rgba(52, 211, 153, 0.75);
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .sc-hero-marquee__track { animation: none; }
+  }
