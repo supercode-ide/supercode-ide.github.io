@@ -13,7 +13,7 @@
   var PRERENDER_URLS = ["index.html","code-editor.html","large-file-editor.html","python-ide.html","c-compiler.html","cpp-ide.html","java-ide.html","javascript-ide.html","lua-ide.html","shell-ide.html","web-ide.html","sql-ide.html","git-client.html","sftp-client.html"];
   var ENABLE_DEVICE_LANG_AUTO_DETECT = true;
   var STORAGE_KEY = 'supercode_user_lang_v4';
-  var BASE_DOMAIN = 'https://supercode-ide.github.io';
+  var BASE_DOMAIN = 'https://supercodeide.app';
   var pendingLoads = {};
 
   window.__SUPERCODE_LANG_PACKS__ = window.__SUPERCODE_LANG_PACKS__ || {};
