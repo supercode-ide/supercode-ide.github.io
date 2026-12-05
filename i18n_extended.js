@@ -6,7 +6,7 @@
   var SC_GAL_I18N = (window.__SUPERCODE_I18N_DICT__ && window.__SUPERCODE_I18N_DICT__.SC_GAL_I18N) || {};
   var LANG_BADGES = {"en":"EN","zh":"\u7b80\u4e2d","zh-tw":"\u7e41\u4e2d","es":"ES","pt":"PT","ja":"\u65e5\u672c\u8a9e","ko":"\ud55c\uad6d\uc5b4","de":"DE","fr":"FR","ru":"RU","hi":"HI","id":"ID","it":"IT","vi":"VI","th":"\u0e44\u0e17\u0e22","tr":"TR","ar":"AR","pl":"PL","nl":"NL","sv":"SV","nb":"NB","da":"DA","fi":"FI","cs":"CS","uk":"UK","ro":"RO","hu":"HU","el":"EL","he":"HE","ms":"MS","tl":"FIL","bn":"BN"};
   var PLAY_HL_MAP = {"en":"en-US","zh":"zh-CN","zh-tw":"zh-TW","es":"es-419","pt":"pt-BR","ja":"ja-JP","ko":"ko-KR","de":"de-DE","fr":"fr-FR","ru":"ru-RU","hi":"hi-IN","id":"id","it":"it-IT","vi":"vi","th":"th","tr":"tr-TR","ar":"ar","pl":"pl-PL","nl":"nl-NL","sv":"sv-SE","nb":"no-NO","da":"da-DK","fi":"fi-FI","cs":"cs-CZ","uk":"uk","ro":"ro","hu":"hu-HU","el":"el-GR","he":"iw-IL","ms":"ms","tl":"fil","bn":"bn-BD"};
-  var RADIO_WEB_MAP = {"en":"https://fm-radio-hifi.github.io/","zh":"https://fm-radio-hifi.github.io/zh/","zh-tw":"https://fm-radio-hifi.github.io/zh-tw/","es":"https://fm-radio-hifi.github.io/es/","pt":"https://fm-radio-hifi.github.io/pt/","ja":"https://fm-radio-hifi.github.io/ja/","ko":"https://fm-radio-hifi.github.io/ko/","de":"https://fm-radio-hifi.github.io/de/","fr":"https://fm-radio-hifi.github.io/fr/","ru":"https://fm-radio-hifi.github.io/ru/","hi":"https://fm-radio-hifi.github.io/hi/","id":"https://fm-radio-hifi.github.io/id/","it":"https://fm-radio-hifi.github.io/it/","vi":"https://fm-radio-hifi.github.io/vi/","th":"https://fm-radio-hifi.github.io/th/","tr":"https://fm-radio-hifi.github.io/tr/","ar":"https://fm-radio-hifi.github.io/ar/","pl":"https://fm-radio-hifi.github.io/pl/","nl":"https://fm-radio-hifi.github.io/nl/","sv":"https://fm-radio-hifi.github.io/","nb":"https://fm-radio-hifi.github.io/","da":"https://fm-radio-hifi.github.io/","fi":"https://fm-radio-hifi.github.io/","cs":"https://fm-radio-hifi.github.io/","uk":"https://fm-radio-hifi.github.io/uk/","ro":"https://fm-radio-hifi.github.io/","hu":"https://fm-radio-hifi.github.io/","el":"https://fm-radio-hifi.github.io/","he":"https://fm-radio-hifi.github.io/","ms":"https://fm-radio-hifi.github.io/ms/","tl":"https://fm-radio-hifi.github.io/fil/","bn":"https://fm-radio-hifi.github.io/bn/"};
+  var RADIO_WEB_MAP = {"en":"https://hifiradio.app/","zh":"https://hifiradio.app/zh/","zh-tw":"https://hifiradio.app/zh-tw/","es":"https://hifiradio.app/es/","pt":"https://hifiradio.app/pt/","ja":"https://hifiradio.app/ja/","ko":"https://hifiradio.app/ko/","de":"https://hifiradio.app/de/","fr":"https://hifiradio.app/fr/","ru":"https://hifiradio.app/ru/","hi":"https://hifiradio.app/hi/","id":"https://hifiradio.app/id/","it":"https://hifiradio.app/it/","vi":"https://hifiradio.app/vi/","th":"https://hifiradio.app/th/","tr":"https://hifiradio.app/tr/","ar":"https://hifiradio.app/ar/","pl":"https://hifiradio.app/pl/","nl":"https://hifiradio.app/nl/","sv":"https://hifiradio.app/","nb":"https://hifiradio.app/","da":"https://hifiradio.app/","fi":"https://hifiradio.app/","cs":"https://hifiradio.app/","uk":"https://hifiradio.app/uk/","ro":"https://hifiradio.app/","hu":"https://hifiradio.app/","el":"https://hifiradio.app/","he":"https://hifiradio.app/","ms":"https://hifiradio.app/ms/","tl":"https://hifiradio.app/fil/","bn":"https://hifiradio.app/bn/"};
   var RTL_LANGS = { ar: true, he: true };
   var SUPPORTED_LANGS = ["en", "zh", "zh-tw", "es", "pt", "ja", "ko", "de", "fr", "ru", "hi", "id", "it", "vi", "th", "tr", "ar", "pl", "nl", "sv", "nb", "da", "fi", "cs", "uk", "ro", "hu", "el", "he", "ms", "tl", "bn"];
   var PAGE_KEY_MAP = {"index.html":"index","code-editor.html":"code_editor","large-file-editor.html":"large_file","python-ide.html":"python_ide","c-compiler.html":"c_compiler","cpp-ide.html":"cpp_ide","java-ide.html":"java_ide","javascript-ide.html":"js_ide","lua-ide.html":"lua_ide","shell-ide.html":"shell_ide","web-ide.html":"web_ide","sql-ide.html":"sql_ide","git-client.html":"git_client","sftp-client.html":"sftp_client","python-pip-manager.html":"py_pip_manager","python-offline-libraries.html":"py_libraries","python-data-science.html":"py_data_science","python-machine-learning.html":"py_machine_learning","python-web-scraping-automation.html":"py_automation","python-projects-workspace.html":"py_workspace","learn-python-android.html":"py_learn","c-pointers-memory-coursework.html":"c_pointers_lab","c-multifile-header-projects.html":"c_multifile","c-scanf-file-io-console.html":"c_scanf_io","c-posix-systems-programming.html":"c_posix_sys","c-algorithms-data-structures-android.html":"c_dsa_lab","cpp-competitive-programming-stl.html":"cpp_comp_stl","cpp-oop-smart-pointers-modern.html":"cpp_modern_20","cpp-multifile-hpp-builder.html":"cpp_multifile","learn-cpp-offline-android.html":"cpp_learn","cpp-debugging-cmake-git-workflow.html":"cpp_debug_git","java-17-records-oop-android.html":"jv_records_17","java-multiclass-packages-ide.html":"jv_multiclass","java-jdbc-sqlite-file-io.html":"jv_jdbc_sqlite","learn-java-dsa-android.html":"jv_learn_apcs","java-25-project-templates-android.html":"jv_templates_25","javascript-node-core-modules-offline.html":"js_node_core","javascript-es2024-async-console.html":"js_es2024_async","javascript-web-crypto-security.html":"js_crypto_sec","learn-javascript-dsa-android.html":"js_learn_dsa","javascript-json-regex-formatter-android.html":"js_json_regex","php-server-pdo-sqlite-android.html":"web_php_pdo","html-css-js-responsive-preview.html":"web_html_preview","mobile-web-devtools-wasm-studio.html":"web_devtools_wasm","fullstack-web-sftp-deploy-android.html":"web_sftp_deploy","web-canvas-media-export-pwa-android.html":"web_media_pwa","sqlite-db-viewer-editor-android.html":"sql_db_viewer","sql-window-functions-fts5-json.html":"sql_analytics","mysql-postgresql-syntax-android.html":"sql_mysql_compat","sql-python-php-java-lua-integration.html":"sql_polyglot_db","sql-crypto-regex-udf-scripts-android.html":"sql_udf_scripts","lua-game-scripting-metatables-oop.html":"lua_game_oop","lua-builtin-modules-cjson-sqlite.html":"lua_ext_mods","lua-54-bitwise-close-multifile.html":"lua_54_modern","learn-lua-offline-android.html":"lua_learn","lua-android-crypto-regex-http-automation.html":"lua_automation","run-sh-shell-scripts-android-noroot.html":"sh_noroot_runner","shell-awk-sed-grep-log-pipelines.html":"sh_awk_sed_grep","kotlin-coding-app-compiler-android.html":"sh_kotlin_ide","linux-devops-shell-sftp-git-android.html":"sh_devops_sftp","kotlin-coroutines-collections-dsa-android.html":"sh_kotlin_dsa"};
@@ -142,7 +142,7 @@
     pendingDictLoads = [cb];
     var s = document.createElement('script');
     var pfx = window.__SUPERCODE_STATIC_LANG__ ? '../assets/' : 'assets/';
-    s.src = pfx + 'i18n-dict.js';
+    s.src = pfx + 'i18n-dict.js?v=15521';
     s.async = true;
     s.onload = s.onerror = function () {
       if (window.__SUPERCODE_I18N_DICT__) {
@@ -244,7 +244,7 @@
       if (rh.indexOf('hl=') !== -1) { rLinks[r].setAttribute('href', rh.replace(/hl=[^&]+/, 'hl=' + rHl)); }
     }
     var rwLinks = document.querySelectorAll('a[data-radio-web="true"]');
-    var rwHref = RADIO_WEB_MAP[validLang] || 'https://fm-radio-hifi.github.io/';
+    var rwHref = RADIO_WEB_MAP[validLang] || 'https://hifiradio.app/';
     for (var w = 0; w < rwLinks.length; w++) {
       rwLinks[w].setAttribute('href', rwHref);
       if (commonDict.radio_official_site) {
@@ -503,7 +503,16 @@
     syncToggleAllState();
   }
 
+  function syncDaylightTheme() {
+    try {
+      var h = new Date().getHours();
+      document.documentElement.classList.toggle('sc-daylight', h >= 9 && h < 18);
+    } catch (e) {}
+  }
+
   function bootRouter() {
+    syncDaylightTheme();
+    window.setInterval(syncDaylightTheme, 60000);
     if (trySmartRootLocaleEntry()) { return; }
     var initialLang = detectInitialLanguage();
     injectSeo20Booster();

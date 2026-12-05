@@ -4,7 +4,14 @@ Official documentation and interactive product hub for **Code Editor: SuperCode 
 
 - **Google Play Store**: [https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor](https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor)
 - **Official Website**: [https://supercodeide.app/](https://supercodeide.app/)
+- **Engineering Articles Hub**: [https://supercodeide.app/articles/](https://supercodeide.app/articles/)
 - **Official Video Walkthrough**: [https://www.youtube.com/watch?v=C4AcQIV2sk4](https://www.youtube.com/watch?v=C4AcQIV2sk4)
+- **Product Hunt**: [https://www.producthunt.com/products/supercode-ide](https://www.producthunt.com/products/supercode-ide)
+- **XDA Developers Forum**: [https://xdaforums.com/t/app-8-0-supercode-ide-offline-python-3-12-c-c-20-java-17-php-8-2-sqlite-ide-1gb-file-editor-visual-git.4811603/](https://xdaforums.com/t/app-8-0-supercode-ide-offline-python-3-12-c-c-20-java-17-php-8-2-sqlite-ide-1gb-file-editor-visual-git.4811603/)
+- **Dev.to Engineering Blog**: [https://dev.to/supercodeide](https://dev.to/supercodeide)
+- **AI Search Documentation (`llms.txt` / `llms-full.txt`)**: [https://supercodeide.app/llms.txt](https://supercodeide.app/llms.txt) · [https://supercodeide.app/llms-full.txt](https://supercodeide.app/llms-full.txt)
+- **Privacy Policy**: [https://supercodeide.app/privacy.html](https://supercodeide.app/privacy.html)
+- **Sister Flagship App (FM Radio: HiFi Radio AM FM)**: [https://hifiradio.app/](https://hifiradio.app/)
 
 ## 14 Specialized Engineering Workspaces
 

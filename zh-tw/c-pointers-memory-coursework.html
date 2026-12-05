@@ -19,6 +19,7 @@
   <link rel="alternate" hreflang="zh-Hans" href="https://supercodeide.app/zh/c-pointers-memory-coursework.html">
   <link rel="alternate" hreflang="zh-Hant" href="https://supercodeide.app/zh-tw/c-pointers-memory-coursework.html">
   <link rel="alternate" hreflang="es" href="https://supercodeide.app/es/c-pointers-memory-coursework.html">
+  <link rel="alternate" hreflang="pt" href="https://supercodeide.app/pt/c-pointers-memory-coursework.html">
   <link rel="alternate" hreflang="pt-BR" href="https://supercodeide.app/pt/c-pointers-memory-coursework.html">
   <link rel="alternate" hreflang="ja" href="https://supercodeide.app/ja/c-pointers-memory-coursework.html">
   <link rel="alternate" hreflang="ko" href="https://supercodeide.app/ko/c-pointers-memory-coursework.html">
@@ -66,11 +67,16 @@
   <meta name="twitter:title" content="Android 離線學 C 語言 — 指標、結構與 malloc 實作室 | SuperCode">
   <meta name="twitter:description" content="在 Android 上離線學習 ANSI/GNU C17，擺脫過時的 Turbo C &lt;conio.h&gt; 錯誤。搭配 6 款 C 範本與 A4 PDF 匯出，實作指標、結構、malloc/free、位元運算與 &lt;math.h&gt;。">
 
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="shortcut icon" href="/favicon.ico" type="image/x-icon">
+  <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48x48.png">
+  <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192x192.png">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-  <link rel="icon" href="/favicon.ico" sizes="32x32">
-  <link rel="apple-touch-icon" href="/favicon.svg">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
 
-  <script>if(/SamsungBrowser/i.test(navigator.userAgent)){document.documentElement.classList.add('is-samsung');}</script>
+  <script>if(/SamsungBrowser/i.test(navigator.userAgent)){document.documentElement.classList.add('is-samsung');}(function(){var h=new Date().getHours();if(h>=9&&h<18){document.documentElement.classList.add('sc-daylight');}})();</script>
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -87,18 +93,22 @@
         "C Pointers and Structs Lab App",
         "SuperCode C17 Student Compiler"
       ],
-      "operatingSystem": "Android 8.0+, ChromeOS (Chromebook), Android XR",
+      "operatingSystem": "Android 8.0+, ChromeOS (Chromebook), Android Desktop, Android XR",
       "applicationCategory": "DeveloperApplication",
       "applicationSubCategory": "Offline C17 Programming App for Pointers, Structs & CS Coursework",
       "inLanguage": "zh-Hant",
       "fileSize": "45MB",
-      "softwareVersion": "1.55.11",
+      "softwareVersion": "1.55.13",
       "installUrl": "https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor&hl=zh-TW&listing=c-cpp-compiler",
       "downloadUrl": "https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor&hl=zh-TW&listing=c-cpp-compiler",
       "sameAs": [
         "https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor",
+        "https://www.producthunt.com/products/supercode-ide",
         "https://www.youtube.com/watch?v=C4AcQIV2sk4",
-        "https://github.com/supercode-ide/supercode-ide.github.io"
+        "https://github.com/supercode-ide/supercode-ide.github.io",
+        "https://xdaforums.com/t/app-8-0-supercode-ide-offline-python-3-12-c-c-20-java-17-php-8-2-sqlite-ide-1gb-file-editor-visual-git.4811603/",
+        "https://dev.to/supercodeide",
+        "https://www.appbrain.com/app/com.phoenixglobal.supercodeeditor"
       ],
       "potentialAction": [
         {
@@ -149,7 +159,7 @@
         "Offline Python local web backend server (http.server / Flask / Bottle on 127.0.0.1) with 1-tap WebRunActivity DevTools preview"
       ],
       "image": "https://supercodeide.app/assets/media/og-hero-zh-tw.png",
-      "dateModified": "2026-12-02"
+      "dateModified": "2026-12-05"
     },
     {
       "@type": "BreadcrumbList",
@@ -256,19 +266,33 @@
       "@id": "https://supercodeide.app/#organization",
       "name": "Phoenix Global Studios",
       "url": "https://supercodeide.app/",
-      "logo": "https://supercodeide.app/favicon.svg",
+      "logo": {
+        "@type": "ImageObject",
+        "@id": "https://supercodeide.app/#logo",
+        "url": "https://supercodeide.app/icon-512.png",
+        "contentUrl": "https://supercodeide.app/icon-512.png",
+        "width": 512,
+        "height": 512,
+        "caption": "SuperCode IDE"
+      },
       "sameAs": [
+        "https://supercodeide.app/",
+        "https://hifiradio.app/",
         "https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor",
-        "https://www.youtube.com/watch?v=C4AcQIV2sk4",
-        "https://github.com/supercode-ide/supercode-ide.github.io"
+        "https://play.google.com/store/apps/details?id=com.hifiradio.fmradio",
+        "https://github.com/supercode-ide",
+        "https://github.com/supercode-ide/supercode-ide.github.io",
+        "https://www.producthunt.com/products/supercode-ide",
+        "https://www.youtube.com/@weixiewu6928",
+        "https://dev.to/supercodeide"
       ]
     }
   ]
 }
   </script>
 
-  <link rel="preload" as="style" href="../assets/site.css?v=15520">
-  <link rel="stylesheet" href="../assets/site.css?v=15520">
+  <link rel="preload" as="style" href="../assets/site.css?v=15523">
+  <link rel="stylesheet" href="../assets/site.css?v=15523">
 </head>
 <body data-page="c_pointers_lab">
 
@@ -594,7 +618,7 @@
     </div>
     <div class="sc-lb-dots" id="scLbDots"></div>
   </div>
-  <script defer src="../assets/gallery.js?v=15520"></script>
+  <script defer src="../assets/gallery.js?v=15523"></script>
 <!-- SC_REAL_GALLERY_END -->
 
 
@@ -992,6 +1016,11 @@
             <a class="menu-drawer__link" href="large-file-editor.html"><span class="drawer-link__title" data-i18n="nav_large_file">GB 級大檔案</span><svg class="drawer-link__arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a>
           </div>
         </div>
+        <div class="drawer-node">
+          <div class="drawer-node__row">
+            <a class="menu-drawer__link" href="articles/"><span class="drawer-link__title" data-i18n="nav_articles">工程深度專題</span><svg class="drawer-link__arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          </div>
+        </div>
         </div>
       </div>
       <div class="drawer-group">
@@ -1162,7 +1191,7 @@
           </span>
         </a>
         <div class="drawer-studio-actions">
-          <a class="drawer-studio-web" data-radio-web="true" href="https://fm-radio-hifi.github.io/zh-tw/" target="_blank" rel="noopener" aria-label="官方網站 — FM Radio: HiFi Radio AM FM" title="官方網站"><svg class="sc-promo-mico" aria-hidden="true"><use href="#sc-web-mono"/></svg><span class="studio-lbl-full" data-i18n="radio_official_site">官方網站</span><span class="studio-lbl-short" data-i18n="radio_web_short">官網</span></a>
+          <a class="drawer-studio-web" data-radio-web="true" href="https://hifiradio.app/zh-tw/" target="_blank" rel="noopener" aria-label="官方網站 — FM Radio: HiFi Radio AM FM" title="官方網站"><svg class="sc-promo-mico" aria-hidden="true"><use href="#sc-web-mono"/></svg><span class="studio-lbl-full" data-i18n="radio_official_site">官方網站</span><span class="studio-lbl-short" data-i18n="radio_web_short">官網</span></a>
           <a class="drawer-studio-go" data-radio-promo="true" href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;hl=zh-TW&amp;referrer=utm_source%3Dsupercode_web%26utm_medium%3Dzh-tw%26utm_campaign%3Dhifi_radio_showcase%26utm_content%3Dsitemap_drawer" target="_blank" rel="noopener" aria-label="Google Play — FM Radio: HiFi Radio AM FM" title="Google Play"><svg class="sc-promo-mico" aria-hidden="true"><use href="#gp-prism-mono"/></svg><span class="studio-lbl-full" data-i18n="nav_cta">Google Play</span><span class="studio-lbl-short">Play</span></a>
         </div>
       </div>
@@ -1201,7 +1230,11 @@
         <div style="margin-top:14px;display:flex;flex-wrap:wrap;gap:14px;font-size:0.8125rem;color:var(--fg-2)">
           <a href="https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor&amp;hl=zh-TW&amp;listing=c-cpp-compiler&amp;referrer=utm_source%3Dsupercode_web%26utm_medium%3Dzh-tw%26utm_campaign%3Dc-cpp-compiler%26utm_content%3Dc-pointers-memory-coursework" target="_blank" rel="noopener">Google Play &#8599;</a>
           <a href="https://supercodeide.app/tutorial/?lang=zh-tw&amp;ref=official_web" data-supercode-tutorial="true"><span data-i18n="cta_tutorial">使用指南</span> &#8599;</a>
+          <a href="mailto:phoenixglobalstudios@gmail.com" data-contact-email="true">phoenixglobalstudios@gmail.com</a>
           <button type="button" onclick="openLangModal()" style="color:var(--fg-2);font-size:0.8125rem"><span data-i18n="modal_title">選擇語言</span></button>
+        </div>
+        <div class="footer-ph-badge">
+          <a href="https://www.producthunt.com/products/supercode-ide?embed=true&amp;utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-supercode-ide" target="_blank" rel="noopener noreferrer" aria-label="SuperCode IDE on Product Hunt"><img src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1345144&amp;theme=dark" alt="SuperCode IDE — Offline 10-language IDE &amp; 1GB code editor for Android | Product Hunt" width="220" height="48" loading="lazy" decoding="async"></a>
         </div>
       </div>
 
@@ -1211,6 +1244,7 @@
           <li><a href="index.html" data-i18n="nav_home">總覽</a></li>
           <li><a href="code-editor.html" data-i18n="nav_code_editor">程式碼編輯器</a></li>
           <li><a href="large-file-editor.html" data-i18n="nav_large_file">GB 級大檔案</a></li>
+          <li><a href="articles/" data-i18n="nav_articles">工程深度專題</a></li>
         </ul>
       </div>
 
@@ -1249,7 +1283,7 @@
           </span>
         </a>
         <div class="studio-promo-actions">
-          <a class="studio-promo-web" data-radio-web="true" href="https://fm-radio-hifi.github.io/zh-tw/" target="_blank" rel="noopener" aria-label="官方網站 — FM Radio: HiFi Radio AM FM" title="官方網站"><svg class="sc-promo-mico" aria-hidden="true"><use href="#sc-web-mono"/></svg><span class="studio-lbl-full" data-i18n="radio_official_site">官方網站</span><span class="studio-lbl-short" data-i18n="radio_web_short">官網</span></a>
+          <a class="studio-promo-web" data-radio-web="true" href="https://hifiradio.app/zh-tw/" target="_blank" rel="noopener" aria-label="官方網站 — FM Radio: HiFi Radio AM FM" title="官方網站"><svg class="sc-promo-mico" aria-hidden="true"><use href="#sc-web-mono"/></svg><span class="studio-lbl-full" data-i18n="radio_official_site">官方網站</span><span class="studio-lbl-short" data-i18n="radio_web_short">官網</span></a>
           <a class="studio-promo-cta" data-radio-promo="true" href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;hl=zh-TW&amp;referrer=utm_source%3Dsupercode_web%26utm_medium%3Dzh-tw%26utm_campaign%3Dhifi_radio_showcase%26utm_content%3Dfooter_showcase" target="_blank" rel="noopener" aria-label="Google Play — FM Radio: HiFi Radio AM FM" title="Google Play"><svg class="sc-promo-mico" aria-hidden="true"><use href="#gp-prism-mono"/></svg><span class="studio-lbl-full" data-i18n="nav_cta">Google Play</span><span class="studio-lbl-short">Play</span></a>
         </div>
       </div>
@@ -1257,6 +1291,8 @@
 
     <div class="footer-legal">
       <span>&copy; 2026 Phoenix Global Studios. All rights reserved.</span>
+      <a href="/privacy.html" style="color:var(--fg-2)">隱私權政策</a>
+      <a href="mailto:phoenixglobalstudios@gmail.com" class="mono" style="color:var(--fg-2)">phoenixglobalstudios@gmail.com</a>
       <span class="mono">com.phoenixglobal.supercodeeditor</span>
     </div>
   </div>
@@ -1483,6 +1519,6 @@
   })();
 </script>
 <script>window.__SUPERCODE_STATIC_LANG__="zh-tw";window.__SUPERCODE_STATIC_CANONICAL__="https://supercodeide.app/zh-tw/c-pointers-memory-coursework.html";</script>
-<script defer src="../i18n_extended.js?v=15520"></script>
+<script defer src="../i18n_extended.js?v=15523"></script>
 </body>
 </html>

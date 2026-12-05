@@ -1,0 +1,767 @@
+<!DOCTYPE html>
+<html lang="zh-Hans" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover">
+  <meta name="theme-color" content="#090A0F">
+  <meta name="color-scheme" content="only dark">
+  <meta name="supported-color-schemes" content="dark">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+
+  <title>安卓打开 1GB 大日志不崩：磁盘分页防 OOM 架构 | SuperCode</title>
+  <meta name="description" content="深度解析安卓 EditText 打开百兆日志触发 5×–8× 内存爆炸的根因，以及磁盘固定窗口分页、UTF-8 边界对齐、流式正则替换与虚拟剪贴板实战方案。">
+  <meta name="author" content="Phoenix Global Studios">
+  <meta name="google-play-app" content="app-id=com.phoenixglobal.supercodeeditor">
+
+  <link id="canonical-link" rel="canonical" href="https://supercodeide.app/zh/articles/open-1gb-log-files-android-without-oom.html">
+  <link rel="alternate" hreflang="x-default" href="https://supercodeide.app/articles/open-1gb-log-files-android-without-oom.html">
+  <link rel="alternate" hreflang="en" href="https://supercodeide.app/articles/open-1gb-log-files-android-without-oom.html">
+  <link rel="alternate" hreflang="zh-Hans" href="https://supercodeide.app/zh/articles/open-1gb-log-files-android-without-oom.html">
+  <link rel="alternate" hreflang="zh-Hant" href="https://supercodeide.app/zh-tw/articles/open-1gb-log-files-android-without-oom.html">
+  <link rel="alternate" type="application/rss+xml" title="SuperCode IDE Guides &amp; Releases" href="https://supercodeide.app/feed.xml">
+
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="SuperCode IDE">
+  <meta property="og:title" content="安卓打开 1GB 大日志不崩：磁盘分页防 OOM 架构 | SuperCode">
+  <meta property="og:description" content="深度解析安卓 EditText 打开百兆日志触发 5×–8× 内存爆炸的根因，以及磁盘固定窗口分页、UTF-8 边界对齐、流式正则替换与虚拟剪贴板实战方案。">
+  <meta property="og:url" content="https://supercodeide.app/zh/articles/open-1gb-log-files-android-without-oom.html">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:image" content="https://supercodeide.app/assets/media/og-code-editor.png">
+  <meta property="og:image:secure_url" content="https://supercodeide.app/assets/media/og-code-editor.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="SuperCode IDE 安卓 1GB 大文件磁盘分页防 OOM 架构">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://supercodeide.app/assets/media/og-code-editor.png">
+  <meta name="twitter:title" content="安卓打开 1GB 大日志不崩：磁盘分页防 OOM 架构 | SuperCode">
+  <meta name="twitter:description" content="深度解析安卓 EditText 打开百兆日志触发 5×–8× 内存爆炸的根因，以及磁盘固定窗口分页、UTF-8 边界对齐、流式正则替换与虚拟剪贴板实战方案。">
+
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="shortcut icon" href="/favicon.ico" type="image/x-icon">
+  <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48x48.png">
+  <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192x192.png">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+
+  <script>if(/SamsungBrowser/i.test(navigator.userAgent)){document.documentElement.classList.add('is-samsung');}(function(){var h=new Date().getHours();if(h>=9&&h<18){document.documentElement.classList.add('sc-daylight');}})();</script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "TechArticle",
+      "@id": "https://supercodeide.app/zh/articles/open-1gb-log-files-android-without-oom.html#article",
+      "headline": "为什么绝大多数安卓编辑器打开百兆日志就闪退？1GB 大文件 120Hz 流畅编辑的磁盘分页架构复盘",
+      "description": "深度解析安卓 EditText 打开百兆日志触发 5×–8× 内存爆炸的根因，以及磁盘固定窗口分页、UTF-8 边界对齐、流式正则替换与虚拟剪贴板实战方案。",
+      "inLanguage": "zh-Hans",
+      "datePublished": "2026-12-03",
+      "dateModified": "2026-12-03",
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://supercodeide.app/assets/media/og-code-editor.png",
+        "width": 1200,
+        "height": 630
+      },
+      "author": {
+        "@id": "https://supercodeide.app/#organization"
+      },
+      "publisher": {
+        "@id": "https://supercodeide.app/#organization"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://supercodeide.app/zh/articles/open-1gb-log-files-android-without-oom.html"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "SuperCode IDE 官网",
+          "item": "https://supercodeide.app/zh/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "工程深度专题",
+          "item": "https://supercodeide.app/zh/articles/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "安卓打开 1GB 大日志不崩：磁盘固定窗口分页与防 OOM 架构深度复盘",
+          "item": "https://supercodeide.app/zh/articles/open-1gb-log-files-android-without-oom.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "为什么 12GB/16GB 内存的旗舰手机，打开 150MB 文本也会立刻 OOM 闪退？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Android 对单个应用进程实施严格的 JVM 堆上限（即便开启 largeHeap 通常也在 256–512 MB）。150MB UTF-8 文本进入 EditText 后先因 UTF-16 膨胀为 300MB，再加上缓冲区扩容双倍占用与语法高亮 Span 对象，瞬时内存轻易突破 1GB 触发崩溃。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "按 10MB 切分磁盘分页时，怎么保证不会把中文汉字或 Emoji 从中间劈成乱码？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "分页器在切页前会向前扫描最多 3 字节寻找 UTF-8 首字节 ((b & 0xC0) != 0x80) 并对齐至最近换行符；面对 GB18030、Shift_JIS、EUC-KR 等 34 种传统编码，会实时校验 CharsetDecoder 边界状态，彻底杜绝半截字符乱码。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "对 1GB 文件执行全局正则替换时，如果中途被系统杀后台会损坏原文件吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不会。流式全局替换以 1MB 滑窗顺序读取原文件，将替换结果写入同分区的 .tmp 临时文件，完成 flush 与 fsync 落盘后执行文件系统原子重命名，彻底消除半写坏文件风险。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "为什么在普通安卓编辑器里复制 5MB JSON 会直接闪退？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Android 的 Binder 跨进程通信缓冲区存在 1MB 全局硬上限，直接写入系统剪贴板会抛 TransactionTooLargeException。混合虚拟剪贴板会在超限时自动切换至应用内 15MB 私有缓冲，确保大段复制粘贴 0 崩溃。"
+          }
+        }
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://supercodeide.app/#organization",
+      "name": "Phoenix Global Studios",
+      "email": "mailto:phoenixglobalstudios@gmail.com",
+      "url": "https://supercodeide.app/",
+      "logo": {
+        "@type": "ImageObject",
+        "@id": "https://supercodeide.app/#logo",
+        "url": "https://supercodeide.app/icon-512.png",
+        "contentUrl": "https://supercodeide.app/icon-512.png",
+        "width": 512,
+        "height": 512,
+        "caption": "SuperCode IDE"
+      },
+      "sameAs": [
+        "https://supercodeide.app/",
+        "https://hifiradio.app/",
+        "https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor",
+        "https://play.google.com/store/apps/details?id=com.hifiradio.fmradio",
+        "https://github.com/supercode-ide",
+        "https://github.com/supercode-ide/supercode-ide.github.io",
+        "https://www.producthunt.com/products/supercode-ide",
+        "https://www.youtube.com/@weixiewu6928",
+        "https://dev.to/supercodeide"
+      ]
+    }
+  ]
+}
+  </script>
+
+  <link rel="preload" as="style" href="../../assets/site.css?v=15523">
+  <link rel="stylesheet" href="../../assets/site.css?v=15523">
+  <link rel="stylesheet" href="../../assets/articles.css?v=15523">
+</head>
+<body data-page="article_detail" data-art-lang="zh" data-root-prefix="../../">
+<div class="art-progress" aria-hidden="true"><div class="art-progress__bar" id="artProgressBar"></div></div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="sc-logo" viewBox="20 14 68 72">
+    <path fill="#FFD700" d="M52,28 L56,28 L56,80 L52,80 Z"/>
+    <path fill="#FF4500" d="M48,54 L30,40 L30,46 L44,54 L30,62 L30,68 Z"/>
+    <path fill="#FF4500" d="M60,54 L78,40 L78,46 L64,54 L78,62 L78,68 Z"/>
+    <path fill="#FFF176" d="M54,22m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0"/>
+  </symbol>
+  <symbol id="gp-prism" viewBox="0 0 24 24">
+    <path fill="#4285F4" d="M3.6,2.4C3.3,2.7,3.1,3.2,3.1,3.8v16.4c0,0.6,0.2,1.1,0.5,1.4l0.1,0.1L12.9,12v-0.2L3.7,2.3L3.6,2.4z"/>
+    <path fill="#34A853" d="M16,15.1l-3.1-3.1v-0.2L16,8.7l0.1,0.1l3.6,2.1c1,0.6,1,1.5,0,2.1l-3.6,2.1L16,15.1z"/>
+    <path fill="#FBBC05" d="M16.1,15.1L12.9,12L3.6,21.3c0.3,0.4,0.9,0.4,1.6,0.1L16.1,15.1z"/>
+    <path fill="#EA4335" d="M16.1,8.9L5.2,2.6C4.5,2.2,3.9,2.3,3.6,2.7L12.9,12L16.1,8.9z"/>
+  </symbol>
+  <symbol id="i-ne" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M9 7h8v8"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <defs>
+    <radialGradient id="sc-rf-bg" cx="54" cy="54" r="76" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1C1C24"/>
+      <stop offset="100%" stop-color="#09090B"/>
+    </radialGradient>
+    <linearGradient id="sc-rf-ring" x1="24" y1="24" x2="84" y2="84" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00E5FF"/>
+      <stop offset="50%" stop-color="#8A2BE2"/>
+      <stop offset="100%" stop-color="#FF0055"/>
+    </linearGradient>
+    <linearGradient id="sc-rf-wl" x1="40" y1="48" x2="40" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00E5FF"/>
+      <stop offset="100%" stop-color="#29B6F6"/>
+    </linearGradient>
+    <linearGradient id="sc-rf-wc" x1="54" y1="30" x2="54" y2="78" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#8A2BE2"/>
+      <stop offset="100%" stop-color="#E040FB"/>
+    </linearGradient>
+    <linearGradient id="sc-rf-wr" x1="68" y1="45" x2="68" y2="63" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FF0055"/>
+      <stop offset="100%" stop-color="#FF8A80"/>
+    </linearGradient>
+  </defs>
+  <symbol id="sc-radio-icon" viewBox="10 10 88 88">
+    <rect x="10" y="10" width="88" height="88" rx="22" fill="url(#sc-rf-bg)"/>
+    <circle cx="54" cy="54" r="42" fill="none" stroke="rgba(255,255,255,0.10)" stroke-width="0.9"/>
+    <circle cx="54" cy="54" r="34" fill="none" stroke="rgba(255,255,255,0.06)" stroke-width="0.9"/>
+    <path fill-rule="evenodd" fill="url(#sc-rf-ring)" d="M54,24 A30,30 0 1,0 54,84 A30,30 0 1,0 54,24 Z M54,32 A22,22 0 1,1 54,76 A22,22 0 1,1 54,32 Z"/>
+    <circle cx="54" cy="54" r="4" fill="#E0E0E0"/>
+    <line x1="40" y1="48" x2="40" y2="60" stroke="url(#sc-rf-wl)" stroke-width="5" stroke-linecap="round"/>
+    <line x1="54" y1="30" x2="54" y2="44" stroke="url(#sc-rf-wc)" stroke-width="5" stroke-linecap="round"/>
+    <line x1="54" y1="64" x2="54" y2="78" stroke="url(#sc-rf-wc)" stroke-width="5" stroke-linecap="round"/>
+    <line x1="68" y1="45" x2="68" y2="63" stroke="url(#sc-rf-wr)" stroke-width="5" stroke-linecap="round"/>
+    <rect x="11" y="11" width="86" height="86" rx="21" fill="none" stroke="rgba(148,163,184,0.34)" stroke-width="1.6"/>
+  </symbol>
+  <symbol id="sc-web-mono" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3.4 12h17.2"/><path d="M12 3a13.5 13.5 0 0 1 3.6 9 13.5 13.5 0 0 1-3.6 9 13.5 13.5 0 0 1-3.6-9A13.5 13.5 0 0 1 12 3z"/></g></symbol>
+  <symbol id="gp-prism-mono" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3.8c0-.8.9-1.3 1.6-.9l13.2 7.6c.7.4.7 1.4 0 1.8L6.6 19.9c-.7.4-1.6-.1-1.6-.9V3.8z"/><path d="M5.4 3.5l10.2 10.2" stroke-opacity="0.82"/><path d="M5.4 19.3l10.2-10.2" stroke-opacity="0.82"/></g></symbol>
+</svg>
+<header class="topbar">
+  <div class="container topbar__inner">
+    <a href="../index.html" class="brand" aria-label="SuperCode IDE 官网">
+      <span class="brand__icon"><svg aria-hidden="true"><use href="#sc-logo"/></svg></span>
+      <span>SuperCode</span>
+      <span class="brand__tag">IDE</span>
+    </a>
+
+    <nav class="nav" aria-label="Primary Workspaces">
+      <a href="../code-editor.html">代码编辑器</a>
+      <a href="../large-file-editor.html">GB 大文件</a>
+      <a href="../python-ide.html">Python IDE</a>
+      <a href="../c-compiler.html">C 语言编译</a>
+      <a href="../cpp-ide.html">C++20 IDE</a>
+      <a href="../java-ide.html">Java 17</a>
+      <a href="../javascript-ide.html">JavaScript</a>
+      <a href="../web-ide.html">Web &amp; PHP</a>
+      <a href="../sql-ide.html">SQL 数据库</a>
+      <a href="../git-client.html">可视化 Git</a>
+      <a href="index.html" class="is-current">工程专题</a>
+    </nav>
+
+    <div class="topbar__actions">
+      <button id="langModalBtn" class="btn-lang-trigger" type="button" onclick="openLangModal()" aria-label="选择语言">
+        <svg class="lang-globe-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+        </svg>
+        <span id="langTriggerText">简中</span>
+        <span class="lang-chevron" aria-hidden="true">&#9662;</span>
+      </button>
+      <a href="https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor&hl=zh-CN&listing=code-editor-pro&referrer=utm_source%3Dsupercode_web%26utm_medium%3Dzh%26utm_campaign%3Dengineering_articles" target="_blank" rel="noopener" class="btn btn--gold btn--sm topbar__play">
+        <svg class="gp-prism" aria-hidden="true"><use href="#gp-prism"/></svg>
+        <span>Google Play</span>
+      </a>
+      <button type="button" class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="siteDrawer" aria-label="全站导航">
+        <svg class="i-menu" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M4 8.5h16M4 15.5h16"/></svg>
+        <svg class="i-close" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+  <section class="art-hero" id="artHero">
+    <div class="container">
+      <div class="art-hero__top">
+        <nav class="py-hub-crumb" aria-label="Breadcrumb">
+          <a href="../index.html">SuperCode IDE 官网</a>
+          <span class="sep">/</span>
+          <a href="index.html">工程深度专题</a>
+          <span class="sep">/</span>
+          <span>ENG-01</span>
+        </nav>
+        <a class="art-lang-pill" href="../../articles/open-1gb-log-files-android-without-oom.html">Read in English →</a>
+      </div>
+
+      <div class="art-badges">
+        <span class="art-badge art-badge--gold">ENG-01</span>
+        <span class="art-badge">底层架构复盘</span>
+      </div>
+
+      <h1 class="art-h1">为什么绝大多数安卓编辑器打开百兆日志就闪退？1GB 大文件 120Hz 流畅编辑的磁盘分页架构复盘</h1>
+      <p class="art-lead">哪怕是 16GB 运行内存的安卓旗舰机，单个 App 依然受限于 256–512 MB 的 JVM 堆上限。本文深度拆解 EditText 内存爆炸根因，以及支撑 1GB 日志秒开、跨页正则替换与 15MB 复制的四大工程支柱。</p>
+
+      <div class="art-meta">
+        <span class="art-meta__item"><span class="art-meta__dot" aria-hidden="true"></span>Phoenix Global Studios Engineering</span>
+        <span class="art-meta__item"><time datetime="2026-12-03">2026-12-03</time></span>
+        <span class="art-meta__item">约 7 分钟阅读</span>
+        <span class="art-meta__item">SuperCode IDE v1.55.11</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="art-main-sec">
+    <div class="container">
+      <div class="art-layout">
+        <article class="art-prose">
+
+<p>几乎每一位后端工程师、运维或计算机专业同学都遇到过这个崩溃瞬间：不在电脑旁时线上突然告警，你把一份 300 MB 的生产日志或 1 GB 的 SQL / CSV 导出文件传到安卓手机上，用常规编辑器一点开——不到三秒界面直接卡死弹 ANR，或直接静默 <code>OutOfMemoryError</code> 闪退。</p>
+
+<div class="art-callout">
+  <div class="art-callout__title">核心架构结论</div>
+  在 256–512 MB 的单进程 JVM 堆天花板下，<strong>任何把全文塞进内存 DOM 或 Android <code>EditText</code> 的编辑器，在数学上都不可能稳定编辑 500MB–1GB 文件</strong>。唯一工业级解法是将数据真相留在磁盘上。
+</div>
+
+<h2 id="memory-explosion">一、<code>EditText</code> 背后隐藏的 5×–8× 内存爆炸</h2>
+<p>把一份 <strong>150 MB 的 UTF-8 日志文件</strong>读入标准 Android <code>EditText</code>，它占用的绝对不是 150 MB 内存，而是在第一帧画出来之前就飙升至 <strong>650 MB – 1.1 GB</strong>：</p>
+<ol>
+  <li><strong>UTF-8 → UTF-16 双倍膨胀（<code>2×</code>）</strong>：Java/Kotlin 的 <code>String</code> 与 <code>CharSequence</code> 内部采用 16 位 <code>char</code> 数组存储，150 MB ASCII/UTF-8 日志进内存瞬间变成 <strong>300 MB</strong>。</li>
+  <li><strong><code>Editable</code> 间隙缓冲区扩容峰值（<code>~2×</code>）</strong>：从流读入 <code>StringBuilder</code> 再拷贝进 <code>EditText</code> 内部 <code>SpannableStringBuilder</code> 时，扩容瞬间新旧两份数组同时驻留堆内存。</li>
+  <li><strong>语法高亮 Span 对象海啸（<code>+200–400 MB</code>）</strong>：给数百万行文本逐词挂载 <code>ForegroundColorSpan</code> 会分配海量细碎 JVM 对象与区间索引数组，直接触发频繁 Full GC。</li>
+  <li><strong><code>DynamicLayout</code> 主线程排版测量（直接 ANR）</strong>：原生 <code>TextView</code> 会在 UI 主线程计算折行宽度，阻塞绘制超过 10 秒立刻被系统判定无响应。</li>
+</ol>
+
+<h2 id="four-pillars">二、GB 级大文件流畅编辑的四支柱架构</h2>
+<p>为了在手机、平板、Chromebook 与 Android XR 上实现桌面级 120Hz 顺滑读写，我们在 <a href="../large-file-editor.html">SuperCode IDE GB 级大文件编辑器</a> 中构建了围绕四大硬不变量的磁盘流式引擎：</p>
+
+<figure class="art-diagram">
+  <svg viewBox="0 0 880 332" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="图 1 · SuperCode IDE 1GB 大文件四支柱磁盘流式分页与防 OOM 架构图">
+    <defs>
+      <marker id="arrGold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+        <path d="M 0 1 L 10 5 L 0 9 z" fill="#F5C451"/>
+      </marker>
+      <marker id="arrCyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+        <path d="M 0 1 L 10 5 L 0 9 z" fill="#67E8F9"/>
+      </marker>
+    </defs>
+
+    <rect x="16" y="20" width="192" height="112" rx="12" fill="#171C2A" stroke="#37415C" stroke-width="1.5"/>
+    <text x="112" y="52" text-anchor="middle" fill="#F5F7FA" font-size="13" font-weight="600" font-family="system-ui,sans-serif">磁盘原始文件</text>
+    <text x="112" y="79" text-anchor="middle" fill="#C2CAD9" font-size="10.5" font-family="ui-monospace,monospace">1 GB+ 日志 / SQL 备份</text>
+    <text x="112" y="101" text-anchor="middle" fill="#9BA5BA" font-size="10" font-family="ui-monospace,monospace">FileChannel O(1) 定位</text>
+
+    <line x1="208" y1="76" x2="232" y2="76" stroke="#F5C451" stroke-width="1.8" marker-end="url(#arrGold)"/>
+
+    <rect x="234" y="20" width="192" height="112" rx="12" fill="#171C2A" stroke="#8C6F26" stroke-width="1.5"/>
+    <text x="330" y="52" text-anchor="middle" fill="#F5C451" font-size="13" font-weight="600" font-family="system-ui,sans-serif">10 MB 磁盘分页器</text>
+    <text x="330" y="79" text-anchor="middle" fill="#C2CAD9" font-size="10.5" font-family="ui-monospace,monospace">仅当前视口页常驻内存</text>
+    <text x="330" y="101" text-anchor="middle" fill="#9BA5BA" font-size="10" font-family="ui-monospace,monospace">零全量堆加载</text>
+
+    <line x1="426" y1="76" x2="450" y2="76" stroke="#F5C451" stroke-width="1.8" marker-end="url(#arrGold)"/>
+
+    <rect x="452" y="20" width="192" height="112" rx="12" fill="#171C2A" stroke="#8C6F26" stroke-width="1.5"/>
+    <text x="548" y="52" text-anchor="middle" fill="#F5C451" font-size="13" font-weight="600" font-family="system-ui,sans-serif">UTF-8 / 34 编码对齐</text>
+    <text x="548" y="79" text-anchor="middle" fill="#C2CAD9" font-size="10.5" font-family="ui-monospace,monospace">回退多字节字符与换行符</text>
+    <text x="548" y="101" text-anchor="middle" fill="#9BA5BA" font-size="10" font-family="ui-monospace,monospace">杜绝半截汉字乱码</text>
+
+    <line x1="644" y1="76" x2="668" y2="76" stroke="#F5C451" stroke-width="1.8" marker-end="url(#arrGold)"/>
+
+    <rect x="670" y="20" width="194" height="112" rx="12" fill="#1E2436" stroke="#F5C451" stroke-width="1.6"/>
+    <text x="767" y="52" text-anchor="middle" fill="#F5F7FA" font-size="13" font-weight="600" font-family="system-ui,sans-serif">120Hz 原生编辑视口</text>
+    <text x="767" y="79" text-anchor="middle" fill="#C2CAD9" font-size="10.5" font-family="ui-monospace,monospace">JVM 堆内存恒定封顶</text>
+    <text x="767" y="101" text-anchor="middle" fill="#86EFAC" font-size="10.5" font-weight="600" font-family="ui-monospace,monospace">0 OOM · 0 ANR</text>
+
+    <path d="M 112 132 L 112 184" fill="none" stroke="#67E8F9" stroke-width="1.6" stroke-dasharray="4 3" marker-end="url(#arrCyan)"/>
+    <path d="M 767 132 L 767 184" fill="none" stroke="#67E8F9" stroke-width="1.6" stroke-dasharray="4 3" marker-end="url(#arrCyan)"/>
+
+    <rect x="32" y="186" width="394" height="122" rx="12" fill="#141824" stroke="#37415C" stroke-width="1.5"/>
+    <text x="229" y="222" text-anchor="middle" fill="#67E8F9" font-size="13.5" font-weight="600" font-family="system-ui,sans-serif">流式全局正则替换通道</text>
+    <text x="229" y="252" text-anchor="middle" fill="#C2CAD9" font-size="10.5" font-family="ui-monospace,monospace">1 MB 滑动窗口顺序扫描 → .tmp → fsync → 原子重命名</text>
+    <text x="229" y="282" text-anchor="middle" fill="#86EFAC" font-size="10.5" font-weight="600" font-family="ui-monospace,monospace">进程被杀也不损坏原文件</text>
+
+    <rect x="454" y="186" width="394" height="122" rx="12" fill="#141824" stroke="#37415C" stroke-width="1.5"/>
+    <text x="651" y="222" text-anchor="middle" fill="#67E8F9" font-size="13.5" font-weight="600" font-family="system-ui,sans-serif">混合虚拟剪贴板守卫</text>
+    <text x="651" y="252" text-anchor="middle" fill="#C2CAD9" font-size="10.5" font-family="ui-monospace,monospace">≤ 1 MB 同步系统剪贴板 · ≤ 15 MB 应用内私有溢出缓冲</text>
+    <text x="651" y="282" text-anchor="middle" fill="#86EFAC" font-size="10.5" font-weight="600" font-family="ui-monospace,monospace">彻底免疫 Binder 1 MB 闪退</text>
+  </svg>
+  <figcaption class="art-diagram__cap">图 1 · SuperCode IDE 1GB 大文件四支柱磁盘流式分页与防 OOM 架构图</figcaption>
+</figure>
+
+<h3>支柱 A：固定窗口磁盘分页（绝不把全文读进内存）</h3>
+<p>利用 <code>RandomAccessFile</code> / <code>FileChannel</code> 按逻辑<strong>固定窗口（约 1000 万字符 / 页）</strong>建立磁盘分页索引，编辑器缓冲区内<strong>永远只驻留当前视口所在这一页</strong>：</p>
+<ul>
+  <li>打开 <strong>1 GB 巨型文件</strong>仅需 <code>O(1)</code> 元数据探测 + 加载首页（<code>&lt; 50 ms</code>），无论文件 50 MB 还是 2 GB，常驻堆内存始终呈直线封顶。</li>
+  <li>跳转至 850 MB 偏移处或第 900 万行时直接磁盘寻址，无需分配中间页内存。</li>
+  <li>遇到超过 4,000 字符的单行压缩 JSON / JS，自动切入 O(1) 基础高速显示模式，彻底杜绝折行卡死。</li>
+</ul>
+
+<h3>支柱 B：多字节 UTF-8 与 34 种传统编码边界对齐</h3>
+<p>粗暴按固定字节数（如每 10 MB）切页，必然会把 3 字节汉字或 4 字节 Emoji 从中间劈断，造成满屏 <code>U+FFFD</code> 乱码：</p>
+<ul>
+  <li><strong>UTF-8 边界回退</strong>：每页切点向前回溯最多 3 字节寻找合法首字节（<code>(b &amp; 0xC0) != 0x80</code>），再精准对齐至最近换行符 <code>\n</code>。</li>
+  <li><strong>34 种编码无损守卫</strong>：针对 GB18030、GBK、Big5、Shift_JIS、EUC-KR、KOI8-R、UTF-16LE/BE 与 Windows-125x，切页校验解码器刷新状态并在保存前执行不可映射字符预检。</li>
+</ul>
+
+<h3>支柱 C：流式全局正则搜索与原子落盘替换</h3>
+<p>当全文驻留在磁盘上时，<code>Ctrl+F</code> 与<strong>全部替换</strong>不能靠内存 <code>String.replaceAll()</code> 硬扛：</p>
+<ol>
+  <li>使用带行对齐重叠区的 1 MB 滑动窗口顺序流式扫描磁盘，确保跨缓冲边界的正则匹配零漏检。</li>
+  <li>将替换结果实时流式写入同分区临时文件（<code>target.tmp</code>）。</li>
+  <li>执行 <code>flush()</code> + <code>fsync()</code> 后完成<strong>原子重命名</strong>覆盖原文件——即便替换中途进程被杀，原文件依然 100% 完好无损。</li>
+</ol>
+
+<h3>支柱 D：混合虚拟剪贴板守卫（免疫 Binder 1MB 上限）</h3>
+<p>Android 系统的 <code>Binder</code> 跨进程传输有 <strong>1 MB 全局硬红线</strong>，普通编辑器复制 5 MB JSON 瞬间抛出 <code>TransactionTooLargeException</code> 闪退。混合虚拟剪贴板对常规片段同步系统剪贴板，对多兆大段文本（最高支持 15 MB）无缝溢出至应用内私有高速缓冲，彻底告别复制闪退。</p>
+
+<h2 id="benchmark">三、在自己手机上复现 1GB 压力测试</h2>
+<p>纸上谈兵不如真机实测。我们在开源示例库中发布了零依赖的 MIT Python 压测脚本，可直接在手机本地生成带 <code>[ERROR]</code> 与 <code>TRACE_ID=SC-ERR-...</code> 标记的 <strong>50 MB / 500 MB / 1 GB</strong> 仿真服务器日志：</p>
+
+<div class="art-code">
+  <div class="art-code__head">
+    <span>02-large-file-benchmark/generate_large_log.py</span>
+    <button type="button" class="art-code__copy" data-label="复制" data-copied="已复制">复制</button>
+  </div>
+  <pre><code># Generates a 500 MB realistic log file (~4.5M lines, 900+ seeded TRACE_ID errors)
+python generate_large_log.py 500
+
+# Or generate a full 1 GB stress-test log directly on Android
+python generate_large_log.py 1024</code></pre>
+</div>
+
+<div class="art-repo-card">
+  <div class="art-repo-card__meta">
+    <h3>MIT 开源 1GB 日志压测脚本</h3>
+    <p>拉取 <code>generate_large_log.py</code> 在本地生成测试日志，实测全局正则检索 <code>TRACE_ID=SC-ERR-\d+</code> 的耗时与流畅度。</p>
+  </div>
+  <a class="btn btn--gold btn--sm" href="https://github.com/supercode-ide/supercode-android-examples/blob/main/02-large-file-benchmark/generate_large_log.py" target="_blank" rel="noopener">
+    <span>前往 GitHub 获取</span>
+    <svg class="icon-ne" aria-hidden="true"><use href="#i-ne"/></svg>
+  </a>
+</div>
+
+<div class="table-wrap" style="margin-top:24px">
+  <table class="obsidian-benchmark-table">
+    <caption>1 GB 日志压力实测对比 — 安卓主流文本编辑器</caption>
+    <thead>
+      <tr>
+        <th scope="col">压测指标（1 GB 日志）</th>
+        <th scope="col">SuperCode 磁盘分页引擎</th>
+        <th scope="col">常规 EditText 编辑器</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <th scope="row">峰值 Java 堆内存</th>
+        <td><strong>固定分页窗口封顶（0 OOM）</strong></td>
+        <td>&gt; 1.5 GB → 立刻 OOM 闪退</td>
+      </tr>
+      <tr>
+        <th scope="row">首屏可交互耗时</th>
+        <td><strong>O(1) 寻址首页瞬开</strong></td>
+        <td>卡死 10 秒以上 / 弹 ANR</td>
+      </tr>
+      <tr>
+        <th scope="row">全局正则搜索替换</th>
+        <td><strong>磁盘流式遍历 + 原子落盘</strong></td>
+        <td>内存溢出崩溃或截断丢失</td>
+      </tr>
+      <tr>
+        <th scope="row">中文 GB18030 / UTF-8 安全</th>
+        <td><strong>34 编码边界对齐解码</strong></td>
+        <td>切页处常见半字乱码</td>
+      </tr>
+      <tr>
+        <th scope="row">大段（5MB+）复制粘贴</th>
+        <td><strong>15 MB 混合虚拟剪贴板</strong></td>
+        <td>Binder 1MB 溢出直接闪退</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<p>如果你经常需要在手机或平板上排查线上巨型日志、SQL 备份或 CSV 数据集，可以直接前往 <a href="../large-file-editor.html">GB 级大文件编辑器专区</a> 或 <a href="../code-editor.html">原生 AST 代码编辑器总览</a> 了解更多技术细节。</p>
+
+
+          <h2 id="faq">四、底层工程常见问题 (FAQ)</h2>
+          <div class="faq-list" style="margin-top:16px">
+          <details class="faq-item" open>
+            <summary><span>为什么 12GB/16GB 内存的旗舰手机，打开 150MB 文本也会立刻 OOM 闪退？</span><span class="faq-icon" aria-hidden="true">+</span></summary>
+            <div class="faq-answer">Android 对单个应用进程实施严格的 JVM 堆上限（即便开启 largeHeap 通常也在 256–512 MB）。150MB UTF-8 文本进入 EditText 后先因 UTF-16 膨胀为 300MB，再加上缓冲区扩容双倍占用与语法高亮 Span 对象，瞬时内存轻易突破 1GB 触发崩溃。</div>
+          </details>          <details class="faq-item">
+            <summary><span>按 10MB 切分磁盘分页时，怎么保证不会把中文汉字或 Emoji 从中间劈成乱码？</span><span class="faq-icon" aria-hidden="true">+</span></summary>
+            <div class="faq-answer">分页器在切页前会向前扫描最多 3 字节寻找 UTF-8 首字节 ((b &amp; 0xC0) != 0x80) 并对齐至最近换行符；面对 GB18030、Shift_JIS、EUC-KR 等 34 种传统编码，会实时校验 CharsetDecoder 边界状态，彻底杜绝半截字符乱码。</div>
+          </details>          <details class="faq-item">
+            <summary><span>对 1GB 文件执行全局正则替换时，如果中途被系统杀后台会损坏原文件吗？</span><span class="faq-icon" aria-hidden="true">+</span></summary>
+            <div class="faq-answer">不会。流式全局替换以 1MB 滑窗顺序读取原文件，将替换结果写入同分区的 .tmp 临时文件，完成 flush 与 fsync 落盘后执行文件系统原子重命名，彻底消除半写坏文件风险。</div>
+          </details>          <details class="faq-item">
+            <summary><span>为什么在普通安卓编辑器里复制 5MB JSON 会直接闪退？</span><span class="faq-icon" aria-hidden="true">+</span></summary>
+            <div class="faq-answer">Android 的 Binder 跨进程通信缓冲区存在 1MB 全局硬上限，直接写入系统剪贴板会抛 TransactionTooLargeException。混合虚拟剪贴板会在超限时自动切换至应用内 15MB 私有缓冲，确保大段复制粘贴 0 崩溃。</div>
+          </details>
+          </div>
+
+          <div class="art-syndication">
+            <span>本文精编版同步刊发于技术社区（Canonical 归属官网）：</span>
+            <div class="art-syndication__links"><a class="art-syndication__pill" href="https://dev.to/supercodeide/why-most-android-text-editors-crash-on-100mb-logs-and-how-disk-backed-paging-opens-1gb-files-494" target="_blank" rel="noopener">Dev.to (EN) &#8599;</a><a class="art-syndication__pill" href="https://medium.com/@weixiewu/why-most-android-text-editors-crash-on-100mb-logs-and-how-disk-backed-paging-opens-1gb-files-85aa95550aa6" target="_blank" rel="noopener">Medium (EN) &#8599;</a><a class="art-syndication__pill" href="https://www.reddit.com/r/androiddev/comments/1yc3933/how_we_solved_oom_crashes_when_opening_1gb_log/" target="_blank" rel="noopener">Reddit r/androiddev &#8599;</a></div>
+          </div>
+        </article>
+
+        <aside class="art-sidebar" aria-label="Article Navigation">
+          <div class="art-side-card">
+            <div class="art-side-card__title">本文目录</div>
+            <ul class="art-toc">
+          <li><a href="#memory-explosion">一、EditText 背后隐藏的 5×–8× 内存爆炸</a></li>
+          <li><a href="#four-pillars">二、GB 级大文件流畅编辑的四支柱架构</a></li>
+          <li><a href="#benchmark">三、在自己手机上复现 1GB 压力测试</a></li>
+          <li><a href="#faq">四、底层工程常见问题 (FAQ)</a></li>
+            </ul>
+          </div>
+
+          <div class="art-side-card">
+            <div class="art-side-card__title">关联 IDE 工作台</div>
+            <ul class="art-side-links">
+          <li><a href="../large-file-editor.html"><span>GB 级大文件编辑器专题</span><span aria-hidden="true">&rarr;</span></a></li>
+          <li><a href="../code-editor.html"><span>原生 AST 智能代码编辑器</span><span aria-hidden="true">&rarr;</span></a></li>
+          <li><a href="../shell-ide.html"><span>Linux Shell 与日志管道</span><span aria-hidden="true">&rarr;</span></a></li>
+          <li><a href="../sql-ide.html"><span>SQL 工作台与大体积备份</span><span aria-hidden="true">&rarr;</span></a></li>
+            </ul>
+          </div>
+
+          <div class="art-side-card">
+            <div class="art-side-card__title">SUPERCODE IDE · <span data-play-rating>4.9</span> &#9733;</div>
+            <p style="font-size:0.83rem;color:var(--fg-3);line-height:1.58;margin-bottom:14px">45 MB 轻量原生安装包，即刻体验 GB 级磁盘分页、飞行模式离线 Python 3.12 + .whl、C/C++20、Java 17、SQL、Git 与 SFTP。</p>
+            <a href="https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor&hl=zh-CN&listing=code-editor-pro&referrer=utm_source%3Dsupercode_web%26utm_medium%3Dzh%26utm_campaign%3Dengineering_articles" target="_blank" rel="noopener" class="btn btn--gold btn--sm" style="width:100%">
+              <svg class="gp-prism" aria-hidden="true"><use href="#gp-prism"/></svg>
+              <span>Google Play 获取</span>
+            </a>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--alt">
+    <div class="container">
+      <div class="sec-index">
+        <span class="num">NEXT</span>
+        <span class="rule"></span>
+        <span>工程深度专题</span>
+      </div>
+      <div class="sec-grid">
+        <h2>延伸阅读 · 更多工程专题</h2>
+        <p class="sec-lead"><a class="link-arrow" href="index.html"><span>返回全部工程专题</span><svg aria-hidden="true"><use href="#i-arrow"/></svg></a></p>
+      </div>
+      <div class="sec-body">
+        <div class="py-cluster-grid" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr))">
+          <a href="android-offline-python-312-whl-guide.html" class="py-spoke-card">
+          <div class="py-spoke-card__top">
+            <span class="py-spoke-card__code">ENG-02</span>
+            <span class="py-spoke-card__tag">Python 离线实战</span>
+          </div>
+          <h3>实测安卓手机完全离线运行 Python 3.12 与本地 .whl 科学计算库（免 Root）</h3>
+          <p>免 Root、不折腾 Termux 编译依赖，在飞行模式下运行原生 ARM64 Python、可视化安装本地 .whl 包与 SQLite 数据聚合流水线的完整指南。</p>
+          <div class="py-spoke-card__go">
+            <span>2026-12-03 &middot; 约 6 分钟阅读</span>
+            <span>阅读专题 →</span>
+          </div>
+        </a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div class="menu-drawer" id="siteDrawer" hidden>
+  <nav class="container menu-drawer__inner" aria-label="全站导航">
+    <div class="drawer-top">
+      <div class="drawer-top__left">
+        <span class="drawer-top__dot" aria-hidden="true"></span>
+        <span class="drawer-top__title">全站导航</span>
+        <span class="drawer-top__badge">核心工作台与工程专题</span>
+      </div>
+    </div>
+    <div class="drawer-cols">
+      <div class="drawer-group">
+        <div class="drawer-group__title"><span>核心编辑器与工程专题</span></div>
+        <div class="drawer-group__list">
+          <div class="drawer-node"><div class="drawer-node__row"><a class="menu-drawer__link" href="../index.html"><span class="drawer-link__title">总览首页</span><svg class="drawer-link__arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a></div></div>
+          <div class="drawer-node"><div class="drawer-node__row"><a class="menu-drawer__link" href="../code-editor.html"><span class="drawer-link__title">代码编辑器</span><svg class="drawer-link__arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a></div></div>
+          <div class="drawer-node"><div class="drawer-node__row"><a class="menu-drawer__link" href="../large-file-editor.html"><span class="drawer-link__title">GB 大文件</span><svg class="drawer-link__arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a></div></div>
+          <div class="drawer-node"><div class="drawer-node__row"><a class="menu-drawer__link is-current" href="index.html"><span class="drawer-link__title">工程深度专题</span><svg class="drawer-link__arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a></div></div>
+        </div>
+      </div>
+      <div class="drawer-group">
+        <div class="drawer-group__title"><span>离线编译器与脚本语言</span></div>
+        <div class="drawer-group__list">
+          <div class="drawer-node"><div class="drawer-node__row"><a class="menu-drawer__link" href="../python-ide.html"><span class="drawer-link__title">Python IDE</span><svg class="drawer-link__arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a></div></div>
+          <div class="drawer-node"><div class="drawer-node__row"><a class="menu-drawer__link" href="../c-compiler.html"><span class="drawer-link__title">C 语言编译</span><svg class="drawer-link__arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a></div></div>
+          <div class="drawer-node"><div class="drawer-node__row"><a class="menu-drawer__link" href="../cpp-ide.html"><span class="drawer-link__title">C++20 IDE</span><svg class="drawer-link__arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a></div></div>
+          <div class="drawer-node"><div class="drawer-node__row"><a class="menu-drawer__link" href="../java-ide.html"><span class="drawer-link__title">Java 17</span><svg class="drawer-link__arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a></div></div>
+          <div class="drawer-node"><div class="drawer-node__row"><a class="menu-drawer__link" href="../javascript-ide.html"><span class="drawer-link__title">JavaScript</span><svg class="drawer-link__arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a></div></div>
+          <div class="drawer-node"><div class="drawer-node__row"><a class="menu-drawer__link" href="../lua-ide.html"><span class="drawer-link__title">Lua 5.4</span><svg class="drawer-link__arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a></div></div>
+          <div class="drawer-node"><div class="drawer-node__row"><a class="menu-drawer__link" href="../shell-ide.html"><span class="drawer-link__title">Shell &amp; Kotlin</span><svg class="drawer-link__arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a></div></div>
+        </div>
+      </div>
+      <div class="drawer-group">
+        <div class="drawer-group__title"><span>全栈 Web · 数据库 · 远程运维</span></div>
+        <div class="drawer-group__list">
+          <div class="drawer-node"><div class="drawer-node__row"><a class="menu-drawer__link" href="../web-ide.html"><span class="drawer-link__title">Web &amp; PHP</span><svg class="drawer-link__arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a></div></div>
+          <div class="drawer-node"><div class="drawer-node__row"><a class="menu-drawer__link" href="../sql-ide.html"><span class="drawer-link__title">SQL 数据库</span><svg class="drawer-link__arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a></div></div>
+          <div class="drawer-node"><div class="drawer-node__row"><a class="menu-drawer__link" href="../git-client.html"><span class="drawer-link__title">可视化 Git</span><svg class="drawer-link__arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a></div></div>
+          <div class="drawer-node"><div class="drawer-node__row"><a class="menu-drawer__link" href="../sftp-client.html"><span class="drawer-link__title">SFTP &amp; FTPS</span><svg class="drawer-link__arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a></div></div>
+        </div>
+      </div>
+    </div>
+  </nav>
+</div>
+
+<footer class="site-footer" id="siteFooter">
+  <div class="container">
+    <div class="footer-cta" id="footerCta">
+      <div>
+        <h2 class="h2">在你的安卓设备上亲自离线验证这些底层引擎。</h2>
+        <p>45 MB 轻量原生安装包，即刻体验 GB 级磁盘分页、飞行模式离线 Python 3.12 + .whl、C/C++20、Java 17、SQL、Git 与 SFTP。</p>
+      </div>
+      <div class="footer-cta__btns">
+        <a href="https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor&hl=zh-CN&listing=code-editor-pro&referrer=utm_source%3Dsupercode_web%26utm_medium%3Dzh%26utm_campaign%3Dengineering_articles" target="_blank" rel="noopener" class="btn btn--gold">
+          <svg class="gp-prism" aria-hidden="true"><use href="#gp-prism"/></svg>
+          <span>Google Play 获取</span>
+        </a>
+        <a href="https://supercodeide.app/tutorial/?lang=zh&amp;ref=official_web" data-supercode-tutorial="true" class="btn btn--ghost">
+          <span>新手引导</span>
+          <svg class="icon-ne" aria-hidden="true"><use href="#i-ne"/></svg>
+        </a>
+      </div>
+    </div>
+
+    <div class="footer-cols">
+      <div class="footer-brand">
+        <a href="../index.html" class="brand">
+          <span class="brand__icon"><svg aria-hidden="true"><use href="#sc-logo"/></svg></span>
+          <span>SuperCode</span>
+          <span class="brand__tag">IDE</span>
+        </a>
+        <p>为全球 Android 工程师、高校学子与教育者匠心打造的原生移动代码编辑器与全栈离线开发工作室。</p>
+        <div class="footer-rating"><span data-play-rating>4.9</span> &#9733;&#9733;&#9733;&#9733;&#9733; &middot; Google Play</div>
+        <div style="margin-top:14px;display:flex;flex-wrap:wrap;gap:14px;font-size:0.8125rem;color:var(--fg-2)">
+          <a href="https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor&hl=zh-CN&listing=code-editor-pro&referrer=utm_source%3Dsupercode_web%26utm_medium%3Dzh%26utm_campaign%3Dengineering_articles" target="_blank" rel="noopener">Google Play &#8599;</a>
+          <a href="https://supercodeide.app/tutorial/?lang=zh&amp;ref=official_web" data-supercode-tutorial="true">新手引导 &#8599;</a>
+          <a href="mailto:phoenixglobalstudios@gmail.com" data-contact-email="true">phoenixglobalstudios@gmail.com</a>
+          <button type="button" onclick="openLangModal()" style="color:var(--fg-2);font-size:0.8125rem">选择语言</button>
+        </div>
+        <div class="footer-ph-badge">
+          <a href="https://www.producthunt.com/products/supercode-ide?embed=true&amp;utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-supercode-ide" target="_blank" rel="noopener noreferrer" aria-label="SuperCode IDE on Product Hunt"><img src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1345144&amp;theme=dark" alt="SuperCode IDE — Offline 10-language IDE &amp; 1GB code editor for Android | Product Hunt" width="220" height="48" loading="lazy" decoding="async"></a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>核心编辑器与工程专题</h4>
+        <ul>
+          <li><a href="../index.html">总览首页</a></li>
+          <li><a href="index.html" class="is-current">工程深度专题</a></li>
+          <li><a href="../code-editor.html">代码编辑器</a></li>
+          <li><a href="../large-file-editor.html">GB 大文件</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>离线编译器与脚本语言</h4>
+        <ul>
+          <li><a href="../python-ide.html">Python IDE</a></li>
+          <li><a href="../c-compiler.html">C 语言编译</a></li>
+          <li><a href="../cpp-ide.html">C++20 IDE</a></li>
+          <li><a href="../java-ide.html">Java 17</a></li>
+          <li><a href="../javascript-ide.html">JavaScript</a></li>
+          <li><a href="../lua-ide.html">Lua 5.4</a></li>
+          <li><a href="../shell-ide.html">Shell &amp; Kotlin</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>全栈 Web · 数据库 · 远程运维</h4>
+        <ul>
+          <li><a href="../web-ide.html">Web &amp; PHP</a></li>
+          <li><a href="../sql-ide.html">SQL 数据库</a></li>
+          <li><a href="../git-client.html">可视化 Git</a></li>
+          <li><a href="../sftp-client.html">SFTP &amp; FTPS</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="studio-ecosystem">
+      <div class="studio-promo-card">
+        <a class="studio-promo-main" href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&hl=zh-CN&referrer=utm_source%3Dsupercode_web%26utm_medium%3Dzh%26utm_campaign%3Dhifi_radio_showcase%26utm_content%3Darticles_footer" target="_blank" rel="noopener" aria-label="FM Radio: HiFi Radio AM FM">
+          <svg class="studio-promo-icon" aria-hidden="true"><use href="#sc-radio-icon"/></svg>
+          <span class="studio-promo-meta">
+            <span class="studio-promo-eyebrow">PHOENIX GLOBAL STUDIOS 旗下精品</span>
+            <span class="studio-promo-title">FM Radio: HiFi Radio AM FM</span>
+            <span class="studio-promo-sub">实时电台双语字幕 · 32段 HiFi DSP</span>
+          </span>
+        </a>
+        <div class="studio-promo-actions">
+          <a class="studio-promo-web" href="https://hifiradio.app/zh/" target="_blank" rel="noopener" title="官方网站"><svg class="sc-promo-mico" aria-hidden="true"><use href="#sc-web-mono"/></svg><span class="studio-lbl-full">官方网站</span><span class="studio-lbl-short">官网</span></a>
+          <a class="studio-promo-cta" href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&hl=zh-CN&referrer=utm_source%3Dsupercode_web%26utm_medium%3Dzh%26utm_campaign%3Dhifi_radio_showcase%26utm_content%3Darticles_footer" target="_blank" rel="noopener" title="Google Play"><svg class="sc-promo-mico" aria-hidden="true"><use href="#gp-prism-mono"/></svg><span class="studio-lbl-full">Google Play</span><span class="studio-lbl-short">Play</span></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-legal">
+      <span>&copy; 2026 Phoenix Global Studios. All rights reserved.</span>
+      <a href="/privacy.html" style="color:var(--fg-2)">隐私政策</a>
+      <a href="mailto:phoenixglobalstudios@gmail.com" class="mono" style="color:var(--fg-2)">phoenixglobalstudios@gmail.com</a>
+      <span class="mono">com.phoenixglobal.supercodeeditor</span>
+    </div>
+  </div>
+</footer>
+
+<aside class="mobile-bottom-bar" id="mobileBottomBar" aria-label="Quick App Actions">
+  <div class="dock-app-icon" aria-hidden="true"><svg><use href="#sc-logo"/></svg></div>
+  <div class="bottom-bar-info">
+    <div class="bottom-bar-title">SuperCode</div>
+    <div class="bottom-bar-sub"><span data-play-rating>4.9</span> &#9733;&#9733;&#9733;&#9733;&#9733;</div>
+  </div>
+  <div class="bottom-bar-actions">
+    <a href="https://supercodeide.app/tutorial/?lang=zh&amp;ref=official_web" data-supercode-tutorial="true" class="btn-guide-mini">新手引导</a>
+    <a href="https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor&hl=zh-CN&listing=code-editor-pro&referrer=utm_source%3Dsupercode_web%26utm_medium%3Dzh%26utm_campaign%3Dengineering_articles" target="_blank" rel="noopener" class="btn-play-mini">
+      <svg class="gp-prism" style="width:12px;height:12px" aria-hidden="true"><use href="#gp-prism"/></svg>
+      <span>获取</span>
+    </a>
+  </div>
+</aside>
+
+<div class="modal-overlay" id="langModal" role="dialog" aria-modal="true" aria-labelledby="langModalTitle">
+  <div class="lang-modal">
+    <div class="sheet-handle" aria-hidden="true"></div>
+    <div class="modal-header">
+      <h3 id="langModalTitle"><span>选择语言</span><span class="modal-lang-count">32</span></h3>
+      <button type="button" class="btn-close-modal" onclick="closeLangModal()" aria-label="Close">&#10005;</button>
+    </div>
+    <p style="font-size:0.78rem;color:var(--fg-3);margin:0 0 12px;line-height:1.5">工程深度专题原生提供 简体中文 与 English 双语版本；选择其他语种将直达对应语种官网首页。</p>
+    <div class="lang-grid">
+      <a class="lang-option" href="../../articles/open-1gb-log-files-android-without-oom.html"><span class="lang-option__name">English</span><span class="lang-option__code">EN</span></a>
+      <a class="lang-option active" href="open-1gb-log-files-android-without-oom.html"><span class="lang-option__name">简体中文</span><span class="lang-option__code">简中</span></a>
+      <a class="lang-option" href="../../zh-tw/articles/open-1gb-log-files-android-without-oom.html"><span class="lang-option__name">繁體中文</span><span class="lang-option__code">繁中</span></a>
+      <a class="lang-option" href="../../es/articles/"><span class="lang-option__name">Español</span><span class="lang-option__code">ES</span></a>
+      <a class="lang-option" href="../../pt/articles/"><span class="lang-option__name">Português</span><span class="lang-option__code">PT</span></a>
+      <a class="lang-option" href="../../ja/articles/"><span class="lang-option__name">日本語</span><span class="lang-option__code">日本語</span></a>
+      <a class="lang-option" href="../../ko/articles/"><span class="lang-option__name">한국어</span><span class="lang-option__code">한국어</span></a>
+      <a class="lang-option" href="../../de/articles/"><span class="lang-option__name">Deutsch</span><span class="lang-option__code">DE</span></a>
+      <a class="lang-option" href="../../fr/articles/"><span class="lang-option__name">Français</span><span class="lang-option__code">FR</span></a>
+      <a class="lang-option" href="../../ru/articles/"><span class="lang-option__name">Русский</span><span class="lang-option__code">RU</span></a>
+      <a class="lang-option" href="../../hi/articles/"><span class="lang-option__name">हिन्दी</span><span class="lang-option__code">HI</span></a>
+      <a class="lang-option" href="../../id/articles/"><span class="lang-option__name">Bahasa Indonesia</span><span class="lang-option__code">ID</span></a>
+      <a class="lang-option" href="../../it/articles/"><span class="lang-option__name">Italiano</span><span class="lang-option__code">IT</span></a>
+      <a class="lang-option" href="../../vi/articles/"><span class="lang-option__name">Tiếng Việt</span><span class="lang-option__code">VI</span></a>
+      <a class="lang-option" href="../../th/articles/"><span class="lang-option__name">ไทย</span><span class="lang-option__code">ไทย</span></a>
+      <a class="lang-option" href="../../tr/articles/"><span class="lang-option__name">Türkçe</span><span class="lang-option__code">TR</span></a>
+      <a class="lang-option" href="../../ar/articles/"><span class="lang-option__name">العربية</span><span class="lang-option__code">AR</span></a>
+      <a class="lang-option" href="../../pl/articles/"><span class="lang-option__name">Polski</span><span class="lang-option__code">PL</span></a>
+      <a class="lang-option" href="../../nl/articles/"><span class="lang-option__name">Nederlands</span><span class="lang-option__code">NL</span></a>
+      <a class="lang-option" href="../../sv/articles/"><span class="lang-option__name">Svenska</span><span class="lang-option__code">SV</span></a>
+      <a class="lang-option" href="../../nb/articles/"><span class="lang-option__name">Norsk Bokmål</span><span class="lang-option__code">NB</span></a>
+      <a class="lang-option" href="../../da/articles/"><span class="lang-option__name">Dansk</span><span class="lang-option__code">DA</span></a>
+      <a class="lang-option" href="../../fi/articles/"><span class="lang-option__name">Suomi</span><span class="lang-option__code">FI</span></a>
+      <a class="lang-option" href="../../cs/articles/"><span class="lang-option__name">Čeština</span><span class="lang-option__code">CS</span></a>
+      <a class="lang-option" href="../../uk/articles/"><span class="lang-option__name">Українська</span><span class="lang-option__code">UK</span></a>
+      <a class="lang-option" href="../../ro/articles/"><span class="lang-option__name">Română</span><span class="lang-option__code">RO</span></a>
+      <a class="lang-option" href="../../hu/articles/"><span class="lang-option__name">Magyar</span><span class="lang-option__code">HU</span></a>
+      <a class="lang-option" href="../../el/articles/"><span class="lang-option__name">Ελληνικά</span><span class="lang-option__code">EL</span></a>
+      <a class="lang-option" href="../../he/articles/"><span class="lang-option__name">עברית</span><span class="lang-option__code">HE</span></a>
+      <a class="lang-option" href="../../ms/articles/"><span class="lang-option__name">Bahasa Melayu</span><span class="lang-option__code">MS</span></a>
+      <a class="lang-option" href="../../tl/articles/"><span class="lang-option__name">Filipino</span><span class="lang-option__code">FIL</span></a>
+      <a class="lang-option" href="../../bn/articles/"><span class="lang-option__name">বাংলা</span><span class="lang-option__code">BN</span></a>
+    </div>
+  </div>
+</div>
+
+<script defer src="../../assets/articles.js?v=15523"></script>
+</body>
+</html>

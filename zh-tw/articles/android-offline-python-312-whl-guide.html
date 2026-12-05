@@ -1,0 +1,800 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover">
+  <meta name="theme-color" content="#090A0F">
+  <meta name="color-scheme" content="only dark">
+  <meta name="supported-color-schemes" content="dark">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+
+  <title>Android 離線執行 Python 3.12 与本機 .whl 實戰 | SuperCode</title>
+  <meta name="description" content="免 Root、开飛航模式在Android 手機 100% 離線執行 Python 3.12、本機 .whl 轮子与記憶體 SQLite 分析流水线，附 MIT 開源自检腳本与横向实测對比。">
+  <meta name="author" content="Phoenix Global Studios">
+  <meta name="google-play-app" content="app-id=com.phoenixglobal.supercodeeditor">
+
+  <link id="canonical-link" rel="canonical" href="https://supercodeide.app/zh-tw/articles/android-offline-python-312-whl-guide.html">
+  <link rel="alternate" hreflang="x-default" href="https://supercodeide.app/articles/android-offline-python-312-whl-guide.html">
+  <link rel="alternate" hreflang="en" href="https://supercodeide.app/articles/android-offline-python-312-whl-guide.html">
+  <link rel="alternate" hreflang="zh-Hant" href="https://supercodeide.app/zh-tw/articles/android-offline-python-312-whl-guide.html">
+  <link rel="alternate" type="application/rss+xml" title="SuperCode IDE Guides &amp; Releases" href="https://supercodeide.app/feed.xml">
+
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="SuperCode IDE">
+  <meta property="og:title" content="Android 離線執行 Python 3.12 与本機 .whl 實戰 | SuperCode">
+  <meta property="og:description" content="免 Root、开飛航模式在Android 手機 100% 離線執行 Python 3.12、本機 .whl 轮子与記憶體 SQLite 分析流水线，附 MIT 開源自检腳本与横向实测對比。">
+  <meta property="og:url" content="https://supercodeide.app/zh-tw/articles/android-offline-python-312-whl-guide.html">
+  <meta property="og:locale" content="zh_TW">
+  <meta property="og:image" content="https://supercodeide.app/assets/media/og-python.png">
+  <meta property="og:image:secure_url" content="https://supercodeide.app/assets/media/og-python.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Android 手機完全離線執行 Python 3.12 与本機 .whl 實戰指南">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://supercodeide.app/assets/media/og-python.png">
+  <meta name="twitter:title" content="Android 離線執行 Python 3.12 与本機 .whl 實戰 | SuperCode">
+  <meta name="twitter:description" content="免 Root、开飛航模式在Android 手機 100% 離線執行 Python 3.12、本機 .whl 轮子与記憶體 SQLite 分析流水线，附 MIT 開源自检腳本与横向实测對比。">
+
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="shortcut icon" href="/favicon.ico" type="image/x-icon">
+  <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48x48.png">
+  <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192x192.png">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+
+  <script>if(/SamsungBrowser/i.test(navigator.userAgent)){document.documentElement.classList.add('is-samsung');}(function(){var h=new Date().getHours();if(h>=9&&h<18){document.documentElement.classList.add('sc-daylight');}})();</script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "TechArticle",
+      "@id": "https://supercodeide.app/zh-tw/articles/android-offline-python-312-whl-guide.html#article",
+      "headline": "实测Android 手機完全離線執行 Python 3.12 与本機 .whl 科學計算庫（免 Root / 飛航模式可用）",
+      "description": "免 Root、开飛航模式在Android 手機 100% 離線執行 Python 3.12、本機 .whl 轮子与記憶體 SQLite 分析流水线，附 MIT 開源自检腳本与横向实测對比。",
+      "inLanguage": "zh-Hans",
+      "datePublished": "2026-12-03",
+      "dateModified": "2026-12-03",
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://supercodeide.app/assets/media/og-python.png",
+        "width": 1200,
+        "height": 630
+      },
+      "author": {
+        "@id": "https://supercodeide.app/#organization"
+      },
+      "publisher": {
+        "@id": "https://supercodeide.app/#organization"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://supercodeide.app/zh-tw/articles/android-offline-python-312-whl-guide.html"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "SuperCode IDE 官网",
+          "item": "https://supercodeide.app/zh-tw/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "工程深度專題",
+          "item": "https://supercodeide.app/zh-tw/articles/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "实测Android 手機完全離線執行 Python 3.12 与本機 .whl 科學計算庫（免 Root）",
+          "item": "https://supercodeide.app/zh-tw/articles/android-offline-python-312-whl-guide.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "开启飛航模式完全断网后，真的还能執行 Python 和 SQLite 吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "完全可以。SuperCode 将原生 ARM64 CPython（3.11 与科学计算 3.12）及 SQLite 引擎直接内置于本機沙盒，腳本全程在手機 CPU 本機执行，0 網路请求。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "哪些 .whl 安裝包可以在手機断网时直接離線安裝？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "所有以 py3-none-any.whl 结尾的纯 Python 包（如 requests、beautifulsoup4、sympy、tabulate 等）均可提前下载存进手機存储，通过内置視覺化 PIP 管理器一键離線安裝到隔离的 site-packages。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "NumPy、Pandas、OpenCV 这类带 C/C++ 扩展的库在手機上需要自己编译吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "完全不需要。这类重型科學計算庫已针对 Android arm64-v8a 预编译适配在科学计算版 Python 3.12 執行时中，直接 import 即可，彻底告别 Termux 编译半小时还报错的痛点。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "離線装好的本機 .whl 包在重启或更新軟體后会丢失吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不会。所有通过視覺化 PIP 安裝的包都会持久化保存在本機隔离环境目录中，真正做到一次缓存、永久離線可用。"
+          }
+        }
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://supercodeide.app/#organization",
+      "name": "Phoenix Global Studios",
+      "email": "mailto:phoenixglobalstudios@gmail.com",
+      "url": "https://supercodeide.app/",
+      "logo": {
+        "@type": "ImageObject",
+        "@id": "https://supercodeide.app/#logo",
+        "url": "https://supercodeide.app/icon-512.png",
+        "contentUrl": "https://supercodeide.app/icon-512.png",
+        "width": 512,
+        "height": 512,
+        "caption": "SuperCode IDE"
+      },
+      "sameAs": [
+        "https://supercodeide.app/",
+        "https://hifiradio.app/",
+        "https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor",
+        "https://play.google.com/store/apps/details?id=com.hifiradio.fmradio",
+        "https://github.com/supercode-ide",
+        "https://github.com/supercode-ide/supercode-ide.github.io",
+        "https://www.producthunt.com/products/supercode-ide",
+        "https://www.youtube.com/@weixiewu6928",
+        "https://dev.to/supercodeide"
+      ]
+    }
+  ]
+}
+  </script>
+
+  <link rel="preload" as="style" href="../../assets/site.css?v=15523">
+  <link rel="stylesheet" href="../../assets/site.css?v=15523">
+  <link rel="stylesheet" href="../../assets/articles.css?v=15523">
+</head>
+<body data-page="article_detail" data-art-lang="zh-tw" data-root-prefix="../../">
+<div class="art-progress" aria-hidden="true"><div class="art-progress__bar" id="artProgressBar"></div></div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="sc-logo" viewBox="20 14 68 72">
+    <path fill="#FFD700" d="M52,28 L56,28 L56,80 L52,80 Z"/>
+    <path fill="#FF4500" d="M48,54 L30,40 L30,46 L44,54 L30,62 L30,68 Z"/>
+    <path fill="#FF4500" d="M60,54 L78,40 L78,46 L64,54 L78,62 L78,68 Z"/>
+    <path fill="#FFF176" d="M54,22m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0"/>
+  </symbol>
+  <symbol id="gp-prism" viewBox="0 0 24 24">
+    <path fill="#4285F4" d="M3.6,2.4C3.3,2.7,3.1,3.2,3.1,3.8v16.4c0,0.6,0.2,1.1,0.5,1.4l0.1,0.1L12.9,12v-0.2L3.7,2.3L3.6,2.4z"/>
+    <path fill="#34A853" d="M16,15.1l-3.1-3.1v-0.2L16,8.7l0.1,0.1l3.6,2.1c1,0.6,1,1.5,0,2.1l-3.6,2.1L16,15.1z"/>
+    <path fill="#FBBC05" d="M16.1,15.1L12.9,12L3.6,21.3c0.3,0.4,0.9,0.4,1.6,0.1L16.1,15.1z"/>
+    <path fill="#EA4335" d="M16.1,8.9L5.2,2.6C4.5,2.2,3.9,2.3,3.6,2.7L12.9,12L16.1,8.9z"/>
+  </symbol>
+  <symbol id="i-ne" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M9 7h8v8"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <defs>
+    <radialGradient id="sc-rf-bg" cx="54" cy="54" r="76" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1C1C24"/>
+      <stop offset="100%" stop-color="#09090B"/>
+    </radialGradient>
+    <linearGradient id="sc-rf-ring" x1="24" y1="24" x2="84" y2="84" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00E5FF"/>
+      <stop offset="50%" stop-color="#8A2BE2"/>
+      <stop offset="100%" stop-color="#FF0055"/>
+    </linearGradient>
+    <linearGradient id="sc-rf-wl" x1="40" y1="48" x2="40" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00E5FF"/>
+      <stop offset="100%" stop-color="#29B6F6"/>
+    </linearGradient>
+    <linearGradient id="sc-rf-wc" x1="54" y1="30" x2="54" y2="78" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#8A2BE2"/>
+      <stop offset="100%" stop-color="#E040FB"/>
+    </linearGradient>
+    <linearGradient id="sc-rf-wr" x1="68" y1="45" x2="68" y2="63" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FF0055"/>
+      <stop offset="100%" stop-color="#FF8A80"/>
+    </linearGradient>
+  </defs>
+  <symbol id="sc-radio-icon" viewBox="10 10 88 88">
+    <rect x="10" y="10" width="88" height="88" rx="22" fill="url(#sc-rf-bg)"/>
+    <circle cx="54" cy="54" r="42" fill="none" stroke="rgba(255,255,255,0.10)" stroke-width="0.9"/>
+    <circle cx="54" cy="54" r="34" fill="none" stroke="rgba(255,255,255,0.06)" stroke-width="0.9"/>
+    <path fill-rule="evenodd" fill="url(#sc-rf-ring)" d="M54,24 A30,30 0 1,0 54,84 A30,30 0 1,0 54,24 Z M54,32 A22,22 0 1,1 54,76 A22,22 0 1,1 54,32 Z"/>
+    <circle cx="54" cy="54" r="4" fill="#E0E0E0"/>
+    <line x1="40" y1="48" x2="40" y2="60" stroke="url(#sc-rf-wl)" stroke-width="5" stroke-linecap="round"/>
+    <line x1="54" y1="30" x2="54" y2="44" stroke="url(#sc-rf-wc)" stroke-width="5" stroke-linecap="round"/>
+    <line x1="54" y1="64" x2="54" y2="78" stroke="url(#sc-rf-wc)" stroke-width="5" stroke-linecap="round"/>
+    <line x1="68" y1="45" x2="68" y2="63" stroke="url(#sc-rf-wr)" stroke-width="5" stroke-linecap="round"/>
+    <rect x="11" y="11" width="86" height="86" rx="21" fill="none" stroke="rgba(148,163,184,0.34)" stroke-width="1.6"/>
+  </symbol>
+  <symbol id="sc-web-mono" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3.4 12h17.2"/><path d="M12 3a13.5 13.5 0 0 1 3.6 9 13.5 13.5 0 0 1-3.6 9 13.5 13.5 0 0 1-3.6-9A13.5 13.5 0 0 1 12 3z"/></g></symbol>
+  <symbol id="gp-prism-mono" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3.8c0-.8.9-1.3 1.6-.9l13.2 7.6c.7.4.7 1.4 0 1.8L6.6 19.9c-.7.4-1.6-.1-1.6-.9V3.8z"/><path d="M5.4 3.5l10.2 10.2" stroke-opacity="0.82"/><path d="M5.4 19.3l10.2-10.2" stroke-opacity="0.82"/></g></symbol>
+</svg>
+<header class="topbar">
+  <div class="container topbar__inner">
+    <a href="../index.html" class="brand" aria-label="SuperCode IDE 官网">
+      <span class="brand__icon"><svg aria-hidden="true"><use href="#sc-logo"/></svg></span>
+      <span>SuperCode</span>
+      <span class="brand__tag">IDE</span>
+    </a>
+
+    <nav class="nav" aria-label="Primary Workspaces">
+      <a href="../code-editor.html">程式碼編輯器</a>
+      <a href="../large-file-editor.html">GB 大檔案</a>
+      <a href="../python-ide.html">Python IDE</a>
+      <a href="../c-compiler.html">C 语言编译</a>
+      <a href="../cpp-ide.html">C++20 IDE</a>
+      <a href="../java-ide.html">Java 17</a>
+      <a href="../javascript-ide.html">JavaScript</a>
+      <a href="../web-ide.html">Web &amp; PHP</a>
+      <a href="../sql-ide.html">SQL 資料庫</a>
+      <a href="../git-client.html">視覺化 Git</a>
+      <a href="index.html" class="is-current">工程专题</a>
+    </nav>
+
+    <div class="topbar__actions">
+      <button id="langModalBtn" class="btn-lang-trigger" type="button" onclick="openLangModal()" aria-label="選擇語言">
+        <svg class="lang-globe-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+        </svg>
+        <span id="langTriggerText">繁中</span>
+        <span class="lang-chevron" aria-hidden="true">&#9662;</span>
+      </button>
+      <a href="https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor&hl=zh-TW&listing=code-editor-pro&referrer=utm_source%3Dsupercode_web%26utm_medium%3Dzh-tw%26utm_campaign%3Dengineering_articles" target="_blank" rel="noopener" class="btn btn--gold btn--sm topbar__play">
+        <svg class="gp-prism" aria-hidden="true"><use href="#gp-prism"/></svg>
+        <span>Google Play</span>
+      </a>
+      <button type="button" class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="siteDrawer" aria-label="全站导航">
+        <svg class="i-menu" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M4 8.5h16M4 15.5h16"/></svg>
+        <svg class="i-close" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+  <section class="art-hero" id="artHero">
+    <div class="container">
+      <div class="art-hero__top">
+        <nav class="py-hub-crumb" aria-label="Breadcrumb">
+          <a href="../index.html">SuperCode IDE 官网</a>
+          <span class="sep">/</span>
+          <a href="index.html">工程深度專題</a>
+          <span class="sep">/</span>
+          <span>ENG-02</span>
+        </nav>
+        <a class="art-lang-pill" href="../../articles/android-offline-python-312-whl-guide.html">Read in English →</a>
+      </div>
+
+      <div class="art-badges">
+        <span class="art-badge art-badge--gold">ENG-02</span>
+        <span class="art-badge">Python 離線實戰</span>
+      </div>
+
+      <h1 class="art-h1">实测Android 手機完全離線執行 Python 3.12 与本機 .whl 科學計算庫（免 Root / 飛航模式可用）</h1>
+      <p class="art-lead">高铁、飞机或无网机房里想用Android 手機写 Python 却屡屡碰壁？本文系统拆解免 Root 飛航模式離線執行的底层原理，附可直接克隆验证的 MIT 開源自检腳本与主流方案实测對比。</p>
+
+      <div class="art-meta">
+        <span class="art-meta__item"><span class="art-meta__dot" aria-hidden="true"></span>Phoenix Global Studios Engineering</span>
+        <span class="art-meta__item"><time datetime="2026-12-03">2026-12-03</time></span>
+        <span class="art-meta__item">约 6 分钟阅读</span>
+        <span class="art-meta__item">SuperCode IDE v1.55.11</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="art-main-sec">
+    <div class="container">
+      <div class="art-layout">
+        <article class="art-prose">
+
+<p>很多同学、嵌入式工程师或运维开发者在高铁、飞机、校园机房或无网环境下，想拿Android 手機写几段 Python 腳本做数据处理、算法刷题或自动化测试，结果常常踩进这三个坑：</p>
+<ol>
+  <li><strong>纯云端编辑器一断网就废</strong>：很多手機编程 App 实际上是把代码传到远程服务器跑，没网直接报超时，而且没法读写手機本機檔案；</li>
+  <li><strong>Termux 折腾门槛高</strong>：需要配国内镜像源、手动装 <code>clang</code>/<code>python</code>/<code>libjpeg</code> 等一堆底层依赖，碰到带 C 扩展的科學計算庫（如 NumPy / Pandas）编译动辄半小时还容易失败；</li>
+  <li><strong>離線安裝 <code>.whl</code> 包麻烦</strong>：好不容易提前下载好了 <code>.whl</code>（Wheel）安裝包，普通手機编辑器压根没有視覺化 PIP 管理器，也没法直接从本機存储一键安裝。</li>
+</ol>
+
+<h2 id="why-offline-hard">一、核心原理：Android 手機離線執行 Python 与 <code>.whl</code> 需要满足什么条件？</h2>
+<p>在 Android（ARM64 / <code>arm64-v8a</code>）上脱离網路執行 Python，底层必须解决三件事：</p>
+
+<figure class="art-diagram">
+  <svg viewBox="0 0 880 326" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="图 1 · Android 免 Root 飛航模式離線 Python 3.12 与本機 .whl 双核隔离架构">
+    <defs>
+      <marker id="arrPyGold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+        <path d="M 0 1 L 10 5 L 0 9 z" fill="#F5C451"/>
+      </marker>
+      <marker id="arrPyGreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+        <path d="M 0 1 L 10 5 L 0 9 z" fill="#86EFAC"/>
+      </marker>
+    </defs>
+
+    <rect x="18" y="22" width="256" height="112" rx="12" fill="#171C2A" stroke="#37415C" stroke-width="1.5"/>
+    <text x="146" y="54" text-anchor="middle" fill="#F5F7FA" font-size="13" font-weight="600" font-family="system-ui,sans-serif">本機存储 (.whl / requirements)</text>
+    <text x="146" y="81" text-anchor="middle" fill="#C2CAD9" font-size="10.5" font-family="ui-monospace,monospace">提前缓存 py3-none-any.whl</text>
+    <text x="146" y="103" text-anchor="middle" fill="#9BA5BA" font-size="10" font-family="ui-monospace,monospace">飛航模式随时可用</text>
+
+    <line x1="274" y1="78" x2="310" y2="78" stroke="#F5C451" stroke-width="1.8" marker-end="url(#arrPyGold)"/>
+
+    <rect x="312" y="22" width="256" height="112" rx="12" fill="#171C2A" stroke="#8C6F26" stroke-width="1.5"/>
+    <text x="440" y="54" text-anchor="middle" fill="#F5C451" font-size="13" font-weight="600" font-family="system-ui,sans-serif">視覺化 PIP 与 .whl 安裝器</text>
+    <text x="440" y="81" text-anchor="middle" fill="#C2CAD9" font-size="10.5" font-family="ui-monospace,monospace">零命令行一键解析安裝</text>
+    <text x="440" y="103" text-anchor="middle" fill="#9BA5BA" font-size="10" font-family="ui-monospace,monospace">持久化至隔离 site-packages</text>
+
+    <line x1="568" y1="78" x2="604" y2="78" stroke="#F5C451" stroke-width="1.8" marker-end="url(#arrPyGold)"/>
+
+    <rect x="606" y="22" width="256" height="112" rx="12" fill="#1E2436" stroke="#F5C451" stroke-width="1.6"/>
+    <text x="734" y="54" text-anchor="middle" fill="#F5F7FA" font-size="13" font-weight="600" font-family="system-ui,sans-serif">原生 ARM64 双核 Python 沙盒</text>
+    <text x="734" y="81" text-anchor="middle" fill="#C2CAD9" font-size="10.5" font-family="ui-monospace,monospace">CPython 3.11 + 科学计算 3.12</text>
+    <text x="734" y="103" text-anchor="middle" fill="#86EFAC" font-size="10.5" font-weight="600" font-family="ui-monospace,monospace">内置 SQLite 3.54 引擎</text>
+
+    <line x1="734" y1="134" x2="734" y2="180" stroke="#86EFAC" stroke-width="1.7" marker-end="url(#arrPyGreen)"/>
+    <line x1="360" y1="182" x2="360" y2="136" stroke="#86EFAC" stroke-width="1.5" stroke-dasharray="4 3" marker-end="url(#arrPyGreen)"/>
+
+    <rect x="32" y="182" width="394" height="118" rx="12" fill="#141824" stroke="#37415C" stroke-width="1.5"/>
+    <text x="229" y="216" text-anchor="middle" fill="#67E8F9" font-size="13.5" font-weight="600" font-family="system-ui,sans-serif">预编译 ARM64 科学计算執行时</text>
+    <text x="229" y="246" text-anchor="middle" fill="#C2CAD9" font-size="10.5" font-family="ui-monospace,monospace">NumPy · Pandas · Matplotlib · OpenCV · sklearn</text>
+    <text x="229" y="274" text-anchor="middle" fill="#86EFAC" font-size="10.5" font-weight="600" font-family="ui-monospace,monospace">免 GCC 编译 · 开箱直接 import</text>
+
+    <rect x="454" y="182" width="394" height="118" rx="12" fill="#141824" stroke="#8C6F26" stroke-width="1.5"/>
+    <text x="651" y="216" text-anchor="middle" fill="#F5C451" font-size="13.5" font-weight="600" font-family="system-ui,sans-serif">分屏交互控制台 + 多檔案工作区</text>
+    <text x="651" y="246" text-anchor="middle" fill="#C2CAD9" font-size="10.5" font-family="ui-monospace,monospace">实时 input() · 多目录 import · AST 智能补全</text>
+    <text x="651" y="274" text-anchor="middle" fill="#86EFAC" font-size="10.5" font-weight="600" font-family="ui-monospace,monospace">100% 離線本機执行 · 0 云端依赖</text>
+  </svg>
+  <figcaption class="art-diagram__cap">图 1 · Android 免 Root 飛航模式離線 Python 3.12 与本機 .whl 双核隔离架构</figcaption>
+</figure>
+
+<ul>
+  <li><strong>内置原生 CPython 執行时</strong>：把编译好的 <code>libpython3.11.so</code> / 科学计算 <code>3.12</code> 与标准库打包在本機沙盒，而不是靠云端 API；</li>
+  <li><strong>双轨本機库与 <code>.whl</code> 机制</strong>：纯 Python 库（<code>*-py3-none-any.whl</code>）通过視覺化 PIP 直接从手機本機目录解析安裝进隔离的 <code>site-packages</code>；带 C/C++ 底层扩展的科學計算庫（NumPy、Pandas、Matplotlib、Scikit-Learn、OpenCV、DuckDB）直接使用针对 Android <code>arm64-v8a</code> 预编译的原生執行时；</li>
+  <li><strong>支持交互式 <code>input()</code> 与多檔案工程</strong>：刷算法题与写课程作业时，具备分屏终端实时输入、多目录 <code>import</code>、離線 AST 补全与语法错误雷达。</li>
+</ul>
+
+<h2 id="hands-on">二、實戰演示：3 分钟验证手機離線 Python 环境（含開源自检代码）</h2>
+<p>我们在 GitHub 開源了一套可直接用于手機離線测试的示范工程 <a href="https://github.com/supercode-ide/supercode-android-examples" target="_blank" rel="noopener">supercode-android-examples</a>，以支持原生離線的 <a href="../python-ide.html">Code Editor: SuperCode IDE</a> 为例，开启<strong>飛航模式</strong>即可直接執行下面两段腳本：</p>
+
+<h3>第 1 步：離線執行时与科學計算庫就绪自检</h3>
+<div class="art-code">
+  <div class="art-code__head">
+    <span>01-python-offline/offline_whl_checker.py</span>
+    <button type="button" class="art-code__copy" data-label="复制" data-copied="已复制">复制</button>
+  </div>
+  <pre><code>import importlib.util
+import platform
+import sqlite3
+import sys
+
+CORE_CANDIDATES = [
+    &quot;numpy&quot;, &quot;pandas&quot;, &quot;matplotlib&quot;, &quot;scipy&quot;,
+    &quot;sklearn&quot;, &quot;cv2&quot;, &quot;PIL&quot;, &quot;requests&quot;, &quot;bs4&quot;, &quot;sympy&quot;,
+]
+
+def main() -&gt; None:
+    print(&quot;=== Android 離線 Python 執行时自检 ===&quot;)
+    print(f&quot;Python 版本  : {sys.version.split()[0]}&quot;)
+    print(f&quot;執行架构     : {platform.system()} ({platform.machine()})&quot;)
+    print(f&quot;内置 SQLite  : {sqlite3.sqlite_version}&quot;)
+    for pkg in CORE_CANDIDATES:
+        ok = importlib.util.find_spec(pkg) is not None
+        print(f&quot;  - {pkg:&lt;12s}: {&#x27;已安裝就绪&#x27; if ok else &#x27;可通过本機 .whl / PIP 安裝&#x27;}&quot;)
+
+if __name__ == &quot;__main__&quot;:
+    main()</code></pre>
+</div>
+
+<h3>第 2 步：完全離線执行「記憶體 SQLite + 统计分析」流水线</h3>
+<div class="art-code">
+  <div class="art-code__head">
+    <span>01-python-offline/data_analytics_demo.py</span>
+    <button type="button" class="art-code__copy" data-label="复制" data-copied="已复制">复制</button>
+  </div>
+  <pre><code>import sqlite3
+import statistics
+
+SAMPLES = [
+    (&quot;2026-11-01&quot;, &quot;python-ide&quot;, 142, 4.9),
+    (&quot;2026-11-02&quot;, &quot;cpp-ide&quot;,    118, 4.8),
+    (&quot;2026-11-03&quot;, &quot;sql-ide&quot;,     96, 4.9),
+    (&quot;2026-11-04&quot;, &quot;web-ide&quot;,    109, 4.9),
+    (&quot;2026-11-05&quot;, &quot;large-file&quot;, 164, 5.0),
+    (&quot;2026-11-06&quot;, &quot;python-ide&quot;, 188, 4.9),
+]
+
+conn = sqlite3.connect(&quot;:memory:&quot;)
+cur = conn.cursor()
+cur.execute(&quot;CREATE TABLE sessions (day TEXT, workspace TEXT, runs INTEGER, rating REAL)&quot;)
+cur.executemany(&quot;INSERT INTO sessions VALUES (?, ?, ?, ?)&quot;, SAMPLES)
+
+for ws, total_runs, avg_rating in cur.execute(
+    &quot;SELECT workspace, SUM(runs), ROUND(AVG(rating), 2) &quot;
+    &quot;FROM sessions GROUP BY workspace ORDER BY SUM(runs) DESC&quot;
+):
+    print(f&quot;{ws:&lt;12s} | 執行次数={total_runs:3d} | 均分={avg_rating:.2f}&quot;)
+
+counts = [r[2] for r in SAMPLES]
+print(f&quot;中位数: {statistics.median(counts):.1f} | 均值: {statistics.mean(counts):.1f}&quot;)
+conn.close()</code></pre>
+</div>
+
+<div class="art-repo-card">
+  <div class="art-repo-card__meta">
+    <h3>MIT 開源手機離線示范代码库</h3>
+    <p>包含 Python 離線自检、SQLite 聚合、1GB 日誌生成器以及 C++20 / Java 17 示例工程。</p>
+  </div>
+  <a class="btn btn--gold btn--sm" href="https://github.com/supercode-ide/supercode-android-examples/tree/main/01-python-offline" target="_blank" rel="noopener">
+    <span>前往 GitHub 克隆</span>
+    <svg class="icon-ne" aria-hidden="true"><use href="#i-ne"/></svg>
+  </a>
+</div>
+
+<h2 id="local-whl">三、本機 <code>.whl</code> 離線安裝技巧（无网也能装第三方包）</h2>
+<div class="art-callout">
+  <div class="art-callout__title">一次缓存 · 永久離線可用</div>
+  提前在有网环境用 <code>pip download &lt;包名&gt; --only-binary=:all:</code> 或 PyPI 下载 <code>*-py3-none-any.whl</code> 存入手機，断网后在 <a href="../python-pip-manager.html">視覺化 PIP 管理器</a> 中一键选择本機安裝即可。
+</div>
+<ol>
+  <li>在有网时用电脑或手機提前下载目标包的 <code>*-py3-none-any.whl</code>（可在 PyPI 的 Download files 页面获取，或用 <code>pip download</code> 批量打包依赖）；</li>
+  <li>存入手機存储目录，在编辑器内置的視覺化 PIP 管理器中选择<strong>本機 <code>.whl</code> 安裝</strong>或批量导入 <code>requirements.txt</code>（详细步骤见 <a href="../python-pip-manager.html">離線 PIP 与 .whl 安裝指南</a>）；</li>
+  <li>安裝完成后，包会持久化在本機隔离环境目录中，軟體更新也不会丢失。</li>
+</ol>
+
+<h2 id="comparison">四、主流Android 離線 Python 方案横向對比</h2>
+<div class="table-wrap">
+  <table class="obsidian-benchmark-table">
+    <caption>主流Android 離線 Python 开发方案实测横向對比</caption>
+    <thead>
+      <tr>
+        <th scope="col">對比维度</th>
+        <th scope="col">SuperCode IDE</th>
+        <th scope="col">Termux（命令行极客向）</th>
+        <th scope="col">Pydroid 3（Python 专用）</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <th scope="row">是否需要配 Linux 命令</th>
+        <td><strong>不需要，开箱即用</strong></td>
+        <td>需要，新手学习成本高</td>
+        <td>不需要，开箱即用</td>
+      </tr>
+      <tr>
+        <th scope="row">完全断网 / 飛航模式執行</th>
+        <td><strong>100% 支持（本機双核引擎）</strong></td>
+        <td>支持（需提前手动配包）</td>
+        <td>支持</td>
+      </tr>
+      <tr>
+        <th scope="row">本機 <code>.whl</code> 視覺化安裝</th>
+        <td><strong>視覺化 PIP + 本機 <code>.whl</code> 一键装</strong></td>
+        <td>仅命令行 <code>pip</code></td>
+        <td>支持</td>
+      </tr>
+      <tr>
+        <th scope="row">同应用内跨语言支持</th>
+        <td><strong>一站式覆盖 Python / C17 / C++20 / Java 17 / PHP 8.2 / SQL / Lua / Git / SFTP</strong></td>
+        <td>需自行安裝各语言工具链</td>
+        <td>仅限 Python</td>
+      </tr>
+      <tr>
+        <th scope="row">超大檔案（100MB~1GB）编辑</th>
+        <td><strong>原生磁碟分頁引擎流畅打开</strong></td>
+        <td>Vim / Nano 命令行操作</td>
+        <td>易卡顿 / 記憶體溢出</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<p>想进一步挖掘移动端 Python 生产力？欢迎继续浏览 <a href="../python-ide.html">中文 Python IDE 官方专题</a>、<a href="../python-offline-libraries.html">250+ 離線扩展库支持目录</a> 与 <a href="../python-data-science.html">離線数据科学實戰指南</a>。</p>
+
+
+          <h2 id="faq">五、離線 Python 常見問題 (FAQ)</h2>
+          <div class="faq-list" style="margin-top:16px">
+          <details class="faq-item" open>
+            <summary><span>开启飛航模式完全断网后，真的还能執行 Python 和 SQLite 吗？</span><span class="faq-icon" aria-hidden="true">+</span></summary>
+            <div class="faq-answer">完全可以。SuperCode 将原生 ARM64 CPython（3.11 与科学计算 3.12）及 SQLite 引擎直接内置于本機沙盒，腳本全程在手機 CPU 本機执行，0 網路请求。</div>
+          </details>          <details class="faq-item">
+            <summary><span>哪些 .whl 安裝包可以在手機断网时直接離線安裝？</span><span class="faq-icon" aria-hidden="true">+</span></summary>
+            <div class="faq-answer">所有以 py3-none-any.whl 结尾的纯 Python 包（如 requests、beautifulsoup4、sympy、tabulate 等）均可提前下载存进手機存储，通过内置視覺化 PIP 管理器一键離線安裝到隔离的 site-packages。</div>
+          </details>          <details class="faq-item">
+            <summary><span>NumPy、Pandas、OpenCV 这类带 C/C++ 扩展的库在手機上需要自己编译吗？</span><span class="faq-icon" aria-hidden="true">+</span></summary>
+            <div class="faq-answer">完全不需要。这类重型科學計算庫已针对 Android arm64-v8a 预编译适配在科学计算版 Python 3.12 執行时中，直接 import 即可，彻底告别 Termux 编译半小时还报错的痛点。</div>
+          </details>          <details class="faq-item">
+            <summary><span>離線装好的本機 .whl 包在重启或更新軟體后会丢失吗？</span><span class="faq-icon" aria-hidden="true">+</span></summary>
+            <div class="faq-answer">不会。所有通过視覺化 PIP 安裝的包都会持久化保存在本機隔离环境目录中，真正做到一次缓存、永久離線可用。</div>
+          </details>
+          </div>
+
+          <div class="art-syndication">
+            <span>本文精编版同步刊发于技术社区（Canonical 归属官网）：</span>
+            <div class="art-syndication__links"><a class="art-syndication__pill" href="https://dev.to/supercodeide/shi-ce-an-zhuo-shou-ji-wan-quan-chi-xian-yun-xing-python-312-yu-ben-di-whl-ke-xue-ji-suan-ku-mian-root-fei-xing-mo-shi-ke-yong--2700" target="_blank" rel="noopener">Dev.to &#8599;</a><a class="art-syndication__pill" href="https://medium.com/@weixiewu/%E5%AE%9E%E6%B5%8B%E5%AE%89%E5%8D%93%E6%89%8B%E6%9C%BA%E5%AE%8C%E5%85%A8%E7%A6%BB%E7%BA%BF%E8%BF%90%E8%A1%8C-python-3-12-%E4%B8%8E%E6%9C%AC%E5%9C%B0-whl-%E7%A7%91%E5%AD%A6%E8%AE%A1%E7%AE%97%E5%BA%93-%E5%85%8D-root-%E9%A3%9E%E8%A1%8C%E6%A8%A1%E5%BC%8F%E5%8F%AF%E7%94%A8-7716d8070939" target="_blank" rel="noopener">Medium &#8599;</a></div>
+          </div>
+        </article>
+
+        <aside class="art-sidebar" aria-label="Article Navigation">
+          <div class="art-side-card">
+            <div class="art-side-card__title">本文目錄</div>
+            <ul class="art-toc">
+          <li><a href="#why-offline-hard">一、Android 手機離線執行 Python 与 .whl 的核心原理</a></li>
+          <li><a href="#hands-on">二、3 分钟開源腳本实测验证</a></li>
+          <li><a href="#local-whl">三、无网环境本機 .whl 離線安裝技巧</a></li>
+          <li><a href="#comparison">四、主流Android 離線 Python 方案横向對比</a></li>
+          <li><a href="#faq">五、離線 Python 常見問題 (FAQ)</a></li>
+            </ul>
+          </div>
+
+          <div class="art-side-card">
+            <div class="art-side-card__title">關聯 IDE 工作台</div>
+            <ul class="art-side-links">
+          <li><a href="../python-ide.html"><span>Python IDE 中文专题中心</span><span aria-hidden="true">&rarr;</span></a></li>
+          <li><a href="../python-pip-manager.html"><span>視覺化 PIP 与本機 .whl 指南</span><span aria-hidden="true">&rarr;</span></a></li>
+          <li><a href="../python-data-science.html"><span>NumPy、Pandas 与 Matplotlib</span><span aria-hidden="true">&rarr;</span></a></li>
+          <li><a href="../python-offline-libraries.html"><span>支持的離線 Python 库目录</span><span aria-hidden="true">&rarr;</span></a></li>
+            </ul>
+          </div>
+
+          <div class="art-side-card">
+            <div class="art-side-card__title">SUPERCODE IDE · <span data-play-rating>4.9</span> &#9733;</div>
+            <p style="font-size:0.83rem;color:var(--fg-3);line-height:1.58;margin-bottom:14px">45 MB 轻量原生安裝包，即刻体验 GB 级磁碟分頁、飛航模式離線 Python 3.12 + .whl、C/C++20、Java 17、SQL、Git 与 SFTP。</p>
+            <a href="https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor&hl=zh-TW&listing=code-editor-pro&referrer=utm_source%3Dsupercode_web%26utm_medium%3Dzh-tw%26utm_campaign%3Dengineering_articles" target="_blank" rel="noopener" class="btn btn--gold btn--sm" style="width:100%">
+              <svg class="gp-prism" aria-hidden="true"><use href="#gp-prism"/></svg>
+              <span>Google Play 获取</span>
+            </a>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--alt">
+    <div class="container">
+      <div class="sec-index">
+        <span class="num">NEXT</span>
+        <span class="rule"></span>
+        <span>工程深度專題</span>
+      </div>
+      <div class="sec-grid">
+        <h2>延伸阅读 · 更多工程专题</h2>
+        <p class="sec-lead"><a class="link-arrow" href="index.html"><span>返回全部工程专题</span><svg aria-hidden="true"><use href="#i-arrow"/></svg></a></p>
+      </div>
+      <div class="sec-body">
+        <div class="py-cluster-grid" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr))">
+          <a href="open-1gb-log-files-android-without-oom.html" class="py-spoke-card">
+          <div class="py-spoke-card__top">
+            <span class="py-spoke-card__code">ENG-01</span>
+            <span class="py-spoke-card__tag">底層架構復盤</span>
+          </div>
+          <h3>Android 打开 1GB 大日誌不崩：磁碟固定窗口分頁与防 OOM 架构深度复盘</h3>
+          <p>剖析 EditText 5×–8× 記憶體膨胀公式，完整揭秘 FileChannel 分頁、UTF-8/GB18030 边界对齐、原子流式正则替换与 Binder 剪貼簿溢出守卫。</p>
+          <div class="py-spoke-card__go">
+            <span>2026-12-03 &middot; 约 7 分钟阅读</span>
+            <span>閱讀專題 →</span>
+          </div>
+        </a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div class="menu-drawer" id="siteDrawer" hidden>
+  <nav class="container menu-drawer__inner" aria-label="全站导航">
+    <div class="drawer-top">
+      <div class="drawer-top__left">
+        <span class="drawer-top__dot" aria-hidden="true"></span>
+        <span class="drawer-top__title">全站导航</span>
+        <span class="drawer-top__badge">核心工作台与工程专题</span>
+      </div>
+    </div>
+    <div class="drawer-cols">
+      <div class="drawer-group">
+        <div class="drawer-group__title"><span>核心编辑器与工程专题</span></div>
+        <div class="drawer-group__list">
+          <div class="drawer-node"><div class="drawer-node__row"><a class="menu-drawer__link" href="../index.html"><span class="drawer-link__title">總覽首頁</span><svg class="drawer-link__arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a></div></div>
+          <div class="drawer-node"><div class="drawer-node__row"><a class="menu-drawer__link" href="../code-editor.html"><span class="drawer-link__title">程式碼編輯器</span><svg class="drawer-link__arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a></div></div>
+          <div class="drawer-node"><div class="drawer-node__row"><a class="menu-drawer__link" href="../large-file-editor.html"><span class="drawer-link__title">GB 大檔案</span><svg class="drawer-link__arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a></div></div>
+          <div class="drawer-node"><div class="drawer-node__row"><a class="menu-drawer__link is-current" href="index.html"><span class="drawer-link__title">工程深度專題</span><svg class="drawer-link__arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a></div></div>
+        </div>
+      </div>
+      <div class="drawer-group">
+        <div class="drawer-group__title"><span>離線编译器与腳本语言</span></div>
+        <div class="drawer-group__list">
+          <div class="drawer-node"><div class="drawer-node__row"><a class="menu-drawer__link" href="../python-ide.html"><span class="drawer-link__title">Python IDE</span><svg class="drawer-link__arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a></div></div>
+          <div class="drawer-node"><div class="drawer-node__row"><a class="menu-drawer__link" href="../c-compiler.html"><span class="drawer-link__title">C 语言编译</span><svg class="drawer-link__arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a></div></div>
+          <div class="drawer-node"><div class="drawer-node__row"><a class="menu-drawer__link" href="../cpp-ide.html"><span class="drawer-link__title">C++20 IDE</span><svg class="drawer-link__arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a></div></div>
+          <div class="drawer-node"><div class="drawer-node__row"><a class="menu-drawer__link" href="../java-ide.html"><span class="drawer-link__title">Java 17</span><svg class="drawer-link__arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a></div></div>
+          <div class="drawer-node"><div class="drawer-node__row"><a class="menu-drawer__link" href="../javascript-ide.html"><span class="drawer-link__title">JavaScript</span><svg class="drawer-link__arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a></div></div>
+          <div class="drawer-node"><div class="drawer-node__row"><a class="menu-drawer__link" href="../lua-ide.html"><span class="drawer-link__title">Lua 5.4</span><svg class="drawer-link__arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a></div></div>
+          <div class="drawer-node"><div class="drawer-node__row"><a class="menu-drawer__link" href="../shell-ide.html"><span class="drawer-link__title">Shell &amp; Kotlin</span><svg class="drawer-link__arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a></div></div>
+        </div>
+      </div>
+      <div class="drawer-group">
+        <div class="drawer-group__title"><span>全栈 Web · 資料庫 · 远程运维</span></div>
+        <div class="drawer-group__list">
+          <div class="drawer-node"><div class="drawer-node__row"><a class="menu-drawer__link" href="../web-ide.html"><span class="drawer-link__title">Web &amp; PHP</span><svg class="drawer-link__arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a></div></div>
+          <div class="drawer-node"><div class="drawer-node__row"><a class="menu-drawer__link" href="../sql-ide.html"><span class="drawer-link__title">SQL 資料庫</span><svg class="drawer-link__arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a></div></div>
+          <div class="drawer-node"><div class="drawer-node__row"><a class="menu-drawer__link" href="../git-client.html"><span class="drawer-link__title">視覺化 Git</span><svg class="drawer-link__arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a></div></div>
+          <div class="drawer-node"><div class="drawer-node__row"><a class="menu-drawer__link" href="../sftp-client.html"><span class="drawer-link__title">SFTP &amp; FTPS</span><svg class="drawer-link__arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a></div></div>
+        </div>
+      </div>
+    </div>
+  </nav>
+</div>
+
+<footer class="site-footer" id="siteFooter">
+  <div class="container">
+    <div class="footer-cta" id="footerCta">
+      <div>
+        <h2 class="h2">在你的Android 设备上亲自離線验证这些底层引擎。</h2>
+        <p>45 MB 轻量原生安裝包，即刻体验 GB 级磁碟分頁、飛航模式離線 Python 3.12 + .whl、C/C++20、Java 17、SQL、Git 与 SFTP。</p>
+      </div>
+      <div class="footer-cta__btns">
+        <a href="https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor&hl=zh-TW&listing=code-editor-pro&referrer=utm_source%3Dsupercode_web%26utm_medium%3Dzh-tw%26utm_campaign%3Dengineering_articles" target="_blank" rel="noopener" class="btn btn--gold">
+          <svg class="gp-prism" aria-hidden="true"><use href="#gp-prism"/></svg>
+          <span>Google Play 获取</span>
+        </a>
+        <a href="https://supercodeide.app/tutorial/?lang=zh-tw&amp;ref=official_web" data-supercode-tutorial="true" class="btn btn--ghost">
+          <span>新手引導</span>
+          <svg class="icon-ne" aria-hidden="true"><use href="#i-ne"/></svg>
+        </a>
+      </div>
+    </div>
+
+    <div class="footer-cols">
+      <div class="footer-brand">
+        <a href="../index.html" class="brand">
+          <span class="brand__icon"><svg aria-hidden="true"><use href="#sc-logo"/></svg></span>
+          <span>SuperCode</span>
+          <span class="brand__tag">IDE</span>
+        </a>
+        <p>为全球 Android 工程师、高校学子与教育者匠心打造的原生移动程式碼編輯器与全栈離線开发工作室。</p>
+        <div class="footer-rating"><span data-play-rating>4.9</span> &#9733;&#9733;&#9733;&#9733;&#9733; &middot; Google Play</div>
+        <div style="margin-top:14px;display:flex;flex-wrap:wrap;gap:14px;font-size:0.8125rem;color:var(--fg-2)">
+          <a href="https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor&hl=zh-TW&listing=code-editor-pro&referrer=utm_source%3Dsupercode_web%26utm_medium%3Dzh-tw%26utm_campaign%3Dengineering_articles" target="_blank" rel="noopener">Google Play &#8599;</a>
+          <a href="https://supercodeide.app/tutorial/?lang=zh-tw&amp;ref=official_web" data-supercode-tutorial="true">新手引導 &#8599;</a>
+          <a href="mailto:phoenixglobalstudios@gmail.com" data-contact-email="true">phoenixglobalstudios@gmail.com</a>
+          <button type="button" onclick="openLangModal()" style="color:var(--fg-2);font-size:0.8125rem">選擇語言</button>
+        </div>
+        <div class="footer-ph-badge">
+          <a href="https://www.producthunt.com/products/supercode-ide?embed=true&amp;utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-supercode-ide" target="_blank" rel="noopener noreferrer" aria-label="SuperCode IDE on Product Hunt"><img src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1345144&amp;theme=dark" alt="SuperCode IDE — Offline 10-language IDE &amp; 1GB code editor for Android | Product Hunt" width="220" height="48" loading="lazy" decoding="async"></a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>核心编辑器与工程专题</h4>
+        <ul>
+          <li><a href="../index.html">總覽首頁</a></li>
+          <li><a href="index.html" class="is-current">工程深度專題</a></li>
+          <li><a href="../code-editor.html">程式碼編輯器</a></li>
+          <li><a href="../large-file-editor.html">GB 大檔案</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>離線编译器与腳本语言</h4>
+        <ul>
+          <li><a href="../python-ide.html">Python IDE</a></li>
+          <li><a href="../c-compiler.html">C 语言编译</a></li>
+          <li><a href="../cpp-ide.html">C++20 IDE</a></li>
+          <li><a href="../java-ide.html">Java 17</a></li>
+          <li><a href="../javascript-ide.html">JavaScript</a></li>
+          <li><a href="../lua-ide.html">Lua 5.4</a></li>
+          <li><a href="../shell-ide.html">Shell &amp; Kotlin</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>全栈 Web · 資料庫 · 远程运维</h4>
+        <ul>
+          <li><a href="../web-ide.html">Web &amp; PHP</a></li>
+          <li><a href="../sql-ide.html">SQL 資料庫</a></li>
+          <li><a href="../git-client.html">視覺化 Git</a></li>
+          <li><a href="../sftp-client.html">SFTP &amp; FTPS</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="studio-ecosystem">
+      <div class="studio-promo-card">
+        <a class="studio-promo-main" href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&hl=zh-TW&referrer=utm_source%3Dsupercode_web%26utm_medium%3Dzh-tw%26utm_campaign%3Dhifi_radio_showcase%26utm_content%3Darticles_footer" target="_blank" rel="noopener" aria-label="FM Radio: HiFi Radio AM FM">
+          <svg class="studio-promo-icon" aria-hidden="true"><use href="#sc-radio-icon"/></svg>
+          <span class="studio-promo-meta">
+            <span class="studio-promo-eyebrow">PHOENIX GLOBAL STUDIOS 旗下精品</span>
+            <span class="studio-promo-title">FM Radio: HiFi Radio AM FM</span>
+            <span class="studio-promo-sub">实时电台双语字幕 · 32段 HiFi DSP</span>
+          </span>
+        </a>
+        <div class="studio-promo-actions">
+          <a class="studio-promo-web" href="https://hifiradio.app/zh-tw/" target="_blank" rel="noopener" title="官方網站"><svg class="sc-promo-mico" aria-hidden="true"><use href="#sc-web-mono"/></svg><span class="studio-lbl-full">官方網站</span><span class="studio-lbl-short">官网</span></a>
+          <a class="studio-promo-cta" href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&hl=zh-TW&referrer=utm_source%3Dsupercode_web%26utm_medium%3Dzh-tw%26utm_campaign%3Dhifi_radio_showcase%26utm_content%3Darticles_footer" target="_blank" rel="noopener" title="Google Play"><svg class="sc-promo-mico" aria-hidden="true"><use href="#gp-prism-mono"/></svg><span class="studio-lbl-full">Google Play</span><span class="studio-lbl-short">Play</span></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-legal">
+      <span>&copy; 2026 Phoenix Global Studios. All rights reserved.</span>
+      <a href="/privacy.html" style="color:var(--fg-2)">隱私權政策</a>
+      <a href="mailto:phoenixglobalstudios@gmail.com" class="mono" style="color:var(--fg-2)">phoenixglobalstudios@gmail.com</a>
+      <span class="mono">com.phoenixglobal.supercodeeditor</span>
+    </div>
+  </div>
+</footer>
+
+<aside class="mobile-bottom-bar" id="mobileBottomBar" aria-label="Quick App Actions">
+  <div class="dock-app-icon" aria-hidden="true"><svg><use href="#sc-logo"/></svg></div>
+  <div class="bottom-bar-info">
+    <div class="bottom-bar-title">SuperCode</div>
+    <div class="bottom-bar-sub"><span data-play-rating>4.9</span> &#9733;&#9733;&#9733;&#9733;&#9733;</div>
+  </div>
+  <div class="bottom-bar-actions">
+    <a href="https://supercodeide.app/tutorial/?lang=zh-tw&amp;ref=official_web" data-supercode-tutorial="true" class="btn-guide-mini">新手引導</a>
+    <a href="https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor&hl=zh-TW&listing=code-editor-pro&referrer=utm_source%3Dsupercode_web%26utm_medium%3Dzh-tw%26utm_campaign%3Dengineering_articles" target="_blank" rel="noopener" class="btn-play-mini">
+      <svg class="gp-prism" style="width:12px;height:12px" aria-hidden="true"><use href="#gp-prism"/></svg>
+      <span>获取</span>
+    </a>
+  </div>
+</aside>
+
+<div class="modal-overlay" id="langModal" role="dialog" aria-modal="true" aria-labelledby="langModalTitle">
+  <div class="lang-modal">
+    <div class="sheet-handle" aria-hidden="true"></div>
+    <div class="modal-header">
+      <h3 id="langModalTitle"><span>選擇語言</span><span class="modal-lang-count">32</span></h3>
+      <button type="button" class="btn-close-modal" onclick="closeLangModal()" aria-label="Close">&#10005;</button>
+    </div>
+    <p style="font-size:0.78rem;color:var(--fg-3);margin:0 0 12px;line-height:1.5">工程深度專題原生提供 繁體中文 与 English 双语版本；选择其他语种将直达对应语种官网首页。</p>
+    <div class="lang-grid">
+      <a class="lang-option" href="../../articles/android-offline-python-312-whl-guide.html"><span class="lang-option__name">English</span><span class="lang-option__code">EN</span></a>
+      <a class="lang-option active" href="android-offline-python-312-whl-guide.html"><span class="lang-option__name">繁體中文</span><span class="lang-option__code">繁中</span></a>
+      <a class="lang-option active" href="android-offline-python-312-whl-guide.html"><span class="lang-option__name">繁體中文</span><span class="lang-option__code">繁中</span></a>
+      <a class="lang-option" href="../../es/articles/"><span class="lang-option__name">Español</span><span class="lang-option__code">ES</span></a>
+      <a class="lang-option" href="../../pt/articles/"><span class="lang-option__name">Português</span><span class="lang-option__code">PT</span></a>
+      <a class="lang-option" href="../../ja/articles/"><span class="lang-option__name">日本語</span><span class="lang-option__code">日本語</span></a>
+      <a class="lang-option" href="../../ko/articles/"><span class="lang-option__name">한국어</span><span class="lang-option__code">한국어</span></a>
+      <a class="lang-option" href="../../de/articles/"><span class="lang-option__name">Deutsch</span><span class="lang-option__code">DE</span></a>
+      <a class="lang-option" href="../../fr/articles/"><span class="lang-option__name">Français</span><span class="lang-option__code">FR</span></a>
+      <a class="lang-option" href="../../ru/articles/"><span class="lang-option__name">Русский</span><span class="lang-option__code">RU</span></a>
+      <a class="lang-option" href="../../hi/articles/"><span class="lang-option__name">हिन्दी</span><span class="lang-option__code">HI</span></a>
+      <a class="lang-option" href="../../id/articles/"><span class="lang-option__name">Bahasa Indonesia</span><span class="lang-option__code">ID</span></a>
+      <a class="lang-option" href="../../it/articles/"><span class="lang-option__name">Italiano</span><span class="lang-option__code">IT</span></a>
+      <a class="lang-option" href="../../vi/articles/"><span class="lang-option__name">Tiếng Việt</span><span class="lang-option__code">VI</span></a>
+      <a class="lang-option" href="../../th/articles/"><span class="lang-option__name">ไทย</span><span class="lang-option__code">ไทย</span></a>
+      <a class="lang-option" href="../../tr/articles/"><span class="lang-option__name">Türkçe</span><span class="lang-option__code">TR</span></a>
+      <a class="lang-option" href="../../ar/articles/"><span class="lang-option__name">العربية</span><span class="lang-option__code">AR</span></a>
+      <a class="lang-option" href="../../pl/articles/"><span class="lang-option__name">Polski</span><span class="lang-option__code">PL</span></a>
+      <a class="lang-option" href="../../nl/articles/"><span class="lang-option__name">Nederlands</span><span class="lang-option__code">NL</span></a>
+      <a class="lang-option" href="../../sv/articles/"><span class="lang-option__name">Svenska</span><span class="lang-option__code">SV</span></a>
+      <a class="lang-option" href="../../nb/articles/"><span class="lang-option__name">Norsk Bokmål</span><span class="lang-option__code">NB</span></a>
+      <a class="lang-option" href="../../da/articles/"><span class="lang-option__name">Dansk</span><span class="lang-option__code">DA</span></a>
+      <a class="lang-option" href="../../fi/articles/"><span class="lang-option__name">Suomi</span><span class="lang-option__code">FI</span></a>
+      <a class="lang-option" href="../../cs/articles/"><span class="lang-option__name">Čeština</span><span class="lang-option__code">CS</span></a>
+      <a class="lang-option" href="../../uk/articles/"><span class="lang-option__name">Українська</span><span class="lang-option__code">UK</span></a>
+      <a class="lang-option" href="../../ro/articles/"><span class="lang-option__name">Română</span><span class="lang-option__code">RO</span></a>
+      <a class="lang-option" href="../../hu/articles/"><span class="lang-option__name">Magyar</span><span class="lang-option__code">HU</span></a>
+      <a class="lang-option" href="../../el/articles/"><span class="lang-option__name">Ελληνικά</span><span class="lang-option__code">EL</span></a>
+      <a class="lang-option" href="../../he/articles/"><span class="lang-option__name">עברית</span><span class="lang-option__code">HE</span></a>
+      <a class="lang-option" href="../../ms/articles/"><span class="lang-option__name">Bahasa Melayu</span><span class="lang-option__code">MS</span></a>
+      <a class="lang-option" href="../../tl/articles/"><span class="lang-option__name">Filipino</span><span class="lang-option__code">FIL</span></a>
+      <a class="lang-option" href="../../bn/articles/"><span class="lang-option__name">বাংলা</span><span class="lang-option__code">BN</span></a>
+    </div>
+  </div>
+</div>
+
+<script defer src="../../assets/articles.js?v=15523"></script>
+</body>
+</html>

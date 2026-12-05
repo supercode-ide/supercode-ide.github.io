@@ -6,7 +6,23 @@
     <atom:link href="https://supercodeide.app/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Official offline Android IDE guides across Python, C17, C++20, Java 17, JavaScript ES2024, Web/PHP 8.2, SQLite 3.54, Lua 5.4, Linux Shell, Kotlin, Visual Git, and SFTP — available in 32 languages.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 01 Dec 2026 17:15:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 20:30:00 +0000</lastBuildDate>
+    <item>
+      <title>Open 1GB Logs on Android Without OOM — Disk-Backed Paging Architecture | SuperCode IDE</title>
+      <link>https://supercodeide.app/articles/open-1gb-log-files-android-without-oom.html</link>
+      <guid isPermaLink="true">https://supercodeide.app/articles/open-1gb-log-files-android-without-oom.html</guid>
+      <category>Engineering Whitepaper</category>
+      <pubDate>Thu, 03 Dec 2026 20:30:00 +0000</pubDate>
+      <description>Engineering deep dive into why Android EditText triggers a 5x-8x memory explosion on 100MB+ logs, plus fixed-window FileChannel paging, UTF-8 boundary alignment, atomic streaming regex replace, 15MB virtual clipboard guard, and MIT 1GB benchmark scripts.</description>
+    </item>
+    <item>
+      <title>Running Python 3.12 &amp; Local .whl Scientific Libraries 100% Offline on Android | SuperCode IDE</title>
+      <link>https://supercodeide.app/articles/android-offline-python-312-whl-guide.html</link>
+      <guid isPermaLink="true">https://supercodeide.app/articles/android-offline-python-312-whl-guide.html</guid>
+      <category>Engineering Whitepaper</category>
+      <pubDate>Thu, 03 Dec 2026 20:30:00 +0000</pubDate>
+      <description>Root-free blueprint for running native ARM64 CPython 3.11/3.12 and installing local .whl wheels in airplane mode on Android, complete with MIT self-check scripts, in-memory SQLite analytics, and Termux vs Pydroid 3 comparison.</description>
+    </item>
     <item>
       <title>SuperCode IDE v1.55.11 — Android Tablet, Chromebook (ChromeOS) &amp; Android XR + Offline Python 127.0.0.1 Web Backend</title>
       <link>https://supercodeide.app/#screenshots</link>

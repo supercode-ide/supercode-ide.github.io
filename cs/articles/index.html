@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+<html lang="cs" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover">
+  <meta name="theme-color" content="#090A0F">
+  <meta name="color-scheme" content="only dark">
+  <meta name="supported-color-schemes" content="dark">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+
+  <title>Technické články a benchmarky | SuperCode IDE</title>
+  <meta name="description" content="Architektonické články pro Android: otevírání 1GB logů bez OOM stránkováním z disku a 100% offline Python 3.12 s lokálními .whl.">
+  <meta name="author" content="Phoenix Global Studios">
+  <meta name="google-play-app" content="app-id=com.phoenixglobal.supercodeeditor">
+
+  <link id="canonical-link" rel="canonical" href="https://supercodeide.app/cs/articles/">
+  <link rel="alternate" hreflang="x-default" href="https://supercodeide.app/articles/">
+  <link rel="alternate" hreflang="en" href="https://supercodeide.app/articles/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://supercodeide.app/zh/articles/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://supercodeide.app/zh-tw/articles/">
+  <link rel="alternate" hreflang="es" href="https://supercodeide.app/es/articles/">
+  <link rel="alternate" hreflang="pt" href="https://supercodeide.app/pt/articles/">
+  <link rel="alternate" hreflang="pt-BR" href="https://supercodeide.app/pt/articles/">
+  <link rel="alternate" hreflang="ja" href="https://supercodeide.app/ja/articles/">
+  <link rel="alternate" hreflang="ko" href="https://supercodeide.app/ko/articles/">
+  <link rel="alternate" hreflang="de" href="https://supercodeide.app/de/articles/">
+  <link rel="alternate" hreflang="fr" href="https://supercodeide.app/fr/articles/">
+  <link rel="alternate" hreflang="ru" href="https://supercodeide.app/ru/articles/">
+  <link rel="alternate" hreflang="hi" href="https://supercodeide.app/hi/articles/">
+  <link rel="alternate" hreflang="id" href="https://supercodeide.app/id/articles/">
+  <link rel="alternate" hreflang="it" href="https://supercodeide.app/it/articles/">
+  <link rel="alternate" hreflang="vi" href="https://supercodeide.app/vi/articles/">
+  <link rel="alternate" hreflang="th" href="https://supercodeide.app/th/articles/">
+  <link rel="alternate" hreflang="tr" href="https://supercodeide.app/tr/articles/">
+  <link rel="alternate" hreflang="ar" href="https://supercodeide.app/ar/articles/">
+  <link rel="alternate" hreflang="pl" href="https://supercodeide.app/pl/articles/">
+  <link rel="alternate" hreflang="nl" href="https://supercodeide.app/nl/articles/">
+  <link rel="alternate" hreflang="sv" href="https://supercodeide.app/sv/articles/">
+  <link rel="alternate" hreflang="nb" href="https://supercodeide.app/nb/articles/">
+  <link rel="alternate" hreflang="da" href="https://supercodeide.app/da/articles/">
+  <link rel="alternate" hreflang="fi" href="https://supercodeide.app/fi/articles/">
+  <link rel="alternate" hreflang="cs" href="https://supercodeide.app/cs/articles/">
+  <link rel="alternate" hreflang="uk" href="https://supercodeide.app/uk/articles/">
+  <link rel="alternate" hreflang="ro" href="https://supercodeide.app/ro/articles/">
+  <link rel="alternate" hreflang="hu" href="https://supercodeide.app/hu/articles/">
+  <link rel="alternate" hreflang="el" href="https://supercodeide.app/el/articles/">
+  <link rel="alternate" hreflang="he" href="https://supercodeide.app/he/articles/">
+  <link rel="alternate" hreflang="ms" href="https://supercodeide.app/ms/articles/">
+  <link rel="alternate" hreflang="fil" href="https://supercodeide.app/tl/articles/">
+  <link rel="alternate" hreflang="bn" href="https://supercodeide.app/bn/articles/">
+  <link rel="alternate" type="application/rss+xml" title="SuperCode IDE Guides &amp; Releases" href="https://supercodeide.app/feed.xml">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="SuperCode IDE">
+  <meta property="og:title" content="Technické články a benchmarky | SuperCode IDE">
+  <meta property="og:description" content="Architektonické články pro Android: otevírání 1GB logů bez OOM stránkováním z disku a 100% offline Python 3.12 s lokálními .whl.">
+  <meta property="og:url" content="https://supercodeide.app/cs/articles/">
+  <meta property="og:image" content="https://supercodeide.app/assets/media/og-hero-cs.png">
+  <meta property="og:image:secure_url" content="https://supercodeide.app/assets/media/og-hero-cs.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://supercodeide.app/assets/media/og-hero-cs.png">
+  <meta name="twitter:title" content="Technické články a benchmarky | SuperCode IDE">
+  <meta name="twitter:description" content="Architektonické články pro Android: otevírání 1GB logů bez OOM stránkováním z disku a 100% offline Python 3.12 s lokálními .whl.">
+
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="shortcut icon" href="/favicon.ico" type="image/x-icon">
+  <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48x48.png">
+  <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192x192.png">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+
+  <script>if(/SamsungBrowser/i.test(navigator.userAgent)){document.documentElement.classList.add('is-samsung');}(function(){var h=new Date().getHours();if(h>=9&&h<18){document.documentElement.classList.add('sc-daylight');}})();</script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "CollectionPage",
+      "@id": "https://supercodeide.app/cs/articles/#webpage",
+      "url": "https://supercodeide.app/cs/articles/",
+      "name": "Technické články a benchmarky | SuperCode IDE",
+      "description": "Architektonické články pro Android: otevírání 1GB logů bez OOM stránkováním z disku a 100% offline Python 3.12 s lokálními .whl.",
+      "inLanguage": "cs",
+      "isPartOf": {
+        "@id": "https://supercodeide.app/#organization"
+      },
+      "mainEntity": {
+        "@type": "ItemList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "url": "https://supercodeide.app/articles/open-1gb-log-files-android-without-oom.html",
+            "name": "Proč Android editory padají na 100MB+ lozích a jak diskové stránkování otevře 1GB"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "url": "https://supercodeide.app/articles/android-offline-python-312-whl-guide.html",
+            "name": "Spuštění Python 3.12 a lokálních .whl balíčků 100% offline na Androidu (bez Rootu)"
+          }
+        ]
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "SuperCode IDE",
+          "item": "https://supercodeide.app/cs/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Technické články",
+          "item": "https://supercodeide.app/cs/articles/"
+        }
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://supercodeide.app/#organization",
+      "name": "Phoenix Global Studios",
+      "url": "https://supercodeide.app/",
+      "logo": {
+        "@type": "ImageObject",
+        "@id": "https://supercodeide.app/#logo",
+        "url": "https://supercodeide.app/icon-512.png",
+        "contentUrl": "https://supercodeide.app/icon-512.png",
+        "width": 512,
+        "height": 512,
+        "caption": "SuperCode IDE"
+      },
+      "sameAs": [
+        "https://supercodeide.app/",
+        "https://hifiradio.app/",
+        "https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor",
+        "https://play.google.com/store/apps/details?id=com.hifiradio.fmradio",
+        "https://github.com/supercode-ide",
+        "https://github.com/supercode-ide/supercode-ide.github.io",
+        "https://www.producthunt.com/products/supercode-ide",
+        "https://www.youtube.com/@weixiewu6928",
+        "https://dev.to/supercodeide"
+      ],
+      "email": "mailto:phoenixglobalstudios@gmail.com",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "technical support",
+        "email": "phoenixglobalstudios@gmail.com"
+      }
+    }
+  ]
+}
+  </script>
+
+  <link rel="preload" as="style" href="../../assets/site.css?v=15523">
+  <link rel="stylesheet" href="../../assets/site.css?v=15523">
+  <link rel="stylesheet" href="../../assets/articles.css?v=15523">
+</head>
+<body data-page="articles_index" data-art-lang="cs" data-root-prefix="../../">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="sc-logo" viewBox="20 14 68 72">
+    <path fill="#FFD700" d="M52,28 L56,28 L56,80 L52,80 Z"/>
+    <path fill="#FF4500" d="M48,54 L30,40 L30,46 L44,54 L30,62 L30,68 Z"/>
+    <path fill="#FF4500" d="M60,54 L78,40 L78,46 L64,54 L78,62 L78,68 Z"/>
+    <path fill="#FFF176" d="M54,22m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0"/>
+  </symbol>
+  <symbol id="gp-prism" viewBox="0 0 24 24">
+    <path fill="#4285F4" d="M3.6,2.4C3.3,2.7,3.1,3.2,3.1,3.8v16.4c0,0.6,0.2,1.1,0.5,1.4l0.1,0.1L12.9,12v-0.2L3.7,2.3L3.6,2.4z"/>
+    <path fill="#34A853" d="M16,15.1l-3.1-3.1v-0.2L16,8.7l0.1,0.1l3.6,2.1c1,0.6,1,1.5,0,2.1l-3.6,2.1L16,15.1z"/>
+    <path fill="#FBBC05" d="M16.1,15.1L12.9,12L3.6,21.3c0.3,0.4,0.9,0.4,1.6,0.1L16.1,15.1z"/>
+    <path fill="#EA4335" d="M16.1,8.9L5.2,2.6C4.5,2.2,3.9,2.3,3.6,2.7L12.9,12L16.1,8.9z"/>
+  </symbol>
+  <symbol id="i-ne" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M9 7h8v8"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <defs>
+    <radialGradient id="sc-rf-bg" cx="54" cy="54" r="76" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1C1C24"/>
+      <stop offset="100%" stop-color="#09090B"/>
+    </radialGradient>
+    <linearGradient id="sc-rf-ring" x1="24" y1="24" x2="84" y2="84" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00E5FF"/>
+      <stop offset="50%" stop-color="#8A2BE2"/>
+      <stop offset="100%" stop-color="#FF0055"/>
+    </linearGradient>
+    <linearGradient id="sc-rf-wl" x1="40" y1="48" x2="40" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00E5FF"/>
+      <stop offset="100%" stop-color="#29B6F6"/>
+    </linearGradient>
+    <linearGradient id="sc-rf-wc" x1="54" y1="30" x2="54" y2="78" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#8A2BE2"/>
+      <stop offset="100%" stop-color="#E040FB"/>
+    </linearGradient>
+    <linearGradient id="sc-rf-wr" x1="68" y1="45" x2="68" y2="63" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FF0055"/>
+      <stop offset="100%" stop-color="#FF8A80"/>
+    </linearGradient>
+  </defs>
+  <symbol id="sc-radio-icon" viewBox="10 10 88 88">
+    <rect x="10" y="10" width="88" height="88" rx="22" fill="url(#sc-rf-bg)"/>
+    <circle cx="54" cy="54" r="42" fill="none" stroke="rgba(255,255,255,0.10)" stroke-width="0.9"/>
+    <circle cx="54" cy="54" r="34" fill="none" stroke="rgba(255,255,255,0.06)" stroke-width="0.9"/>
+    <path fill-rule="evenodd" fill="url(#sc-rf-ring)" d="M54,24 A30,30 0 1,0 54,84 A30,30 0 1,0 54,24 Z M54,32 A22,22 0 1,1 54,76 A22,22 0 1,1 54,32 Z"/>
+    <circle cx="54" cy="54" r="4" fill="#E0E0E0"/>
+    <line x1="40" y1="48" x2="40" y2="60" stroke="url(#sc-rf-wl)" stroke-width="5" stroke-linecap="round"/>
+    <line x1="54" y1="30" x2="54" y2="44" stroke="url(#sc-rf-wc)" stroke-width="5" stroke-linecap="round"/>
+    <line x1="54" y1="64" x2="54" y2="78" stroke="url(#sc-rf-wc)" stroke-width="5" stroke-linecap="round"/>
+    <line x1="68" y1="45" x2="68" y2="63" stroke="url(#sc-rf-wr)" stroke-width="5" stroke-linecap="round"/>
+    <rect x="11" y="11" width="86" height="86" rx="21" fill="none" stroke="rgba(148,163,184,0.34)" stroke-width="1.6"/>
+  </symbol>
+  <symbol id="sc-web-mono" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3.4 12h17.2"/><path d="M12 3a13.5 13.5 0 0 1 3.6 9 13.5 13.5 0 0 1-3.6 9 13.5 13.5 0 0 1-3.6-9A13.5 13.5 0 0 1 12 3z"/></g></symbol>
+  <symbol id="gp-prism-mono" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3.8c0-.8.9-1.3 1.6-.9l13.2 7.6c.7.4.7 1.4 0 1.8L6.6 19.9c-.7.4-1.6-.1-1.6-.9V3.8z"/><path d="M5.4 3.5l10.2 10.2" stroke-opacity="0.82"/><path d="M5.4 19.3l10.2-10.2" stroke-opacity="0.82"/></g></symbol>
+</svg>
+<header class="topbar">
+  <div class="container topbar__inner">
+    <a href="../index.html" class="brand" aria-label="SuperCode IDE">
+      <span class="brand__icon"><svg aria-hidden="true"><use href="#sc-logo"/></svg></span>
+      <span>SuperCode</span>
+      <span class="brand__tag">IDE</span>
+    </a>
+
+    <nav class="nav" aria-label="Primary Workspaces">
+      <a href="../code-editor.html">Editor kódu</a>
+      <a href="../large-file-editor.html">Velké soubory (GB)</a>
+      <a href="../python-ide.html">Python IDE</a>
+      <a href="../c-compiler.html">Kompilátor C17</a>
+      <a href="../cpp-ide.html">C++20 IDE</a>
+      <a href="../java-ide.html">Java 17 IDE</a>
+      <a href="../javascript-ide.html">JavaScript</a>
+      <a href="../web-ide.html">Web a PHP</a>
+      <a href="../sql-ide.html">SQL Studio</a>
+      <a href="../git-client.html">Vizuální Git</a>
+      <a href="./" class="is-current">Technické články</a>
+    </nav>
+
+    <div class="topbar__actions">
+      <button id="langModalBtn" class="btn-lang-trigger" type="button" onclick="openLangModal()" aria-label="Vybrat jazyk">
+        <svg class="lang-globe-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+        </svg>
+        <span id="langTriggerText">CS</span>
+        <span class="lang-chevron" aria-hidden="true">&#9662;</span>
+      </button>
+      <a href="https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor&amp;hl=cs-CZ&amp;listing=code-editor-pro&amp;referrer=utm_source%3Dsupercode_web%26utm_medium%3Dcs%26utm_campaign%3Dengineering_articles" target="_blank" rel="noopener" class="btn btn--gold btn--sm topbar__play">
+        <svg class="gp-prism" aria-hidden="true"><use href="#gp-prism"/></svg>
+        <span>Google Play</span>
+      </a>
+      <button type="button" class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="siteDrawer" aria-label="Kompletní mapa webu">
+        <svg class="i-menu" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M4 8.5h16M4 15.5h16"/></svg>
+        <svg class="i-close" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+  <section class="art-hero" id="artHero">
+    <div class="container">
+      <div class="art-hero__top">
+        <nav class="py-hub-crumb" aria-label="Breadcrumb">
+          <a href="../index.html">SuperCode IDE</a>
+          <span class="sep">/</span>
+          <span>Technické články</span>
+        </nav>
+        <a class="art-lang-pill" href="../../articles/">English →</a>
+      </div>
+
+      <div class="art-badges">
+        <span class="art-badge art-badge--gold">INŽENÝRSKÝ BLOG</span>
+        <span class="art-badge">Android · ChromeOS · Android XR</span>
+      </div>
+
+      <h1 class="art-h1">Technické články a studie SuperCode</h1>
+      <p class="art-lead">Systémová architektura pro Android, reprodukovatelné MIT benchmarky a rozbory offline kompilátorů od týmu SuperCode IDE.</p>
+
+      <div class="art-filters" role="group" aria-label="Filter articles">
+        <button type="button" class="art-filter-btn is-active" data-filter="all" aria-pressed="true">Vše</button>
+        <button type="button" class="art-filter-btn" data-filter="large-files" aria-pressed="false">GB soubory</button>
+        <button type="button" class="art-filter-btn" data-filter="python" aria-pressed="false">Offline Python</button>
+        <button type="button" class="art-filter-btn" data-filter="performance" aria-pressed="false">Výkon</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="sec-index">
+        <span class="num">01</span>
+        <span class="rule"></span>
+        <span>INŽENÝRSKÝ BLOG</span>
+      </div>
+      <div class="sec-grid">
+        <h2>Vybrané architektonické studie</h2>
+        <p class="sec-lead">Každý článek obsahuje open-source MIT skripty pro offline ověření na vašem Android zařízení.</p>
+      </div>
+      <div class="sec-body">
+        <div class="art-index-grid">
+          <a href="../../articles/open-1gb-log-files-android-without-oom.html" class="art-card" data-cat="large-files performance">
+            <div class="art-card__top">
+              <span class="art-badge art-badge--gold">ENG-01</span>
+              <span class="art-badge">Systémová architektura</span>
+            </div>
+            <h3 class="art-card__title">Proč Android editory padají na 100MB+ lozích a jak diskové stránkování otevře 1GB</h3>
+            <p class="art-card__desc">5x–8x paměťová exploze EditText, FileChannel stránkování, zarovnání UTF-8 a atomické regex nahrazení.</p>
+            <div class="art-card__metrics">
+              <span class="art-chip">10 MB Disk Pager</span>
+              <span class="art-chip">34 Encodings</span>
+              <span class="art-chip">15 MB Clipboard</span>
+              <span class="art-chip">MIT Benchmark</span>
+            </div>
+            <div class="art-card__foot">
+              <span>2026-12-03 &middot; 7 min</span>
+              <span class="art-card__cta">Číst článek (EN) →</span>
+            </div>
+          </a>
+          <a href="../../articles/android-offline-python-312-whl-guide.html" class="art-card" data-cat="python offline">
+            <div class="art-card__top">
+              <span class="art-badge art-badge--gold">ENG-02</span>
+              <span class="art-badge">Offline Python</span>
+            </div>
+            <h3 class="art-card__title">Spuštění Python 3.12 a lokálních .whl balíčků 100% offline na Androidu (bez Rootu)</h3>
+            <p class="art-card__desc">Návod pro ARM64 CPython v režimu letadlo, lokální instalaci .whl a srovnání s Termux a Pydroid 3.</p>
+            <div class="art-card__metrics">
+              <span class="art-chip">Python 3.11 / 3.12</span>
+              <span class="art-chip">Local .whl</span>
+              <span class="art-chip">SQLite 3.54</span>
+              <span class="art-chip">MIT Scripts</span>
+            </div>
+            <div class="art-card__foot">
+              <span>2026-12-03 &middot; 6 min</span>
+              <span class="art-card__cta">Číst článek (EN) →</span>
+            </div>
+          </a>
+        </div>
+      </div>
+      <div class="sec-foot">
+        <span>Plné znění je dostupné v English, 简体中文 a 繁體中文.</span>
+        <a class="link-arrow" href="https://github.com/supercode-ide/supercode-android-examples" target="_blank" rel="noopener">
+          <span>GitHub MIT Examples</span>
+          <svg aria-hidden="true"><use href="#i-ne"/></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div class="menu-drawer" id="siteDrawer" hidden>
+  <nav class="container menu-drawer__inner" aria-label="Kompletní mapa webu">
+    <div class="drawer-top">
+      <div class="drawer-top__left">
+        <span class="drawer-top__dot" aria-hidden="true"></span>
+        <span class="drawer-top__title">Kompletní mapa webu</span>
+        <span class="drawer-top__badge">61 stránek · 32 jazyků</span>
+      </div>
+    </div>
+    <div class="drawer-cols">
+      <div class="drawer-group">
+        <div class="drawer-group__title"><span>Editor a velké soubory</span></div>
+        <div class="drawer-group__list">
+          <div class="drawer-node"><div class="drawer-node__row"><a class="menu-drawer__link" href="../index.html"><span class="drawer-link__title">Přehled</span><svg class="drawer-link__arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a></div></div>
+          <div class="drawer-node"><div class="drawer-node__row"><a class="menu-drawer__link" href="../code-editor.html"><span class="drawer-link__title">Editor kódu</span><svg class="drawer-link__arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a></div></div>
+          <div class="drawer-node"><div class="drawer-node__row"><a class="menu-drawer__link" href="../large-file-editor.html"><span class="drawer-link__title">Velké soubory (GB)</span><svg class="drawer-link__arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a></div></div>
+          <div class="drawer-node"><div class="drawer-node__row"><a class="menu-drawer__link is-current" href="./"><span class="drawer-link__title">Technické články</span><svg class="drawer-link__arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a></div></div>
+        </div>
+      </div>
+      <div class="drawer-group">
+        <div class="drawer-group__title"><span>Offline kompilátory a jazyky</span></div>
+        <div class="drawer-group__list">
+          <div class="drawer-node"><div class="drawer-node__row"><a class="menu-drawer__link" href="../python-ide.html"><span class="drawer-link__title">Python IDE</span><svg class="drawer-link__arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a></div></div>
+          <div class="drawer-node"><div class="drawer-node__row"><a class="menu-drawer__link" href="../c-compiler.html"><span class="drawer-link__title">Kompilátor C17</span><svg class="drawer-link__arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a></div></div>
+          <div class="drawer-node"><div class="drawer-node__row"><a class="menu-drawer__link" href="../cpp-ide.html"><span class="drawer-link__title">C++20 IDE</span><svg class="drawer-link__arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a></div></div>
+          <div class="drawer-node"><div class="drawer-node__row"><a class="menu-drawer__link" href="../java-ide.html"><span class="drawer-link__title">Java 17 IDE</span><svg class="drawer-link__arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a></div></div>
+          <div class="drawer-node"><div class="drawer-node__row"><a class="menu-drawer__link" href="../javascript-ide.html"><span class="drawer-link__title">JavaScript</span><svg class="drawer-link__arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a></div></div>
+          <div class="drawer-node"><div class="drawer-node__row"><a class="menu-drawer__link" href="../lua-ide.html"><span class="drawer-link__title">Lua 5.4</span><svg class="drawer-link__arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a></div></div>
+          <div class="drawer-node"><div class="drawer-node__row"><a class="menu-drawer__link" href="../shell-ide.html"><span class="drawer-link__title">Shell a Kotlin</span><svg class="drawer-link__arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a></div></div>
+        </div>
+      </div>
+      <div class="drawer-group">
+        <div class="drawer-group__title"><span>Web, SQL a vzdálený DevOps</span></div>
+        <div class="drawer-group__list">
+          <div class="drawer-node"><div class="drawer-node__row"><a class="menu-drawer__link" href="../web-ide.html"><span class="drawer-link__title">Web a PHP</span><svg class="drawer-link__arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a></div></div>
+          <div class="drawer-node"><div class="drawer-node__row"><a class="menu-drawer__link" href="../sql-ide.html"><span class="drawer-link__title">SQL Studio</span><svg class="drawer-link__arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a></div></div>
+          <div class="drawer-node"><div class="drawer-node__row"><a class="menu-drawer__link" href="../git-client.html"><span class="drawer-link__title">Vizuální Git</span><svg class="drawer-link__arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a></div></div>
+          <div class="drawer-node"><div class="drawer-node__row"><a class="menu-drawer__link" href="../sftp-client.html"><span class="drawer-link__title">SFTP a FTPS</span><svg class="drawer-link__arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a></div></div>
+        </div>
+      </div>
+    </div>
+  </nav>
+</div>
+
+<footer class="site-footer" id="siteFooter">
+  <div class="container">
+    <div class="footer-cols">
+      <div class="footer-brand">
+        <a href="../index.html" class="brand">
+          <span class="brand__icon"><svg aria-hidden="true"><use href="#sc-logo"/></svg></span>
+          <span>SuperCode</span>
+          <span class="brand__tag">IDE</span>
+        </a>
+        <p>Nativní mobilní editor kódu a offline vývojářské studio vytvořené pro inženýry, studenty a učitele na Androidu po celém světě.</p>
+        <div class="footer-rating"><span data-play-rating>4.9</span> &#9733;&#9733;&#9733;&#9733;&#9733; &middot; Google Play</div>
+        <div style="margin-top:14px;display:flex;flex-wrap:wrap;gap:14px;font-size:0.8125rem;color:var(--fg-2)">
+          <a href="https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor&amp;hl=cs-CZ&amp;listing=code-editor-pro&amp;referrer=utm_source%3Dsupercode_web%26utm_medium%3Dcs%26utm_campaign%3Dengineering_articles" target="_blank" rel="noopener">Google Play &#8599;</a>
+          <a href="https://supercodeide.app/tutorial/?lang=cs&amp;ref=official_web" data-supercode-tutorial="true">Průvodce aplikací &#8599;</a>
+          <a href="mailto:phoenixglobalstudios@gmail.com" data-contact-email="true">phoenixglobalstudios@gmail.com</a>
+          <button type="button" onclick="openLangModal()" style="color:var(--fg-2);font-size:0.8125rem">Vybrat jazyk</button>
+        </div>
+        <div class="footer-ph-badge">
+          <a href="https://www.producthunt.com/products/supercode-ide?embed=true&amp;utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-supercode-ide" target="_blank" rel="noopener noreferrer" aria-label="SuperCode IDE on Product Hunt"><img src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1345144&amp;theme=dark" alt="SuperCode IDE — Offline 10-language IDE &amp; 1GB code editor for Android | Product Hunt" width="220" height="48" loading="lazy" decoding="async"></a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Editor a velké soubory</h4>
+        <ul>
+          <li><a href="../index.html">Přehled</a></li>
+          <li><a href="../code-editor.html">Editor kódu</a></li>
+          <li><a href="../large-file-editor.html">Velké soubory (GB)</a></li>
+          <li><a href="./" class="is-current">Technické články</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Offline kompilátory a jazyky</h4>
+        <ul>
+          <li><a href="../python-ide.html">Python IDE</a></li>
+          <li><a href="../c-compiler.html">Kompilátor C17</a></li>
+          <li><a href="../cpp-ide.html">C++20 IDE</a></li>
+          <li><a href="../java-ide.html">Java 17 IDE</a></li>
+          <li><a href="../javascript-ide.html">JavaScript</a></li>
+          <li><a href="../lua-ide.html">Lua 5.4</a></li>
+          <li><a href="../shell-ide.html">Shell a Kotlin</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Web, SQL a vzdálený DevOps</h4>
+        <ul>
+          <li><a href="../web-ide.html">Web a PHP</a></li>
+          <li><a href="../sql-ide.html">SQL Studio</a></li>
+          <li><a href="../git-client.html">Vizuální Git</a></li>
+          <li><a href="../sftp-client.html">SFTP a FTPS</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="studio-ecosystem">
+      <div class="studio-promo-card">
+        <a class="studio-promo-main" href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;hl=cs-CZ&amp;referrer=utm_source%3Dsupercode_web%26utm_medium%3Dcs%26utm_campaign%3Dhifi_radio_showcase%26utm_content%3Darticles_footer" target="_blank" rel="noopener" aria-label="FM Radio: HiFi Radio AM FM">
+          <svg class="studio-promo-icon" aria-hidden="true"><use href="#sc-radio-icon"/></svg>
+          <span class="studio-promo-meta">
+            <span class="studio-promo-eyebrow">OD PHOENIX GLOBAL STUDIOS</span>
+            <span class="studio-promo-title">FM Radio: HiFi Radio AM FM</span>
+            <span class="studio-promo-sub">Živé dvojjazyčné titulky rádia · 32pásmové HiFi DSP</span>
+          </span>
+        </a>
+        <div class="studio-promo-actions">
+          <a class="studio-promo-web" href="https://hifiradio.app/" target="_blank" rel="noopener" title="Oficiální web"><svg class="sc-promo-mico" aria-hidden="true"><use href="#sc-web-mono"/></svg><span class="studio-lbl-full">Oficiální web</span><span class="studio-lbl-short">Web</span></a>
+          <a class="studio-promo-cta" href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;hl=cs-CZ&amp;referrer=utm_source%3Dsupercode_web%26utm_medium%3Dcs%26utm_campaign%3Dhifi_radio_showcase%26utm_content%3Darticles_footer" target="_blank" rel="noopener" title="Google Play"><svg class="sc-promo-mico" aria-hidden="true"><use href="#gp-prism-mono"/></svg><span class="studio-lbl-full">Google Play</span><span class="studio-lbl-short">Play</span></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-legal">
+      <span>&copy; 2026 Phoenix Global Studios. All rights reserved.</span>
+      <a href="/privacy.html" style="color:var(--fg-2)">Zásady ochrany osobních údajů</a>
+      <a href="mailto:phoenixglobalstudios@gmail.com" class="mono" style="color:var(--fg-2)">phoenixglobalstudios@gmail.com</a>
+      <span class="mono">com.phoenixglobal.supercodeeditor</span>
+    </div>
+  </div>
+</footer>
+
+<aside class="mobile-bottom-bar" id="mobileBottomBar" aria-label="Quick App Actions">
+  <div class="dock-app-icon" aria-hidden="true"><svg><use href="#sc-logo"/></svg></div>
+  <div class="bottom-bar-info">
+    <div class="bottom-bar-title">SuperCode</div>
+    <div class="bottom-bar-sub"><span data-play-rating>4.9</span> &#9733;&#9733;&#9733;&#9733;&#9733;</div>
+  </div>
+  <div class="bottom-bar-actions">
+    <a href="https://supercodeide.app/tutorial/?lang=cs&amp;ref=official_web" data-supercode-tutorial="true" class="btn-guide-mini">Průvodce</a>
+    <a href="https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor&amp;hl=cs-CZ&amp;listing=code-editor-pro&amp;referrer=utm_source%3Dsupercode_web%26utm_medium%3Dcs%26utm_campaign%3Dengineering_articles" target="_blank" rel="noopener" class="btn-play-mini">
+      <svg class="gp-prism" style="width:12px;height:12px" aria-hidden="true"><use href="#gp-prism"/></svg>
+      <span>Získat</span>
+    </a>
+  </div>
+</aside>
+
+<div class="modal-overlay" id="langModal" role="dialog" aria-modal="true" aria-labelledby="langModalTitle">
+  <div class="lang-modal">
+    <div class="sheet-handle" aria-hidden="true"></div>
+    <div class="modal-header">
+      <h3 id="langModalTitle"><span>Vybrat jazyk</span><span class="modal-lang-count">32</span></h3>
+      <button type="button" class="btn-close-modal" onclick="closeLangModal()" aria-label="Close">&#10005;</button>
+    </div>
+    <div class="lang-grid">
+      <a class="lang-option" href="../../articles/"><span class="lang-option__name">English</span><span class="lang-option__code">EN</span></a>
+      <a class="lang-option" href="../../zh/articles/"><span class="lang-option__name">简体中文</span><span class="lang-option__code">简中</span></a>
+      <a class="lang-option" href="../../zh-tw/articles/"><span class="lang-option__name">繁體中文</span><span class="lang-option__code">繁中</span></a>
+      <a class="lang-option" href="../../es/articles/"><span class="lang-option__name">Español</span><span class="lang-option__code">ES</span></a>
+      <a class="lang-option" href="../../pt/articles/"><span class="lang-option__name">Português</span><span class="lang-option__code">PT</span></a>
+      <a class="lang-option" href="../../ja/articles/"><span class="lang-option__name">日本語</span><span class="lang-option__code">日本語</span></a>
+      <a class="lang-option" href="../../ko/articles/"><span class="lang-option__name">한국어</span><span class="lang-option__code">한국어</span></a>
+      <a class="lang-option" href="../../de/articles/"><span class="lang-option__name">Deutsch</span><span class="lang-option__code">DE</span></a>
+      <a class="lang-option" href="../../fr/articles/"><span class="lang-option__name">Français</span><span class="lang-option__code">FR</span></a>
+      <a class="lang-option" href="../../ru/articles/"><span class="lang-option__name">Русский</span><span class="lang-option__code">RU</span></a>
+      <a class="lang-option" href="../../hi/articles/"><span class="lang-option__name">हिन्दी</span><span class="lang-option__code">HI</span></a>
+      <a class="lang-option" href="../../id/articles/"><span class="lang-option__name">Bahasa Indonesia</span><span class="lang-option__code">ID</span></a>
+      <a class="lang-option" href="../../it/articles/"><span class="lang-option__name">Italiano</span><span class="lang-option__code">IT</span></a>
+      <a class="lang-option" href="../../vi/articles/"><span class="lang-option__name">Tiếng Việt</span><span class="lang-option__code">VI</span></a>
+      <a class="lang-option" href="../../th/articles/"><span class="lang-option__name">ไทย</span><span class="lang-option__code">ไทย</span></a>
+      <a class="lang-option" href="../../tr/articles/"><span class="lang-option__name">Türkçe</span><span class="lang-option__code">TR</span></a>
+      <a class="lang-option" href="../../ar/articles/"><span class="lang-option__name">العربية</span><span class="lang-option__code">AR</span></a>
+      <a class="lang-option" href="../../pl/articles/"><span class="lang-option__name">Polski</span><span class="lang-option__code">PL</span></a>
+      <a class="lang-option" href="../../nl/articles/"><span class="lang-option__name">Nederlands</span><span class="lang-option__code">NL</span></a>
+      <a class="lang-option" href="../../sv/articles/"><span class="lang-option__name">Svenska</span><span class="lang-option__code">SV</span></a>
+      <a class="lang-option" href="../../nb/articles/"><span class="lang-option__name">Norsk Bokmål</span><span class="lang-option__code">NB</span></a>
+      <a class="lang-option" href="../../da/articles/"><span class="lang-option__name">Dansk</span><span class="lang-option__code">DA</span></a>
+      <a class="lang-option" href="../../fi/articles/"><span class="lang-option__name">Suomi</span><span class="lang-option__code">FI</span></a>
+      <a class="lang-option active" href="./"><span class="lang-option__name">Čeština</span><span class="lang-option__code">CS</span></a>
+      <a class="lang-option" href="../../uk/articles/"><span class="lang-option__name">Українська</span><span class="lang-option__code">UK</span></a>
+      <a class="lang-option" href="../../ro/articles/"><span class="lang-option__name">Română</span><span class="lang-option__code">RO</span></a>
+      <a class="lang-option" href="../../hu/articles/"><span class="lang-option__name">Magyar</span><span class="lang-option__code">HU</span></a>
+      <a class="lang-option" href="../../el/articles/"><span class="lang-option__name">Ελληνικά</span><span class="lang-option__code">EL</span></a>
+      <a class="lang-option" href="../../he/articles/"><span class="lang-option__name">עברית</span><span class="lang-option__code">HE</span></a>
+      <a class="lang-option" href="../../ms/articles/"><span class="lang-option__name">Bahasa Melayu</span><span class="lang-option__code">MS</span></a>
+      <a class="lang-option" href="../../tl/articles/"><span class="lang-option__name">Filipino</span><span class="lang-option__code">FIL</span></a>
+      <a class="lang-option" href="../../bn/articles/"><span class="lang-option__name">বাংলা</span><span class="lang-option__code">BN</span></a>
+    </div>
+  </div>
+</div>
+
+<script defer src="../../assets/articles.js?v=15523"></script>
+</body>
+</html>

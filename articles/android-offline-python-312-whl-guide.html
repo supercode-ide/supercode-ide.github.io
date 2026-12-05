@@ -1,0 +1,803 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover">
+  <meta name="theme-color" content="#090A0F">
+  <meta name="color-scheme" content="only dark">
+  <meta name="supported-color-schemes" content="dark">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+
+  <title>Offline Python 3.12 &amp; .whl Guide for Android | SuperCode</title>
+  <meta name="description" content="Run Python 3.12 and local .whl packages 100% offline on Android in airplane mode without root, with open-source self-check scripts and SQLite benchmarks.">
+  <meta name="author" content="Phoenix Global Studios">
+  <meta name="google-play-app" content="app-id=com.phoenixglobal.supercodeeditor">
+
+  <link id="canonical-link" rel="canonical" href="https://supercodeide.app/articles/android-offline-python-312-whl-guide.html">
+  <link rel="alternate" hreflang="x-default" href="https://supercodeide.app/articles/android-offline-python-312-whl-guide.html">
+  <link rel="alternate" hreflang="en" href="https://supercodeide.app/articles/android-offline-python-312-whl-guide.html">
+  <link rel="alternate" hreflang="zh-Hans" href="https://supercodeide.app/zh/articles/android-offline-python-312-whl-guide.html">
+  <link rel="alternate" hreflang="zh-Hant" href="https://supercodeide.app/zh-tw/articles/android-offline-python-312-whl-guide.html">
+  <link rel="alternate" type="application/rss+xml" title="SuperCode IDE Guides &amp; Releases" href="https://supercodeide.app/feed.xml">
+
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="SuperCode IDE">
+  <meta property="og:title" content="Offline Python 3.12 &amp; .whl Guide for Android | SuperCode">
+  <meta property="og:description" content="Run Python 3.12 and local .whl packages 100% offline on Android in airplane mode without root, with open-source self-check scripts and SQLite benchmarks.">
+  <meta property="og:url" content="https://supercodeide.app/articles/android-offline-python-312-whl-guide.html">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://supercodeide.app/assets/media/og-python.png">
+  <meta property="og:image:secure_url" content="https://supercodeide.app/assets/media/og-python.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Offline Python 3.12 and Local .whl Installation on Android">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://supercodeide.app/assets/media/og-python.png">
+  <meta name="twitter:title" content="Offline Python 3.12 &amp; .whl Guide for Android | SuperCode">
+  <meta name="twitter:description" content="Run Python 3.12 and local .whl packages 100% offline on Android in airplane mode without root, with open-source self-check scripts and SQLite benchmarks.">
+
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="shortcut icon" href="/favicon.ico" type="image/x-icon">
+  <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48x48.png">
+  <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192x192.png">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+
+  <script>if(/SamsungBrowser/i.test(navigator.userAgent)){document.documentElement.classList.add('is-samsung');}(function(){var h=new Date().getHours();if(h>=9&&h<18){document.documentElement.classList.add('sc-daylight');}})();</script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "TechArticle",
+      "@id": "https://supercodeide.app/articles/android-offline-python-312-whl-guide.html#article",
+      "headline": "Running Python 3.12 & Local .whl Scientific Libraries 100% Offline on Android (No Root, Airplane Mode Ready)",
+      "description": "Run Python 3.12 and local .whl packages 100% offline on Android in airplane mode without root, with open-source self-check scripts and SQLite benchmarks.",
+      "inLanguage": "en",
+      "datePublished": "2026-12-03",
+      "dateModified": "2026-12-03",
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://supercodeide.app/assets/media/og-python.png",
+        "width": 1200,
+        "height": 630
+      },
+      "author": {
+        "@id": "https://supercodeide.app/#organization"
+      },
+      "publisher": {
+        "@id": "https://supercodeide.app/#organization"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://supercodeide.app/articles/android-offline-python-312-whl-guide.html"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "SuperCode IDE",
+          "item": "https://supercodeide.app/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Engineering Articles",
+          "item": "https://supercodeide.app/articles/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Running Python 3.12 & Local .whl Scientific Libraries 100% Offline on Android",
+          "item": "https://supercodeide.app/articles/android-offline-python-312-whl-guide.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Can I run Python scripts and SQLite analytics on Android with Airplane Mode turned on?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. SuperCode bundles native ARM64 CPython (3.11 + scientific 3.12) and built-in SQLite locally inside the app sandbox, so scripts execute with zero network requests."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which .whl wheel files can be installed offline without a C compiler?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Any pure-Python wheel ending in py3-none-any.whl (such as requests, beautifulsoup4, sympy, tabulate, or pydantic) can be downloaded in advance and installed directly from your phone's storage into isolated site-packages."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How are C-extension libraries like NumPy, Pandas, and OpenCV handled without GCC?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Libraries requiring native C/C++ or Fortran compilation are pre-built specifically for Android arm64-v8a inside SuperCode's scientific Python 3.12 runtime — simply write import numpy as np with zero 30-minute Termux compile errors."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do locally installed .whl packages survive app restarts and offline sessions?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Packages installed via the Visual PIP Manager persist inside SuperCode's local python_site_packages storage so you cache them once and import them offline indefinitely."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://supercodeide.app/#organization",
+      "name": "Phoenix Global Studios",
+      "email": "mailto:phoenixglobalstudios@gmail.com",
+      "url": "https://supercodeide.app/",
+      "logo": {
+        "@type": "ImageObject",
+        "@id": "https://supercodeide.app/#logo",
+        "url": "https://supercodeide.app/icon-512.png",
+        "contentUrl": "https://supercodeide.app/icon-512.png",
+        "width": 512,
+        "height": 512,
+        "caption": "SuperCode IDE"
+      },
+      "sameAs": [
+        "https://supercodeide.app/",
+        "https://hifiradio.app/",
+        "https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor",
+        "https://play.google.com/store/apps/details?id=com.hifiradio.fmradio",
+        "https://github.com/supercode-ide",
+        "https://github.com/supercode-ide/supercode-ide.github.io",
+        "https://www.producthunt.com/products/supercode-ide",
+        "https://www.youtube.com/@weixiewu6928",
+        "https://dev.to/supercodeide"
+      ]
+    }
+  ]
+}
+  </script>
+
+  <link rel="preload" as="style" href="../assets/site.css?v=15523">
+  <link rel="stylesheet" href="../assets/site.css?v=15523">
+  <link rel="stylesheet" href="../assets/articles.css?v=15523">
+</head>
+<body data-page="article_detail" data-art-lang="en" data-root-prefix="../">
+<div class="art-progress" aria-hidden="true"><div class="art-progress__bar" id="artProgressBar"></div></div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="sc-logo" viewBox="20 14 68 72">
+    <path fill="#FFD700" d="M52,28 L56,28 L56,80 L52,80 Z"/>
+    <path fill="#FF4500" d="M48,54 L30,40 L30,46 L44,54 L30,62 L30,68 Z"/>
+    <path fill="#FF4500" d="M60,54 L78,40 L78,46 L64,54 L78,62 L78,68 Z"/>
+    <path fill="#FFF176" d="M54,22m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0"/>
+  </symbol>
+  <symbol id="gp-prism" viewBox="0 0 24 24">
+    <path fill="#4285F4" d="M3.6,2.4C3.3,2.7,3.1,3.2,3.1,3.8v16.4c0,0.6,0.2,1.1,0.5,1.4l0.1,0.1L12.9,12v-0.2L3.7,2.3L3.6,2.4z"/>
+    <path fill="#34A853" d="M16,15.1l-3.1-3.1v-0.2L16,8.7l0.1,0.1l3.6,2.1c1,0.6,1,1.5,0,2.1l-3.6,2.1L16,15.1z"/>
+    <path fill="#FBBC05" d="M16.1,15.1L12.9,12L3.6,21.3c0.3,0.4,0.9,0.4,1.6,0.1L16.1,15.1z"/>
+    <path fill="#EA4335" d="M16.1,8.9L5.2,2.6C4.5,2.2,3.9,2.3,3.6,2.7L12.9,12L16.1,8.9z"/>
+  </symbol>
+  <symbol id="i-ne" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M9 7h8v8"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <defs>
+    <radialGradient id="sc-rf-bg" cx="54" cy="54" r="76" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1C1C24"/>
+      <stop offset="100%" stop-color="#09090B"/>
+    </radialGradient>
+    <linearGradient id="sc-rf-ring" x1="24" y1="24" x2="84" y2="84" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00E5FF"/>
+      <stop offset="50%" stop-color="#8A2BE2"/>
+      <stop offset="100%" stop-color="#FF0055"/>
+    </linearGradient>
+    <linearGradient id="sc-rf-wl" x1="40" y1="48" x2="40" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00E5FF"/>
+      <stop offset="100%" stop-color="#29B6F6"/>
+    </linearGradient>
+    <linearGradient id="sc-rf-wc" x1="54" y1="30" x2="54" y2="78" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#8A2BE2"/>
+      <stop offset="100%" stop-color="#E040FB"/>
+    </linearGradient>
+    <linearGradient id="sc-rf-wr" x1="68" y1="45" x2="68" y2="63" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FF0055"/>
+      <stop offset="100%" stop-color="#FF8A80"/>
+    </linearGradient>
+  </defs>
+  <symbol id="sc-radio-icon" viewBox="10 10 88 88">
+    <rect x="10" y="10" width="88" height="88" rx="22" fill="url(#sc-rf-bg)"/>
+    <circle cx="54" cy="54" r="42" fill="none" stroke="rgba(255,255,255,0.10)" stroke-width="0.9"/>
+    <circle cx="54" cy="54" r="34" fill="none" stroke="rgba(255,255,255,0.06)" stroke-width="0.9"/>
+    <path fill-rule="evenodd" fill="url(#sc-rf-ring)" d="M54,24 A30,30 0 1,0 54,84 A30,30 0 1,0 54,24 Z M54,32 A22,22 0 1,1 54,76 A22,22 0 1,1 54,32 Z"/>
+    <circle cx="54" cy="54" r="4" fill="#E0E0E0"/>
+    <line x1="40" y1="48" x2="40" y2="60" stroke="url(#sc-rf-wl)" stroke-width="5" stroke-linecap="round"/>
+    <line x1="54" y1="30" x2="54" y2="44" stroke="url(#sc-rf-wc)" stroke-width="5" stroke-linecap="round"/>
+    <line x1="54" y1="64" x2="54" y2="78" stroke="url(#sc-rf-wc)" stroke-width="5" stroke-linecap="round"/>
+    <line x1="68" y1="45" x2="68" y2="63" stroke="url(#sc-rf-wr)" stroke-width="5" stroke-linecap="round"/>
+    <rect x="11" y="11" width="86" height="86" rx="21" fill="none" stroke="rgba(148,163,184,0.34)" stroke-width="1.6"/>
+  </symbol>
+  <symbol id="sc-web-mono" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3.4 12h17.2"/><path d="M12 3a13.5 13.5 0 0 1 3.6 9 13.5 13.5 0 0 1-3.6 9 13.5 13.5 0 0 1-3.6-9A13.5 13.5 0 0 1 12 3z"/></g></symbol>
+  <symbol id="gp-prism-mono" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3.8c0-.8.9-1.3 1.6-.9l13.2 7.6c.7.4.7 1.4 0 1.8L6.6 19.9c-.7.4-1.6-.1-1.6-.9V3.8z"/><path d="M5.4 3.5l10.2 10.2" stroke-opacity="0.82"/><path d="M5.4 19.3l10.2-10.2" stroke-opacity="0.82"/></g></symbol>
+</svg>
+<header class="topbar">
+  <div class="container topbar__inner">
+    <a href="../index.html" class="brand" aria-label="SuperCode IDE">
+      <span class="brand__icon"><svg aria-hidden="true"><use href="#sc-logo"/></svg></span>
+      <span>SuperCode</span>
+      <span class="brand__tag">IDE</span>
+    </a>
+
+    <nav class="nav" aria-label="Primary Workspaces">
+      <a href="../code-editor.html">Code Editor</a>
+      <a href="../large-file-editor.html">GB Large Files</a>
+      <a href="../python-ide.html">Python IDE</a>
+      <a href="../c-compiler.html">C17 Compiler</a>
+      <a href="../cpp-ide.html">C++20 IDE</a>
+      <a href="../java-ide.html">Java 17 IDE</a>
+      <a href="../javascript-ide.html">JavaScript</a>
+      <a href="../web-ide.html">Web &amp; PHP</a>
+      <a href="../sql-ide.html">SQL Studio</a>
+      <a href="../git-client.html">Visual Git</a>
+      <a href="index.html" class="is-current">Articles</a>
+    </nav>
+
+    <div class="topbar__actions">
+      <button id="langModalBtn" class="btn-lang-trigger" type="button" onclick="openLangModal()" aria-label="Select Language">
+        <svg class="lang-globe-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+        </svg>
+        <span id="langTriggerText">EN</span>
+        <span class="lang-chevron" aria-hidden="true">&#9662;</span>
+      </button>
+      <a href="https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor&hl=en-US&listing=code-editor-pro&referrer=utm_source%3Dsupercode_web%26utm_medium%3Den%26utm_campaign%3Dengineering_articles" target="_blank" rel="noopener" class="btn btn--gold btn--sm topbar__play">
+        <svg class="gp-prism" aria-hidden="true"><use href="#gp-prism"/></svg>
+        <span>Google Play</span>
+      </a>
+      <button type="button" class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="siteDrawer" aria-label="Full Site Map">
+        <svg class="i-menu" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M4 8.5h16M4 15.5h16"/></svg>
+        <svg class="i-close" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+  <section class="art-hero" id="artHero">
+    <div class="container">
+      <div class="art-hero__top">
+        <nav class="py-hub-crumb" aria-label="Breadcrumb">
+          <a href="../index.html">SuperCode IDE</a>
+          <span class="sep">/</span>
+          <a href="index.html">Engineering Articles</a>
+          <span class="sep">/</span>
+          <span>ENG-02</span>
+        </nav>
+        <a class="art-lang-pill" href="../zh/articles/android-offline-python-312-whl-guide.html">阅读中文版 →</a>
+      </div>
+
+      <div class="art-badges">
+        <span class="art-badge art-badge--gold">ENG-02</span>
+        <span class="art-badge">Python Offline Lab</span>
+      </div>
+
+      <h1 class="art-h1">Running Python 3.12 &amp; Local .whl Scientific Libraries 100% Offline on Android (No Root, Airplane Mode Ready)</h1>
+      <p class="art-lead">Most mobile Python apps silently upload your code to remote servers and stop working on planes or subways. Here is the complete root-free architecture for offline CPython 3.12, local .whl wheels, and in-memory SQLite analytics on Android.</p>
+
+      <div class="art-meta">
+        <span class="art-meta__item"><span class="art-meta__dot" aria-hidden="true"></span>Phoenix Global Studios Engineering</span>
+        <span class="art-meta__item"><time datetime="2026-12-03">2026-12-03</time></span>
+        <span class="art-meta__item">6 min read</span>
+        <span class="art-meta__item">SuperCode IDE v1.55.11</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="art-main-sec">
+    <div class="container">
+      <div class="art-layout">
+        <article class="art-prose">
+
+<p>Whether you are commuting on a flight, taking a CS algorithms exam, or debugging embedded telemetry in an air-gapped facility, running Python cleanly on Android hits three classic walls:</p>
+<ol>
+  <li><strong>Cloud-only editors die the second you lose signal</strong>: many mobile coding apps merely POST your script to a remote container, failing offline and unable to read local files.</li>
+  <li><strong>Termux setup friction</strong>: configuring package mirrors, <code>clang</code>, and native C headers often turns a simple <code>pip install pandas</code> into a 30-minute compilation failure.</li>
+  <li><strong>No visual offline <code>.whl</code> installer</strong>: even when you pre-download Wheel archives onto your phone, basic editors lack a visual PIP manager for local imports.</li>
+</ol>
+
+<h2 id="why-offline-hard">1. What True Offline Python on Android Requires</h2>
+<p>Running real multi-file Python locally on Android (<code>arm64-v8a</code>) without root requires three foundational layers:</p>
+
+<figure class="art-diagram">
+  <svg viewBox="0 0 880 326" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 1 · Root-Free Offline Android Python 3.12 &amp; Local .whl Runtime Architecture">
+    <defs>
+      <marker id="arrPyGold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+        <path d="M 0 1 L 10 5 L 0 9 z" fill="#F5C451"/>
+      </marker>
+      <marker id="arrPyGreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+        <path d="M 0 1 L 10 5 L 0 9 z" fill="#86EFAC"/>
+      </marker>
+    </defs>
+
+    <rect x="18" y="22" width="256" height="112" rx="12" fill="#171C2A" stroke="#37415C" stroke-width="1.5"/>
+    <text x="146" y="54" text-anchor="middle" fill="#F5F7FA" font-size="13" font-weight="600" font-family="system-ui,sans-serif">Local Storage (.whl / reqs)</text>
+    <text x="146" y="81" text-anchor="middle" fill="#C2CAD9" font-size="10.5" font-family="ui-monospace,monospace">Cached py3-none-any.whl</text>
+    <text x="146" y="103" text-anchor="middle" fill="#9BA5BA" font-size="10" font-family="ui-monospace,monospace">Airplane Mode Ready</text>
+
+    <line x1="274" y1="78" x2="310" y2="78" stroke="#F5C451" stroke-width="1.8" marker-end="url(#arrPyGold)"/>
+
+    <rect x="312" y="22" width="256" height="112" rx="12" fill="#171C2A" stroke="#8C6F26" stroke-width="1.5"/>
+    <text x="440" y="54" text-anchor="middle" fill="#F5C451" font-size="13" font-weight="600" font-family="system-ui,sans-serif">Visual PIP &amp; .whl Installer</text>
+    <text x="440" y="81" text-anchor="middle" fill="#C2CAD9" font-size="10.5" font-family="ui-monospace,monospace">Zero CLI Package Setup</text>
+    <text x="440" y="103" text-anchor="middle" fill="#9BA5BA" font-size="10" font-family="ui-monospace,monospace">Isolated site-packages</text>
+
+    <line x1="568" y1="78" x2="604" y2="78" stroke="#F5C451" stroke-width="1.8" marker-end="url(#arrPyGold)"/>
+
+    <rect x="606" y="22" width="256" height="112" rx="12" fill="#1E2436" stroke="#F5C451" stroke-width="1.6"/>
+    <text x="734" y="54" text-anchor="middle" fill="#F5F7FA" font-size="13" font-weight="600" font-family="system-ui,sans-serif">Native ARM64 Python Sandbox</text>
+    <text x="734" y="81" text-anchor="middle" fill="#C2CAD9" font-size="10.5" font-family="ui-monospace,monospace">CPython 3.11 + Sci 3.12</text>
+    <text x="734" y="103" text-anchor="middle" fill="#86EFAC" font-size="10.5" font-weight="600" font-family="ui-monospace,monospace">Built-In SQLite 3.54</text>
+
+    <line x1="734" y1="134" x2="734" y2="180" stroke="#86EFAC" stroke-width="1.7" marker-end="url(#arrPyGreen)"/>
+    <line x1="360" y1="182" x2="360" y2="136" stroke="#86EFAC" stroke-width="1.5" stroke-dasharray="4 3" marker-end="url(#arrPyGreen)"/>
+
+    <rect x="32" y="182" width="394" height="118" rx="12" fill="#141824" stroke="#37415C" stroke-width="1.5"/>
+    <text x="229" y="216" text-anchor="middle" fill="#67E8F9" font-size="13.5" font-weight="600" font-family="system-ui,sans-serif">Pre-Built arm64-v8a Scientific Stack</text>
+    <text x="229" y="246" text-anchor="middle" fill="#C2CAD9" font-size="10.5" font-family="ui-monospace,monospace">NumPy · Pandas · Matplotlib · OpenCV · sklearn</text>
+    <text x="229" y="274" text-anchor="middle" fill="#86EFAC" font-size="10.5" font-weight="600" font-family="ui-monospace,monospace">Zero On-Device GCC Compilation</text>
+
+    <rect x="454" y="182" width="394" height="118" rx="12" fill="#141824" stroke="#8C6F26" stroke-width="1.5"/>
+    <text x="651" y="216" text-anchor="middle" fill="#F5C451" font-size="13.5" font-weight="600" font-family="system-ui,sans-serif">Split Interactive Console &amp; Workspace</text>
+    <text x="651" y="246" text-anchor="middle" fill="#C2CAD9" font-size="10.5" font-family="ui-monospace,monospace">Live input() · Multi-File Imports · AST Completion</text>
+    <text x="651" y="274" text-anchor="middle" fill="#86EFAC" font-size="10.5" font-weight="600" font-family="ui-monospace,monospace">100% Local Execution · Zero Cloud Calls</text>
+  </svg>
+  <figcaption class="art-diagram__cap">Figure 1 · Root-Free Offline Android Python 3.12 &amp; Local .whl Runtime Architecture</figcaption>
+</figure>
+
+<ul>
+  <li><strong>Embedded native CPython runtime</strong>: bundling compiled <code>libpython3.11.so</code> / scientific <code>3.12</code> and standard library directly inside the sandbox instead of relying on cloud execution APIs.</li>
+  <li><strong>Two-tier library strategy</strong>:
+    pure-Python wheels (<code>*-py3-none-any.whl</code>) unpack directly into isolated local <code>site-packages</code> via visual PIP; heavy C/C++ scientific stacks (NumPy, Pandas, Matplotlib, Scikit-Learn, OpenCV, DuckDB) rely on pre-compiled <code>arm64-v8a</code> binaries so you never compile from source on mobile.</li>
+  <li><strong>Interactive <code>input()</code> &amp; multi-file workspaces</strong>: split-screen terminal stdin, local folder imports, offline AST autocomplete, and real-time syntax Error Radar.</li>
+</ul>
+
+<h2 id="hands-on">2. 3-Minute Hands-On Verification (Open-Source Scripts)</h2>
+<p>We published a MIT-licensed offline verification suite in <a href="https://github.com/supercode-ide/supercode-android-examples" target="_blank" rel="noopener">supercode-android-examples</a>. Using <a href="../python-ide.html">SuperCode IDE's Python workspace</a>, turn on <strong>Airplane Mode</strong> and run both checks below:</p>
+
+<h3>Step 1: Inspect Your Native Python Runtime &amp; Package Readiness</h3>
+<div class="art-code">
+  <div class="art-code__head">
+    <span>01-python-offline/offline_whl_checker.py</span>
+    <button type="button" class="art-code__copy" data-label="Copy" data-copied="Copied">Copy</button>
+  </div>
+  <pre><code>import importlib.util
+import platform
+import sqlite3
+import sys
+
+CORE_CANDIDATES = [
+    &quot;numpy&quot;, &quot;pandas&quot;, &quot;matplotlib&quot;, &quot;scipy&quot;,
+    &quot;sklearn&quot;, &quot;cv2&quot;, &quot;PIL&quot;, &quot;requests&quot;, &quot;bs4&quot;, &quot;sympy&quot;,
+]
+
+def main() -&gt; None:
+    print(&quot;=== Android Offline Python Runtime Self-Check ===&quot;)
+    print(f&quot;Python Version : {sys.version.split()[0]}&quot;)
+    print(f&quot;Architecture   : {platform.system()} ({platform.machine()})&quot;)
+    print(f&quot;Built-in SQLite: {sqlite3.sqlite_version}&quot;)
+    for pkg in CORE_CANDIDATES:
+        ok = importlib.util.find_spec(pkg) is not None
+        status = &quot;Ready offline&quot; if ok else &quot;Install via local .whl / PIP&quot;
+        print(f&quot;  - {pkg:&lt;12s}: {status}&quot;)
+
+if __name__ == &quot;__main__&quot;:
+    main()</code></pre>
+</div>
+
+<h3>Step 2: Run an In-Memory SQLite + Statistics Pipeline Offline</h3>
+<div class="art-code">
+  <div class="art-code__head">
+    <span>01-python-offline/data_analytics_demo.py</span>
+    <button type="button" class="art-code__copy" data-label="Copy" data-copied="Copied">Copy</button>
+  </div>
+  <pre><code>import sqlite3
+import statistics
+
+SAMPLES = [
+    (&quot;2026-11-01&quot;, &quot;python-ide&quot;, 142, 4.9),
+    (&quot;2026-11-02&quot;, &quot;cpp-ide&quot;,    118, 4.8),
+    (&quot;2026-11-03&quot;, &quot;sql-ide&quot;,     96, 4.9),
+    (&quot;2026-11-04&quot;, &quot;web-ide&quot;,    109, 4.9),
+    (&quot;2026-11-05&quot;, &quot;large-file&quot;, 164, 5.0),
+    (&quot;2026-11-06&quot;, &quot;python-ide&quot;, 188, 4.9),
+]
+
+conn = sqlite3.connect(&quot;:memory:&quot;)
+cur = conn.cursor()
+cur.execute(&quot;CREATE TABLE sessions (day TEXT, workspace TEXT, runs INTEGER, rating REAL)&quot;)
+cur.executemany(&quot;INSERT INTO sessions VALUES (?, ?, ?, ?)&quot;, SAMPLES)
+
+for ws, total_runs, avg_rating in cur.execute(
+    &quot;SELECT workspace, SUM(runs), ROUND(AVG(rating), 2) &quot;
+    &quot;FROM sessions GROUP BY workspace ORDER BY SUM(runs) DESC&quot;
+):
+    print(f&quot;{ws:&lt;12s} | runs={total_runs:3d} | avg={avg_rating:.2f}&quot;)
+
+counts = [r[2] for r in SAMPLES]
+print(f&quot;Median: {statistics.median(counts):.1f} | Mean: {statistics.mean(counts):.1f}&quot;)
+conn.close()</code></pre>
+</div>
+
+<div class="art-repo-card">
+  <div class="art-repo-card__meta">
+    <h3>MIT Open-Source Offline Python Starter Repo</h3>
+    <p>Clone both verification scripts plus C++20, Java 17, and SQLite samples from <code>supercode-android-examples</code>.</p>
+  </div>
+  <a class="btn btn--gold btn--sm" href="https://github.com/supercode-ide/supercode-android-examples/tree/main/01-python-offline" target="_blank" rel="noopener">
+    <span>Open on GitHub</span>
+    <svg class="icon-ne" aria-hidden="true"><use href="#i-ne"/></svg>
+  </a>
+</div>
+
+<h2 id="local-whl">3. Installing Local <code>.whl</code> Wheels in Airplane Mode</h2>
+<div class="art-callout">
+  <div class="art-callout__title">OFFLINE CACHE ONCE, IMPORT FOREVER</div>
+  Download <code>*-py3-none-any.whl</code> files beforehand on desktop or Wi-Fi using <code>pip download &lt;pkg&gt; --only-binary=:all:</code>, store them in your Android Downloads folder, and install locally via <a href="../python-pip-manager.html">SuperCode's Visual PIP Manager</a> with zero internet required.
+</div>
+<ol>
+  <li>Fetch pure-Python <code>*-py3-none-any.whl</code> archives from PyPI's Download Files tab or batch export dependencies via <code>pip download</code>.</li>
+  <li>Open SuperCode's built-in <strong>Visual PIP Package Manager</strong> and tap <strong>Install Local <code>.whl</code></strong> or batch-import <code>requirements.txt</code> (see the complete <a href="../python-pip-manager.html">Offline PIP &amp; .whl Guide</a>).</li>
+  <li>Installed packages persist in your local isolated <code>site-packages</code> directory across app restarts and updates.</li>
+</ol>
+
+<h2 id="comparison">4. Android Offline Python Stack Comparison</h2>
+<div class="table-wrap">
+  <table class="obsidian-benchmark-table">
+    <caption>OFFLINE PYTHON ON ANDROID — ARCHITECTURE COMPARISON</caption>
+    <thead>
+      <tr>
+        <th scope="col">Capability</th>
+        <th scope="col">SuperCode IDE</th>
+        <th scope="col">Termux (CLI)</th>
+        <th scope="col">Pydroid 3</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <th scope="row">Linux CLI Setup Required</th>
+        <td><strong>Zero setup, ready out of box</strong></td>
+        <td>High learning curve</td>
+        <td>No setup needed</td>
+      </tr>
+      <tr>
+        <th scope="row">Airplane Mode Execution</th>
+        <td><strong>100% Native Offline Dual-Core</strong></td>
+        <td>Yes (after manual pkg setup)</td>
+        <td>Yes</td>
+      </tr>
+      <tr>
+        <th scope="row">Visual Local <code>.whl</code> Install</th>
+        <td><strong>Visual PIP + Local <code>.whl</code> 1-Tap</strong></td>
+        <td>CLI <code>pip</code> only</td>
+        <td>Supported</td>
+      </tr>
+      <tr>
+        <th scope="row">Multi-Language Studio</th>
+        <td><strong>Python, C17, C++20, Java 17, PHP 8.2, SQL, Lua, Git &amp; SFTP</strong></td>
+        <td>Manual toolchain install per lang</td>
+        <td>Python only</td>
+      </tr>
+      <tr>
+        <th scope="row">100MB–1GB Dataset Editing</th>
+        <td><strong>Native disk-backed GB pager</strong></td>
+        <td>Vim / Nano CLI</td>
+        <td>Freezes / OOM risk</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<p>Explore the full <a href="../python-ide.html">Python IDE workspace</a>, browse the <a href="../python-offline-libraries.html">250+ Offline Libraries Directory</a>, or inspect <a href="../python-data-science.html">Offline NumPy, Pandas &amp; Matplotlib workflows</a>.</p>
+
+
+          <h2 id="faq">5. Offline Python FAQ</h2>
+          <div class="faq-list" style="margin-top:16px">
+          <details class="faq-item" open>
+            <summary><span>Can I run Python scripts and SQLite analytics on Android with Airplane Mode turned on?</span><span class="faq-icon" aria-hidden="true">+</span></summary>
+            <div class="faq-answer">Yes. SuperCode bundles native ARM64 CPython (3.11 + scientific 3.12) and built-in SQLite locally inside the app sandbox, so scripts execute with zero network requests.</div>
+          </details>          <details class="faq-item">
+            <summary><span>Which .whl wheel files can be installed offline without a C compiler?</span><span class="faq-icon" aria-hidden="true">+</span></summary>
+            <div class="faq-answer">Any pure-Python wheel ending in py3-none-any.whl (such as requests, beautifulsoup4, sympy, tabulate, or pydantic) can be downloaded in advance and installed directly from your phone&#x27;s storage into isolated site-packages.</div>
+          </details>          <details class="faq-item">
+            <summary><span>How are C-extension libraries like NumPy, Pandas, and OpenCV handled without GCC?</span><span class="faq-icon" aria-hidden="true">+</span></summary>
+            <div class="faq-answer">Libraries requiring native C/C++ or Fortran compilation are pre-built specifically for Android arm64-v8a inside SuperCode&#x27;s scientific Python 3.12 runtime — simply write import numpy as np with zero 30-minute Termux compile errors.</div>
+          </details>          <details class="faq-item">
+            <summary><span>Do locally installed .whl packages survive app restarts and offline sessions?</span><span class="faq-icon" aria-hidden="true">+</span></summary>
+            <div class="faq-answer">Yes. Packages installed via the Visual PIP Manager persist inside SuperCode&#x27;s local python_site_packages storage so you cache them once and import them offline indefinitely.</div>
+          </details>
+          </div>
+
+          <div class="art-syndication">
+            <span>Also syndicated with canonical attribution on:</span>
+            <div class="art-syndication__links"><a class="art-syndication__pill" href="https://dev.to/supercodeide/shi-ce-an-zhuo-shou-ji-wan-quan-chi-xian-yun-xing-python-312-yu-ben-di-whl-ke-xue-ji-suan-ku-mian-root-fei-xing-mo-shi-ke-yong--2700" target="_blank" rel="noopener">Dev.to (ZH) &#8599;</a><a class="art-syndication__pill" href="https://medium.com/@weixiewu/%E5%AE%9E%E6%B5%8B%E5%AE%89%E5%8D%93%E6%89%8B%E6%9C%BA%E5%AE%8C%E5%85%A8%E7%A6%BB%E7%BA%BF%E8%BF%90%E8%A1%8C-python-3-12-%E4%B8%8E%E6%9C%AC%E5%9C%B0-whl-%E7%A7%91%E5%AD%A6%E8%AE%A1%E7%AE%97%E5%BA%93-%E5%85%8D-root-%E9%A3%9E%E8%A1%8C%E6%A8%A1%E5%BC%8F%E5%8F%AF%E7%94%A8-7716d8070939" target="_blank" rel="noopener">Medium (ZH) &#8599;</a></div>
+          </div>
+        </article>
+
+        <aside class="art-sidebar" aria-label="Article Navigation">
+          <div class="art-side-card">
+            <div class="art-side-card__title">ON THIS PAGE</div>
+            <ul class="art-toc">
+          <li><a href="#why-offline-hard">1. What True Offline Python on Android Requires</a></li>
+          <li><a href="#hands-on">2. 3-Minute Hands-On Verification (Open-Source Code)</a></li>
+          <li><a href="#local-whl">3. Installing Local .whl Wheels in Airplane Mode</a></li>
+          <li><a href="#comparison">4. Android Offline Python Stack Comparison</a></li>
+          <li><a href="#faq">5. Offline Python FAQ</a></li>
+            </ul>
+          </div>
+
+          <div class="art-side-card">
+            <div class="art-side-card__title">RELATED WORKSPACES</div>
+            <ul class="art-side-links">
+          <li><a href="../python-ide.html"><span>Python Coding App &amp; IDE Hub</span><span aria-hidden="true">&rarr;</span></a></li>
+          <li><a href="../python-pip-manager.html"><span>Visual PIP &amp; .whl Manager Guide</span><span aria-hidden="true">&rarr;</span></a></li>
+          <li><a href="../python-data-science.html"><span>NumPy, Pandas &amp; Matplotlib</span><span aria-hidden="true">&rarr;</span></a></li>
+          <li><a href="../python-offline-libraries.html"><span>Supported Offline Libraries</span><span aria-hidden="true">&rarr;</span></a></li>
+            </ul>
+          </div>
+
+          <div class="art-side-card">
+            <div class="art-side-card__title">SUPERCODE IDE · <span data-play-rating>4.9</span> &#9733;</div>
+            <p style="font-size:0.83rem;color:var(--fg-3);line-height:1.58;margin-bottom:14px">Test GB-scale disk paging, offline Python 3.12 + .whl installs, C/C++20, Java 17, SQL, Git, and SFTP inside one 45 MB native Android IDE.</p>
+            <a href="https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor&hl=en-US&listing=code-editor-pro&referrer=utm_source%3Dsupercode_web%26utm_medium%3Den%26utm_campaign%3Dengineering_articles" target="_blank" rel="noopener" class="btn btn--gold btn--sm" style="width:100%">
+              <svg class="gp-prism" aria-hidden="true"><use href="#gp-prism"/></svg>
+              <span>Get on Google Play</span>
+            </a>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--alt">
+    <div class="container">
+      <div class="sec-index">
+        <span class="num">NEXT</span>
+        <span class="rule"></span>
+        <span>Engineering Articles</span>
+      </div>
+      <div class="sec-grid">
+        <h2>More Engineering Deep Dives</h2>
+        <p class="sec-lead"><a class="link-arrow" href="index.html"><span>All Engineering Articles</span><svg aria-hidden="true"><use href="#i-arrow"/></svg></a></p>
+      </div>
+      <div class="sec-body">
+        <div class="py-cluster-grid" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr))">
+          <a href="open-1gb-log-files-android-without-oom.html" class="py-spoke-card">
+          <div class="py-spoke-card__top">
+            <span class="py-spoke-card__code">ENG-01</span>
+            <span class="py-spoke-card__tag">Systems Architecture</span>
+          </div>
+          <h3>Why Android Text Editors Crash on 100MB+ Logs — And How Disk Paging Opens 1GB Smoothly</h3>
+          <p>Engineering deep dive into the 5x–8x EditText memory explosion, fixed-window FileChannel paging, UTF-8 boundary alignment, atomic regex replace, and Binder clipboard spillover.</p>
+          <div class="py-spoke-card__go">
+            <span>2026-12-03 &middot; 7 min read</span>
+            <span>Read Article →</span>
+          </div>
+        </a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div class="menu-drawer" id="siteDrawer" hidden>
+  <nav class="container menu-drawer__inner" aria-label="Full Site Map">
+    <div class="drawer-top">
+      <div class="drawer-top__left">
+        <span class="drawer-top__dot" aria-hidden="true"></span>
+        <span class="drawer-top__title">Full Site Map</span>
+        <span class="drawer-top__badge">Workspaces &amp; Articles</span>
+      </div>
+    </div>
+    <div class="drawer-cols">
+      <div class="drawer-group">
+        <div class="drawer-group__title"><span>Editor, Large Files &amp; Articles</span></div>
+        <div class="drawer-group__list">
+          <div class="drawer-node"><div class="drawer-node__row"><a class="menu-drawer__link" href="../index.html"><span class="drawer-link__title">Overview</span><svg class="drawer-link__arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a></div></div>
+          <div class="drawer-node"><div class="drawer-node__row"><a class="menu-drawer__link" href="../code-editor.html"><span class="drawer-link__title">Code Editor</span><svg class="drawer-link__arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a></div></div>
+          <div class="drawer-node"><div class="drawer-node__row"><a class="menu-drawer__link" href="../large-file-editor.html"><span class="drawer-link__title">GB Large Files</span><svg class="drawer-link__arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a></div></div>
+          <div class="drawer-node"><div class="drawer-node__row"><a class="menu-drawer__link is-current" href="index.html"><span class="drawer-link__title">Engineering Articles</span><svg class="drawer-link__arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a></div></div>
+        </div>
+      </div>
+      <div class="drawer-group">
+        <div class="drawer-group__title"><span>Offline Compilers &amp; Languages</span></div>
+        <div class="drawer-group__list">
+          <div class="drawer-node"><div class="drawer-node__row"><a class="menu-drawer__link" href="../python-ide.html"><span class="drawer-link__title">Python IDE</span><svg class="drawer-link__arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a></div></div>
+          <div class="drawer-node"><div class="drawer-node__row"><a class="menu-drawer__link" href="../c-compiler.html"><span class="drawer-link__title">C17 Compiler</span><svg class="drawer-link__arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a></div></div>
+          <div class="drawer-node"><div class="drawer-node__row"><a class="menu-drawer__link" href="../cpp-ide.html"><span class="drawer-link__title">C++20 IDE</span><svg class="drawer-link__arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a></div></div>
+          <div class="drawer-node"><div class="drawer-node__row"><a class="menu-drawer__link" href="../java-ide.html"><span class="drawer-link__title">Java 17 IDE</span><svg class="drawer-link__arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a></div></div>
+          <div class="drawer-node"><div class="drawer-node__row"><a class="menu-drawer__link" href="../javascript-ide.html"><span class="drawer-link__title">JavaScript</span><svg class="drawer-link__arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a></div></div>
+          <div class="drawer-node"><div class="drawer-node__row"><a class="menu-drawer__link" href="../lua-ide.html"><span class="drawer-link__title">Lua 5.4</span><svg class="drawer-link__arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a></div></div>
+          <div class="drawer-node"><div class="drawer-node__row"><a class="menu-drawer__link" href="../shell-ide.html"><span class="drawer-link__title">Shell &amp; Kotlin</span><svg class="drawer-link__arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a></div></div>
+        </div>
+      </div>
+      <div class="drawer-group">
+        <div class="drawer-group__title"><span>Web, SQL &amp; Remote DevOps</span></div>
+        <div class="drawer-group__list">
+          <div class="drawer-node"><div class="drawer-node__row"><a class="menu-drawer__link" href="../web-ide.html"><span class="drawer-link__title">Web &amp; PHP</span><svg class="drawer-link__arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a></div></div>
+          <div class="drawer-node"><div class="drawer-node__row"><a class="menu-drawer__link" href="../sql-ide.html"><span class="drawer-link__title">SQL Studio</span><svg class="drawer-link__arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a></div></div>
+          <div class="drawer-node"><div class="drawer-node__row"><a class="menu-drawer__link" href="../git-client.html"><span class="drawer-link__title">Visual Git</span><svg class="drawer-link__arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a></div></div>
+          <div class="drawer-node"><div class="drawer-node__row"><a class="menu-drawer__link" href="../sftp-client.html"><span class="drawer-link__title">SFTP &amp; FTPS</span><svg class="drawer-link__arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a></div></div>
+        </div>
+      </div>
+    </div>
+  </nav>
+</div>
+
+<footer class="site-footer" id="siteFooter">
+  <div class="container">
+    <div class="footer-cta" id="footerCta">
+      <div>
+        <h2 class="h2">Run These Architectures Offline on Your Android Device.</h2>
+        <p>Test GB-scale disk paging, offline Python 3.12 + .whl installs, C/C++20, Java 17, SQL, Git, and SFTP inside one 45 MB native Android IDE.</p>
+      </div>
+      <div class="footer-cta__btns">
+        <a href="https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor&hl=en-US&listing=code-editor-pro&referrer=utm_source%3Dsupercode_web%26utm_medium%3Den%26utm_campaign%3Dengineering_articles" target="_blank" rel="noopener" class="btn btn--gold">
+          <svg class="gp-prism" aria-hidden="true"><use href="#gp-prism"/></svg>
+          <span>Get on Google Play</span>
+        </a>
+        <a href="https://supercodeide.app/tutorial/?lang=en&amp;ref=official_web" data-supercode-tutorial="true" class="btn btn--ghost">
+          <span>App Guide</span>
+          <svg class="icon-ne" aria-hidden="true"><use href="#i-ne"/></svg>
+        </a>
+      </div>
+    </div>
+
+    <div class="footer-cols">
+      <div class="footer-brand">
+        <a href="../index.html" class="brand">
+          <span class="brand__icon"><svg aria-hidden="true"><use href="#sc-logo"/></svg></span>
+          <span>SuperCode</span>
+          <span class="brand__tag">IDE</span>
+        </a>
+        <p>Native mobile code editor and offline development studio crafted for Android engineers, students, and educators worldwide.</p>
+        <div class="footer-rating"><span data-play-rating>4.9</span> &#9733;&#9733;&#9733;&#9733;&#9733; &middot; Google Play</div>
+        <div style="margin-top:14px;display:flex;flex-wrap:wrap;gap:14px;font-size:0.8125rem;color:var(--fg-2)">
+          <a href="https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor&hl=en-US&listing=code-editor-pro&referrer=utm_source%3Dsupercode_web%26utm_medium%3Den%26utm_campaign%3Dengineering_articles" target="_blank" rel="noopener">Google Play &#8599;</a>
+          <a href="https://supercodeide.app/tutorial/?lang=en&amp;ref=official_web" data-supercode-tutorial="true">App Guide &#8599;</a>
+          <a href="mailto:phoenixglobalstudios@gmail.com" data-contact-email="true">phoenixglobalstudios@gmail.com</a>
+          <button type="button" onclick="openLangModal()" style="color:var(--fg-2);font-size:0.8125rem">Select Language</button>
+        </div>
+        <div class="footer-ph-badge">
+          <a href="https://www.producthunt.com/products/supercode-ide?embed=true&amp;utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-supercode-ide" target="_blank" rel="noopener noreferrer" aria-label="SuperCode IDE on Product Hunt"><img src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1345144&amp;theme=dark" alt="SuperCode IDE — Offline 10-language IDE &amp; 1GB code editor for Android | Product Hunt" width="220" height="48" loading="lazy" decoding="async"></a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Editor, Large Files &amp; Articles</h4>
+        <ul>
+          <li><a href="../index.html">Overview</a></li>
+          <li><a href="index.html" class="is-current">Engineering Articles</a></li>
+          <li><a href="../code-editor.html">Code Editor</a></li>
+          <li><a href="../large-file-editor.html">GB Large Files</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Offline Compilers &amp; Languages</h4>
+        <ul>
+          <li><a href="../python-ide.html">Python IDE</a></li>
+          <li><a href="../c-compiler.html">C17 Compiler</a></li>
+          <li><a href="../cpp-ide.html">C++20 IDE</a></li>
+          <li><a href="../java-ide.html">Java 17 IDE</a></li>
+          <li><a href="../javascript-ide.html">JavaScript</a></li>
+          <li><a href="../lua-ide.html">Lua 5.4</a></li>
+          <li><a href="../shell-ide.html">Shell &amp; Kotlin</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Web, SQL &amp; Remote DevOps</h4>
+        <ul>
+          <li><a href="../web-ide.html">Web &amp; PHP</a></li>
+          <li><a href="../sql-ide.html">SQL Studio</a></li>
+          <li><a href="../git-client.html">Visual Git</a></li>
+          <li><a href="../sftp-client.html">SFTP &amp; FTPS</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="studio-ecosystem">
+      <div class="studio-promo-card">
+        <a class="studio-promo-main" href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&hl=en-US&referrer=utm_source%3Dsupercode_web%26utm_medium%3Den%26utm_campaign%3Dhifi_radio_showcase%26utm_content%3Darticles_footer" target="_blank" rel="noopener" aria-label="FM Radio: HiFi Radio AM FM">
+          <svg class="studio-promo-icon" aria-hidden="true"><use href="#sc-radio-icon"/></svg>
+          <span class="studio-promo-meta">
+            <span class="studio-promo-eyebrow">FROM PHOENIX GLOBAL STUDIOS</span>
+            <span class="studio-promo-title">FM Radio: HiFi Radio AM FM</span>
+            <span class="studio-promo-sub">Live bilingual radio captions · 32-Band HiFi DSP</span>
+          </span>
+        </a>
+        <div class="studio-promo-actions">
+          <a class="studio-promo-web" href="https://hifiradio.app/" target="_blank" rel="noopener" title="Official Website"><svg class="sc-promo-mico" aria-hidden="true"><use href="#sc-web-mono"/></svg><span class="studio-lbl-full">Official Website</span><span class="studio-lbl-short">Web</span></a>
+          <a class="studio-promo-cta" href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&hl=en-US&referrer=utm_source%3Dsupercode_web%26utm_medium%3Den%26utm_campaign%3Dhifi_radio_showcase%26utm_content%3Darticles_footer" target="_blank" rel="noopener" title="Google Play"><svg class="sc-promo-mico" aria-hidden="true"><use href="#gp-prism-mono"/></svg><span class="studio-lbl-full">Google Play</span><span class="studio-lbl-short">Play</span></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-legal">
+      <span>&copy; 2026 Phoenix Global Studios. All rights reserved.</span>
+      <a href="/privacy.html" style="color:var(--fg-2)">Privacy Policy</a>
+      <a href="mailto:phoenixglobalstudios@gmail.com" class="mono" style="color:var(--fg-2)">phoenixglobalstudios@gmail.com</a>
+      <span class="mono">com.phoenixglobal.supercodeeditor</span>
+    </div>
+  </div>
+</footer>
+
+<aside class="mobile-bottom-bar" id="mobileBottomBar" aria-label="Quick App Actions">
+  <div class="dock-app-icon" aria-hidden="true"><svg><use href="#sc-logo"/></svg></div>
+  <div class="bottom-bar-info">
+    <div class="bottom-bar-title">SuperCode</div>
+    <div class="bottom-bar-sub"><span data-play-rating>4.9</span> &#9733;&#9733;&#9733;&#9733;&#9733;</div>
+  </div>
+  <div class="bottom-bar-actions">
+    <a href="https://supercodeide.app/tutorial/?lang=en&amp;ref=official_web" data-supercode-tutorial="true" class="btn-guide-mini">App Guide</a>
+    <a href="https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor&hl=en-US&listing=code-editor-pro&referrer=utm_source%3Dsupercode_web%26utm_medium%3Den%26utm_campaign%3Dengineering_articles" target="_blank" rel="noopener" class="btn-play-mini">
+      <svg class="gp-prism" style="width:12px;height:12px" aria-hidden="true"><use href="#gp-prism"/></svg>
+      <span>Get</span>
+    </a>
+  </div>
+</aside>
+
+<div class="modal-overlay" id="langModal" role="dialog" aria-modal="true" aria-labelledby="langModalTitle">
+  <div class="lang-modal">
+    <div class="sheet-handle" aria-hidden="true"></div>
+    <div class="modal-header">
+      <h3 id="langModalTitle"><span>Select Language</span><span class="modal-lang-count">32</span></h3>
+      <button type="button" class="btn-close-modal" onclick="closeLangModal()" aria-label="Close">&#10005;</button>
+    </div>
+    <p style="font-size:0.78rem;color:var(--fg-3);margin:0 0 12px;line-height:1.5">Engineering Articles are available natively in English &amp; 简体中文; other languages open the localized SuperCode homepage.</p>
+    <div class="lang-grid">
+      <a class="lang-option active" href="android-offline-python-312-whl-guide.html"><span class="lang-option__name">English</span><span class="lang-option__code">EN</span></a>
+      <a class="lang-option" href="../zh/articles/android-offline-python-312-whl-guide.html"><span class="lang-option__name">简体中文</span><span class="lang-option__code">简中</span></a>
+      <a class="lang-option" href="../zh-tw/articles/android-offline-python-312-whl-guide.html"><span class="lang-option__name">繁體中文</span><span class="lang-option__code">繁中</span></a>
+      <a class="lang-option" href="../es/articles/"><span class="lang-option__name">Español</span><span class="lang-option__code">ES</span></a>
+      <a class="lang-option" href="../pt/articles/"><span class="lang-option__name">Português</span><span class="lang-option__code">PT</span></a>
+      <a class="lang-option" href="../ja/articles/"><span class="lang-option__name">日本語</span><span class="lang-option__code">日本語</span></a>
+      <a class="lang-option" href="../ko/articles/"><span class="lang-option__name">한국어</span><span class="lang-option__code">한국어</span></a>
+      <a class="lang-option" href="../de/articles/"><span class="lang-option__name">Deutsch</span><span class="lang-option__code">DE</span></a>
+      <a class="lang-option" href="../fr/articles/"><span class="lang-option__name">Français</span><span class="lang-option__code">FR</span></a>
+      <a class="lang-option" href="../ru/articles/"><span class="lang-option__name">Русский</span><span class="lang-option__code">RU</span></a>
+      <a class="lang-option" href="../hi/articles/"><span class="lang-option__name">हिन्दी</span><span class="lang-option__code">HI</span></a>
+      <a class="lang-option" href="../id/articles/"><span class="lang-option__name">Bahasa Indonesia</span><span class="lang-option__code">ID</span></a>
+      <a class="lang-option" href="../it/articles/"><span class="lang-option__name">Italiano</span><span class="lang-option__code">IT</span></a>
+      <a class="lang-option" href="../vi/articles/"><span class="lang-option__name">Tiếng Việt</span><span class="lang-option__code">VI</span></a>
+      <a class="lang-option" href="../th/articles/"><span class="lang-option__name">ไทย</span><span class="lang-option__code">ไทย</span></a>
+      <a class="lang-option" href="../tr/articles/"><span class="lang-option__name">Türkçe</span><span class="lang-option__code">TR</span></a>
+      <a class="lang-option" href="../ar/articles/"><span class="lang-option__name">العربية</span><span class="lang-option__code">AR</span></a>
+      <a class="lang-option" href="../pl/articles/"><span class="lang-option__name">Polski</span><span class="lang-option__code">PL</span></a>
+      <a class="lang-option" href="../nl/articles/"><span class="lang-option__name">Nederlands</span><span class="lang-option__code">NL</span></a>
+      <a class="lang-option" href="../sv/articles/"><span class="lang-option__name">Svenska</span><span class="lang-option__code">SV</span></a>
+      <a class="lang-option" href="../nb/articles/"><span class="lang-option__name">Norsk Bokmål</span><span class="lang-option__code">NB</span></a>
+      <a class="lang-option" href="../da/articles/"><span class="lang-option__name">Dansk</span><span class="lang-option__code">DA</span></a>
+      <a class="lang-option" href="../fi/articles/"><span class="lang-option__name">Suomi</span><span class="lang-option__code">FI</span></a>
+      <a class="lang-option" href="../cs/articles/"><span class="lang-option__name">Čeština</span><span class="lang-option__code">CS</span></a>
+      <a class="lang-option" href="../uk/articles/"><span class="lang-option__name">Українська</span><span class="lang-option__code">UK</span></a>
+      <a class="lang-option" href="../ro/articles/"><span class="lang-option__name">Română</span><span class="lang-option__code">RO</span></a>
+      <a class="lang-option" href="../hu/articles/"><span class="lang-option__name">Magyar</span><span class="lang-option__code">HU</span></a>
+      <a class="lang-option" href="../el/articles/"><span class="lang-option__name">Ελληνικά</span><span class="lang-option__code">EL</span></a>
+      <a class="lang-option" href="../he/articles/"><span class="lang-option__name">עברית</span><span class="lang-option__code">HE</span></a>
+      <a class="lang-option" href="../ms/articles/"><span class="lang-option__name">Bahasa Melayu</span><span class="lang-option__code">MS</span></a>
+      <a class="lang-option" href="../tl/articles/"><span class="lang-option__name">Filipino</span><span class="lang-option__code">FIL</span></a>
+      <a class="lang-option" href="../bn/articles/"><span class="lang-option__name">বাংলা</span><span class="lang-option__code">BN</span></a>
+    </div>
+  </div>
+</div>
+
+<script defer src="../assets/articles.js?v=15523"></script>
+</body>
+</html>
