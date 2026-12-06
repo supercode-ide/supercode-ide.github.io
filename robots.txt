@@ -30,4 +30,3 @@ Allow: /.well-known/
 Disallow: /index-blueprint.html
 
 Sitemap: https://supercodeide.app/sitemap.xml
-Sitemap: https://supercodeide.app/sitemap-index.xml
