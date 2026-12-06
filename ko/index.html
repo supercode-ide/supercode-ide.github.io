@@ -157,7 +157,7 @@
         "ratingValue": "4.9",
         "bestRating": "5",
         "worstRating": "1",
-        "ratingCount": "69"
+        "ratingCount": "70"
       },
       "featureList": [
         "AST-aware smart code completion & dual-mode syntax highlighting across 70+ file types",
@@ -170,7 +170,9 @@
         "Adaptive 3-pane workstation for Android Tablets, Chromebooks (ChromeOS), Android Desktop & Android XR with hardware keyboard shortcuts & LCD-calibrated themes",
         "Offline Python local web backend server (http.server / Flask / Bottle on 127.0.0.1) with 1-tap WebRunActivity DevTools preview",
         "100% 오프라인 C/C++ 단독 Android APK 내보내기 (약 220 KB, v1+v2 서명, Skia 2D 지원)",
-        "100% 오프라인 Java 네이티브 ART APK 내보내기 (ECJ + D8, 약 45 KB JRE 없음, Activity GUI 지원)"
+        "100% 오프라인 Java 네이티브 ART APK 내보내기 (ECJ + D8, 약 45 KB JRE 없음, Activity GUI 지원)",
+        "100% 오프라인 HTML5/CSS3/JS 단독 Android APK 내보내기 (약 35 KB 시스템 WebView, 오프라인 에셋 및 WebGL2)",
+        "120 FPS 네이티브 3D 스테이지 (OpenGL ES 3 / WebGL2), 71개 예제(3D 5종), 200 오프라인 템플릿 및 전역 코드 내용 검색"
       ],
       "image": "https://supercodeide.app/assets/media/og-hero-ko.png",
       "dateModified": "2026-12-05",
@@ -317,8 +319,8 @@
 }
   </script>
 
-  <link rel="preload" as="style" href="../assets/site.css?v=15524">
-  <link rel="stylesheet" href="../assets/site.css?v=15524">
+  <link rel="preload" as="style" href="../assets/site.css?v=15525">
+  <link rel="stylesheet" href="../assets/site.css?v=15525">
 </head>
 <body data-page="index">
 
@@ -477,7 +479,7 @@
 
         <div class="hero__aside">
           <button type="button" class="sc-hero-video" data-yt-id="C4AcQIV2sk4" aria-label="SuperCode IDE 공식 데모 보기">
-            <img class="sc-hero-video__poster" src="../assets/gallery/ko/11_chromebook_ide.webp?v=15524" alt="SuperCode IDE 공식 데모 보기" width="1280" height="720" loading="eager" fetchpriority="high" decoding="async">
+            <img class="sc-hero-video__poster" src="../assets/gallery/ko/11_chromebook_ide.webp?v=15525" alt="SuperCode IDE 공식 데모 보기" width="1280" height="720" loading="eager" fetchpriority="high" decoding="async">
             <span class="sc-hero-video__scrim" aria-hidden="true"></span>
             <span class="sc-hero-video__play" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="6 4 20 12 6 20 6 4"/></svg></span>
             <span class="sc-hero-video__bar">
@@ -778,7 +780,7 @@
     </div>
     <div class="sc-lb-dots" id="scLbDots"></div>
   </div>
-  <script defer src="../assets/gallery.js?v=15524"></script>
+  <script defer src="../assets/gallery.js?v=15525"></script>
 <!-- SC_REAL_GALLERY_END -->
 
 
@@ -1026,16 +1028,16 @@ GET /dsp.wasm       200   application/wasm
         <div class="sc-apk-spotlight" id="apk-export-spotlight">
           <div class="sc-apk-spotlight__head">
             <div class="sc-apk-spotlight__copy">
-              <span class="sc-apk-pill" data-i18n="apk_eyebrow">신규 기능 · 100% 오프라인 안드로이드 APK 내보내기</span>
-              <h3 class="sc-apk-spotlight__title" data-i18n="apk_title">C/C++ 및 Java 프로젝트를 단독 설치 가능한 Android APK로 오프라인 빌드</h3>
-              <p class="sc-apk-spotlight__lead" data-i18n="apk_lead">PC나 클라우드 없이 폰·태블릿·Chromebook에서 바로 컴파일 및 v1+v2 서명 완료. 컴파일러와 JRE가 없는 초경량 APK(45~230 KB)를 즉시 설치하고 공유하세요.</p>
+              <span class="sc-apk-pill" data-i18n="apk_eyebrow">신규 기능 · 오프라인 APK 내보내기 및 120 FPS 3D 스테이지</span>
+              <h3 class="sc-apk-spotlight__title" data-i18n="apk_title">C/C++, Java, HTML/Web 단독 APK 오프라인 빌드 및 120 FPS 3D 실행</h3>
+              <p class="sc-apk-spotlight__lead" data-i18n="apk_lead">PC 없이 폰·태블릿·Chromebook에서 컴파일러·JRE 없는 35~230 KB v1+v2 서명 APK를 즉시 생성하고, IDE 안에서 OpenGL ES 3, Skia 2D 및 WebGL2 실시간 3D 그래픽을 구동하세요.</p>
             </div>
             <a href="https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor&amp;hl=ko-KR&amp;listing=code-editor-pro&amp;referrer=utm_source%3Dsupercode_web%26utm_medium%3Dko%26utm_campaign%3Dcode-editor-pro%26utm_content%3Dindex" target="_blank" rel="noopener" class="btn btn--gold btn--sm">
               <svg class="gp-prism" aria-hidden="true"><use href="#gp-prism"/></svg>
               <span data-i18n="cta_btn">Google Play 설치</span>
             </a>
           </div>
-          <div class="sc-apk-grid">
+          <div class="sc-apk-grid sc-apk-grid--three">
             <a href="cpp-ide.html#apk-export" class="sc-apk-card">
               <div>
                 <div class="sc-apk-card__top">
@@ -1063,6 +1065,31 @@ GET /dsp.wasm       200   application/wasm
                 <span data-i18n="apk_java_cta">Java APK 내보내기 보기</span>
                 <svg aria-hidden="true"><use href="#i-arrow"/></svg>
               </span>
+            </a>
+            <a href="web-ide.html#apk-export" class="sc-apk-card">
+              <div>
+                <div class="sc-apk-card__top">
+                  <span class="sc-apk-card__tag sc-apk-card__tag--web">HTML5 / JS</span>
+                  <span class="sc-apk-card__metric" data-i18n="apk_web_badge">약 35 KB · 시스템 WebView · PWA</span>
+                </div>
+                <h4 data-i18n="apk_web_title">HTML5 / CSS3 / JS → 단독 WebView Android APK</h4>
+                <p data-i18n="apk_web_desc">다중 파일 HTML5, CSS3, JavaScript, Canvas 및 WebGL2 웹 앱을 약 35 KB 초경량 서명 APK로 오프라인 패키징합니다. 네이티브 시스템 WebView와 내장 오프라인 리소스로 즉시 실행됩니다.</p>
+              </div>
+              <span class="sc-apk-card__foot">
+                <span data-i18n="apk_web_cta">HTML APK 내보내기 보기</span>
+                <svg aria-hidden="true"><use href="#i-arrow"/></svg>
+              </span>
+            </a>
+          </div>
+          <div class="sc-stage3d-bar" id="native-3d-stage">
+            <div class="sc-stage3d-bar__copy">
+              <span class="sc-stage3d-pill" data-i18n="stage3d_pill">120 FPS 네이티브 3D 스테이지</span>
+              <h4 class="sc-stage3d-bar__title" data-i18n="stage3d_title">실시간 OpenGL ES 3 · Skia 2D · WebGL2 스테이지 및 전역 코드 검색</h4>
+              <p class="sc-stage3d-bar__desc" data-i18n="stage3d_desc">C++, Java, Web 인터랙티브 3D 장면을 IDE에서 바로 실행하고, 71개 실행 예제(3D 데모 5종) + 200개 오프라인 프로젝트 템플릿과 파일 트리 전체 코드 내용 검색·줄 이동을 활용하세요.</p>
+            </div>
+            <a href="../3d/?lang=ko" class="btn btn--ghost btn--sm">
+              <span data-i18n="stage3d_cta">3D 스테이지 열기</span>
+              <svg aria-hidden="true"><use href="#i-arrow"/></svg>
             </a>
           </div>
         </div>
@@ -1806,6 +1833,6 @@ GET /dsp.wasm       200   application/wasm
   })();
 </script>
 <script>window.__SUPERCODE_STATIC_LANG__="ko";window.__SUPERCODE_STATIC_CANONICAL__="https://supercodeide.app/ko/";</script>
-<script defer src="../i18n_extended.js?v=15524"></script>
+<script defer src="../i18n_extended.js?v=15525"></script>
 </body>
 </html>

@@ -157,7 +157,7 @@
         "ratingValue": "4.9",
         "bestRating": "5",
         "worstRating": "1",
-        "ratingCount": "69"
+        "ratingCount": "70"
       },
       "featureList": [
         "AST-aware smart code completion & dual-mode syntax highlighting across 70+ file types",
@@ -170,7 +170,9 @@
         "Adaptive 3-pane workstation for Android Tablets, Chromebooks (ChromeOS), Android Desktop & Android XR with hardware keyboard shortcuts & LCD-calibrated themes",
         "Offline Python local web backend server (http.server / Flask / Bottle on 127.0.0.1) with 1-tap WebRunActivity DevTools preview",
         "Офлайн-экспорт автономных Android APK из C/C++ (~220 КБ, подпись v1+v2, Skia 2D)",
-        "Офлайн-экспорт нативных ART Android APK из Java через ECJ + D8 (~45 КБ без JRE, Activity GUI и Консоль)"
+        "Офлайн-экспорт нативных ART Android APK из Java через ECJ + D8 (~45 КБ без JRE, Activity GUI и Консоль)",
+        "100% офлайн-экспорт автономных Android APK из HTML5/CSS3/JS (~35 КБ системный WebView, офлайн-ресурсы и WebGL2)",
+        "Нативная 3D-сцена 120 FPS (OpenGL ES 3 / WebGL2), 71 пример (5 3D), 200 офлайн-шаблонов и глобальный поиск по коду"
       ],
       "image": "https://supercodeide.app/assets/media/og-hero-ru.png",
       "dateModified": "2026-12-05",
@@ -317,8 +319,8 @@
 }
   </script>
 
-  <link rel="preload" as="style" href="../assets/site.css?v=15524">
-  <link rel="stylesheet" href="../assets/site.css?v=15524">
+  <link rel="preload" as="style" href="../assets/site.css?v=15525">
+  <link rel="stylesheet" href="../assets/site.css?v=15525">
 </head>
 <body data-page="index">
 
@@ -477,7 +479,7 @@
 
         <div class="hero__aside">
           <button type="button" class="sc-hero-video" data-yt-id="C4AcQIV2sk4" aria-label="Официальное демо IDE">
-            <img class="sc-hero-video__poster" src="../assets/gallery/ru/11_chromebook_ide.webp?v=15524" alt="Официальное демо IDE" width="1280" height="720" loading="eager" fetchpriority="high" decoding="async">
+            <img class="sc-hero-video__poster" src="../assets/gallery/ru/11_chromebook_ide.webp?v=15525" alt="Официальное демо IDE" width="1280" height="720" loading="eager" fetchpriority="high" decoding="async">
             <span class="sc-hero-video__scrim" aria-hidden="true"></span>
             <span class="sc-hero-video__play" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="6 4 20 12 6 20 6 4"/></svg></span>
             <span class="sc-hero-video__bar">
@@ -778,7 +780,7 @@
     </div>
     <div class="sc-lb-dots" id="scLbDots"></div>
   </div>
-  <script defer src="../assets/gallery.js?v=15524"></script>
+  <script defer src="../assets/gallery.js?v=15525"></script>
 <!-- SC_REAL_GALLERY_END -->
 
 
@@ -1026,16 +1028,16 @@ GET /dsp.wasm       200   application/wasm
         <div class="sc-apk-spotlight" id="apk-export-spotlight">
           <div class="sc-apk-spotlight__head">
             <div class="sc-apk-spotlight__copy">
-              <span class="sc-apk-pill" data-i18n="apk_eyebrow">НОВОЕ · 100% ОФЛАЙН-ЭКСПОРТ ANDROID APK</span>
-              <h3 class="sc-apk-spotlight__title" data-i18n="apk_title">Экспортируйте автономные APK напрямую из C/C++ и Java</h3>
-              <p class="sc-apk-spotlight__lead" data-i18n="apk_lead">Собирайте и подписывайте (v1+v2) приложения Android прямо на смартфоне, планшете или Chromebook — 100% офлайн, без компилятора и JRE внутри (45–230 КБ).</p>
+              <span class="sc-apk-pill" data-i18n="apk_eyebrow">НОВОЕ · ОФЛАЙН-СБОРКА APK И 3D-СЦЕНА 120 FPS</span>
+              <h3 class="sc-apk-spotlight__title" data-i18n="apk_title">Собирайте автономные APK (C/C++, Java, HTML/Web) и 3D-сцены 120 FPS</h3>
+              <p class="sc-apk-spotlight__lead" data-i18n="apk_lead">Создавайте подписанные Android APK (v1+v2, 35–230 КБ, без компилятора и JRE) 100% офлайн на телефоне, планшете или Chromebook — плюс нативная 3D-графика OpenGL ES 3, Skia 2D и WebGL2 в IDE.</p>
             </div>
             <a href="https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor&amp;hl=ru-RU&amp;listing=code-editor-pro&amp;referrer=utm_source%3Dsupercode_web%26utm_medium%3Dru%26utm_campaign%3Dcode-editor-pro%26utm_content%3Dindex" target="_blank" rel="noopener" class="btn btn--gold btn--sm">
               <svg class="gp-prism" aria-hidden="true"><use href="#gp-prism"/></svg>
               <span data-i18n="cta_btn">Скачать в Play</span>
             </a>
           </div>
-          <div class="sc-apk-grid">
+          <div class="sc-apk-grid sc-apk-grid--three">
             <a href="cpp-ide.html#apk-export" class="sc-apk-card">
               <div>
                 <div class="sc-apk-card__top">
@@ -1063,6 +1065,31 @@ GET /dsp.wasm       200   application/wasm
                 <span data-i18n="apk_java_cta">Подробнее об экспорте Java APK</span>
                 <svg aria-hidden="true"><use href="#i-arrow"/></svg>
               </span>
+            </a>
+            <a href="web-ide.html#apk-export" class="sc-apk-card">
+              <div>
+                <div class="sc-apk-card__top">
+                  <span class="sc-apk-card__tag sc-apk-card__tag--web">HTML5 / JS</span>
+                  <span class="sc-apk-card__metric" data-i18n="apk_web_badge">~35 КБ · Системный WebView · PWA</span>
+                </div>
+                <h4 data-i18n="apk_web_title">HTML5 / CSS3 / JS → Автономный WebView APK</h4>
+                <p data-i18n="apk_web_desc">Упаковывайте многофайловые HTML5, CSS3, JS, Canvas и WebGL2 проекты офлайн в сверхлёгкие подписанные APK (~35 КБ) на базе системного WebView со встроенными ресурсами и JS-мостом.</p>
+              </div>
+              <span class="sc-apk-card__foot">
+                <span data-i18n="apk_web_cta">Подробнее об HTML APK</span>
+                <svg aria-hidden="true"><use href="#i-arrow"/></svg>
+              </span>
+            </a>
+          </div>
+          <div class="sc-stage3d-bar" id="native-3d-stage">
+            <div class="sc-stage3d-bar__copy">
+              <span class="sc-stage3d-pill" data-i18n="stage3d_pill">НАТИВНАЯ 3D-СЦЕНА 120 FPS</span>
+              <h4 class="sc-stage3d-bar__title" data-i18n="stage3d_title">OpenGL ES 3, Skia 2D и WebGL2 в реальном времени + Поиск по коду</h4>
+              <p class="sc-stage3d-bar__desc" data-i18n="stage3d_desc">Запускайте интерактивные 3D-сцены на C++, Java и Web прямо в IDE, изучайте 71 готовый пример (5 3D-демо) + 200 офлайн-шаблонов и ищите по содержимому кода во всём дереве проекта.</p>
+            </div>
+            <a href="../3d/?lang=ru" class="btn btn--ghost btn--sm">
+              <span data-i18n="stage3d_cta">Открыть 3D-сцену</span>
+              <svg aria-hidden="true"><use href="#i-arrow"/></svg>
             </a>
           </div>
         </div>
@@ -1806,6 +1833,6 @@ GET /dsp.wasm       200   application/wasm
   })();
 </script>
 <script>window.__SUPERCODE_STATIC_LANG__="ru";window.__SUPERCODE_STATIC_CANONICAL__="https://supercodeide.app/ru/";</script>
-<script defer src="../i18n_extended.js?v=15524"></script>
+<script defer src="../i18n_extended.js?v=15525"></script>
 </body>
 </html>

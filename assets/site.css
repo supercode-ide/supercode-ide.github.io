@@ -3330,3 +3330,79 @@
     color: #FEF3C7;
     background: rgba(245, 158, 11, 0.30);
   }
+  /* ==================== WAVE-14 3-ENGINE APK + 120FPS 3D STAGE ==================== */
+  .sc-apk-grid--three {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  @media (max-width: 980px) {
+    .sc-apk-grid--three { grid-template-columns: minmax(0, 1fr); }
+  }
+  .sc-apk-card__tag--web {
+    color: #34D399;
+    background: rgba(16, 185, 129, 0.14);
+    border: 1px solid rgba(52, 211, 153, 0.36);
+  }
+  .sc-stage3d-bar {
+    margin-top: 16px;
+    padding: 18px 20px;
+    border-radius: 14px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px 20px;
+    background: linear-gradient(135deg, rgba(56, 189, 248, 0.10) 0%, rgba(167, 139, 250, 0.10) 52%, rgba(245, 196, 81, 0.08) 100%), var(--elev);
+    border: 1px solid rgba(56, 189, 248, 0.30);
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.06);
+  }
+  .sc-stage3d-bar__copy { flex: 1 1 460px; min-width: 0; }
+  .sc-stage3d-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    padding: 3px 10px;
+    border-radius: 999px;
+    font-family: var(--font-mono);
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #38BDF8;
+    background: rgba(56, 189, 248, 0.13);
+    border: 1px solid rgba(56, 189, 248, 0.36);
+    margin-bottom: 8px;
+  }
+  .sc-stage3d-pill::before {
+    content: "";
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: #38BDF8;
+    box-shadow: 0 0 8px rgba(56, 189, 248, 0.90);
+  }
+  .sc-stage3d-bar__title {
+    margin: 0 0 5px;
+    font-size: 1.02rem;
+    font-weight: 700;
+    line-height: 1.32;
+    color: var(--fg);
+  }
+  .sc-stage3d-bar__desc {
+    margin: 0;
+    font-size: 0.875rem;
+    line-height: 1.56;
+    color: var(--fg-2);
+  }
+  .sc-stage3d-bar .btn {
+    flex: none;
+    white-space: nowrap;
+  }
+  .sc-stage3d-bar .btn svg {
+    width: 15px;
+    height: 15px;
+    flex: none;
+  }
+  html.sc-daylight .sc-stage3d-bar {
+    background: linear-gradient(135deg, rgba(56, 189, 248, 0.14) 0%, rgba(167, 139, 250, 0.12) 55%, rgba(245, 196, 81, 0.10) 100%), #1D2537;
+    border-color: rgba(56, 189, 248, 0.42);
+  }

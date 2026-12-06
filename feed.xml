@@ -6,7 +6,15 @@
     <atom:link href="https://supercodeide.app/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Official offline Android IDE guides across Python, C17, C++20, Java 17, JavaScript ES2024, Web/PHP 8.2, SQLite 3.54, Lua 5.4, Linux Shell, Kotlin, Visual Git, and SFTP — available in 32 languages.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 03 Dec 2026 20:30:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 18:00:00 +0000</lastBuildDate>
+    <item>
+      <title>Offline Standalone APK Export (C/C++, Java 17 &amp; HTML5/Web) + 120 FPS Native 3D Stage | SuperCode IDE</title>
+      <link>https://supercodeide.app/#apk-export-spotlight</link>
+      <guid isPermaLink="false">supercode-ide-wave14-apk-web-3d-stage</guid>
+      <category>Major Release</category>
+      <pubDate>Sun, 06 Dec 2026 18:00:00 +0000</pubDate>
+      <description>Build v1+v2 signed standalone Android APKs 100% offline directly from C/C++ (~220 KB, Clang/LLD), Java 17 ART (~45 KB, ECJ+D8, zero JRE), and HTML5/CSS3/JS (~35 KB, native system WebView &amp; WebGL2), plus interactive 120 FPS Native 3D Stage (OpenGL ES 3 / Skia 2D / WebGL2), 71 runnable Code Examples (5 3D demos), 200 offline templates, and Global Code Content Search across 32 languages.</description>
+    </item>
     <item>
       <title>Open 1GB Logs on Android Without OOM — Disk-Backed Paging Architecture | SuperCode IDE</title>
       <link>https://supercodeide.app/articles/open-1gb-log-files-android-without-oom.html</link>

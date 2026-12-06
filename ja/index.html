@@ -157,7 +157,7 @@
         "ratingValue": "4.9",
         "bestRating": "5",
         "worstRating": "1",
-        "ratingCount": "69"
+        "ratingCount": "70"
       },
       "featureList": [
         "AST-aware smart code completion & dual-mode syntax highlighting across 70+ file types",
@@ -170,7 +170,9 @@
         "Adaptive 3-pane workstation for Android Tablets, Chromebooks (ChromeOS), Android Desktop & Android XR with hardware keyboard shortcuts & LCD-calibrated themes",
         "Offline Python local web backend server (http.server / Flask / Bottle on 127.0.0.1) with 1-tap WebRunActivity DevTools preview",
         "100% オフライン C/C++ 単体 Android APK 書き出し（約 220 KB、v1+v2 署名、Skia 2D 対応）",
-        "100% オフライン Java ネイティブ ART APK 書き出し（ECJ + D8、約 45 KB JRE 不要、Activity GUI 対応）"
+        "100% オフライン Java ネイティブ ART APK 書き出し（ECJ + D8、約 45 KB JRE 不要、Activity GUI 対応）",
+        "100% オフライン HTML5/CSS3/JS 単体 Android APK 出力（約 35 KB 標準 WebView・オフライン資産・WebGL2 対応）",
+        "120 FPS ネイティブ 3D ステージ（OpenGL ES 3 / WebGL2）、71 サンプル（3D 5種）、200 オフライン雛形、全文コード検索"
       ],
       "image": "https://supercodeide.app/assets/media/og-hero-ja.png",
       "dateModified": "2026-12-05",
@@ -317,8 +319,8 @@
 }
   </script>
 
-  <link rel="preload" as="style" href="../assets/site.css?v=15524">
-  <link rel="stylesheet" href="../assets/site.css?v=15524">
+  <link rel="preload" as="style" href="../assets/site.css?v=15525">
+  <link rel="stylesheet" href="../assets/site.css?v=15525">
 </head>
 <body data-page="index">
 
@@ -477,7 +479,7 @@
 
         <div class="hero__aside">
           <button type="button" class="sc-hero-video" data-yt-id="C4AcQIV2sk4" aria-label="SuperCode IDE 公式デモを見る">
-            <img class="sc-hero-video__poster" src="../assets/gallery/ja/11_chromebook_ide.webp?v=15524" alt="SuperCode IDE 公式デモを見る" width="1280" height="720" loading="eager" fetchpriority="high" decoding="async">
+            <img class="sc-hero-video__poster" src="../assets/gallery/ja/11_chromebook_ide.webp?v=15525" alt="SuperCode IDE 公式デモを見る" width="1280" height="720" loading="eager" fetchpriority="high" decoding="async">
             <span class="sc-hero-video__scrim" aria-hidden="true"></span>
             <span class="sc-hero-video__play" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="6 4 20 12 6 20 6 4"/></svg></span>
             <span class="sc-hero-video__bar">
@@ -778,7 +780,7 @@
     </div>
     <div class="sc-lb-dots" id="scLbDots"></div>
   </div>
-  <script defer src="../assets/gallery.js?v=15524"></script>
+  <script defer src="../assets/gallery.js?v=15525"></script>
 <!-- SC_REAL_GALLERY_END -->
 
 
@@ -1026,16 +1028,16 @@ GET /dsp.wasm       200   application/wasm
         <div class="sc-apk-spotlight" id="apk-export-spotlight">
           <div class="sc-apk-spotlight__head">
             <div class="sc-apk-spotlight__copy">
-              <span class="sc-apk-pill" data-i18n="apk_eyebrow">新機能 · 100% オフライン Android APK 書き出し</span>
-              <h3 class="sc-apk-spotlight__title" data-i18n="apk_title">C/C++ と Java から単体インストール可能な APK をオフライン生成</h3>
-              <p class="sc-apk-spotlight__lead" data-i18n="apk_lead">スマホ・タブレット・Chromebook 上で完結。コンパイラも JRE も含まない超軽量 v1+v2 署名済み APK（45〜230 KB）を数秒でビルドしてすぐインストール・共有できます。</p>
+              <span class="sc-apk-pill" data-i18n="apk_eyebrow">新機能 · オフライン APK 出力＆120 FPS 3D ステージ</span>
+              <h3 class="sc-apk-spotlight__title" data-i18n="apk_title">C/C++・Java・HTML/Web から単体 APK をオフライン生成＆120 FPS 3D 描画</h3>
+              <p class="sc-apk-spotlight__lead" data-i18n="apk_lead">スマホ・タブレット・Chromebook だけで v1+v2 署名済み超軽量 APK（35〜230 KB・コンパイラ/JRE 非同梱）をビルドし、IDE 内で OpenGL ES 3・Skia 2D・WebGL2 の 3D シーンを即実行。</p>
             </div>
             <a href="https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor&amp;hl=ja-JP&amp;listing=code-editor-pro&amp;referrer=utm_source%3Dsupercode_web%26utm_medium%3Dja%26utm_campaign%3Dcode-editor-pro%26utm_content%3Dindex" target="_blank" rel="noopener" class="btn btn--gold btn--sm">
               <svg class="gp-prism" aria-hidden="true"><use href="#gp-prism"/></svg>
               <span data-i18n="cta_btn">Google Play で入手</span>
             </a>
           </div>
-          <div class="sc-apk-grid">
+          <div class="sc-apk-grid sc-apk-grid--three">
             <a href="cpp-ide.html#apk-export" class="sc-apk-card">
               <div>
                 <div class="sc-apk-card__top">
@@ -1063,6 +1065,31 @@ GET /dsp.wasm       200   application/wasm
                 <span data-i18n="apk_java_cta">Java APK 出力を見る</span>
                 <svg aria-hidden="true"><use href="#i-arrow"/></svg>
               </span>
+            </a>
+            <a href="web-ide.html#apk-export" class="sc-apk-card">
+              <div>
+                <div class="sc-apk-card__top">
+                  <span class="sc-apk-card__tag sc-apk-card__tag--web">HTML5 / JS</span>
+                  <span class="sc-apk-card__metric" data-i18n="apk_web_badge">約 35 KB · システム WebView · PWA</span>
+                </div>
+                <h4 data-i18n="apk_web_title">HTML5 / CSS3 / JS → 単体 WebView APK</h4>
+                <p data-i18n="apk_web_desc">複数ファイルの HTML5・CSS3・JavaScript・Canvas・WebGL2 アプリを約 35 KB の超軽量署名済み APK へオフライン出力。システム標準 WebView と内蔵アセット配信で高速起動します。</p>
+              </div>
+              <span class="sc-apk-card__foot">
+                <span data-i18n="apk_web_cta">HTML APK 出力を見る</span>
+                <svg aria-hidden="true"><use href="#i-arrow"/></svg>
+              </span>
+            </a>
+          </div>
+          <div class="sc-stage3d-bar" id="native-3d-stage">
+            <div class="sc-stage3d-bar__copy">
+              <span class="sc-stage3d-pill" data-i18n="stage3d_pill">120 FPS ネイティブ 3D ステージ</span>
+              <h4 class="sc-stage3d-bar__title" data-i18n="stage3d_title">リアルタイム OpenGL ES 3・Skia 2D・WebGL2 ＆ プロジェクト全文コード検索</h4>
+              <p class="sc-stage3d-bar__desc" data-i18n="stage3d_desc">C++・Java・Web のインタラクティブ 3D 描画を IDE 内で直接実行。71 種の実行サンプル（3D デモ 5 種）＋200 種のオフライン雛形と、ツリー横断のコード内容検索・行ジャンプを搭載。</p>
+            </div>
+            <a href="../3d/?lang=ja" class="btn btn--ghost btn--sm">
+              <span data-i18n="stage3d_cta">3D ステージを起動</span>
+              <svg aria-hidden="true"><use href="#i-arrow"/></svg>
             </a>
           </div>
         </div>
@@ -1806,6 +1833,6 @@ GET /dsp.wasm       200   application/wasm
   })();
 </script>
 <script>window.__SUPERCODE_STATIC_LANG__="ja";window.__SUPERCODE_STATIC_CANONICAL__="https://supercodeide.app/ja/";</script>
-<script defer src="../i18n_extended.js?v=15524"></script>
+<script defer src="../i18n_extended.js?v=15525"></script>
 </body>
 </html>

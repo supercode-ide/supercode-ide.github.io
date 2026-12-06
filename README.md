@@ -13,6 +13,8 @@ Official documentation and interactive product hub for **Code Editor: SuperCode 
 - **Privacy Policy**: [https://supercodeide.app/privacy.html](https://supercodeide.app/privacy.html)
 - **Sister Flagship App (FM Radio: HiFi Radio AM FM)**: [https://hifiradio.app/](https://hifiradio.app/)
 
+- **2026-12-06 Update**: 100% Offline Standalone Android APK Export for **C/C++20 (~220 KB)**, **Java 17 ART (~45 KB)**, and **HTML5/CSS3/JS Standalone APK (~35 KB)** + **120 FPS Native 3D Stage (OpenGL ES 3 / Skia 2D / WebGL2)** + **71 Code Examples (5 3D)** + **200 Offline Templates** + **Global Code Content Search** across all 32 languages.
+
 ## 14 Specialized Engineering Workspaces
 
 - **01 · [Overview](https://supercodeide.app/)** — Native offline code editor and full-stack mobile IDE for Android. Edit GB-scale files, run Python, C17, C++20, Java 17, JavaScript, Lua, Shell, SQL, and local PHP/WASM websites with visual Git and SFTP.
