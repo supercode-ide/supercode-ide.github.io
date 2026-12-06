@@ -395,7 +395,7 @@
   function bindAndroidTutorialDeepLinks(validLang) {
     var hl = PLAY_HL_MAP[validLang] || 'en-US';
     var playFallback = 'https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor&hl=' + hl + '&referrer=utm_source%3Dofficial_web%26utm_medium%3Dtutorial_deeplink';
-    var intentUrl = 'intent://supercode-ide.github.io/tutorial?ref=official_web#Intent;scheme=https;package=com.phoenixglobal.supercodeeditor;S.browser_fallback_url=' + encodeURIComponent(playFallback) + ';end';
+    var intentUrl = 'intent://supercodeide.app/tutorial?ref=official_web#Intent;scheme=https;package=com.phoenixglobal.supercodeeditor;S.browser_fallback_url=' + encodeURIComponent(playFallback) + ';end';
     var ua = (window.navigator && window.navigator.userAgent) ? window.navigator.userAgent : '';
     var isAndroid = /Android/i.test(ua);
     var tutLinks = document.querySelectorAll('[data-supercode-tutorial]');

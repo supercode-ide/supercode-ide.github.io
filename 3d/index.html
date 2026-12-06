@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#090A0F">
+  <meta name="robots" content="noindex, follow">
+  <title>SuperCode IDE &mdash; 120 FPS Native 3D Stage</title>
+  <meta property="og:image" content="https://supercodeide.app/assets/media/og-hero-en.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://supercodeide.app/assets/media/og-hero-en.png">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <style>
+    :root {
+      --bg: #090A0F; --card: #151821; --line-strong: rgba(255, 255, 255, 0.14);
+      --fg: #F5F7FA; --fg-2: #9BA3B4; --gold: #F5C451;
+      --gold-border: rgba(255, 215, 0, 0.32); --gold-border-hover: rgba(255, 215, 0, 0.55);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
+    body {
+      min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 20px;
+      background: radial-gradient(50% 45% at 50% 0%, rgba(245, 196, 81, 0.06), transparent 70%), var(--bg);
+      color: var(--fg);
+      font-family: "Inter", -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Noto Sans Arabic", "Noto Sans Hebrew", system-ui, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+    .launchpad {
+      width: 100%; max-width: 440px; background: var(--card); border: 1px solid var(--line-strong);
+      border-radius: 18px; padding: 28px 24px 24px;
+      box-shadow: 0 28px 64px -16px rgba(0, 0, 0, 0.80), inset 0 1px 0 rgba(255, 255, 255, 0.05);
+    }
+    .lp-top { display: flex; align-items: center; justify-content: space-between; margin-bottom: 22px; }
+    .badge {
+      width: 44px; height: 44px; border-radius: 11px;
+      background: linear-gradient(180deg, #1B1E29 0%, #11131A 100%);
+      border: 1px solid rgba(255, 215, 0, 0.28); display: grid; place-items: center;
+    }
+    .badge svg { width: 26px; height: 26px; }
+    .btn-home-icon {
+      width: 34px; height: 34px; display: grid; place-items: center; border-radius: 8px;
+      background: rgba(255, 255, 255, 0.03); border: 1px solid var(--line-strong);
+      color: var(--fg-2); text-decoration: none; transition: all 0.2s ease;
+    }
+    .btn-home-icon:hover { color: var(--gold); border-color: var(--gold-border); background: rgba(245, 196, 81, 0.08); }
+    h1 { font-size: 1.25rem; font-weight: 600; letter-spacing: -0.02em; line-height: 1.35; margin-bottom: 10px; }
+    p { font-size: 0.92rem; color: var(--fg-2); line-height: 1.65; margin-bottom: 24px; }
+    .actions { display: flex; flex-wrap: wrap; gap: 10px; }
+    .btn-gold {
+      flex: 1 1 auto; height: 42px; padding: 0 18px; border-radius: 10px;
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      background: linear-gradient(180deg, #1A1D27 0%, #11131A 100%);
+      border: 1px solid var(--gold-border); color: var(--fg); font-weight: 600; font-size: 0.875rem; text-decoration: none; white-space: nowrap;
+    }
+    .btn-gold:hover { border-color: var(--gold-border-hover); }
+    .btn-ghost {
+      flex: 1 1 auto; height: 42px; padding: 0 16px; border-radius: 10px;
+      display: inline-flex; align-items: center; justify-content: center; gap: 7px;
+      background: rgba(255, 255, 255, 0.025); border: 1px solid var(--line-strong);
+      color: var(--fg-2); font-weight: 500; font-size: 0.875rem; text-decoration: none; white-space: nowrap;
+    }
+    .btn-ghost:hover { color: var(--fg); background: rgba(255, 255, 255, 0.06); }
+    .gp-prism { width: 15px; height: 15px; flex: none; }
+  </style>
+</head>
+<body>
+  <main class="launchpad">
+    <div class="lp-top">
+      <div class="badge" aria-hidden="true">
+        <svg viewBox="16 12 76 76">
+          <path fill="#FFD700" d="M52,28 L56,28 L56,80 L52,80 Z"/>
+          <path fill="#FF4500" d="M48,54 L30,40 L30,46 L44,54 L30,62 L30,68 Z"/>
+          <path fill="#FF4500" d="M60,54 L78,40 L78,46 L64,54 L78,62 L78,68 Z"/>
+          <path fill="#FFF176" d="M54,22m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0"/>
+        </svg>
+      </div>
+      <a id="lp-home-link" href="../" class="btn-home-icon" aria-label="Official Website" title="Official Website">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M3 10.5L12 3l9 7.5"/><path d="M5 9.5V20a1 1 0 0 0 1 1h4.5v-6h3v6H18a1 1 0 0 0 1-1V9.5"/>
+        </svg>
+      </a>
+    </div>
+    <h1 id="lp-title">Opening SuperCode 3D Stage…</h1>
+    <p id="lp-desc">Launching the interactive 120 FPS native 3D engine showcase inside SuperCode IDE. Don't have the app yet? Get it on Google Play.</p>
+    <div class="actions">
+      <a id="btnOpenApp" class="btn-gold" href="https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor">
+        <span id="lp-open-text">Open in SuperCode IDE</span>
+      </a>
+      <a id="btnPlayStore" class="btn-ghost" href="https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor" target="_blank" rel="noopener">
+        <svg class="gp-prism" viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M3.61 1.814L13.793 12 3.61 22.186a1.7 1.7 0 0 1-.61-1.31V3.124c0-.517.226-.982.61-1.31z"/><path fill="#34A853" d="M17.242 8.551L13.793 12 3.61 1.814c.406-.342.987-.43 1.545-.118l12.087 6.855z"/><path fill="#FBBC05" d="M20.382 10.332c.99.561.99 1.775 0 2.336l-3.14 1.781L13.793 12l3.449-3.449 3.14 1.781z"/><path fill="#EA4335" d="M13.793 12l3.449 3.449-12.087 6.855c-.558.312-1.139.224-1.545-.118L13.793 12z"/></svg>
+        <span id="lp-play-text">Get on Google Play</span>
+      </a>
+    </div>
+  </main>
+  <script>
+    (function () {
+      var T = {"en":{"htmlLang":"en","dir":"ltr","playHl":"en-US","title":"SuperCode IDE \u2014 120 FPS Native 3D Stage","h1":"Opening SuperCode 3D Stage\u2026","desc":"Launching the interactive 120 FPS native 3D engine showcase inside SuperCode IDE. Don't have the app yet? Get it on Google Play.","open":"Open in SuperCode IDE","play":"Get on Google Play","home":"Official Website"},"zh":{"htmlLang":"zh-Hans","dir":"ltr","playHl":"zh-CN","title":"SuperCode IDE \u2014 120 FPS \u539f\u751f 3D \u821e\u53f0","h1":"\u6b63\u5728\u6253\u5f00 SuperCode 3D \u821e\u53f0\u2026","desc":"\u6b63\u5728 SuperCode IDE \u4e2d\u542f\u52a8 120 FPS \u539f\u751f 3D \u4ea4\u4e92\u821e\u53f0\u3002\u5c1a\u672a\u5b89\u88c5\u5e94\u7528\uff1f\u524d\u5f80 Google Play \u4e0b\u8f7d\u3002","open":"\u5728 SuperCode IDE \u4e2d\u6253\u5f00","play":"\u524d\u5f80 Google Play \u4e0b\u8f7d","home":"\u5b98\u65b9\u7f51\u7ad9"},"zh-tw":{"htmlLang":"zh-Hant","dir":"ltr","playHl":"zh-TW","title":"SuperCode IDE \u2014 120 FPS \u539f\u751f 3D \u821e\u53f0","h1":"\u6b63\u5728\u958b\u555f SuperCode 3D \u821e\u53f0\u2026","desc":"\u6b63\u5728 SuperCode IDE \u4e2d\u555f\u52d5 120 FPS \u539f\u751f 3D \u4e92\u52d5\u821e\u53f0\u3002\u5c1a\u672a\u5b89\u88dd\u61c9\u7528\u7a0b\u5f0f\uff1f\u8acb\u524d\u5f80 Google Play \u4e0b\u8f09\u3002","open":"\u5728 SuperCode IDE \u4e2d\u958b\u555f","play":"\u524d\u5f80 Google Play \u4e0b\u8f09","home":"\u5b98\u65b9\u7db2\u7ad9"},"es":{"htmlLang":"es","dir":"ltr","playHl":"es-419","title":"SuperCode IDE \u2014 Escenario 3D Nativo 120 FPS","h1":"Abriendo el Escenario 3D de SuperCode\u2026","desc":"Iniciando la demostraci\u00f3n 3D nativa a 120 FPS dentro de SuperCode IDE. \u00bfA\u00fan no tienes la app? Cons\u00edguela en Google Play.","open":"Abrir en SuperCode IDE","play":"Obtener en Google Play","home":"Sitio web oficial"},"pt":{"htmlLang":"pt-BR","dir":"ltr","playHl":"pt-BR","title":"SuperCode IDE \u2014 Palco 3D Nativo 120 FPS","h1":"Abrindo o Palco 3D do SuperCode\u2026","desc":"Iniciando o palco 3D nativo em 120 FPS no SuperCode IDE. Ainda n\u00e3o tem o app? Baixe no Google Play.","open":"Abrir no SuperCode IDE","play":"Baixar no Google Play","home":"Site oficial"},"ja":{"htmlLang":"ja","dir":"ltr","playHl":"ja-JP","title":"SuperCode IDE \u2014 120 FPS \u30cd\u30a4\u30c6\u30a3\u30d6 3D \u30b9\u30c6\u30fc\u30b8","h1":"SuperCode 3D \u30b9\u30c6\u30fc\u30b8\u3092\u958b\u3044\u3066\u3044\u307e\u3059\u2026","desc":"SuperCode IDE \u5185\u306e 120 FPS \u30cd\u30a4\u30c6\u30a3\u30d6 3D \u30b9\u30c6\u30fc\u30b8\u3092\u8d77\u52d5\u3057\u3066\u3044\u307e\u3059\u3002\u672a\u30a4\u30f3\u30b9\u30c8\u30fc\u30eb\u306e\u5834\u5408\u306f Google Play \u304b\u3089\u5165\u624b\u3067\u304d\u307e\u3059\u3002","open":"SuperCode IDE \u3067\u958b\u304f","play":"Google Play \u3067\u5165\u624b","home":"\u516c\u5f0f\u30b5\u30a4\u30c8"},"ko":{"htmlLang":"ko","dir":"ltr","playHl":"ko-KR","title":"SuperCode IDE \u2014 120 FPS \ub124\uc774\ud2f0\ube0c 3D \uc2a4\ud14c\uc774\uc9c0","h1":"SuperCode 3D \uc2a4\ud14c\uc774\uc9c0\ub97c \uc5ec\ub294 \uc911\u2026","desc":"SuperCode IDE\uc5d0\uc11c 120 FPS \ub124\uc774\ud2f0\ube0c 3D \uc2a4\ud14c\uc774\uc9c0\ub97c \uc2e4\ud589\ud558\uace0 \uc788\uc2b5\ub2c8\ub2e4. \uc544\uc9c1 \uc571\uc774 \uc5c6\uc73c\uc2e0\uac00\uc694? Google Play\uc5d0\uc11c \ub2e4\uc6b4\ub85c\ub4dc\ud558\uc138\uc694.","open":"SuperCode IDE\uc5d0\uc11c \uc5f4\uae30","play":"Google Play\uc5d0\uc11c \ub2e4\uc6b4\ub85c\ub4dc","home":"\uacf5\uc2dd \uc6f9\uc0ac\uc774\ud2b8"},"de":{"htmlLang":"de","dir":"ltr","playHl":"de-DE","title":"SuperCode IDE \u2014 Native 120-FPS-3D-B\u00fchne","h1":"SuperCode 3D-B\u00fchne wird ge\u00f6ffnet\u2026","desc":"Die interaktive 120-FPS-3D-B\u00fchne wird in SuperCode IDE gestartet. App noch nicht installiert? Jetzt bei Google Play laden.","open":"In SuperCode IDE \u00f6ffnen","play":"Bei Google Play laden","home":"Offizielle Website"},"fr":{"htmlLang":"fr","dir":"ltr","playHl":"fr-FR","title":"SuperCode IDE \u2014 Sc\u00e8ne 3D Native 120 FPS","h1":"Ouverture de la sc\u00e8ne 3D SuperCode\u2026","desc":"Lancement de la sc\u00e8ne 3D native 120 FPS dans SuperCode IDE. Pas encore l'application ? T\u00e9l\u00e9chargez-la sur Google Play.","open":"Ouvrir dans SuperCode IDE","play":"T\u00e9l\u00e9charger sur Google Play","home":"Site officiel"},"ru":{"htmlLang":"ru","dir":"ltr","playHl":"ru-RU","title":"SuperCode IDE \u2014 \u041d\u0430\u0442\u0438\u0432\u043d\u0430\u044f 3D-\u0441\u0446\u0435\u043d\u0430 120 FPS","h1":"\u041e\u0442\u043a\u0440\u044b\u0442\u0438\u0435 3D-\u0441\u0446\u0435\u043d\u044b SuperCode\u2026","desc":"\u0417\u0430\u043f\u0443\u0441\u043a \u0438\u043d\u0442\u0435\u0440\u0430\u043a\u0442\u0438\u0432\u043d\u043e\u0439 \u043d\u0430\u0442\u0438\u0432\u043d\u043e\u0439 3D-\u0441\u0446\u0435\u043d\u044b 120 FPS \u0432 SuperCode IDE. \u0415\u0449\u0451 \u043d\u0435\u0442 \u043f\u0440\u0438\u043b\u043e\u0436\u0435\u043d\u0438\u044f? \u0421\u043a\u0430\u0447\u0430\u0439\u0442\u0435 \u0432 Google Play.","open":"\u041e\u0442\u043a\u0440\u044b\u0442\u044c \u0432 SuperCode IDE","play":"\u0421\u043a\u0430\u0447\u0430\u0442\u044c \u0432 Google Play","home":"\u041e\u0444\u0438\u0446\u0438\u0430\u043b\u044c\u043d\u044b\u0439 \u0441\u0430\u0439\u0442"},"hi":{"htmlLang":"hi","dir":"ltr","playHl":"hi-IN","title":"SuperCode IDE \u2014 120 FPS Native 3D Stage","h1":"Opening SuperCode 3D Stage\u2026","desc":"Launching the interactive 120 FPS native 3D engine showcase inside SuperCode IDE. Don't have the app yet? Get it on Google Play.","open":"SuperCode IDE \u092e\u0947\u0902 \u0916\u094b\u0932\u0947\u0902","play":"Google Play \u092a\u0930 \u092a\u093e\u090f\u0902","home":"\u0906\u0927\u093f\u0915\u093e\u0930\u093f\u0915 \u0935\u0947\u092c\u0938\u093e\u0907\u091f"},"id":{"htmlLang":"id","dir":"ltr","playHl":"id","title":"SuperCode IDE \u2014 120 FPS Native 3D Stage","h1":"Opening SuperCode 3D Stage\u2026","desc":"Launching the interactive 120 FPS native 3D engine showcase inside SuperCode IDE. Don't have the app yet? Get it on Google Play.","open":"Buka di SuperCode IDE","play":"Dapatkan di Google Play","home":"Situs Web Resmi"},"it":{"htmlLang":"it","dir":"ltr","playHl":"it-IT","title":"SuperCode IDE \u2014 120 FPS Native 3D Stage","h1":"Opening SuperCode 3D Stage\u2026","desc":"Launching the interactive 120 FPS native 3D engine showcase inside SuperCode IDE. Don't have the app yet? Get it on Google Play.","open":"Apri in SuperCode IDE","play":"Scarica su Google Play","home":"Sito ufficiale"},"vi":{"htmlLang":"vi","dir":"ltr","playHl":"vi","title":"SuperCode IDE \u2014 120 FPS Native 3D Stage","h1":"Opening SuperCode 3D Stage\u2026","desc":"Launching the interactive 120 FPS native 3D engine showcase inside SuperCode IDE. Don't have the app yet? Get it on Google Play.","open":"M\u1edf trong SuperCode IDE","play":"T\u1ea3i tr\u00ean Google Play","home":"Trang ch\u1ee7 ch\u00ednh th\u1ee9c"},"th":{"htmlLang":"th","dir":"ltr","playHl":"th","title":"SuperCode IDE \u2014 120 FPS Native 3D Stage","h1":"Opening SuperCode 3D Stage\u2026","desc":"Launching the interactive 120 FPS native 3D engine showcase inside SuperCode IDE. Don't have the app yet? Get it on Google Play.","open":"\u0e40\u0e1b\u0e34\u0e14\u0e43\u0e19 SuperCode IDE","play":"\u0e14\u0e32\u0e27\u0e19\u0e4c\u0e42\u0e2b\u0e25\u0e14\u0e1a\u0e19 Google Play","home":"\u0e40\u0e27\u0e47\u0e1a\u0e44\u0e0b\u0e15\u0e4c\u0e17\u0e32\u0e07\u0e01\u0e32\u0e23"},"tr":{"htmlLang":"tr","dir":"ltr","playHl":"tr-TR","title":"SuperCode IDE \u2014 120 FPS Native 3D Stage","h1":"Opening SuperCode 3D Stage\u2026","desc":"Launching the interactive 120 FPS native 3D engine showcase inside SuperCode IDE. Don't have the app yet? Get it on Google Play.","open":"SuperCode IDE'de A\u00e7","play":"Google Play'den \u0130ndir","home":"Resmi Web Sitesi"},"ar":{"htmlLang":"ar","dir":"rtl","playHl":"ar","title":"SuperCode IDE \u2014 120 FPS Native 3D Stage","h1":"Opening SuperCode 3D Stage\u2026","desc":"Launching the interactive 120 FPS native 3D engine showcase inside SuperCode IDE. Don't have the app yet? Get it on Google Play.","open":"\u0641\u062a\u062d \u0641\u064a SuperCode IDE","play":"\u062a\u0646\u0632\u064a\u0644 \u0645\u0646 Google Play","home":"\u0627\u0644\u0645\u0648\u0642\u0639 \u0627\u0644\u0631\u0633\u0645\u064a"},"pl":{"htmlLang":"pl","dir":"ltr","playHl":"pl-PL","title":"SuperCode IDE \u2014 120 FPS Native 3D Stage","h1":"Opening SuperCode 3D Stage\u2026","desc":"Launching the interactive 120 FPS native 3D engine showcase inside SuperCode IDE. Don't have the app yet? Get it on Google Play.","open":"Otw\u00f3rz w SuperCode IDE","play":"Pobierz z Google Play","home":"Oficjalna strona"},"nl":{"htmlLang":"nl","dir":"ltr","playHl":"nl-NL","title":"SuperCode IDE \u2014 120 FPS Native 3D Stage","h1":"Opening SuperCode 3D Stage\u2026","desc":"Launching the interactive 120 FPS native 3D engine showcase inside SuperCode IDE. Don't have the app yet? Get it on Google Play.","open":"Openen in SuperCode IDE","play":"Download op Google Play","home":"Offici\u00eble website"},"sv":{"htmlLang":"sv","dir":"ltr","playHl":"sv-SE","title":"SuperCode IDE \u2014 120 FPS Native 3D Stage","h1":"Opening SuperCode 3D Stage\u2026","desc":"Launching the interactive 120 FPS native 3D engine showcase inside SuperCode IDE. Don't have the app yet? Get it on Google Play.","open":"\u00d6ppna i SuperCode IDE","play":"H\u00e4mta p\u00e5 Google Play","home":"Officiell webbplats"},"nb":{"htmlLang":"nb","dir":"ltr","playHl":"no-NO","title":"SuperCode IDE \u2014 120 FPS Native 3D Stage","h1":"Opening SuperCode 3D Stage\u2026","desc":"Launching the interactive 120 FPS native 3D engine showcase inside SuperCode IDE. Don't have the app yet? Get it on Google Play.","open":"\u00c5pne i SuperCode IDE","play":"Last ned p\u00e5 Google Play","home":"Offisiell nettside"},"da":{"htmlLang":"da","dir":"ltr","playHl":"da-DK","title":"SuperCode IDE \u2014 120 FPS Native 3D Stage","h1":"Opening SuperCode 3D Stage\u2026","desc":"Launching the interactive 120 FPS native 3D engine showcase inside SuperCode IDE. Don't have the app yet? Get it on Google Play.","open":"\u00c5bn i SuperCode IDE","play":"Hent p\u00e5 Google Play","home":"Officielt website"},"fi":{"htmlLang":"fi","dir":"ltr","playHl":"fi-FI","title":"SuperCode IDE \u2014 120 FPS Native 3D Stage","h1":"Opening SuperCode 3D Stage\u2026","desc":"Launching the interactive 120 FPS native 3D engine showcase inside SuperCode IDE. Don't have the app yet? Get it on Google Play.","open":"Avaa SuperCode IDE:ss\u00e4","play":"Lataa Google Playsta","home":"Virallinen verkkosivusto"},"cs":{"htmlLang":"cs","dir":"ltr","playHl":"cs-CZ","title":"SuperCode IDE \u2014 120 FPS Native 3D Stage","h1":"Opening SuperCode 3D Stage\u2026","desc":"Launching the interactive 120 FPS native 3D engine showcase inside SuperCode IDE. Don't have the app yet? Get it on Google Play.","open":"Otev\u0159\u00edt v SuperCode IDE","play":"St\u00e1hnout na Google Play","home":"Ofici\u00e1ln\u00ed web"},"uk":{"htmlLang":"uk","dir":"ltr","playHl":"uk","title":"SuperCode IDE \u2014 120 FPS Native 3D Stage","h1":"Opening SuperCode 3D Stage\u2026","desc":"Launching the interactive 120 FPS native 3D engine showcase inside SuperCode IDE. Don't have the app yet? Get it on Google Play.","open":"\u0412\u0456\u0434\u043a\u0440\u0438\u0442\u0438 \u0432 SuperCode IDE","play":"\u0417\u0430\u0432\u0430\u043d\u0442\u0430\u0436\u0438\u0442\u0438 \u0432 Google Play","home":"\u041e\u0444\u0456\u0446\u0456\u0439\u043d\u0438\u0439 \u0441\u0430\u0439\u0442"},"ro":{"htmlLang":"ro","dir":"ltr","playHl":"ro","title":"SuperCode IDE \u2014 120 FPS Native 3D Stage","h1":"Opening SuperCode 3D Stage\u2026","desc":"Launching the interactive 120 FPS native 3D engine showcase inside SuperCode IDE. Don't have the app yet? Get it on Google Play.","open":"Deschide \u00een SuperCode IDE","play":"Descarc\u0103 de pe Google Play","home":"Site oficial"},"hu":{"htmlLang":"hu","dir":"ltr","playHl":"hu-HU","title":"SuperCode IDE \u2014 120 FPS Native 3D Stage","h1":"Opening SuperCode 3D Stage\u2026","desc":"Launching the interactive 120 FPS native 3D engine showcase inside SuperCode IDE. Don't have the app yet? Get it on Google Play.","open":"Megnyit\u00e1s a SuperCode IDE-ben","play":"Let\u00f6lt\u00e9s a Google Playr\u0151l","home":"Hivatalos weboldal"},"el":{"htmlLang":"el","dir":"ltr","playHl":"el-GR","title":"SuperCode IDE \u2014 120 FPS Native 3D Stage","h1":"Opening SuperCode 3D Stage\u2026","desc":"Launching the interactive 120 FPS native 3D engine showcase inside SuperCode IDE. Don't have the app yet? Get it on Google Play.","open":"\u0386\u03bd\u03bf\u03b9\u03b3\u03bc\u03b1 \u03c3\u03c4\u03bf SuperCode IDE","play":"\u039b\u03ae\u03c8\u03b7 \u03c3\u03c4\u03bf Google Play","home":"\u0395\u03c0\u03af\u03c3\u03b7\u03bc\u03bf\u03c2 \u0399\u03c3\u03c4\u03cc\u03c4\u03bf\u03c0\u03bf\u03c2"},"he":{"htmlLang":"he","dir":"rtl","playHl":"iw-IL","title":"SuperCode IDE \u2014 120 FPS Native 3D Stage","h1":"Opening SuperCode 3D Stage\u2026","desc":"Launching the interactive 120 FPS native 3D engine showcase inside SuperCode IDE. Don't have the app yet? Get it on Google Play.","open":"\u05e4\u05ea\u05d7 \u05d1-SuperCode IDE","play":"\u05d4\u05d5\u05e8\u05d3\u05d4 \u05d1-Google Play","home":"\u05d4\u05d0\u05ea\u05e8 \u05d4\u05e8\u05e9\u05de\u05d9"},"ms":{"htmlLang":"ms","dir":"ltr","playHl":"ms","title":"SuperCode IDE \u2014 120 FPS Native 3D Stage","h1":"Opening SuperCode 3D Stage\u2026","desc":"Launching the interactive 120 FPS native 3D engine showcase inside SuperCode IDE. Don't have the app yet? Get it on Google Play.","open":"Buka dalam SuperCode IDE","play":"Dapatkan di Google Play","home":"Laman Web Rasmi"},"tl":{"htmlLang":"fil","dir":"ltr","playHl":"fil","title":"SuperCode IDE \u2014 120 FPS Native 3D Stage","h1":"Opening SuperCode 3D Stage\u2026","desc":"Launching the interactive 120 FPS native 3D engine showcase inside SuperCode IDE. Don't have the app yet? Get it on Google Play.","open":"Buksan sa SuperCode IDE","play":"Kunin sa Google Play","home":"Opisyal na Website"},"bn":{"htmlLang":"bn","dir":"ltr","playHl":"bn-BD","title":"SuperCode IDE \u2014 120 FPS Native 3D Stage","h1":"Opening SuperCode 3D Stage\u2026","desc":"Launching the interactive 120 FPS native 3D engine showcase inside SuperCode IDE. Don't have the app yet? Get it on Google Play.","open":"SuperCode IDE-\u09a4\u09c7 \u0996\u09c1\u09b2\u09c1\u09a8","play":"Google Play-\u09a4\u09c7 \u09aa\u09be\u09a8","home":"\u0985\u09ab\u09bf\u09b6\u09bf\u09af\u09bc\u09be\u09b2 \u0993\u09af\u09bc\u09c7\u09ac\u09b8\u09be\u0987\u099f"}};
+      function norm(raw) {
+        if (!raw) return '';
+        var l = String(raw).toLowerCase().trim().replace(/_/g, '-');
+        if (T[l]) return l;
+        if (l.indexOf('zh-tw') === 0 || l.indexOf('zh-hk') === 0 || l.indexOf('zh-mo') === 0 || l.indexOf('zh-hant') === 0) return 'zh-tw';
+        if (l.indexOf('zh') === 0) return 'zh';
+        if (l.indexOf('iw') === 0 || l.indexOf('he') === 0) return 'he';
+        if (l.indexOf('no') === 0 || l.indexOf('nb') === 0 || l.indexOf('nn') === 0) return 'nb';
+        if (l.indexOf('fil') === 0 || l.indexOf('tl') === 0) return 'tl';
+        if (l.indexOf('in') === 0 || l.indexOf('id') === 0) return 'id';
+        var p = l.split('-')[0];
+        return T[p] ? p : '';
+      }
+      var params = new URLSearchParams(window.location.search);
+      var lang = norm(params.get('lang'));
+      if (!lang) { try { lang = norm(localStorage.getItem('supercode_user_lang_v4')); } catch (e) {} }
+      if (!lang && navigator) {
+        var ls = navigator.languages || [navigator.language || 'en'];
+        for (var i = 0; i < ls.length; i++) { lang = norm(ls[i]); if (lang) break; }
+      }
+      lang = lang || 'en';
+      var d = T[lang] || T.en;
+      document.documentElement.lang = d.htmlLang;
+      document.documentElement.dir = d.dir;
+      document.title = d.title;
+      document.getElementById('lp-title').textContent = d.h1;
+      document.getElementById('lp-desc').textContent = d.desc;
+      document.getElementById('lp-open-text').textContent = d.open;
+      document.getElementById('lp-play-text').textContent = d.play;
+      var homeLink = document.getElementById('lp-home-link');
+      homeLink.setAttribute('href', lang === 'en' ? '../' : ('../' + lang + '/'));
+      homeLink.setAttribute('aria-label', d.home);
+      homeLink.setAttribute('title', d.home);
+      var fallback = 'https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor&hl=' + d.playHl + '&referrer=utm_source%3Dofficial_web%26utm_medium%3D3d_stage_launchpad';
+      var intentUrl = 'intent://supercodeide.app/3d?ref=launchpad#Intent;scheme=https;package=com.phoenixglobal.supercodeeditor;S.browser_fallback_url=' + encodeURIComponent(fallback) + ';end';
+      document.getElementById('btnPlayStore').setAttribute('href', fallback);
+      var openBtn = document.getElementById('btnOpenApp');
+      if (/Android/i.test(navigator.userAgent || '')) {
+        openBtn.setAttribute('href', intentUrl);
+        window.location.replace(intentUrl);
+      } else {
+        openBtn.setAttribute('href', fallback);
+      }
+    })();
+  </script>
+</body>
+</html>

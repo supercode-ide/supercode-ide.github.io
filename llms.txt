@@ -144,6 +144,6 @@
 - [বাংলা (bn)](https://supercodeide.app/bn/) · [Articles](https://supercodeide.app/bn/articles/)
 
 ## Legal, Privacy & Sister Flagship App
-- [Privacy Policy & Compliance Disclosures](https://supercodeide.app/privacy.html): Official privacy policy, Google Play Data Safety & AdMob EUUCP disclosures for `com.phoenixglobal.supercodeeditor`. Contact: support@supercodeide.app / phoenixglobalstudios@gmail.com.
+- [Privacy Policy & Compliance Disclosures](https://supercodeide.app/privacy.html): Official privacy policy, Google Play Data Safety & AdMob EUUCP disclosures for `com.phoenixglobal.supercodeeditor`. Contact: support@supercodeide.app.
 - [FM Radio: HiFi Radio AM FM Official Website](https://hifiradio.app/): Sister flagship app by Phoenix Global Studios — zero-install browser analog AM/FM tuner, 50,000+ global stations, 32-band HiFi DSP EQ, offline FLAC player, Wear OS 5, Android Auto & 100% on-device AI bilingual radio subtitles.
 - [FM Radio: HiFi Radio AM FM on Google Play](https://play.google.com/store/apps/details?id=com.hifiradio.fmradio): Android, Wear OS 5, Android Auto, Chromebook & Android XR (`com.hifiradio.fmradio`).

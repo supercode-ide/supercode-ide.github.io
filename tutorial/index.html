@@ -130,7 +130,7 @@
       homeLink.setAttribute('aria-label', d.home);
       homeLink.setAttribute('title', d.home);
       var fallback = 'https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor&hl=' + d.playHl + '&referrer=utm_source%3Dofficial_web%26utm_medium%3Dtutorial_launchpad';
-      var intentUrl = 'intent://supercode-ide.github.io/tutorial?ref=launchpad#Intent;scheme=https;package=com.phoenixglobal.supercodeeditor;S.browser_fallback_url=' + encodeURIComponent(fallback) + ';end';
+      var intentUrl = 'intent://supercodeide.app/tutorial?ref=launchpad#Intent;scheme=https;package=com.phoenixglobal.supercodeeditor;S.browser_fallback_url=' + encodeURIComponent(fallback) + ';end';
       document.getElementById('btnPlayStore').setAttribute('href', fallback);
       var openBtn = document.getElementById('btnOpenApp');
       if (/Android/i.test(navigator.userAgent || '')) {
