@@ -1,0 +1,796 @@
+<!DOCTYPE html>
+<html lang="da" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover">
+  <meta name="theme-color" content="#090A0F">
+  <meta name="color-scheme" content="only dark">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <title>SuperCode IDE Komplet Vejledning — AI-Copilot, 3D-Scene, APK-Eksport, Git &amp; SFTP</title>
+  <meta name="description" content="Trin-for-trin begynderguide til SuperCode IDE på Android: gratis AI-nøgler på 60s, 5-sprogs 120 FPS 3D-scene, offline APK-bygning uden PC, visuel Git og FTP/SFTP/FTPS.">
+  <link rel="canonical" href="https://supercodeide.app/da/guide/">
+  <link rel="alternate" hreflang="x-default" href="https://supercodeide.app/guide/">
+  <link rel="alternate" hreflang="en" href="https://supercodeide.app/guide/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://supercodeide.app/zh/guide/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://supercodeide.app/zh-tw/guide/">
+  <link rel="alternate" hreflang="ja" href="https://supercodeide.app/ja/guide/">
+  <link rel="alternate" hreflang="ko" href="https://supercodeide.app/ko/guide/">
+  <link rel="alternate" hreflang="es" href="https://supercodeide.app/es/guide/">
+  <link rel="alternate" hreflang="pt-BR" href="https://supercodeide.app/pt/guide/">
+  <link rel="alternate" hreflang="pt" href="https://supercodeide.app/pt/guide/">
+  <link rel="alternate" hreflang="fr" href="https://supercodeide.app/fr/guide/">
+  <link rel="alternate" hreflang="de" href="https://supercodeide.app/de/guide/">
+  <link rel="alternate" hreflang="ru" href="https://supercodeide.app/ru/guide/">
+  <link rel="alternate" hreflang="it" href="https://supercodeide.app/it/guide/">
+  <link rel="alternate" hreflang="hi" href="https://supercodeide.app/hi/guide/">
+  <link rel="alternate" hreflang="id" href="https://supercodeide.app/id/guide/">
+  <link rel="alternate" hreflang="vi" href="https://supercodeide.app/vi/guide/">
+  <link rel="alternate" hreflang="th" href="https://supercodeide.app/th/guide/">
+  <link rel="alternate" hreflang="tr" href="https://supercodeide.app/tr/guide/">
+  <link rel="alternate" hreflang="ar" href="https://supercodeide.app/ar/guide/">
+  <link rel="alternate" hreflang="pl" href="https://supercodeide.app/pl/guide/">
+  <link rel="alternate" hreflang="nl" href="https://supercodeide.app/nl/guide/">
+  <link rel="alternate" hreflang="sv" href="https://supercodeide.app/sv/guide/">
+  <link rel="alternate" hreflang="nb" href="https://supercodeide.app/nb/guide/">
+  <link rel="alternate" hreflang="da" href="https://supercodeide.app/da/guide/">
+  <link rel="alternate" hreflang="fi" href="https://supercodeide.app/fi/guide/">
+  <link rel="alternate" hreflang="cs" href="https://supercodeide.app/cs/guide/">
+  <link rel="alternate" hreflang="uk" href="https://supercodeide.app/uk/guide/">
+  <link rel="alternate" hreflang="ro" href="https://supercodeide.app/ro/guide/">
+  <link rel="alternate" hreflang="hu" href="https://supercodeide.app/hu/guide/">
+  <link rel="alternate" hreflang="el" href="https://supercodeide.app/el/guide/">
+  <link rel="alternate" hreflang="he" href="https://supercodeide.app/he/guide/">
+  <link rel="alternate" hreflang="ms" href="https://supercodeide.app/ms/guide/">
+  <link rel="alternate" hreflang="fil" href="https://supercodeide.app/tl/guide/">
+  <link rel="alternate" hreflang="bn" href="https://supercodeide.app/bn/guide/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="SuperCode IDE">
+  <meta property="og:title" content="SuperCode IDE Komplet Vejledning — AI-Copilot, 3D-Scene, APK-Eksport, Git &amp; SFTP">
+  <meta property="og:description" content="Trin-for-trin begynderguide til SuperCode IDE på Android: gratis AI-nøgler på 60s, 5-sprogs 120 FPS 3D-scene, offline APK-bygning uden PC, visuel Git og FTP/SFTP/FTPS.">
+  <meta property="og:url" content="https://supercodeide.app/da/guide/">
+  <meta property="og:image" content="https://supercodeide.app/assets/media/og-hero-en.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="SuperCode IDE Komplet Vejledning — AI-Copilot, 3D-Scene, APK-Eksport, Git &amp; SFTP">
+  <meta name="twitter:description" content="Trin-for-trin begynderguide til SuperCode IDE på Android: gratis AI-nøgler på 60s, 5-sprogs 120 FPS 3D-scene, offline APK-bygning uden PC, visuel Git og FTP/SFTP/FTPS.">
+  <meta name="twitter:image" content="https://supercodeide.app/assets/media/og-hero-en.png">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48x48.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <script>if(/SamsungBrowser/i.test(navigator.userAgent)){document.documentElement.classList.add('is-samsung');}</script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "headline": "SuperCode IDE Komplet Vejledning — AI-Copilot, 3D-Scene, APK-Eksport, Git & SFTP",
+  "description": "Trin-for-trin begynderguide til SuperCode IDE på Android: gratis AI-nøgler på 60s, 5-sprogs 120 FPS 3D-scene, offline APK-bygning uden PC, visuel Git og FTP/SFTP/FTPS.",
+  "inLanguage": "da",
+  "url": "https://supercodeide.app/da/guide/",
+  "dateModified": "2026-12-08",
+  "author": {
+    "@type": "Organization",
+    "name": "Phoenix Global Studios",
+    "url": "https://supercodeide.app"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "SuperCode IDE",
+    "url": "https://supercodeide.app"
+  },
+  "about": {
+    "@type": "SoftwareApplication",
+    "name": "SuperCode IDE",
+    "operatingSystem": "Android 8.0+, ChromeOS"
+  }
+}
+  </script>
+  <style>
+:root {
+  color-scheme: only dark;
+  forced-color-adjust: none;
+  --bg: #090A0F;
+  --bg-alt: #0D1018;
+  --surface: #141824;
+  --card: #171C2A;
+  --card-hover: #1E2436;
+  --well: #0E111A;
+  --elev: #1A2030;
+  --line: #262D40;
+  --line-strong: #37415C;
+  --fg: #F5F7FA;
+  --fg-2: #C8D0DF;
+  --fg-3: #99A3B8;
+  --fg-4: #727D95;
+  --gold: #F5C451;
+  --gold-border: rgba(245, 196, 81, 0.36);
+  --gold-border-hover: rgba(245, 196, 81, 0.65);
+  --gold-soft: rgba(245, 196, 81, 0.10);
+  --emerald: #34D399;
+  --emerald-soft: rgba(52, 211, 153, 0.12);
+  --sky: #38BDF8;
+  --sky-soft: rgba(56, 189, 248, 0.12);
+  --violet: #A78BFA;
+  --violet-soft: rgba(167, 139, 250, 0.12);
+  --amber: #FBBF24;
+  --rose: #FB7185;
+  --rose-soft: rgba(251, 113, 133, 0.12);
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "PingFang TC", "Hiragino Sans GB", "Microsoft YaHei UI", "Noto Sans SC", "Noto Sans TC", "Noto Sans JP", "Noto Sans KR", "Noto Sans Arabic", "Noto Sans Hebrew", "Noto Sans Thai", "Noto Sans Devanagari", "Noto Sans Bengali", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", "SF Mono", "Cascadia Code", ui-monospace, Menlo, Consolas, monospace;
+  --topbar-h: 58px;
+  --maxw: 1080px;
+  --r-sm: 10px;
+  --r-md: 14px;
+  --r-lg: 20px;
+}
+html.is-samsung { --surface: #171D2C; --card: #1C2336; --line: #333D58; --line-strong: #485578; }
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 118px;
+  background: var(--bg);
+  color: var(--fg-2);
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 1.68;
+  -webkit-font-smoothing: antialiased;
+}
+body {
+  min-height: 100vh;
+  background:
+    radial-gradient(65% 36% at 50% 0%, rgba(245, 196, 81, 0.08), transparent 72%),
+    radial-gradient(45% 28% at 92% 18%, rgba(56, 189, 248, 0.06), transparent 70%),
+    var(--bg);
+}
+a { color: var(--gold); text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+  font-family: var(--font-mono);
+  font-size: 0.85em;
+  background: var(--well);
+  color: #FCE39A;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 2px 6px;
+  word-break: break-word;
+}
+.read-bar { position: fixed; top: 0; inset-inline: 0; height: 2.5px; z-index: 200; pointer-events: none; }
+.read-bar__fill { width: 0; height: 100%; background: linear-gradient(90deg, #C89E36, #F5C451, #FFF176); transition: width 0.08s linear; }
+
+/* Sticky Topbar */
+.topbar {
+  position: sticky; top: 0; z-index: 120;
+  height: var(--topbar-h);
+  background: rgba(9, 10, 15, 0.86);
+  backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);
+  border-bottom: 1px solid var(--line);
+}
+.topbar__inner {
+  max-width: var(--maxw); margin: 0 auto; height: 100%;
+  padding: 0 clamp(14px, 3.5vw, 28px);
+  display: flex; align-items: center; justify-content: space-between; gap: 10px;
+}
+.brand { display: inline-flex; align-items: center; gap: 10px; color: var(--fg); font-weight: 700; font-size: 0.98rem; letter-spacing: -0.02em; text-decoration: none; }
+.brand:hover { text-decoration: none; color: var(--gold); }
+.brand__icon {
+  width: 34px; height: 34px; border-radius: 9px;
+  background: linear-gradient(180deg, #1B1E29, #11131A);
+  border: 1px solid var(--gold-border);
+  display: grid; place-items: center; flex: none;
+}
+.brand__icon svg { width: 21px; height: 21px; }
+.topbar__right { display: flex; align-items: center; gap: 8px; }
+.lang-select {
+  appearance: none; -webkit-appearance: none;
+  background: var(--elev); color: var(--fg);
+  border: 1px solid var(--line-strong); border-radius: 9px;
+  padding: 6px 10px; font-size: 0.82rem; font-weight: 500;
+  font-family: var(--font-sans); cursor: pointer; max-width: 140px;
+}
+.lang-select:focus { outline: none; border-color: var(--gold); }
+.btn-play-top {
+  display: inline-flex; align-items: center; gap: 6px;
+  height: 34px; padding: 0 12px; border-radius: 9px;
+  background: linear-gradient(180deg, #252013, #17140C);
+  border: 1px solid var(--gold-border); color: var(--gold);
+  font-size: 0.82rem; font-weight: 600; white-space: nowrap; text-decoration: none;
+}
+.btn-play-top:hover { border-color: var(--gold-border-hover); text-decoration: none; }
+
+/* Sticky Chapter Strip */
+.subnav {
+  position: sticky; top: var(--topbar-h); z-index: 105;
+  background: rgba(13, 16, 24, 0.90);
+  backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--line);
+}
+.subnav__inner {
+  max-width: var(--maxw); margin: 0 auto;
+  padding: 9px clamp(14px, 3.5vw, 28px);
+  display: flex; align-items: center; gap: 8px;
+  overflow-x: auto; scrollbar-width: none;
+}
+.subnav__inner::-webkit-scrollbar { display: none; }
+.nav-pill {
+  flex: none; display: inline-flex; align-items: center; gap: 6px;
+  padding: 6px 13px; border-radius: 999px;
+  background: var(--surface); border: 1px solid var(--line);
+  color: var(--fg-2); font-size: 0.82rem; font-weight: 600;
+  text-decoration: none; transition: all 0.18s ease;
+}
+.nav-pill:hover, .nav-pill.is-active {
+  background: var(--gold-soft); border-color: var(--gold-border);
+  color: var(--gold); text-decoration: none;
+}
+
+/* Main Container */
+.wrap { max-width: var(--maxw); margin: 0 auto; padding: 0 clamp(14px, 3.5vw, 28px); }
+
+/* Hero */
+.hero { padding: clamp(28px, 5vw, 54px) 0 clamp(24px, 4vw, 38px); }
+.hero__eyebrow {
+  display: inline-flex; align-items: center; gap: 8px;
+  padding: 5px 12px; border-radius: 999px;
+  background: var(--gold-soft); border: 1px solid var(--gold-border);
+  color: var(--gold); font-size: 0.78rem; font-weight: 700; letter-spacing: 0.02em;
+  margin-bottom: 16px;
+}
+.hero h1 {
+  color: var(--fg); font-size: clamp(1.75rem, 4.4vw, 2.75rem);
+  font-weight: 800; line-height: 1.18; letter-spacing: -0.028em; margin-bottom: 14px;
+}
+.hero__sub { font-size: clamp(0.96rem, 1.8vw, 1.12rem); color: var(--fg-3); max-width: 780px; margin-bottom: 24px; }
+.quick-grid {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+  gap: 12px;
+}
+.qcard {
+  display: flex; flex-direction: column; gap: 5px;
+  padding: 15px 16px; border-radius: var(--r-md);
+  background: var(--card); border: 1px solid var(--line);
+  color: var(--fg); text-decoration: none; transition: all 0.2s ease;
+}
+.qcard:hover { border-color: var(--gold-border); background: var(--card-hover); transform: translateY(-2px); text-decoration: none; }
+.qcard__ico { font-size: 1.35rem; line-height: 1; margin-bottom: 2px; }
+.qcard__title { font-weight: 700; font-size: 0.94rem; color: var(--fg); }
+.qcard__desc { font-size: 0.80rem; color: var(--fg-3); line-height: 1.45; }
+
+/* Section Blocks */
+.chapter {
+  padding: clamp(28px, 4.5vw, 44px) 0;
+  border-top: 1px solid var(--line);
+}
+.chapter__head { margin-bottom: 22px; }
+.chapter__tag {
+  display: inline-flex; align-items: center; gap: 6px;
+  padding: 3px 10px; border-radius: 6px;
+  font-family: var(--font-mono); font-size: 0.75rem; font-weight: 700;
+  background: var(--surface); border: 1px solid var(--line-strong); color: var(--gold);
+  margin-bottom: 10px;
+}
+.chapter h2 {
+  color: var(--fg); font-size: clamp(1.38rem, 3vw, 1.95rem);
+  font-weight: 800; letter-spacing: -0.022em; line-height: 1.25; margin-bottom: 8px;
+}
+.chapter__lead { color: var(--fg-3); font-size: 0.97rem; max-width: 820px; }
+
+/* Callout Banner */
+.callout {
+  padding: 15px 18px; border-radius: var(--r-md);
+  border: 1px solid var(--line-strong);
+  border-inline-start: 4px solid var(--gold);
+  background: linear-gradient(135deg, rgba(245, 196, 81, 0.08), rgba(20, 24, 36, 0.95));
+  margin: 18px 0;
+}
+.callout--green { border-inline-start-color: var(--emerald); background: linear-gradient(135deg, rgba(52, 211, 153, 0.08), rgba(20, 24, 36, 0.95)); }
+.callout--sky { border-inline-start-color: var(--sky); background: linear-gradient(135deg, rgba(56, 189, 248, 0.08), rgba(20, 24, 36, 0.95)); }
+.callout--rose { border-inline-start-color: var(--rose); background: linear-gradient(135deg, rgba(251, 113, 133, 0.08), rgba(20, 24, 36, 0.95)); }
+.callout__title { font-weight: 700; color: var(--fg); font-size: 0.95rem; margin-bottom: 4px; }
+.callout p { font-size: 0.89rem; color: var(--fg-2); line-height: 1.62; }
+
+/* Step Cards */
+.steps { display: grid; gap: 12px; margin: 18px 0; }
+.step {
+  display: grid; grid-template-columns: 38px 1fr; gap: 14px; align-items: start;
+  padding: 16px 18px; border-radius: var(--r-md);
+  background: var(--card); border: 1px solid var(--line);
+}
+.step__num {
+  width: 38px; height: 38px; border-radius: 11px;
+  background: var(--gold-soft); border: 1px solid var(--gold-border);
+  color: var(--gold); font-weight: 800; font-size: 0.95rem;
+  display: grid; place-items: center; font-family: var(--font-mono);
+}
+.step__body h3 { color: var(--fg); font-size: 1rem; font-weight: 700; margin-bottom: 5px; }
+.step__body p { font-size: 0.91rem; color: var(--fg-2); line-height: 1.64; }
+
+/* Provider Grid & Copy Box */
+.subhead { color: var(--fg); font-size: 1.15rem; font-weight: 700; margin: 26px 0 12px; display: flex; align-items: center; gap: 8px; }
+.provider-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(295px, 1fr)); gap: 14px; margin: 14px 0 20px; }
+.pcard {
+  display: flex; flex-direction: column; gap: 10px;
+  padding: 18px; border-radius: var(--r-md);
+  background: var(--card); border: 1px solid var(--line);
+}
+.pcard--highlight { border-color: var(--gold-border); box-shadow: 0 0 0 1px rgba(245, 196, 81, 0.14) inset; }
+.pcard__top { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
+.pcard__name { font-size: 1.03rem; font-weight: 800; color: var(--fg); }
+.badge {
+  display: inline-flex; align-items: center; padding: 2px 9px; border-radius: 999px;
+  font-size: 0.72rem; font-weight: 700; font-family: var(--font-mono);
+}
+.badge--free { background: var(--emerald-soft); color: var(--emerald); border: 1px solid rgba(52, 211, 153, 0.32); }
+.badge--coder { background: var(--sky-soft); color: var(--sky); border: 1px solid rgba(56, 189, 248, 0.32); }
+.badge--pro { background: var(--violet-soft); color: var(--violet); border: 1px solid rgba(167, 139, 250, 0.32); }
+.badge--local { background: var(--gold-soft); color: var(--gold); border: 1px solid var(--gold-border); }
+.pcard__desc { font-size: 0.87rem; color: var(--fg-3); line-height: 1.56; }
+.pcard__kv {
+  background: var(--well); border: 1px solid var(--line); border-radius: 10px;
+  padding: 10px 12px; display: flex; flex-direction: column; gap: 7px; font-size: 0.81rem;
+}
+.kv-row { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
+.kv-label { color: var(--fg-4); font-weight: 600; font-size: 0.74rem; text-transform: uppercase; letter-spacing: 0.03em; }
+.kv-val { font-family: var(--font-mono); color: #FCE39A; font-size: 0.80rem; word-break: break-all; }
+.copy-btn {
+  background: var(--elev); color: var(--fg-2); border: 1px solid var(--line-strong);
+  border-radius: 7px; padding: 3px 9px; font-size: 0.73rem; font-weight: 600; cursor: pointer;
+}
+.copy-btn:hover { border-color: var(--gold-border); color: var(--gold); }
+.pcard__steps { padding-inline-start: 18px; font-size: 0.86rem; color: var(--fg-2); display: flex; flex-direction: column; gap: 4px; }
+.pcard__link {
+  margin-top: auto; display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+  height: 36px; border-radius: 9px; background: var(--elev); border: 1px solid var(--line-strong);
+  color: var(--gold); font-size: 0.83rem; font-weight: 700; text-decoration: none;
+}
+.pcard__link:hover { border-color: var(--gold-border-hover); background: var(--gold-soft); text-decoration: none; }
+
+/* Feature Cards & Matrices */
+.card-grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px; margin: 16px 0; }
+.fcard {
+  padding: 18px; border-radius: var(--r-md);
+  background: var(--card); border: 1px solid var(--line);
+}
+.fcard h3 { color: var(--fg); font-size: 0.98rem; font-weight: 700; margin-bottom: 6px; }
+.fcard p { font-size: 0.88rem; color: var(--fg-3); line-height: 1.6; }
+
+/* Responsive Table */
+.table-wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: var(--r-md); background: var(--card); margin: 16px 0; }
+table { width: 100%; border-collapse: collapse; min-width: 560px; font-size: 0.87rem; }
+th, td { padding: 12px 14px; text-align: start; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { background: var(--surface); color: var(--fg); font-weight: 700; font-size: 0.82rem; letter-spacing: 0.02em; }
+tr:last-child td { border-bottom: none; }
+td strong { color: var(--fg); }
+
+/* FAQ Accordion */
+.faq-list { display: grid; gap: 10px; margin: 16px 0; }
+details.faq {
+  border-radius: var(--r-md); background: var(--card); border: 1px solid var(--line);
+  padding: 14px 18px; transition: border-color 0.2s ease;
+}
+details.faq[open] { border-color: var(--gold-border); }
+details.faq summary {
+  cursor: pointer; list-style: none; font-weight: 700; color: var(--fg); font-size: 0.96rem;
+  display: flex; align-items: center; justify-content: space-between; gap: 12px;
+}
+details.faq summary::-webkit-details-marker { display: none; }
+details.faq summary::after { content: "+"; color: var(--gold); font-family: var(--font-mono); font-size: 1.2rem; font-weight: 700; flex: none; }
+details.faq[open] summary::after { content: "−"; }
+details.faq p { margin-top: 10px; font-size: 0.90rem; color: var(--fg-2); line-height: 1.66; }
+
+/* Footer */
+.footer {
+  margin-top: 32px; padding: 30px 0 48px; border-top: 1px solid var(--line);
+  text-align: center; color: var(--fg-4); font-size: 0.84rem;
+}
+.footer__links { display: flex; flex-wrap: wrap; justify-content: center; gap: 16px; margin-bottom: 12px; }
+.footer__links a { color: var(--fg-3); font-weight: 600; }
+.footer__links a:hover { color: var(--gold); }
+
+@media (max-width: 560px) {
+  .step { grid-template-columns: 32px 1fr; padding: 14px; gap: 11px; }
+  .step__num { width: 32px; height: 32px; font-size: 0.85rem; }
+  .brand span { font-size: 0.9rem; }
+}
+</style>
+</head>
+<body>
+  <div class="read-bar" aria-hidden="true"><div class="read-bar__fill" id="readFill"></div></div>
+
+  <header class="topbar">
+    <div class="topbar__inner">
+      <a class="brand" href="https://supercodeide.app/da/">
+        <span class="brand__icon" aria-hidden="true">
+          <svg viewBox="16 12 76 76">
+            <path fill="#FFD700" d="M52,28 L56,28 L56,80 L52,80 Z"/>
+            <path fill="#FF4500" d="M48,54 L30,40 L30,46 L44,54 L30,62 L30,68 Z"/>
+            <path fill="#FF4500" d="M60,54 L78,40 L78,46 L64,54 L78,62 L78,68 Z"/>
+            <path fill="#FFF176" d="M54,22m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0"/>
+          </svg>
+        </span>
+        <span>SuperCode IDE</span>
+      </a>
+      <div class="topbar__right">
+        <select class="lang-select" id="langSwitcher" aria-label="Language">
+          <option value="/guide/">English</option>
+          <option value="/zh/guide/">简体中文</option>
+          <option value="/zh-tw/guide/">繁體中文</option>
+          <option value="/ja/guide/">日本語</option>
+          <option value="/ko/guide/">한국어</option>
+          <option value="/es/guide/">Español</option>
+          <option value="/pt/guide/">Português</option>
+          <option value="/fr/guide/">Français</option>
+          <option value="/de/guide/">Deutsch</option>
+          <option value="/ru/guide/">Русский</option>
+          <option value="/it/guide/">Italiano</option>
+          <option value="/hi/guide/">हिन्दी</option>
+          <option value="/id/guide/">Bahasa Indonesia</option>
+          <option value="/vi/guide/">Tiếng Việt</option>
+          <option value="/th/guide/">ไทย</option>
+          <option value="/tr/guide/">Türkçe</option>
+          <option value="/ar/guide/">العربية</option>
+          <option value="/pl/guide/">Polski</option>
+          <option value="/nl/guide/">Nederlands</option>
+          <option value="/sv/guide/">Svenska</option>
+          <option value="/nb/guide/">Norsk Bokmål</option>
+          <option value="/da/guide/" selected>Dansk</option>
+          <option value="/fi/guide/">Suomi</option>
+          <option value="/cs/guide/">Čeština</option>
+          <option value="/uk/guide/">Українська</option>
+          <option value="/ro/guide/">Română</option>
+          <option value="/hu/guide/">Magyar</option>
+          <option value="/el/guide/">Ελληνικά</option>
+          <option value="/he/guide/">עברית</option>
+          <option value="/ms/guide/">Bahasa Melayu</option>
+          <option value="/tl/guide/">Filipino</option>
+          <option value="/bn/guide/">বাংলা</option>
+        </select>
+        <a class="btn-play-top" href="https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor&amp;hl=da-DK" target="_blank" rel="noopener noreferrer">Google Play</a>
+      </div>
+    </div>
+  </header>
+
+  <nav class="subnav" aria-label="Chapters">
+    <div class="subnav__inner">
+      <a class="nav-pill" href="#ai-copilot">✨ AI-Copilot</a>
+      <a class="nav-pill" href="#stage-3d">🎮 3D-Scene</a>
+      <a class="nav-pill" href="#export-apk">📦 APK-Eksport</a>
+      <a class="nav-pill" href="#git-workflow">🌿 Git</a>
+      <a class="nav-pill" href="#ftp-sftp">🌐 FTP / SFTP</a>
+      <a class="nav-pill" href="#faq">❓ FAQ</a>
+    </div>
+  </nav>
+
+  <main class="wrap">
+    <section class="hero">
+      <div class="hero__eyebrow">OFFICIEL VEJLEDNING · OPDATERET DEC 2026</div>
+      <h1>SuperCode IDE Komplet Brugerguide</h1>
+      <p class="hero__sub">Let at følge trin for trin: opsæt gratis AI-nøgle på 60 sekunder, kør 120 FPS 3D-scene i 5 sprog, byg signerede APK-apps offline uden PC, brug visuel Git og rediger FTP/SFTP-servere.</p>
+      <div class="quick-grid">
+        <a class="qcard" href="#ai-copilot"><div class="qcard__ico">✨</div><div class="qcard__title">AI-Copilot (BYOK)</div><div class="qcard__desc">Gratis Gemini- eller OpenRouter-nøgle på 60s + 4-lags filbeskyttelse.</div></a>
+        <a class="qcard" href="#stage-3d"><div class="qcard__ico">🎮</div><div class="qcard__title">3D-Scene (5 Sprog)</div><div class="qcard__desc">Nativ 120 FPS 3D-grafik offline i Web, C++, Java, Kotlin og Python.</div></a>
+        <a class="qcard" href="#export-apk"><div class="qcard__ico">📦</div><div class="qcard__title">Offline APK-Eksport</div><div class="qcard__desc">Byg signerede Android .apk-apps direkte på mobilen uden PC.</div></a>
+        <a class="qcard" href="#git-workflow"><div class="qcard__ico">🌿</div><div class="qcard__title">Visuel Git</div><div class="qcard__desc">Klon GitHub, tjek diffs, lav commit, push, pull og historik.</div></a>
+        <a class="qcard" href="#ftp-sftp"><div class="qcard__ico">🌐</div><div class="qcard__title">FTP / SFTP / FTPS</div><div class="qcard__desc">Forbind til server, rediger live og synkronisér ved gem.</div></a>
+      </div>
+    </section>
+
+    <!-- CHAPTER 1: AI CODING COPILOT -->
+    <section class="chapter" id="ai-copilot">
+      <div class="chapter__head">
+        <div class="chapter__tag">01 · BYOK AI COPILOT</div>
+        <h2>1. AI-Kodeassistent (BYOK Begynderguide)</h2>
+        <p class="chapter__lead">Bring Your Own Key (BYOK): ingen AI-abonnementer i SuperCode — direkte forbindelse til 6 udbydere eller lokal Ollama.</p>
+      </div>
+
+      <div class="callout callout--green">
+        <div class="callout__title">Hardwarekrypteret Privatliv</div>
+        <p>Alle API-nøgler krypteres lokalt via Android Keystore AES-256-GCM og sendes aldrig til SuperCodes servere.</p>
+      </div>
+
+      <h3 class="subhead">Trin 1: Vælg udbyder &amp; hent nøgle (Dec 2026)</h3>
+      <div class="provider-grid">
+
+        <article class="pcard pcard--highlight">
+          <div class="pcard__top">
+            <div class="pcard__name">Google Gemini</div>
+            <span class="badge badge--free">GRATIS</span>
+          </div>
+          <p class="pcard__desc">Bedste gratis valg for begyndere: generøs gratiskvote i Google AI Studio og 32K output-budget.</p>
+          <div class="pcard__kv">
+            <div class="kv-row">
+              <div><div class="kv-label">Standardmodel (Dec 2026)</div><div class="kv-val">gemini-3.5-flash-lite</div></div>
+              <button type="button" class="copy-btn" data-copy="gemini-3.5-flash-lite">Kopiér</button>
+            </div>
+            <div class="kv-row">
+              <div><div class="kv-label">API-endpoint</div><div class="kv-val">https://generativelanguage.googleapis.com/v1beta</div></div>
+              <button type="button" class="copy-btn" data-copy="https://generativelanguage.googleapis.com/v1beta">Kopiér</button>
+            </div>
+          </div>
+          <ol class="pcard__steps"><li>Log ind på Google AI Studio med Google-konto.</li><li>Tryk &#x27;Create API key&#x27; og kopiér nøglen (AIza...).</li><li>Vælg Gemini i SuperCode, indsæt og gem.</li></ol>
+          <a class="pcard__link" href="https://aistudio.google.com/apikey" target="_blank" rel="noopener noreferrer">Hent nøgle: aistudio.google.com/apikey ↗</a>
+        </article>
+
+        <article class="pcard pcard--highlight">
+          <div class="pcard__top">
+            <div class="pcard__name">OpenRouter</div>
+            <span class="badge badge--free">GRATIS</span>
+          </div>
+          <p class="pcard__desc">Én gateway til hundredvis af modeller. openrouter/free vælger aktive gratismodeller automatisk uden 404.</p>
+          <div class="pcard__kv">
+            <div class="kv-row">
+              <div><div class="kv-label">Standardmodel (Dec 2026)</div><div class="kv-val">openrouter/free</div></div>
+              <button type="button" class="copy-btn" data-copy="openrouter/free">Kopiér</button>
+            </div>
+            <div class="kv-row">
+              <div><div class="kv-label">API-endpoint</div><div class="kv-val">https://openrouter.ai/api/v1/chat/completions</div></div>
+              <button type="button" class="copy-btn" data-copy="https://openrouter.ai/api/v1/chat/completions">Kopiér</button>
+            </div>
+          </div>
+          <ol class="pcard__steps"><li>Log ind på openrouter.ai/keys med Google eller GitHub.</li><li>Opret nøgle (sk-or-..., intet kort kræves til gratis).</li><li>Vælg OpenRouter i SuperCode, behold openrouter/free og gem.</li></ol>
+          <a class="pcard__link" href="https://openrouter.ai/keys" target="_blank" rel="noopener noreferrer">Hent nøgle: openrouter.ai/keys ↗</a>
+        </article>
+
+        <article class="pcard">
+          <div class="pcard__top">
+            <div class="pcard__name">DeepSeek</div>
+            <span class="badge badge--coder">KODNING</span>
+          </div>
+          <p class="pcard__desc">Prisvenlig kodespecialist V4.1 (deepseek-flash &amp; deepseek-v4-pro) til debugging og algoritmer.</p>
+          <div class="pcard__kv">
+            <div class="kv-row">
+              <div><div class="kv-label">Standardmodel (Dec 2026)</div><div class="kv-val">deepseek-flash</div></div>
+              <button type="button" class="copy-btn" data-copy="deepseek-flash">Kopiér</button>
+            </div>
+            <div class="kv-row">
+              <div><div class="kv-label">API-endpoint</div><div class="kv-val">https://api.deepseek.com/v1/chat/completions</div></div>
+              <button type="button" class="copy-btn" data-copy="https://api.deepseek.com/v1/chat/completions">Kopiér</button>
+            </div>
+          </div>
+          <ol class="pcard__steps"><li>Opret bruger på platform.deepseek.com og åbn API Keys.</li><li>Lav ny hemmelig nøgle (sk-...) og kopiér den.</li><li>Vælg DeepSeek i SuperCode, behold deepseek-flash og gem.</li></ol>
+          <a class="pcard__link" href="https://platform.deepseek.com/api_keys" target="_blank" rel="noopener noreferrer">Hent nøgle: platform.deepseek.com/api_keys ↗</a>
+        </article>
+
+        <article class="pcard">
+          <div class="pcard__top">
+            <div class="pcard__name">OpenAI (GPT-6)</div>
+            <span class="badge badge--pro">FLAGGSKIB</span>
+          </div>
+          <p class="pcard__desc">Officiel OpenAI GPT-6-serie (Luna, Terra, Sol) med automatisk parameterhåndtering.</p>
+          <div class="pcard__kv">
+            <div class="kv-row">
+              <div><div class="kv-label">Standardmodel (Dec 2026)</div><div class="kv-val">gpt-6-luna</div></div>
+              <button type="button" class="copy-btn" data-copy="gpt-6-luna">Kopiér</button>
+            </div>
+            <div class="kv-row">
+              <div><div class="kv-label">API-endpoint</div><div class="kv-val">https://api.openai.com/v1/chat/completions</div></div>
+              <button type="button" class="copy-btn" data-copy="https://api.openai.com/v1/chat/completions">Kopiér</button>
+            </div>
+          </div>
+          <ol class="pcard__steps"><li>Log ind på platform.openai.com/api-keys.</li><li>Opret en Project Secret Key (sk-proj-...) og kopiér.</li><li>Vælg OpenAI i SuperCode, brug gpt-6-luna og gem.</li></ol>
+          <a class="pcard__link" href="https://platform.openai.com/api-keys" target="_blank" rel="noopener noreferrer">Hent nøgle: platform.openai.com/api-keys ↗</a>
+        </article>
+
+        <article class="pcard">
+          <div class="pcard__top">
+            <div class="pcard__name">Anthropic Claude</div>
+            <span class="badge badge--pro">FLAGGSKIB</span>
+          </div>
+          <p class="pcard__desc">Anthropic Claude 5.5 til ren arkitektur og lange 16K-kodesvar.</p>
+          <div class="pcard__kv">
+            <div class="kv-row">
+              <div><div class="kv-label">Standardmodel (Dec 2026)</div><div class="kv-val">claude-sonnet-5-5</div></div>
+              <button type="button" class="copy-btn" data-copy="claude-sonnet-5-5">Kopiér</button>
+            </div>
+            <div class="kv-row">
+              <div><div class="kv-label">API-endpoint</div><div class="kv-val">https://api.anthropic.com/v1/messages</div></div>
+              <button type="button" class="copy-btn" data-copy="https://api.anthropic.com/v1/messages">Kopiér</button>
+            </div>
+          </div>
+          <ol class="pcard__steps"><li>Åbn console.anthropic.com/settings/keys og log ind.</li><li>Lav API-nøgle (sk-ant-...) og kopiér.</li><li>Vælg Claude i SuperCode, behold claude-sonnet-5-5 og gem.</li></ol>
+          <a class="pcard__link" href="https://console.anthropic.com/settings/keys" target="_blank" rel="noopener noreferrer">Hent nøgle: console.anthropic.com/settings/keys ↗</a>
+        </article>
+
+        <article class="pcard">
+          <div class="pcard__top">
+            <div class="pcard__name">Ollama / Custom</div>
+            <span class="badge badge--local">LOKAL / 0 NØGLE</span>
+          </div>
+          <p class="pcard__desc">100% privat på din egen PC/Wi-Fi (Ollama, LM Studio) eller OpenAI-proxy. Ingen nøgle kræves.</p>
+          <div class="pcard__kv">
+            <div class="kv-row">
+              <div><div class="kv-label">Standardmodel (Dec 2026)</div><div class="kv-val">qwen3-coder</div></div>
+              <button type="button" class="copy-btn" data-copy="qwen3-coder">Kopiér</button>
+            </div>
+            <div class="kv-row">
+              <div><div class="kv-label">API-endpoint</div><div class="kv-val">http://127.0.0.1:11434/v1/chat/completions</div></div>
+              <button type="button" class="copy-btn" data-copy="http://127.0.0.1:11434/v1/chat/completions">Kopiér</button>
+            </div>
+          </div>
+          <ol class="pcard__steps"><li>Kør &#x27;ollama run qwen3-coder&#x27; på PC&#x27;en på samme Wi-Fi.</li><li>Skift 127.0.0.1 til PC&#x27;ens lokale IP (f.eks. http://192.168.1.50:11434).</li><li>Lad nøglen være tom, vælg Ollama / Custom og gem.</li></ol>
+          <a class="pcard__link" href="https://ollama.com/library/qwen3-coder" target="_blank" rel="noopener noreferrer">Hent nøgle: ollama.com/library/qwen3-coder ↗</a>
+        </article>
+      </div>
+
+      <h3 class="subhead">Trin 2: Sådan bruger du AI-Copilot</h3>
+      <div class="steps">
+        <div class="step"><div class="step__num">01</div><div class="step__body"><h3>Åbn AI med ét tryk</h3><p>Tryk på ✨ AI i den flydende markeringslinje eller nederste værktøjslinje. Markeret kode prioriteres automatisk.</p></div></div>
+        <div class="step"><div class="step__num">02</div><div class="step__body"><h3>Opsæt nøgle på 10s</h3><p>Tryk &#x27;API-nøgle&#x27;, vælg Gemini eller OpenRouter (gratis), indsæt og gem. ↺ gendanner altid nyeste standardmodel.</p></div></div>
+        <div class="step"><div class="step__num">03</div><div class="step__body"><h3>Smart filkontekst</h3><p>Tryk på filbrikken over tekstfeltet for at slå filen til/fra. Op til 64 KB (~1.500 linjer) sendes komplet.</p></div></div>
+        <div class="step"><div class="step__num">04</div><div class="step__body"><h3>Hurtigknapper eller fri chat</h3><p>Brug Ret fejl, Forklar, Optimér, APK-spil eller Python-script — eller skriv på dansk.</p></div></div>
+        <div class="step"><div class="step__num">05</div><div class="step__body"><h3>Anvend, Ny fil eller Fortryd</h3><p>Hver kodeblok viser linjetal samt Kopiér, Ny fil og Anvend — altid reversibel med Fortryd.</p></div></div>
+      </div>
+
+      <h3 class="subhead">4-Lags Beskyttelse mod Afklippet Kode</h3>
+      <div class="card-grid-2">
+        <div class="fcard"><h3>1. 64 KB Kontekst + 32K Output</h3><p>Gemini 3.5/4 har 32.768 tokens output (Claude 5.5: 16.384), så lange filer skrives helt færdige.</p></div>
+        <div class="fcard"><h3>2. Afklipningslås + Fortsæt</h3><p>Ved MAX_TOKENS / length eller brudt tag (&lt;div) låses Anvend og &#x27;Fortsæt&#x27; vises.</p></div>
+        <div class="fcard"><h3>3. Originalfil-Beskyttelse</h3><p>Krymper koden &gt;28%, mangler &lt;/html&gt; eller har &#x27;... existing code ...&#x27;, anbefales &#x27;Åbn i ny fil&#x27;.</p></div>
+        <div class="fcard"><h3>4. Øjeblikkelig Fortryd</h3><p>Selv efter overskrivning ligger hele den forrige version i editorens Fortryd-historik.</p></div>
+      </div>
+
+      <h3 class="subhead">Hurtig Fejlfinding af HTTP-Fejl</h3>
+      <div class="table-wrap"><table><thead><tr><th>Fejlkode</th><th>Årsag</th><th>Løsning på 5 sekunder</th></tr></thead><tbody><tr><td><strong>HTTP 401 / 403</strong></td><td>Ugyldig nøgle eller ekstra mellemrum.</td><td>Kopiér kun den rene nøgle igen og gem.</td></tr><tr><td><strong>HTTP 404</strong></td><td>Udgået model eller forkert URL.</td><td>Åbn nøgleindstillinger, tryk ↺ for 2026-12-modellen og gem.</td></tr><tr><td><strong>HTTP 429</strong></td><td>Gratis grænse midlertidigt nået.</td><td>Vent 30–60 sekunder eller skift til openrouter/free.</td></tr><tr><td><strong>HTTP 400</strong></td><td>For lang historik eller parameterfejl.</td><td>Tryk &#x27;Ryd&#x27; for ny chat eller ↺.</td></tr></tbody></table></div>
+    </section>
+
+    <!-- CHAPTER 2: 3D STAGE -->
+    <section class="chapter" id="stage-3d">
+      <div class="chapter__head">
+        <div class="chapter__tag">02 · 120 FPS 3D STAGE</div>
+        <h2>2. 5-Sprogs 120 FPS Nativ 3D-Scene</h2>
+        <p class="chapter__lead">Kør 3D-grafik, shaders og interaktive spil i 120 FPS på Android — 100% offline.</p>
+      </div>
+
+      <div class="table-wrap"><table><thead><tr><th>Sprog</th><th>3D-Motor</th><th>Ideel til</th></tr></thead><tbody><tr><td><strong>Web (HTML5/JS)</strong></td><td>GPU-accelereret WebGL2 &amp; Canvas</td><td>3D-arkadespil, shaders, webapps</td></tr><tr><td><strong>C++17 / C++20</strong></td><td>Offline Clang/NDK + OpenGL ES 3</td><td>120 FPS partikler, raymarching, native spil</td></tr><tr><td><strong>Java 17</strong></td><td>Lokal DEX-kompilator + Activity/Canvas</td><td>Android-UI, 3D-fysik, studieprojekter</td></tr><tr><td><strong>Kotlin 2.2</strong></td><td>Offline Kotlin-kompilator + Coroutines</td><td>Moderne Android-grafik &amp; 3D-scener</td></tr><tr><td><strong>Python 3.11</strong></td><td>Indbygget CPython + 2D/3D-bro</td><td>3D-projektioner, simuleringer &amp; minispil</td></tr></tbody></table></div>
+
+      <h3 class="subhead">Start og styr 3D-scenen</h3>
+      <div class="steps">
+        <div class="step"><div class="step__num">01</div><div class="step__body"><h3>Åbn indbyggede 3D-skabeloner</h3><p>Åbn &#x27;Kodeeksempler&#x27; → &#x27;3D-scene&#x27; i venstremenuen med 9 færdige demoer i 5 sprog.</p></div></div>
+        <div class="step"><div class="step__num">02</div><div class="step__body"><h3>Tryk Kør (▶)</h3><p>SuperCode kompilerer lokalt og åbner 120 FPS fuldskærmsscene.</p></div></div>
+        <div class="step"><div class="step__num">03</div><div class="step__body"><h3>Styr &amp; inspicér live</h3><p>Træk på skærmen for at styre. Øverst er Pause, Genstart, Logs, Konsol og APK.</p></div></div>
+        <div class="step"><div class="step__num">04</div><div class="step__body"><h3>Luk direkte tilbage til koden</h3><p>Tryk ✕ eller Tilbage for at lukke scenen og vende direkte tilbage til kodeeditoren.</p></div></div>
+      </div>
+
+      <div class="callout callout--sky">
+        <div class="callout__title">Brug for konsollogs?</div>
+        <p>Tryk &#x27;Konsol / TTY&#x27; på 3D-scenens topbjælke for stdout; ✕ vender altid direkte tilbage til koden.</p>
+      </div>
+    </section>
+
+    <!-- CHAPTER 3: OFFLINE APK EXPORT -->
+    <section class="chapter" id="export-apk">
+      <div class="chapter__head">
+        <div class="chapter__tag">03 · OFFLINE APK BUILDER</div>
+        <h2>3. Offline APK-Eksport (5 Motorer, Uden PC)</h2>
+        <p class="chapter__lead">Pak Web-, Java-, C++-, Kotlin- eller Python-projekter til en signeret .apk direkte på mobilen.</p>
+      </div>
+
+      <div class="steps">
+        <div class="step"><div class="step__num">01</div><div class="step__body"><h3>Åbn et understøttet projekt</h3><p>Brug Web, Java, C++, Kotlin eller Python.</p></div></div>
+        <div class="step"><div class="step__num">02</div><div class="step__body"><h3>Åbn APK-guiden</h3><p>Tryk &#x27;Eksportér APK&#x27; nederst eller &#x27;APK&#x27; i 3D-scenen / Web-forhåndsvisning.</p></div></div>
+        <div class="step"><div class="step__num">03</div><div class="step__body"><h3>Tilpas appen</h3><p>Angiv Navn, Pakke-ID (com.ditnavn.app), version, ikon og skærmretning.</p></div></div>
+        <div class="step"><div class="step__num">04</div><div class="step__body"><h3>Byg &amp; signér offline</h3><p>Tryk &#x27;Byg APK&#x27;: kompilering, 16 KB-justering og v1+v2-signering foregår lokalt.</p></div></div>
+        <div class="step"><div class="step__num">05</div><div class="step__body"><h3>Installér fra Downloads</h3><p>APK gemmes i Downloads. Åbn Downloads for at installere eller del din 4:5-plakat!</p></div></div>
+      </div>
+
+      <div class="card-grid-2">
+        <div class="fcard"><h3>100% Google Play-kompatibel</h3><p>Sikker installation via systemets Downloads uden indgribende tilladelser.</p></div>
+        <div class="fcard"><h3>Motorbeskyttelse</h3><p>Kun de 5 rigtige APK-motorer kan bygge; SQL, Shell og Lua blokeres sikkert mod fejl.</p></div>
+      </div>
+
+      <div class="callout">
+        <div class="callout__title">Første installation af egen APK</div>
+        <p>Første gang du åbner din .apk i Filer/Downloads beder Android én gang om tilladelse til &#x27;Installér ukendte apps&#x27;.</p>
+      </div>
+    </section>
+
+    <!-- CHAPTER 4: VISUAL GIT -->
+    <section class="chapter" id="git-workflow">
+      <div class="chapter__head">
+        <div class="chapter__tag">04 · VISUAL GIT CLIENT</div>
+        <h2>4. Visuel Git-Versionsstyring</h2>
+        <p class="chapter__lead">Administrér GitHub-, GitLab- og Bitbucket-repos uden at huske terminalkommandoer.</p>
+      </div>
+
+      <div class="steps">
+        <div class="step"><div class="step__num">01</div><div class="step__body"><h3>Klon repo</h3><p>Git-menu → &#x27;Klon repo&#x27;, indsæt HTTPS-URL og vælg lokal mappe.</p></div></div>
+        <div class="step"><div class="step__num">02</div><div class="step__body"><h3>Tjek Status</h3><p>Se ændrede, nye og usporede filer tydeligt i Git-panelet.</p></div></div>
+        <div class="step"><div class="step__num">03</div><div class="step__body"><h3>Lav Commit</h3><p>Skriv en klar besked og gem et lokalt gendannelsespunkt.</p></div></div>
+        <div class="step"><div class="step__num">04</div><div class="step__body"><h3>Pull &amp; Push</h3><p>Brug Pull før du starter og Push efter commit for at publicere.</p></div></div>
+        <div class="step"><div class="step__num">05</div><div class="step__body"><h3>Branches &amp; Time Machine</h3><p>Skift branch og gennemse commithistorik visuelt.</p></div></div>
+      </div>
+
+      <div class="callout callout--rose">
+        <div class="callout__title">Vigtigt: GitHub kræver Personal Access Token (PAT)</div>
+        <p>Almindelig GitHub-adgangskode virker ikke til Git HTTPS. Opret et Personal Access Token (Settings → Developer settings → Personal access tokens med &#x27;repo&#x27;) og indsæt som adgangskode.</p>
+      </div>
+    </section>
+
+    <!-- CHAPTER 5: REMOTE FTP / SFTP / FTPS -->
+    <section class="chapter" id="ftp-sftp">
+      <div class="chapter__head">
+        <div class="chapter__tag">05 · FTP / SFTP / FTPS</div>
+        <h2>5. Fjernservere: FTP / SFTP / FTPS</h2>
+        <p class="chapter__lead">Forbind til VPS eller webhotel, rediger filer direkte og synk automatisk ved gem.</p>
+      </div>
+
+      <div class="table-wrap"><table><thead><tr><th>Protokol</th><th>Port</th><th>Sikkerhed</th><th>Anbefalet til</th></tr></thead><tbody><tr><td><strong>SFTP (Anbefales)</strong></td><td>22</td><td>Fuld SSH-kryptering (Adgangskode eller privat nøgle)</td><td>Linux VPS, AWS, DigitalOcean, Ubuntu</td></tr><tr><td><strong>FTPS</strong></td><td>21 / 990</td><td>TLS/SSL-krypteret FTP</td><td>Webhoteller med cPanel / Plesk og TLS</td></tr><tr><td><strong>FTP</strong></td><td>21</td><td>Ukrypteret (kun LAN)</td><td>Lokal NAS eller ældre interne servere</td></tr></tbody></table></div>
+
+      <div class="steps">
+        <div class="step"><div class="step__num">01</div><div class="step__body"><h3>Tilføj server</h3><p>Åbn venstre Stifinder → ikonet Fjernserver → &#x27;+ Tilføj server&#x27;.</p></div></div>
+        <div class="step"><div class="step__num">02</div><div class="step__body"><h3>Indtast oplysninger</h3><p>Vælg SFTP (port 22) eller FTPS/FTP, angiv Host/IP, bruger, kodeord (eller SSH-nøgle) og startmappe.</p></div></div>
+        <div class="step"><div class="step__num">03</div><div class="step__body"><h3>Forbind &amp; gennemse</h3><p>Gem og tryk på serveren for at åbne fjernmappetræet.</p></div></div>
+        <div class="step"><div class="step__num">04</div><div class="step__body"><h3>Rediger &amp; autosynk</h3><p>Åbn en fjernfil og gem — ændringen uploades straks med live Web-forhåndsvisning!</p></div></div>
+      </div>
+    </section>
+
+    <!-- CHAPTER 6: BEGINNER FAQ -->
+    <section class="chapter" id="faq">
+      <div class="chapter__head">
+        <div class="chapter__tag">06 · FAQ &amp; TROUBLESHOOTING</div>
+        <h2>6. Ofte Stillede Spørgsmål (FAQ)</h2>
+      </div>
+      <div class="faq-list">
+        <details class="faq" open><summary>Skal jeg betale SuperCode for AI-Copilot?</summary><p>Nej! Med BYOK kan du bruge Google Gemini (gemini-3.5-flash-lite) eller OpenRouter (openrouter/free) helt gratis.</p></details>
+        <details class="faq"><summary>Hvorfor giver en gammel model HTTP 404?</summary><p>Udbydere udfaser ældre modeller. SuperCode v1.55.18 opdaterer automatisk, eller tryk ↺ i indstillingerne.</p></details>
+        <details class="faq"><summary>Virker SuperCode helt offline?</summary><p>Ja! Editor, Python, C++, Java, Kotlin, Web, PHP, Lua, SQLite, 3D-scene og APK-eksport virker 100% offline.</p></details>
+        <details class="faq"><summary>Hvorfor kræves &#x27;Adgang til alle filer&#x27;?</summary><p>Så flerfilsprojekter, C++/Java-headere og Git virker smidigt uden gentagne systemvinduer.</p></details>
+        <details class="faq"><summary>Hvor gemmes eksporterede APK-filer?</summary><p>Direkte i telefonens standard Downloads-mappe.</p></details>
+        <details class="faq"><summary>SFTP får timeout — hvad tjekker jeg?</summary><p>Tjek at port 22 er åben i firewallen, ingen mellemrum i IP og at SSH tillader din loginmetode.</p></details>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer__links">
+        <a href="https://supercodeide.app/da/">Officiel Forside</a>
+        <a href="https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor&amp;hl=da-DK" target="_blank" rel="noopener noreferrer">Google Play</a>
+        <a href="https://supercodeide.app/privacy.html">Privatlivspolitik</a>
+      </div>
+      <p>© 2026 Phoenix Global Studios · SuperCode IDE</p>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var sw = document.getElementById('langSwitcher');
+      if (sw) {
+        sw.addEventListener('change', function () {
+          if (sw.value) window.location.href = sw.value;
+        });
+      }
+      var fill = document.getElementById('readFill');
+      var pills = Array.prototype.slice.call(document.querySelectorAll('.nav-pill'));
+      var secs = pills.map(function (p) { return document.querySelector(p.getAttribute('href')); });
+      function onScroll() {
+        var h = document.documentElement;
+        var max = Math.max(1, h.scrollHeight - h.clientHeight);
+        if (fill) fill.style.width = Math.min(100, (window.scrollY / max) * 100) + '%';
+        var cur = 0;
+        for (var i = 0; i < secs.length; i++) {
+          if (secs[i] && secs[i].getBoundingClientRect().top <= 145) cur = i;
+        }
+        pills.forEach(function (p, idx) { p.classList.toggle('is-active', idx === cur); });
+      }
+      window.addEventListener('scroll', onScroll, { passive: true });
+      onScroll();
+
+      var COPY_TXT = "Kopiér";
+      var COPIED_TXT = "Kopieret ✓";
+      document.querySelectorAll('.copy-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var val = btn.getAttribute('data-copy') || '';
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(val).catch(function () {});
+          } else {
+            var ta = document.createElement('textarea');
+            ta.value = val; document.body.appendChild(ta); ta.select();
+            try { document.execCommand('copy'); } catch (e) {}
+            document.body.removeChild(ta);
+          }
+          btn.textContent = COPIED_TXT;
+          setTimeout(function () { btn.textContent = COPY_TXT; }, 1400);
+        });
+      });
+    })();
+  </script>
+</body>
+</html>

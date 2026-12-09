@@ -1,0 +1,796 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover">
+  <meta name="theme-color" content="#090A0F">
+  <meta name="color-scheme" content="only dark">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <title>SuperCode IDE 完整使用說明 — AI程式助手、3D舞台、匯出APK、Git與FTP/SFTP教學</title>
+  <meta name="description" content="SuperCode IDE 新手零基礎也能輕鬆上手的繁體中文操作手冊：免費申請 AI API Key、五大語言 120 FPS 原生 3D 舞台、手機離線匯出 APK、視覺化 Git 與遠端 FTP/SFTP/FTPS 連線指南。">
+  <link rel="canonical" href="https://supercodeide.app/zh-tw/guide/">
+  <link rel="alternate" hreflang="x-default" href="https://supercodeide.app/guide/">
+  <link rel="alternate" hreflang="en" href="https://supercodeide.app/guide/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://supercodeide.app/zh/guide/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://supercodeide.app/zh-tw/guide/">
+  <link rel="alternate" hreflang="ja" href="https://supercodeide.app/ja/guide/">
+  <link rel="alternate" hreflang="ko" href="https://supercodeide.app/ko/guide/">
+  <link rel="alternate" hreflang="es" href="https://supercodeide.app/es/guide/">
+  <link rel="alternate" hreflang="pt-BR" href="https://supercodeide.app/pt/guide/">
+  <link rel="alternate" hreflang="pt" href="https://supercodeide.app/pt/guide/">
+  <link rel="alternate" hreflang="fr" href="https://supercodeide.app/fr/guide/">
+  <link rel="alternate" hreflang="de" href="https://supercodeide.app/de/guide/">
+  <link rel="alternate" hreflang="ru" href="https://supercodeide.app/ru/guide/">
+  <link rel="alternate" hreflang="it" href="https://supercodeide.app/it/guide/">
+  <link rel="alternate" hreflang="hi" href="https://supercodeide.app/hi/guide/">
+  <link rel="alternate" hreflang="id" href="https://supercodeide.app/id/guide/">
+  <link rel="alternate" hreflang="vi" href="https://supercodeide.app/vi/guide/">
+  <link rel="alternate" hreflang="th" href="https://supercodeide.app/th/guide/">
+  <link rel="alternate" hreflang="tr" href="https://supercodeide.app/tr/guide/">
+  <link rel="alternate" hreflang="ar" href="https://supercodeide.app/ar/guide/">
+  <link rel="alternate" hreflang="pl" href="https://supercodeide.app/pl/guide/">
+  <link rel="alternate" hreflang="nl" href="https://supercodeide.app/nl/guide/">
+  <link rel="alternate" hreflang="sv" href="https://supercodeide.app/sv/guide/">
+  <link rel="alternate" hreflang="nb" href="https://supercodeide.app/nb/guide/">
+  <link rel="alternate" hreflang="da" href="https://supercodeide.app/da/guide/">
+  <link rel="alternate" hreflang="fi" href="https://supercodeide.app/fi/guide/">
+  <link rel="alternate" hreflang="cs" href="https://supercodeide.app/cs/guide/">
+  <link rel="alternate" hreflang="uk" href="https://supercodeide.app/uk/guide/">
+  <link rel="alternate" hreflang="ro" href="https://supercodeide.app/ro/guide/">
+  <link rel="alternate" hreflang="hu" href="https://supercodeide.app/hu/guide/">
+  <link rel="alternate" hreflang="el" href="https://supercodeide.app/el/guide/">
+  <link rel="alternate" hreflang="he" href="https://supercodeide.app/he/guide/">
+  <link rel="alternate" hreflang="ms" href="https://supercodeide.app/ms/guide/">
+  <link rel="alternate" hreflang="fil" href="https://supercodeide.app/tl/guide/">
+  <link rel="alternate" hreflang="bn" href="https://supercodeide.app/bn/guide/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="SuperCode IDE">
+  <meta property="og:title" content="SuperCode IDE 完整使用說明 — AI程式助手、3D舞台、匯出APK、Git與FTP/SFTP教學">
+  <meta property="og:description" content="SuperCode IDE 新手零基礎也能輕鬆上手的繁體中文操作手冊：免費申請 AI API Key、五大語言 120 FPS 原生 3D 舞台、手機離線匯出 APK、視覺化 Git 與遠端 FTP/SFTP/FTPS 連線指南。">
+  <meta property="og:url" content="https://supercodeide.app/zh-tw/guide/">
+  <meta property="og:image" content="https://supercodeide.app/assets/media/og-hero-en.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="SuperCode IDE 完整使用說明 — AI程式助手、3D舞台、匯出APK、Git與FTP/SFTP教學">
+  <meta name="twitter:description" content="SuperCode IDE 新手零基礎也能輕鬆上手的繁體中文操作手冊：免費申請 AI API Key、五大語言 120 FPS 原生 3D 舞台、手機離線匯出 APK、視覺化 Git 與遠端 FTP/SFTP/FTPS 連線指南。">
+  <meta name="twitter:image" content="https://supercodeide.app/assets/media/og-hero-en.png">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48x48.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <script>if(/SamsungBrowser/i.test(navigator.userAgent)){document.documentElement.classList.add('is-samsung');}</script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "headline": "SuperCode IDE 完整使用說明 — AI程式助手、3D舞台、匯出APK、Git與FTP/SFTP教學",
+  "description": "SuperCode IDE 新手零基礎也能輕鬆上手的繁體中文操作手冊：免費申請 AI API Key、五大語言 120 FPS 原生 3D 舞台、手機離線匯出 APK、視覺化 Git 與遠端 FTP/SFTP/FTPS 連線指南。",
+  "inLanguage": "zh-Hant",
+  "url": "https://supercodeide.app/zh-tw/guide/",
+  "dateModified": "2026-12-08",
+  "author": {
+    "@type": "Organization",
+    "name": "Phoenix Global Studios",
+    "url": "https://supercodeide.app"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "SuperCode IDE",
+    "url": "https://supercodeide.app"
+  },
+  "about": {
+    "@type": "SoftwareApplication",
+    "name": "SuperCode IDE",
+    "operatingSystem": "Android 8.0+, ChromeOS"
+  }
+}
+  </script>
+  <style>
+:root {
+  color-scheme: only dark;
+  forced-color-adjust: none;
+  --bg: #090A0F;
+  --bg-alt: #0D1018;
+  --surface: #141824;
+  --card: #171C2A;
+  --card-hover: #1E2436;
+  --well: #0E111A;
+  --elev: #1A2030;
+  --line: #262D40;
+  --line-strong: #37415C;
+  --fg: #F5F7FA;
+  --fg-2: #C8D0DF;
+  --fg-3: #99A3B8;
+  --fg-4: #727D95;
+  --gold: #F5C451;
+  --gold-border: rgba(245, 196, 81, 0.36);
+  --gold-border-hover: rgba(245, 196, 81, 0.65);
+  --gold-soft: rgba(245, 196, 81, 0.10);
+  --emerald: #34D399;
+  --emerald-soft: rgba(52, 211, 153, 0.12);
+  --sky: #38BDF8;
+  --sky-soft: rgba(56, 189, 248, 0.12);
+  --violet: #A78BFA;
+  --violet-soft: rgba(167, 139, 250, 0.12);
+  --amber: #FBBF24;
+  --rose: #FB7185;
+  --rose-soft: rgba(251, 113, 133, 0.12);
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "PingFang TC", "Hiragino Sans GB", "Microsoft YaHei UI", "Noto Sans SC", "Noto Sans TC", "Noto Sans JP", "Noto Sans KR", "Noto Sans Arabic", "Noto Sans Hebrew", "Noto Sans Thai", "Noto Sans Devanagari", "Noto Sans Bengali", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", "SF Mono", "Cascadia Code", ui-monospace, Menlo, Consolas, monospace;
+  --topbar-h: 58px;
+  --maxw: 1080px;
+  --r-sm: 10px;
+  --r-md: 14px;
+  --r-lg: 20px;
+}
+html.is-samsung { --surface: #171D2C; --card: #1C2336; --line: #333D58; --line-strong: #485578; }
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 118px;
+  background: var(--bg);
+  color: var(--fg-2);
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 1.68;
+  -webkit-font-smoothing: antialiased;
+}
+body {
+  min-height: 100vh;
+  background:
+    radial-gradient(65% 36% at 50% 0%, rgba(245, 196, 81, 0.08), transparent 72%),
+    radial-gradient(45% 28% at 92% 18%, rgba(56, 189, 248, 0.06), transparent 70%),
+    var(--bg);
+}
+a { color: var(--gold); text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+  font-family: var(--font-mono);
+  font-size: 0.85em;
+  background: var(--well);
+  color: #FCE39A;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 2px 6px;
+  word-break: break-word;
+}
+.read-bar { position: fixed; top: 0; inset-inline: 0; height: 2.5px; z-index: 200; pointer-events: none; }
+.read-bar__fill { width: 0; height: 100%; background: linear-gradient(90deg, #C89E36, #F5C451, #FFF176); transition: width 0.08s linear; }
+
+/* Sticky Topbar */
+.topbar {
+  position: sticky; top: 0; z-index: 120;
+  height: var(--topbar-h);
+  background: rgba(9, 10, 15, 0.86);
+  backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);
+  border-bottom: 1px solid var(--line);
+}
+.topbar__inner {
+  max-width: var(--maxw); margin: 0 auto; height: 100%;
+  padding: 0 clamp(14px, 3.5vw, 28px);
+  display: flex; align-items: center; justify-content: space-between; gap: 10px;
+}
+.brand { display: inline-flex; align-items: center; gap: 10px; color: var(--fg); font-weight: 700; font-size: 0.98rem; letter-spacing: -0.02em; text-decoration: none; }
+.brand:hover { text-decoration: none; color: var(--gold); }
+.brand__icon {
+  width: 34px; height: 34px; border-radius: 9px;
+  background: linear-gradient(180deg, #1B1E29, #11131A);
+  border: 1px solid var(--gold-border);
+  display: grid; place-items: center; flex: none;
+}
+.brand__icon svg { width: 21px; height: 21px; }
+.topbar__right { display: flex; align-items: center; gap: 8px; }
+.lang-select {
+  appearance: none; -webkit-appearance: none;
+  background: var(--elev); color: var(--fg);
+  border: 1px solid var(--line-strong); border-radius: 9px;
+  padding: 6px 10px; font-size: 0.82rem; font-weight: 500;
+  font-family: var(--font-sans); cursor: pointer; max-width: 140px;
+}
+.lang-select:focus { outline: none; border-color: var(--gold); }
+.btn-play-top {
+  display: inline-flex; align-items: center; gap: 6px;
+  height: 34px; padding: 0 12px; border-radius: 9px;
+  background: linear-gradient(180deg, #252013, #17140C);
+  border: 1px solid var(--gold-border); color: var(--gold);
+  font-size: 0.82rem; font-weight: 600; white-space: nowrap; text-decoration: none;
+}
+.btn-play-top:hover { border-color: var(--gold-border-hover); text-decoration: none; }
+
+/* Sticky Chapter Strip */
+.subnav {
+  position: sticky; top: var(--topbar-h); z-index: 105;
+  background: rgba(13, 16, 24, 0.90);
+  backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--line);
+}
+.subnav__inner {
+  max-width: var(--maxw); margin: 0 auto;
+  padding: 9px clamp(14px, 3.5vw, 28px);
+  display: flex; align-items: center; gap: 8px;
+  overflow-x: auto; scrollbar-width: none;
+}
+.subnav__inner::-webkit-scrollbar { display: none; }
+.nav-pill {
+  flex: none; display: inline-flex; align-items: center; gap: 6px;
+  padding: 6px 13px; border-radius: 999px;
+  background: var(--surface); border: 1px solid var(--line);
+  color: var(--fg-2); font-size: 0.82rem; font-weight: 600;
+  text-decoration: none; transition: all 0.18s ease;
+}
+.nav-pill:hover, .nav-pill.is-active {
+  background: var(--gold-soft); border-color: var(--gold-border);
+  color: var(--gold); text-decoration: none;
+}
+
+/* Main Container */
+.wrap { max-width: var(--maxw); margin: 0 auto; padding: 0 clamp(14px, 3.5vw, 28px); }
+
+/* Hero */
+.hero { padding: clamp(28px, 5vw, 54px) 0 clamp(24px, 4vw, 38px); }
+.hero__eyebrow {
+  display: inline-flex; align-items: center; gap: 8px;
+  padding: 5px 12px; border-radius: 999px;
+  background: var(--gold-soft); border: 1px solid var(--gold-border);
+  color: var(--gold); font-size: 0.78rem; font-weight: 700; letter-spacing: 0.02em;
+  margin-bottom: 16px;
+}
+.hero h1 {
+  color: var(--fg); font-size: clamp(1.75rem, 4.4vw, 2.75rem);
+  font-weight: 800; line-height: 1.18; letter-spacing: -0.028em; margin-bottom: 14px;
+}
+.hero__sub { font-size: clamp(0.96rem, 1.8vw, 1.12rem); color: var(--fg-3); max-width: 780px; margin-bottom: 24px; }
+.quick-grid {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+  gap: 12px;
+}
+.qcard {
+  display: flex; flex-direction: column; gap: 5px;
+  padding: 15px 16px; border-radius: var(--r-md);
+  background: var(--card); border: 1px solid var(--line);
+  color: var(--fg); text-decoration: none; transition: all 0.2s ease;
+}
+.qcard:hover { border-color: var(--gold-border); background: var(--card-hover); transform: translateY(-2px); text-decoration: none; }
+.qcard__ico { font-size: 1.35rem; line-height: 1; margin-bottom: 2px; }
+.qcard__title { font-weight: 700; font-size: 0.94rem; color: var(--fg); }
+.qcard__desc { font-size: 0.80rem; color: var(--fg-3); line-height: 1.45; }
+
+/* Section Blocks */
+.chapter {
+  padding: clamp(28px, 4.5vw, 44px) 0;
+  border-top: 1px solid var(--line);
+}
+.chapter__head { margin-bottom: 22px; }
+.chapter__tag {
+  display: inline-flex; align-items: center; gap: 6px;
+  padding: 3px 10px; border-radius: 6px;
+  font-family: var(--font-mono); font-size: 0.75rem; font-weight: 700;
+  background: var(--surface); border: 1px solid var(--line-strong); color: var(--gold);
+  margin-bottom: 10px;
+}
+.chapter h2 {
+  color: var(--fg); font-size: clamp(1.38rem, 3vw, 1.95rem);
+  font-weight: 800; letter-spacing: -0.022em; line-height: 1.25; margin-bottom: 8px;
+}
+.chapter__lead { color: var(--fg-3); font-size: 0.97rem; max-width: 820px; }
+
+/* Callout Banner */
+.callout {
+  padding: 15px 18px; border-radius: var(--r-md);
+  border: 1px solid var(--line-strong);
+  border-inline-start: 4px solid var(--gold);
+  background: linear-gradient(135deg, rgba(245, 196, 81, 0.08), rgba(20, 24, 36, 0.95));
+  margin: 18px 0;
+}
+.callout--green { border-inline-start-color: var(--emerald); background: linear-gradient(135deg, rgba(52, 211, 153, 0.08), rgba(20, 24, 36, 0.95)); }
+.callout--sky { border-inline-start-color: var(--sky); background: linear-gradient(135deg, rgba(56, 189, 248, 0.08), rgba(20, 24, 36, 0.95)); }
+.callout--rose { border-inline-start-color: var(--rose); background: linear-gradient(135deg, rgba(251, 113, 133, 0.08), rgba(20, 24, 36, 0.95)); }
+.callout__title { font-weight: 700; color: var(--fg); font-size: 0.95rem; margin-bottom: 4px; }
+.callout p { font-size: 0.89rem; color: var(--fg-2); line-height: 1.62; }
+
+/* Step Cards */
+.steps { display: grid; gap: 12px; margin: 18px 0; }
+.step {
+  display: grid; grid-template-columns: 38px 1fr; gap: 14px; align-items: start;
+  padding: 16px 18px; border-radius: var(--r-md);
+  background: var(--card); border: 1px solid var(--line);
+}
+.step__num {
+  width: 38px; height: 38px; border-radius: 11px;
+  background: var(--gold-soft); border: 1px solid var(--gold-border);
+  color: var(--gold); font-weight: 800; font-size: 0.95rem;
+  display: grid; place-items: center; font-family: var(--font-mono);
+}
+.step__body h3 { color: var(--fg); font-size: 1rem; font-weight: 700; margin-bottom: 5px; }
+.step__body p { font-size: 0.91rem; color: var(--fg-2); line-height: 1.64; }
+
+/* Provider Grid & Copy Box */
+.subhead { color: var(--fg); font-size: 1.15rem; font-weight: 700; margin: 26px 0 12px; display: flex; align-items: center; gap: 8px; }
+.provider-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(295px, 1fr)); gap: 14px; margin: 14px 0 20px; }
+.pcard {
+  display: flex; flex-direction: column; gap: 10px;
+  padding: 18px; border-radius: var(--r-md);
+  background: var(--card); border: 1px solid var(--line);
+}
+.pcard--highlight { border-color: var(--gold-border); box-shadow: 0 0 0 1px rgba(245, 196, 81, 0.14) inset; }
+.pcard__top { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
+.pcard__name { font-size: 1.03rem; font-weight: 800; color: var(--fg); }
+.badge {
+  display: inline-flex; align-items: center; padding: 2px 9px; border-radius: 999px;
+  font-size: 0.72rem; font-weight: 700; font-family: var(--font-mono);
+}
+.badge--free { background: var(--emerald-soft); color: var(--emerald); border: 1px solid rgba(52, 211, 153, 0.32); }
+.badge--coder { background: var(--sky-soft); color: var(--sky); border: 1px solid rgba(56, 189, 248, 0.32); }
+.badge--pro { background: var(--violet-soft); color: var(--violet); border: 1px solid rgba(167, 139, 250, 0.32); }
+.badge--local { background: var(--gold-soft); color: var(--gold); border: 1px solid var(--gold-border); }
+.pcard__desc { font-size: 0.87rem; color: var(--fg-3); line-height: 1.56; }
+.pcard__kv {
+  background: var(--well); border: 1px solid var(--line); border-radius: 10px;
+  padding: 10px 12px; display: flex; flex-direction: column; gap: 7px; font-size: 0.81rem;
+}
+.kv-row { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
+.kv-label { color: var(--fg-4); font-weight: 600; font-size: 0.74rem; text-transform: uppercase; letter-spacing: 0.03em; }
+.kv-val { font-family: var(--font-mono); color: #FCE39A; font-size: 0.80rem; word-break: break-all; }
+.copy-btn {
+  background: var(--elev); color: var(--fg-2); border: 1px solid var(--line-strong);
+  border-radius: 7px; padding: 3px 9px; font-size: 0.73rem; font-weight: 600; cursor: pointer;
+}
+.copy-btn:hover { border-color: var(--gold-border); color: var(--gold); }
+.pcard__steps { padding-inline-start: 18px; font-size: 0.86rem; color: var(--fg-2); display: flex; flex-direction: column; gap: 4px; }
+.pcard__link {
+  margin-top: auto; display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+  height: 36px; border-radius: 9px; background: var(--elev); border: 1px solid var(--line-strong);
+  color: var(--gold); font-size: 0.83rem; font-weight: 700; text-decoration: none;
+}
+.pcard__link:hover { border-color: var(--gold-border-hover); background: var(--gold-soft); text-decoration: none; }
+
+/* Feature Cards & Matrices */
+.card-grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px; margin: 16px 0; }
+.fcard {
+  padding: 18px; border-radius: var(--r-md);
+  background: var(--card); border: 1px solid var(--line);
+}
+.fcard h3 { color: var(--fg); font-size: 0.98rem; font-weight: 700; margin-bottom: 6px; }
+.fcard p { font-size: 0.88rem; color: var(--fg-3); line-height: 1.6; }
+
+/* Responsive Table */
+.table-wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: var(--r-md); background: var(--card); margin: 16px 0; }
+table { width: 100%; border-collapse: collapse; min-width: 560px; font-size: 0.87rem; }
+th, td { padding: 12px 14px; text-align: start; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { background: var(--surface); color: var(--fg); font-weight: 700; font-size: 0.82rem; letter-spacing: 0.02em; }
+tr:last-child td { border-bottom: none; }
+td strong { color: var(--fg); }
+
+/* FAQ Accordion */
+.faq-list { display: grid; gap: 10px; margin: 16px 0; }
+details.faq {
+  border-radius: var(--r-md); background: var(--card); border: 1px solid var(--line);
+  padding: 14px 18px; transition: border-color 0.2s ease;
+}
+details.faq[open] { border-color: var(--gold-border); }
+details.faq summary {
+  cursor: pointer; list-style: none; font-weight: 700; color: var(--fg); font-size: 0.96rem;
+  display: flex; align-items: center; justify-content: space-between; gap: 12px;
+}
+details.faq summary::-webkit-details-marker { display: none; }
+details.faq summary::after { content: "+"; color: var(--gold); font-family: var(--font-mono); font-size: 1.2rem; font-weight: 700; flex: none; }
+details.faq[open] summary::after { content: "−"; }
+details.faq p { margin-top: 10px; font-size: 0.90rem; color: var(--fg-2); line-height: 1.66; }
+
+/* Footer */
+.footer {
+  margin-top: 32px; padding: 30px 0 48px; border-top: 1px solid var(--line);
+  text-align: center; color: var(--fg-4); font-size: 0.84rem;
+}
+.footer__links { display: flex; flex-wrap: wrap; justify-content: center; gap: 16px; margin-bottom: 12px; }
+.footer__links a { color: var(--fg-3); font-weight: 600; }
+.footer__links a:hover { color: var(--gold); }
+
+@media (max-width: 560px) {
+  .step { grid-template-columns: 32px 1fr; padding: 14px; gap: 11px; }
+  .step__num { width: 32px; height: 32px; font-size: 0.85rem; }
+  .brand span { font-size: 0.9rem; }
+}
+</style>
+</head>
+<body>
+  <div class="read-bar" aria-hidden="true"><div class="read-bar__fill" id="readFill"></div></div>
+
+  <header class="topbar">
+    <div class="topbar__inner">
+      <a class="brand" href="https://supercodeide.app/zh-tw/">
+        <span class="brand__icon" aria-hidden="true">
+          <svg viewBox="16 12 76 76">
+            <path fill="#FFD700" d="M52,28 L56,28 L56,80 L52,80 Z"/>
+            <path fill="#FF4500" d="M48,54 L30,40 L30,46 L44,54 L30,62 L30,68 Z"/>
+            <path fill="#FF4500" d="M60,54 L78,40 L78,46 L64,54 L78,62 L78,68 Z"/>
+            <path fill="#FFF176" d="M54,22m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0"/>
+          </svg>
+        </span>
+        <span>SuperCode IDE</span>
+      </a>
+      <div class="topbar__right">
+        <select class="lang-select" id="langSwitcher" aria-label="Language">
+          <option value="/guide/">English</option>
+          <option value="/zh/guide/">简体中文</option>
+          <option value="/zh-tw/guide/" selected>繁體中文</option>
+          <option value="/ja/guide/">日本語</option>
+          <option value="/ko/guide/">한국어</option>
+          <option value="/es/guide/">Español</option>
+          <option value="/pt/guide/">Português</option>
+          <option value="/fr/guide/">Français</option>
+          <option value="/de/guide/">Deutsch</option>
+          <option value="/ru/guide/">Русский</option>
+          <option value="/it/guide/">Italiano</option>
+          <option value="/hi/guide/">हिन्दी</option>
+          <option value="/id/guide/">Bahasa Indonesia</option>
+          <option value="/vi/guide/">Tiếng Việt</option>
+          <option value="/th/guide/">ไทย</option>
+          <option value="/tr/guide/">Türkçe</option>
+          <option value="/ar/guide/">العربية</option>
+          <option value="/pl/guide/">Polski</option>
+          <option value="/nl/guide/">Nederlands</option>
+          <option value="/sv/guide/">Svenska</option>
+          <option value="/nb/guide/">Norsk Bokmål</option>
+          <option value="/da/guide/">Dansk</option>
+          <option value="/fi/guide/">Suomi</option>
+          <option value="/cs/guide/">Čeština</option>
+          <option value="/uk/guide/">Українська</option>
+          <option value="/ro/guide/">Română</option>
+          <option value="/hu/guide/">Magyar</option>
+          <option value="/el/guide/">Ελληνικά</option>
+          <option value="/he/guide/">עברית</option>
+          <option value="/ms/guide/">Bahasa Melayu</option>
+          <option value="/tl/guide/">Filipino</option>
+          <option value="/bn/guide/">বাংলা</option>
+        </select>
+        <a class="btn-play-top" href="https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor&amp;hl=zh-TW" target="_blank" rel="noopener noreferrer">Google Play</a>
+      </div>
+    </div>
+  </header>
+
+  <nav class="subnav" aria-label="Chapters">
+    <div class="subnav__inner">
+      <a class="nav-pill" href="#ai-copilot">✨ AI程式助手</a>
+      <a class="nav-pill" href="#stage-3d">🎮 3D舞台</a>
+      <a class="nav-pill" href="#export-apk">📦 匯出APK</a>
+      <a class="nav-pill" href="#git-workflow">🌿 Git版控</a>
+      <a class="nav-pill" href="#ftp-sftp">🌐 FTP / SFTP</a>
+      <a class="nav-pill" href="#faq">❓ 常見問題</a>
+    </div>
+  </nav>
+
+  <main class="wrap">
+    <section class="hero">
+      <div class="hero__eyebrow">官方新手到進階完整手冊 · 2026年12月更新</div>
+      <h1>SuperCode IDE 完整使用說明</h1>
+      <p class="hero__sub">專為初學者與專業開發者打造的步驟式指南：60 秒免費設定 AI 程式助手、離線暢玩五大語言 120 FPS 3D 舞台、免電腦直接打包獨立 APK、視覺化 Git 版本控制與遠端 FTP / SFTP / FTPS 同步。</p>
+      <div class="quick-grid">
+        <a class="qcard" href="#ai-copilot"><div class="qcard__ico">✨</div><div class="qcard__title">AI 程式助手</div><div class="qcard__desc">60 秒免費取得 Gemini / OpenRouter Key，4 層防截斷護盾守護原始檔。</div></a>
+        <a class="qcard" href="#stage-3d"><div class="qcard__ico">🎮</div><div class="qcard__title">五大語言 3D 舞台</div><div class="qcard__desc">手機離線執行 Web / C++ / Java / Kotlin / Python 120 FPS 即時 3D 畫面。</div></a>
+        <a class="qcard" href="#export-apk"><div class="qcard__ico">📦</div><div class="qcard__title">離線匯出 APK</div><div class="qcard__desc">無需電腦，手機本機編譯簽章並匯出可安裝的獨立 Android APK。</div></a>
+        <a class="qcard" href="#git-workflow"><div class="qcard__ico">🌿</div><div class="qcard__title">視覺化 Git</div><div class="qcard__desc">一鍵 Clone GitHub 專案、檢視差異、Commit、Push 與歷史紀錄。</div></a>
+        <a class="qcard" href="#ftp-sftp"><div class="qcard__ico">🌐</div><div class="qcard__title">FTP / SFTP / FTPS</div><div class="qcard__desc">直連雲端 Linux / 網站主機，手機即時改碼存檔立即同步。</div></a>
+      </div>
+    </section>
+
+    <!-- CHAPTER 1: AI CODING COPILOT -->
+    <section class="chapter" id="ai-copilot">
+      <div class="chapter__head">
+        <div class="chapter__tag">01 · BYOK AI COPILOT</div>
+        <h2>一、AI 程式助手（新手零基礎完整教學）</h2>
+        <p class="chapter__lead">SuperCode 採用自帶金鑰（BYOK）架構：免訂閱月費、零加價抽成，直接連線 6 大官方模型或本機 Ollama。</p>
+      </div>
+
+      <div class="callout callout--green">
+        <div class="callout__title">硬體級本機加密隱私保障</div>
+        <p>所有輸入的 API Key 均透過 Android Keystore AES-256-GCM 硬體加密僅存於你的手機本機，絕不上傳至任何 SuperCode 伺服器。</p>
+      </div>
+
+      <h3 class="subhead">步驟 1：挑選 AI 供應商並取得金鑰（全面升級 2026-12 最新模型）</h3>
+      <div class="provider-grid">
+
+        <article class="pcard pcard--highlight">
+          <div class="pcard__top">
+            <div class="pcard__name">Google Gemini</div>
+            <span class="badge badge--free">免費首選</span>
+          </div>
+          <p class="pcard__desc">【新手首選】Google AI Studio 提供充裕免費額度，搭配 32,768 輸出預算，大型 HTML 與遊戲程式碼不中斷。</p>
+          <div class="pcard__kv">
+            <div class="kv-row">
+              <div><div class="kv-label">最新預設模型 (2026-12)</div><div class="kv-val">gemini-3.5-flash-lite</div></div>
+              <button type="button" class="copy-btn" data-copy="gemini-3.5-flash-lite">複製</button>
+            </div>
+            <div class="kv-row">
+              <div><div class="kv-label">官方 API 端點</div><div class="kv-val">https://generativelanguage.googleapis.com/v1beta</div></div>
+              <button type="button" class="copy-btn" data-copy="https://generativelanguage.googleapis.com/v1beta">複製</button>
+            </div>
+          </div>
+          <ol class="pcard__steps"><li>點擊下方連結並使用 Google 帳號登入 Google AI Studio。</li><li>點擊「Create API key」並複製以 AIza 開頭的完整金鑰。</li><li>在 SuperCode AI 助手點「設定 Key」選 Gemini，貼上並儲存即可。</li></ol>
+          <a class="pcard__link" href="https://aistudio.google.com/apikey" target="_blank" rel="noopener noreferrer">前往取得Key: aistudio.google.com/apikey ↗</a>
+        </article>
+
+        <article class="pcard pcard--highlight">
+          <div class="pcard__top">
+            <div class="pcard__name">OpenRouter</div>
+            <span class="badge badge--free">免費首選</span>
+          </div>
+          <p class="pcard__desc">【免費聚合閘道】預設 openrouter/free 自動路由至可用免費模型，零 404 錯誤。</p>
+          <div class="pcard__kv">
+            <div class="kv-row">
+              <div><div class="kv-label">最新預設模型 (2026-12)</div><div class="kv-val">openrouter/free</div></div>
+              <button type="button" class="copy-btn" data-copy="openrouter/free">複製</button>
+            </div>
+            <div class="kv-row">
+              <div><div class="kv-label">官方 API 端點</div><div class="kv-val">https://openrouter.ai/api/v1/chat/completions</div></div>
+              <button type="button" class="copy-btn" data-copy="https://openrouter.ai/api/v1/chat/completions">複製</button>
+            </div>
+          </div>
+          <ol class="pcard__steps"><li>前往 openrouter.ai/keys 以 Google 或 GitHub 免費登入。</li><li>點擊「Create Key」（免費額度免綁信用卡）並複製 sk-or- 金鑰。</li><li>於 SuperCode 選擇 OpenRouter，維持預設 openrouter/free 並儲存。</li></ol>
+          <a class="pcard__link" href="https://openrouter.ai/keys" target="_blank" rel="noopener noreferrer">前往取得Key: openrouter.ai/keys ↗</a>
+        </article>
+
+        <article class="pcard">
+          <div class="pcard__top">
+            <div class="pcard__name">DeepSeek</div>
+            <span class="badge badge--coder">高CP值寫碼</span>
+          </div>
+          <p class="pcard__desc">【V4.1 寫碼專家】deepseek-flash / deepseek-v4-pro 繁中理解流暢、演算法與除錯性價比極高。</p>
+          <div class="pcard__kv">
+            <div class="kv-row">
+              <div><div class="kv-label">最新預設模型 (2026-12)</div><div class="kv-val">deepseek-flash</div></div>
+              <button type="button" class="copy-btn" data-copy="deepseek-flash">複製</button>
+            </div>
+            <div class="kv-row">
+              <div><div class="kv-label">官方 API 端點</div><div class="kv-val">https://api.deepseek.com/v1/chat/completions</div></div>
+              <button type="button" class="copy-btn" data-copy="https://api.deepseek.com/v1/chat/completions">複製</button>
+            </div>
+          </div>
+          <ol class="pcard__steps"><li>登入 DeepSeek 開發者平台（platform.deepseek.com）。</li><li>於 API Keys 頁面建立新金鑰並立即複製 sk- 字串。</li><li>於 SuperCode 選擇 DeepSeek，使用預設 deepseek-flash 並儲存。</li></ol>
+          <a class="pcard__link" href="https://platform.deepseek.com/api_keys" target="_blank" rel="noopener noreferrer">前往取得Key: platform.deepseek.com/api_keys ↗</a>
+        </article>
+
+        <article class="pcard">
+          <div class="pcard__top">
+            <div class="pcard__name">OpenAI (GPT-6)</div>
+            <span class="badge badge--pro">旗艦模型</span>
+          </div>
+          <p class="pcard__desc">【OpenAI GPT-6 系列】支援 gpt-6-luna / gpt-6.1-terra / gpt-6.2-sol，自動豁免推理參數零 400 錯誤。</p>
+          <div class="pcard__kv">
+            <div class="kv-row">
+              <div><div class="kv-label">最新預設模型 (2026-12)</div><div class="kv-val">gpt-6-luna</div></div>
+              <button type="button" class="copy-btn" data-copy="gpt-6-luna">複製</button>
+            </div>
+            <div class="kv-row">
+              <div><div class="kv-label">官方 API 端點</div><div class="kv-val">https://api.openai.com/v1/chat/completions</div></div>
+              <button type="button" class="copy-btn" data-copy="https://api.openai.com/v1/chat/completions">複製</button>
+            </div>
+          </div>
+          <ol class="pcard__steps"><li>登入 platform.openai.com/api-keys。</li><li>建立新的 Project Secret Key（sk-proj- 開頭）並複製。</li><li>於 SuperCode 選擇 OpenAI，使用 gpt-6-luna 或其他建議模型並儲存。</li></ol>
+          <a class="pcard__link" href="https://platform.openai.com/api-keys" target="_blank" rel="noopener noreferrer">前往取得Key: platform.openai.com/api-keys ↗</a>
+        </article>
+
+        <article class="pcard">
+          <div class="pcard__top">
+            <div class="pcard__name">Anthropic Claude</div>
+            <span class="badge badge--pro">旗艦模型</span>
+          </div>
+          <p class="pcard__desc">【Claude 5.5 旗艦】Anthropic 最新主力系列，架構重構與多輪除錯極為精準，支援 16K 輸出上限。</p>
+          <div class="pcard__kv">
+            <div class="kv-row">
+              <div><div class="kv-label">最新預設模型 (2026-12)</div><div class="kv-val">claude-sonnet-5-5</div></div>
+              <button type="button" class="copy-btn" data-copy="claude-sonnet-5-5">複製</button>
+            </div>
+            <div class="kv-row">
+              <div><div class="kv-label">官方 API 端點</div><div class="kv-val">https://api.anthropic.com/v1/messages</div></div>
+              <button type="button" class="copy-btn" data-copy="https://api.anthropic.com/v1/messages">複製</button>
+            </div>
+          </div>
+          <ol class="pcard__steps"><li>登入 console.anthropic.com/settings/keys。</li><li>建立 API Key（sk-ant- 開頭）並複製。</li><li>於 SuperCode 選擇 Claude，維持 claude-sonnet-5-5 並儲存。</li></ol>
+          <a class="pcard__link" href="https://console.anthropic.com/settings/keys" target="_blank" rel="noopener noreferrer">前往取得Key: console.anthropic.com/settings/keys ↗</a>
+        </article>
+
+        <article class="pcard">
+          <div class="pcard__top">
+            <div class="pcard__name">Ollama / Custom</div>
+            <span class="badge badge--local">本機免Key</span>
+          </div>
+          <p class="pcard__desc">【本機離線隱私 / 自訂中繼】連線同區域網路電腦的 Ollama / LM Studio 或相容端點，免填金鑰。</p>
+          <div class="pcard__kv">
+            <div class="kv-row">
+              <div><div class="kv-label">最新預設模型 (2026-12)</div><div class="kv-val">qwen3-coder</div></div>
+              <button type="button" class="copy-btn" data-copy="qwen3-coder">複製</button>
+            </div>
+            <div class="kv-row">
+              <div><div class="kv-label">官方 API 端點</div><div class="kv-val">http://127.0.0.1:11434/v1/chat/completions</div></div>
+              <button type="button" class="copy-btn" data-copy="http://127.0.0.1:11434/v1/chat/completions">複製</button>
+            </div>
+          </div>
+          <ol class="pcard__steps"><li>於同 Wi-Fi 電腦執行 ollama run qwen3-coder。</li><li>將端點中的 127.0.0.1 改為電腦區網 IP（如 http://192.168.1.50:11434）。</li><li>金鑰留空，選擇 Ollama / Custom 並點擊儲存即可開始使用。</li></ol>
+          <a class="pcard__link" href="https://ollama.com/library/qwen3-coder" target="_blank" rel="noopener noreferrer">前往取得Key: ollama.com/library/qwen3-coder ↗</a>
+        </article>
+      </div>
+
+      <h3 class="subhead">步驟 2：開始使用 AI 寫程式、除錯與最佳化</h3>
+      <div class="steps">
+        <div class="step"><div class="step__num">01</div><div class="step__body"><h3>隨時一鍵開啟 AI 助手</h3><p>選取程式碼時直接點浮動工具列最左側的「✨ AI」，或點擊底部工具列 AI 圖示。先選取程式碼再啟動，AI 會自動鎖定你選取的區段。</p></div></div>
+        <div class="step"><div class="step__num">02</div><div class="step__body"><h3>10 秒貼上金鑰完成設定</h3><p>點擊頂部「設定 Key」→ 選擇供應商（新手推薦免費的 Gemini 或 OpenRouter）→ 貼上金鑰並儲存。隨時點端點旁的「↺」即可一鍵還原最新官方模型與網址。</p></div></div>
+        <div class="step"><div class="step__num">03</div><div class="step__body"><h3>彈性開關檔案上下文</h3><p>輸入框上方點擊「已附加: 檔名」即可切換是否傳送目前檔案。64 KB 以內單檔 100% 完整傳送不截斷；1 GB 巨型分頁檔會自動暫停附帶以防記憶體不足。</p></div></div>
+        <div class="step"><div class="step__num">04</div><div class="step__body"><h3>善用快捷指令或自然對話</h3><p>輕點「修復報錯」「解釋程式碼」「效能最佳化」「生成 APK 遊戲」「Python 腳本」，或直接輸入你的需求。生成期間隨時可點「停止」中斷。</p></div></div>
+        <div class="step"><div class="step__num">05</div><div class="step__body"><h3>安全套用、開新檔或一鍵復原</h3><p>每個程式碼區塊都會顯示行數，提供「複製」「開新檔案」「套用」按鈕，套用後支援編輯器原生「復原」，完全不怕改壞。</p></div></div>
+      </div>
+
+      <h3 class="subhead">4 層防截斷與原檔保護機制</h3>
+      <div class="card-grid-2">
+        <div class="fcard"><h3>第 1 層：64 KB 完整上下文 + 32K 輸出預算</h3><p>Gemini 3.5/4 預設提供 32,768 Token 輸出額度、Claude 5.5 提供 16,384 額度，大幅降低長檔寫到一半斷尾機率。</p></div>
+        <div class="fcard"><h3>第 2 層：截斷硬鎖 + 繼續生成</h3><p>偵測到 MAX_TOKENS / length 或半截 HTML 標籤（如 &lt;div）時，自動鎖定直接套用並顯示「↻ 繼續生成」，防止半殘程式碼覆寫原檔。</p></div>
+        <div class="fcard"><h3>第 3 層：原檔大幅縮水與偷懶省略攔截</h3><p>若新程式碼縮水超過 28%、遺失 &lt;/html&gt; 結尾或出現「... existing code ...」佔位符，將主動跳出保護確認視窗建議先開新檔案檢視。</p></div>
+        <div class="fcard"><h3>第 4 層：一鍵復原安全網</h3><p>即使確認直接覆寫，原本完整程式碼仍保留於編輯器復原堆疊，輕點「復原」即可立即還原。</p></div>
+      </div>
+
+      <h3 class="subhead">常見 HTTP 錯誤快速排解</h3>
+      <div class="table-wrap"><table><thead><tr><th>錯誤代碼</th><th>原因說明</th><th>快速解決方式</th></tr></thead><tbody><tr><td><strong>HTTP 401 / 403</strong></td><td>API Key 無效、過期或誤複製到空白/中文。</td><td>回供應商主控台重新複製純英數金鑰並重新儲存。</td></tr><tr><td><strong>HTTP 404</strong></td><td>模型名稱已下線或 API 端點路徑不完整。</td><td>打開「設定 Key」點擊「↺」重設最新 2026-12 模型與官方網址。</td></tr><tr><td><strong>HTTP 429</strong></td><td>免費額度短時間觸及速率限制或餘額用盡。</td><td>稍候 30–60 秒再試，或切換至 openrouter/free 免費路由。</td></tr><tr><td><strong>HTTP 400</strong></td><td>多輪歷史過長或參數與模型不相容。</td><td>點擊頂部「清空」開始新對話，或點「↺」恢復預設模型。</td></tr></tbody></table></div>
+    </section>
+
+    <!-- CHAPTER 2: 3D STAGE -->
+    <section class="chapter" id="stage-3d">
+      <div class="chapter__head">
+        <div class="chapter__tag">02 · 120 FPS 3D STAGE</div>
+        <h2>二、五大語言 120 FPS 原生 3D 舞台</h2>
+        <p class="chapter__lead">免電腦即可在 Android 手機本機執行即時 3D 圖形、著色器、物理模擬與互動遊戲。</p>
+      </div>
+
+      <div class="table-wrap"><table><thead><tr><th>程式語言</th><th>3D 渲染引擎</th><th>適合場景</th></tr></thead><tbody><tr><td><strong>Web (HTML5/JS)</strong></td><td>硬體加速 WebGL2 與 HTML5 Canvas</td><td>3D 街機遊戲、Shader 特效、互動網頁應用</td></tr><tr><td><strong>C++17 / C++20</strong></td><td>離線 Clang/NDK 原生編譯 + OpenGL ES 3</td><td>120 FPS 粒子引擎、光線追蹤、高效能原生遊戲</td></tr><tr><td><strong>Java 17</strong></td><td>本機極速 DEX 編譯 + Android Activity / Canvas</td><td>Android 互動介面、3D 線框物理與課堂專題</td></tr><tr><td><strong>Kotlin 2.2</strong></td><td>離線 Kotlin 編譯器 + 原生 Activity / 協程</td><td>現代 Android 圖形與協程驅動 3D 場景</td></tr><tr><td><strong>Python 3.11</strong></td><td>內建離線 CPython + 2D/3D 視覺舞台橋接</td><td>3D 數學投影、物理視覺化與創意小遊戲</td></tr></tbody></table></div>
+
+      <h3 class="subhead">3 步驟啟動 3D 舞台</h3>
+      <div class="steps">
+        <div class="step"><div class="step__num">01</div><div class="step__body"><h3>載入內建 3D 範例</h3><p>開啟左側抽屜或儀表板 → 點選「程式碼範例」→ 選擇「3D 舞台」分類，即刻載入五大語言共 9 套實戰專案。</p></div></div>
+        <div class="step"><div class="step__num">02</div><div class="step__body"><h3>點擊執行 ▶</h3><p>SuperCode 自動偵測舞台 API，於手機本機編譯並全螢幕開啟 120 FPS 互動舞台，直接觸控拖曳操作。</p></div></div>
+        <div class="step"><div class="step__num">03</div><div class="step__body"><h3>善用頂部工具列</h3><p>支援暫停/繼續、原地重啟、即時日誌、切換至主控台，以及點擊「APK」直接打包成獨立 App。</p></div></div>
+        <div class="step"><div class="step__num">04</div><div class="step__body"><h3>關閉即刻回到編輯器</h3><p>點擊右上角「✕」或系統返回鍵，會自動乾淨收合舞台與主控台，直接回到程式碼編輯區繼續修改！</p></div></div>
+      </div>
+
+      <div class="callout callout--sky">
+        <div class="callout__title">需要查看主控台輸出日誌嗎？</div>
+        <p>執行 3D 舞台時可隨時點擊舞台頂部「主控台 / TTY」按鈕切換檢視 stdout 日誌；按「✕」關閉則直接回到程式碼編輯畫面。</p>
+      </div>
+    </section>
+
+    <!-- CHAPTER 3: OFFLINE APK EXPORT -->
+    <section class="chapter" id="export-apk">
+      <div class="chapter__head">
+        <div class="chapter__tag">03 · OFFLINE APK BUILDER</div>
+        <h2>三、五大引擎手機離線匯出 APK</h2>
+        <p class="chapter__lead">無需電腦與雲端伺服器，直接將 Web、Java、C++、Kotlin 或 Python 專案封裝為已簽章的獨立 Android APK。</p>
+      </div>
+
+      <div class="steps">
+        <div class="step"><div class="step__num">01</div><div class="step__body"><h3>開啟受支援語言專案</h3><p>確認目前分頁為 Web、Java、C++、Kotlin 或 Python 五大打包引擎之一。</p></div></div>
+        <div class="step"><div class="step__num">02</div><div class="step__body"><h3>開啟匯出精靈</h3><p>點選底部工具列「匯出 APK」，或在 3D 舞台 / Web 預覽頂欄直接按「APK」。</p></div></div>
+        <div class="step"><div class="step__num">03</div><div class="step__body"><h3>設定應用程式外觀</h3><p>填寫 App 名稱、套件 ID（如 com.yourname.app）、版本號，挑選專屬圖示並設定直/橫螢幕與全螢幕。</p></div></div>
+        <div class="step"><div class="step__num">04</div><div class="step__body"><h3>本機編譯與 v1+v2 簽章</h3><p>點擊「開始打包」，SuperCode 離線完成編譯、16 KB 頁面配置與 Android v1+v2 簽章。</p></div></div>
+        <div class="step"><div class="step__num">05</div><div class="step__body"><h3>從「下載」安裝與分享海報</h3><p>成品儲存於手機系統 Downloads 資料夾，點擊「開啟下載」即可安裝，還能一鍵產生 4:5 作品成就海報分享！</p></div></div>
+      </div>
+
+      <div class="card-grid-2">
+        <div class="fcard"><h3>完全符合 Google Play 安全規範</h3><p>透過系統下載管理員由使用者親手確認安裝，不申請侵入式背景安裝權限。</p></div>
+        <div class="fcard"><h3>嚴謹引擎防護</h3><p>僅允許五大打包引擎啟動封裝，SQL / Shell / Lua 等純腳本會自動攔截以防誤打包。</p></div>
+      </div>
+
+      <div class="callout">
+        <div class="callout__title">首次安裝自製 APK 提醒</div>
+        <p>初次在系統檔案管理員點擊自製 .apk 時，依系統提示開啟「允許安裝未知應用程式」一次即可順利安裝。</p>
+      </div>
+    </section>
+
+    <!-- CHAPTER 4: VISUAL GIT -->
+    <section class="chapter" id="git-workflow">
+      <div class="chapter__head">
+        <div class="chapter__tag">04 · VISUAL GIT CLIENT</div>
+        <h2>四、視覺化 Git 版本控制指南</h2>
+        <p class="chapter__lead">免背繁瑣指令，在手機上流暢操作 GitHub、GitLab 與 Bitbucket 專案。</p>
+      </div>
+
+      <div class="steps">
+        <div class="step"><div class="step__num">01</div><div class="step__body"><h3>複製遠端專案 (Clone)</h3><p>開啟 Git 選單 → 點「複製儲存庫」→ 貼上 HTTPS 網址並選擇本機目錄即可下載。</p></div></div>
+        <div class="step"><div class="step__num">02</div><div class="step__body"><h3>檢視變更狀態 (Status)</h3><p>修改並存檔後，於 Git 面板一目了然檢視已修改、新增與未追蹤檔案。</p></div></div>
+        <div class="step"><div class="step__num">03</div><div class="step__body"><h3>撰寫訊息並提交 (Commit)</h3><p>輸入清楚的提交備註並按下 Commit，保存永久本機版本節點。</p></div></div>
+        <div class="step"><div class="step__num">04</div><div class="step__body"><h3>拉取與推送 (Pull / Push)</h3><p>開始開發前先 Pull 取得遠端更新，提交後按 Push 即可同步上雲。</p></div></div>
+        <div class="step"><div class="step__num">05</div><div class="step__body"><h3>分支切換與歷史回溯</h3><p>隨時建立/切換分支，並透過時光機檢視歷次提交紀錄。</p></div></div>
+      </div>
+
+      <div class="callout callout--rose">
+        <div class="callout__title">重要：GitHub 推送請使用 Personal Access Token</div>
+        <p>GitHub 已停用帳號密碼進行 Git HTTPS 認證。推送私有專案時，請至 GitHub Settings → Developer settings → Personal access tokens 建立具備 repo 權限的 Token 並貼於密碼欄。</p>
+      </div>
+    </section>
+
+    <!-- CHAPTER 5: REMOTE FTP / SFTP / FTPS -->
+    <section class="chapter" id="ftp-sftp">
+      <div class="chapter__head">
+        <div class="chapter__tag">05 · FTP / SFTP / FTPS</div>
+        <h2>五、遠端伺服器 FTP / SFTP / FTPS 連線教學</h2>
+        <p class="chapter__lead">直連你的 VPS 或網站主機，像編輯本機檔案一樣修改線上程式碼並即時同步。</p>
+      </div>
+
+      <div class="table-wrap"><table><thead><tr><th>通訊協定</th><th>預設連接埠</th><th>加密安全性</th><th>適用情境</th></tr></thead><tbody><tr><td><strong>SFTP（強烈推薦）</strong></td><td>22</td><td>全程 SSH 加密（支援密碼與私鑰）</td><td>Linux VPS、AWS、GCP、DigitalOcean 等雲端主機</td></tr><tr><td><strong>FTPS</strong></td><td>21 / 990</td><td>TLS/SSL 加密 FTP</td><td>要求加密連線的 cPanel / Plesk 共享虛擬主機</td></tr><tr><td><strong>FTP</strong></td><td>21</td><td>明文傳輸（僅建議區網使用）</td><td>區網 NAS 或舊型內部測試伺服器</td></tr></tbody></table></div>
+
+      <div class="steps">
+        <div class="step"><div class="step__num">01</div><div class="step__body"><h3>新增伺服器設定檔</h3><p>開啟左側檔案樹抽屜 → 點擊遠端伺服器圖示 → 點「+ 新增伺服器」。</p></div></div>
+        <div class="step"><div class="step__num">02</div><div class="step__body"><h3>填寫連線參數</h3><p>優先選 SFTP（連接埠 22），填入主機 IP/網域、帳號、密碼（或 SSH 私鑰）與遠端根目錄。</p></div></div>
+        <div class="step"><div class="step__num">03</div><div class="step__body"><h3>連線瀏覽遠端目錄</h3><p>儲存後點擊伺服器卡片，立即在檔案樹瀏覽、新建或管理遠端檔案。</p></div></div>
+        <div class="step"><div class="step__num">04</div><div class="step__body"><h3>即時編輯與自動同步</h3><p>點擊遠端檔案即可開啟編輯，每次存檔都會自動安全回傳至伺服器，遠端網頁並支援即時預覽。</p></div></div>
+      </div>
+    </section>
+
+    <!-- CHAPTER 6: BEGINNER FAQ -->
+    <section class="chapter" id="faq">
+      <div class="chapter__head">
+        <div class="chapter__tag">06 · FAQ &amp; TROUBLESHOOTING</div>
+        <h2>六、常見問題排解 (FAQ)</h2>
+      </div>
+      <div class="faq-list">
+        <details class="faq" open><summary>使用 AI 程式助手需要付費給 SuperCode 嗎？</summary><p>不需要！採 100% 自帶金鑰（BYOK）設計，使用 Google Gemini（gemini-3.5-flash-lite）或 OpenRouter（openrouter/free）即可免費使用。</p></details>
+        <details class="faq"><summary>為什麼舊模型會顯示 HTTP 404？</summary><p>供應商會定期淘汰舊版模型（例如 Google 已對新帳號停用 gemini-2.5-flash）。SuperCode v1.55.18 會自動遷移至新模型，也可隨時按「↺」一鍵還原最新設定。</p></details>
+        <details class="faq"><summary>沒有網路也能離線寫程式與執行嗎？</summary><p>可以！編輯器、語法高亮、Python / C++ / Java / Kotlin / Web / PHP / Lua / SQLite、3D 舞台與五大引擎 APK 打包全部支援本機離線執行。</p></details>
+        <details class="faq"><summary>為何需要授權「所有檔案存取權限」？</summary><p>此權限讓 SuperCode 無縫讀取多檔專案、標頭檔與 Git 儲存庫，免去每次存檔重複叫出系統選擇器的困擾。</p></details>
+        <details class="faq"><summary>匯出的 APK 存在哪裡？</summary><p>統一儲存於手機系統標準「Downloads（下載）」資料夾，完成後可直接點擊按鈕開啟。</p></details>
+        <details class="faq"><summary>SFTP 連線逾時怎麼辦？</summary><p>請確認主機防火牆已開啟 22 埠、IP 位址無多餘空白，並確認伺服器 SSH 設定允許密碼或金鑰登入。</p></details>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer__links">
+        <a href="https://supercodeide.app/zh-tw/">返回官方首頁</a>
+        <a href="https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor&amp;hl=zh-TW" target="_blank" rel="noopener noreferrer">Google Play</a>
+        <a href="https://supercodeide.app/privacy.html">隱私權政策</a>
+      </div>
+      <p>© 2026 Phoenix Global Studios · SuperCode IDE</p>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var sw = document.getElementById('langSwitcher');
+      if (sw) {
+        sw.addEventListener('change', function () {
+          if (sw.value) window.location.href = sw.value;
+        });
+      }
+      var fill = document.getElementById('readFill');
+      var pills = Array.prototype.slice.call(document.querySelectorAll('.nav-pill'));
+      var secs = pills.map(function (p) { return document.querySelector(p.getAttribute('href')); });
+      function onScroll() {
+        var h = document.documentElement;
+        var max = Math.max(1, h.scrollHeight - h.clientHeight);
+        if (fill) fill.style.width = Math.min(100, (window.scrollY / max) * 100) + '%';
+        var cur = 0;
+        for (var i = 0; i < secs.length; i++) {
+          if (secs[i] && secs[i].getBoundingClientRect().top <= 145) cur = i;
+        }
+        pills.forEach(function (p, idx) { p.classList.toggle('is-active', idx === cur); });
+      }
+      window.addEventListener('scroll', onScroll, { passive: true });
+      onScroll();
+
+      var COPY_TXT = "複製";
+      var COPIED_TXT = "已複製 ✓";
+      document.querySelectorAll('.copy-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var val = btn.getAttribute('data-copy') || '';
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(val).catch(function () {});
+          } else {
+            var ta = document.createElement('textarea');
+            ta.value = val; document.body.appendChild(ta); ta.select();
+            try { document.execCommand('copy'); } catch (e) {}
+            document.body.removeChild(ta);
+          }
+          btn.textContent = COPIED_TXT;
+          setTimeout(function () { btn.textContent = COPY_TXT; }, 1400);
+        });
+      });
+    })();
+  </script>
+</body>
+</html>

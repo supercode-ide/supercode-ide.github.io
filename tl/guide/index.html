@@ -1,0 +1,796 @@
+<!DOCTYPE html>
+<html lang="fil" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover">
+  <meta name="theme-color" content="#090A0F">
+  <meta name="color-scheme" content="only dark">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <title>Kumpletong Gabay sa SuperCode IDE — AI Copilot, 3D Stage, APK Export, Git &amp; SFTP</title>
+  <meta name="description" content="Step-by-step na gabay para sa mga baguhan sa SuperCode IDE sa Android: libreng AI API key sa 60s, 5-wika 120 FPS 3D Stage, offline APK export nang walang PC, visual Git at FTP/SFTP/FTPS.">
+  <link rel="canonical" href="https://supercodeide.app/tl/guide/">
+  <link rel="alternate" hreflang="x-default" href="https://supercodeide.app/guide/">
+  <link rel="alternate" hreflang="en" href="https://supercodeide.app/guide/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://supercodeide.app/zh/guide/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://supercodeide.app/zh-tw/guide/">
+  <link rel="alternate" hreflang="ja" href="https://supercodeide.app/ja/guide/">
+  <link rel="alternate" hreflang="ko" href="https://supercodeide.app/ko/guide/">
+  <link rel="alternate" hreflang="es" href="https://supercodeide.app/es/guide/">
+  <link rel="alternate" hreflang="pt-BR" href="https://supercodeide.app/pt/guide/">
+  <link rel="alternate" hreflang="pt" href="https://supercodeide.app/pt/guide/">
+  <link rel="alternate" hreflang="fr" href="https://supercodeide.app/fr/guide/">
+  <link rel="alternate" hreflang="de" href="https://supercodeide.app/de/guide/">
+  <link rel="alternate" hreflang="ru" href="https://supercodeide.app/ru/guide/">
+  <link rel="alternate" hreflang="it" href="https://supercodeide.app/it/guide/">
+  <link rel="alternate" hreflang="hi" href="https://supercodeide.app/hi/guide/">
+  <link rel="alternate" hreflang="id" href="https://supercodeide.app/id/guide/">
+  <link rel="alternate" hreflang="vi" href="https://supercodeide.app/vi/guide/">
+  <link rel="alternate" hreflang="th" href="https://supercodeide.app/th/guide/">
+  <link rel="alternate" hreflang="tr" href="https://supercodeide.app/tr/guide/">
+  <link rel="alternate" hreflang="ar" href="https://supercodeide.app/ar/guide/">
+  <link rel="alternate" hreflang="pl" href="https://supercodeide.app/pl/guide/">
+  <link rel="alternate" hreflang="nl" href="https://supercodeide.app/nl/guide/">
+  <link rel="alternate" hreflang="sv" href="https://supercodeide.app/sv/guide/">
+  <link rel="alternate" hreflang="nb" href="https://supercodeide.app/nb/guide/">
+  <link rel="alternate" hreflang="da" href="https://supercodeide.app/da/guide/">
+  <link rel="alternate" hreflang="fi" href="https://supercodeide.app/fi/guide/">
+  <link rel="alternate" hreflang="cs" href="https://supercodeide.app/cs/guide/">
+  <link rel="alternate" hreflang="uk" href="https://supercodeide.app/uk/guide/">
+  <link rel="alternate" hreflang="ro" href="https://supercodeide.app/ro/guide/">
+  <link rel="alternate" hreflang="hu" href="https://supercodeide.app/hu/guide/">
+  <link rel="alternate" hreflang="el" href="https://supercodeide.app/el/guide/">
+  <link rel="alternate" hreflang="he" href="https://supercodeide.app/he/guide/">
+  <link rel="alternate" hreflang="ms" href="https://supercodeide.app/ms/guide/">
+  <link rel="alternate" hreflang="fil" href="https://supercodeide.app/tl/guide/">
+  <link rel="alternate" hreflang="bn" href="https://supercodeide.app/bn/guide/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="SuperCode IDE">
+  <meta property="og:title" content="Kumpletong Gabay sa SuperCode IDE — AI Copilot, 3D Stage, APK Export, Git &amp; SFTP">
+  <meta property="og:description" content="Step-by-step na gabay para sa mga baguhan sa SuperCode IDE sa Android: libreng AI API key sa 60s, 5-wika 120 FPS 3D Stage, offline APK export nang walang PC, visual Git at FTP/SFTP/FTPS.">
+  <meta property="og:url" content="https://supercodeide.app/tl/guide/">
+  <meta property="og:image" content="https://supercodeide.app/assets/media/og-hero-en.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Kumpletong Gabay sa SuperCode IDE — AI Copilot, 3D Stage, APK Export, Git &amp; SFTP">
+  <meta name="twitter:description" content="Step-by-step na gabay para sa mga baguhan sa SuperCode IDE sa Android: libreng AI API key sa 60s, 5-wika 120 FPS 3D Stage, offline APK export nang walang PC, visual Git at FTP/SFTP/FTPS.">
+  <meta name="twitter:image" content="https://supercodeide.app/assets/media/og-hero-en.png">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48x48.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <script>if(/SamsungBrowser/i.test(navigator.userAgent)){document.documentElement.classList.add('is-samsung');}</script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "headline": "Kumpletong Gabay sa SuperCode IDE — AI Copilot, 3D Stage, APK Export, Git & SFTP",
+  "description": "Step-by-step na gabay para sa mga baguhan sa SuperCode IDE sa Android: libreng AI API key sa 60s, 5-wika 120 FPS 3D Stage, offline APK export nang walang PC, visual Git at FTP/SFTP/FTPS.",
+  "inLanguage": "fil",
+  "url": "https://supercodeide.app/tl/guide/",
+  "dateModified": "2026-12-08",
+  "author": {
+    "@type": "Organization",
+    "name": "Phoenix Global Studios",
+    "url": "https://supercodeide.app"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "SuperCode IDE",
+    "url": "https://supercodeide.app"
+  },
+  "about": {
+    "@type": "SoftwareApplication",
+    "name": "SuperCode IDE",
+    "operatingSystem": "Android 8.0+, ChromeOS"
+  }
+}
+  </script>
+  <style>
+:root {
+  color-scheme: only dark;
+  forced-color-adjust: none;
+  --bg: #090A0F;
+  --bg-alt: #0D1018;
+  --surface: #141824;
+  --card: #171C2A;
+  --card-hover: #1E2436;
+  --well: #0E111A;
+  --elev: #1A2030;
+  --line: #262D40;
+  --line-strong: #37415C;
+  --fg: #F5F7FA;
+  --fg-2: #C8D0DF;
+  --fg-3: #99A3B8;
+  --fg-4: #727D95;
+  --gold: #F5C451;
+  --gold-border: rgba(245, 196, 81, 0.36);
+  --gold-border-hover: rgba(245, 196, 81, 0.65);
+  --gold-soft: rgba(245, 196, 81, 0.10);
+  --emerald: #34D399;
+  --emerald-soft: rgba(52, 211, 153, 0.12);
+  --sky: #38BDF8;
+  --sky-soft: rgba(56, 189, 248, 0.12);
+  --violet: #A78BFA;
+  --violet-soft: rgba(167, 139, 250, 0.12);
+  --amber: #FBBF24;
+  --rose: #FB7185;
+  --rose-soft: rgba(251, 113, 133, 0.12);
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "PingFang TC", "Hiragino Sans GB", "Microsoft YaHei UI", "Noto Sans SC", "Noto Sans TC", "Noto Sans JP", "Noto Sans KR", "Noto Sans Arabic", "Noto Sans Hebrew", "Noto Sans Thai", "Noto Sans Devanagari", "Noto Sans Bengali", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", "SF Mono", "Cascadia Code", ui-monospace, Menlo, Consolas, monospace;
+  --topbar-h: 58px;
+  --maxw: 1080px;
+  --r-sm: 10px;
+  --r-md: 14px;
+  --r-lg: 20px;
+}
+html.is-samsung { --surface: #171D2C; --card: #1C2336; --line: #333D58; --line-strong: #485578; }
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 118px;
+  background: var(--bg);
+  color: var(--fg-2);
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 1.68;
+  -webkit-font-smoothing: antialiased;
+}
+body {
+  min-height: 100vh;
+  background:
+    radial-gradient(65% 36% at 50% 0%, rgba(245, 196, 81, 0.08), transparent 72%),
+    radial-gradient(45% 28% at 92% 18%, rgba(56, 189, 248, 0.06), transparent 70%),
+    var(--bg);
+}
+a { color: var(--gold); text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+  font-family: var(--font-mono);
+  font-size: 0.85em;
+  background: var(--well);
+  color: #FCE39A;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 2px 6px;
+  word-break: break-word;
+}
+.read-bar { position: fixed; top: 0; inset-inline: 0; height: 2.5px; z-index: 200; pointer-events: none; }
+.read-bar__fill { width: 0; height: 100%; background: linear-gradient(90deg, #C89E36, #F5C451, #FFF176); transition: width 0.08s linear; }
+
+/* Sticky Topbar */
+.topbar {
+  position: sticky; top: 0; z-index: 120;
+  height: var(--topbar-h);
+  background: rgba(9, 10, 15, 0.86);
+  backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);
+  border-bottom: 1px solid var(--line);
+}
+.topbar__inner {
+  max-width: var(--maxw); margin: 0 auto; height: 100%;
+  padding: 0 clamp(14px, 3.5vw, 28px);
+  display: flex; align-items: center; justify-content: space-between; gap: 10px;
+}
+.brand { display: inline-flex; align-items: center; gap: 10px; color: var(--fg); font-weight: 700; font-size: 0.98rem; letter-spacing: -0.02em; text-decoration: none; }
+.brand:hover { text-decoration: none; color: var(--gold); }
+.brand__icon {
+  width: 34px; height: 34px; border-radius: 9px;
+  background: linear-gradient(180deg, #1B1E29, #11131A);
+  border: 1px solid var(--gold-border);
+  display: grid; place-items: center; flex: none;
+}
+.brand__icon svg { width: 21px; height: 21px; }
+.topbar__right { display: flex; align-items: center; gap: 8px; }
+.lang-select {
+  appearance: none; -webkit-appearance: none;
+  background: var(--elev); color: var(--fg);
+  border: 1px solid var(--line-strong); border-radius: 9px;
+  padding: 6px 10px; font-size: 0.82rem; font-weight: 500;
+  font-family: var(--font-sans); cursor: pointer; max-width: 140px;
+}
+.lang-select:focus { outline: none; border-color: var(--gold); }
+.btn-play-top {
+  display: inline-flex; align-items: center; gap: 6px;
+  height: 34px; padding: 0 12px; border-radius: 9px;
+  background: linear-gradient(180deg, #252013, #17140C);
+  border: 1px solid var(--gold-border); color: var(--gold);
+  font-size: 0.82rem; font-weight: 600; white-space: nowrap; text-decoration: none;
+}
+.btn-play-top:hover { border-color: var(--gold-border-hover); text-decoration: none; }
+
+/* Sticky Chapter Strip */
+.subnav {
+  position: sticky; top: var(--topbar-h); z-index: 105;
+  background: rgba(13, 16, 24, 0.90);
+  backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--line);
+}
+.subnav__inner {
+  max-width: var(--maxw); margin: 0 auto;
+  padding: 9px clamp(14px, 3.5vw, 28px);
+  display: flex; align-items: center; gap: 8px;
+  overflow-x: auto; scrollbar-width: none;
+}
+.subnav__inner::-webkit-scrollbar { display: none; }
+.nav-pill {
+  flex: none; display: inline-flex; align-items: center; gap: 6px;
+  padding: 6px 13px; border-radius: 999px;
+  background: var(--surface); border: 1px solid var(--line);
+  color: var(--fg-2); font-size: 0.82rem; font-weight: 600;
+  text-decoration: none; transition: all 0.18s ease;
+}
+.nav-pill:hover, .nav-pill.is-active {
+  background: var(--gold-soft); border-color: var(--gold-border);
+  color: var(--gold); text-decoration: none;
+}
+
+/* Main Container */
+.wrap { max-width: var(--maxw); margin: 0 auto; padding: 0 clamp(14px, 3.5vw, 28px); }
+
+/* Hero */
+.hero { padding: clamp(28px, 5vw, 54px) 0 clamp(24px, 4vw, 38px); }
+.hero__eyebrow {
+  display: inline-flex; align-items: center; gap: 8px;
+  padding: 5px 12px; border-radius: 999px;
+  background: var(--gold-soft); border: 1px solid var(--gold-border);
+  color: var(--gold); font-size: 0.78rem; font-weight: 700; letter-spacing: 0.02em;
+  margin-bottom: 16px;
+}
+.hero h1 {
+  color: var(--fg); font-size: clamp(1.75rem, 4.4vw, 2.75rem);
+  font-weight: 800; line-height: 1.18; letter-spacing: -0.028em; margin-bottom: 14px;
+}
+.hero__sub { font-size: clamp(0.96rem, 1.8vw, 1.12rem); color: var(--fg-3); max-width: 780px; margin-bottom: 24px; }
+.quick-grid {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+  gap: 12px;
+}
+.qcard {
+  display: flex; flex-direction: column; gap: 5px;
+  padding: 15px 16px; border-radius: var(--r-md);
+  background: var(--card); border: 1px solid var(--line);
+  color: var(--fg); text-decoration: none; transition: all 0.2s ease;
+}
+.qcard:hover { border-color: var(--gold-border); background: var(--card-hover); transform: translateY(-2px); text-decoration: none; }
+.qcard__ico { font-size: 1.35rem; line-height: 1; margin-bottom: 2px; }
+.qcard__title { font-weight: 700; font-size: 0.94rem; color: var(--fg); }
+.qcard__desc { font-size: 0.80rem; color: var(--fg-3); line-height: 1.45; }
+
+/* Section Blocks */
+.chapter {
+  padding: clamp(28px, 4.5vw, 44px) 0;
+  border-top: 1px solid var(--line);
+}
+.chapter__head { margin-bottom: 22px; }
+.chapter__tag {
+  display: inline-flex; align-items: center; gap: 6px;
+  padding: 3px 10px; border-radius: 6px;
+  font-family: var(--font-mono); font-size: 0.75rem; font-weight: 700;
+  background: var(--surface); border: 1px solid var(--line-strong); color: var(--gold);
+  margin-bottom: 10px;
+}
+.chapter h2 {
+  color: var(--fg); font-size: clamp(1.38rem, 3vw, 1.95rem);
+  font-weight: 800; letter-spacing: -0.022em; line-height: 1.25; margin-bottom: 8px;
+}
+.chapter__lead { color: var(--fg-3); font-size: 0.97rem; max-width: 820px; }
+
+/* Callout Banner */
+.callout {
+  padding: 15px 18px; border-radius: var(--r-md);
+  border: 1px solid var(--line-strong);
+  border-inline-start: 4px solid var(--gold);
+  background: linear-gradient(135deg, rgba(245, 196, 81, 0.08), rgba(20, 24, 36, 0.95));
+  margin: 18px 0;
+}
+.callout--green { border-inline-start-color: var(--emerald); background: linear-gradient(135deg, rgba(52, 211, 153, 0.08), rgba(20, 24, 36, 0.95)); }
+.callout--sky { border-inline-start-color: var(--sky); background: linear-gradient(135deg, rgba(56, 189, 248, 0.08), rgba(20, 24, 36, 0.95)); }
+.callout--rose { border-inline-start-color: var(--rose); background: linear-gradient(135deg, rgba(251, 113, 133, 0.08), rgba(20, 24, 36, 0.95)); }
+.callout__title { font-weight: 700; color: var(--fg); font-size: 0.95rem; margin-bottom: 4px; }
+.callout p { font-size: 0.89rem; color: var(--fg-2); line-height: 1.62; }
+
+/* Step Cards */
+.steps { display: grid; gap: 12px; margin: 18px 0; }
+.step {
+  display: grid; grid-template-columns: 38px 1fr; gap: 14px; align-items: start;
+  padding: 16px 18px; border-radius: var(--r-md);
+  background: var(--card); border: 1px solid var(--line);
+}
+.step__num {
+  width: 38px; height: 38px; border-radius: 11px;
+  background: var(--gold-soft); border: 1px solid var(--gold-border);
+  color: var(--gold); font-weight: 800; font-size: 0.95rem;
+  display: grid; place-items: center; font-family: var(--font-mono);
+}
+.step__body h3 { color: var(--fg); font-size: 1rem; font-weight: 700; margin-bottom: 5px; }
+.step__body p { font-size: 0.91rem; color: var(--fg-2); line-height: 1.64; }
+
+/* Provider Grid & Copy Box */
+.subhead { color: var(--fg); font-size: 1.15rem; font-weight: 700; margin: 26px 0 12px; display: flex; align-items: center; gap: 8px; }
+.provider-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(295px, 1fr)); gap: 14px; margin: 14px 0 20px; }
+.pcard {
+  display: flex; flex-direction: column; gap: 10px;
+  padding: 18px; border-radius: var(--r-md);
+  background: var(--card); border: 1px solid var(--line);
+}
+.pcard--highlight { border-color: var(--gold-border); box-shadow: 0 0 0 1px rgba(245, 196, 81, 0.14) inset; }
+.pcard__top { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
+.pcard__name { font-size: 1.03rem; font-weight: 800; color: var(--fg); }
+.badge {
+  display: inline-flex; align-items: center; padding: 2px 9px; border-radius: 999px;
+  font-size: 0.72rem; font-weight: 700; font-family: var(--font-mono);
+}
+.badge--free { background: var(--emerald-soft); color: var(--emerald); border: 1px solid rgba(52, 211, 153, 0.32); }
+.badge--coder { background: var(--sky-soft); color: var(--sky); border: 1px solid rgba(56, 189, 248, 0.32); }
+.badge--pro { background: var(--violet-soft); color: var(--violet); border: 1px solid rgba(167, 139, 250, 0.32); }
+.badge--local { background: var(--gold-soft); color: var(--gold); border: 1px solid var(--gold-border); }
+.pcard__desc { font-size: 0.87rem; color: var(--fg-3); line-height: 1.56; }
+.pcard__kv {
+  background: var(--well); border: 1px solid var(--line); border-radius: 10px;
+  padding: 10px 12px; display: flex; flex-direction: column; gap: 7px; font-size: 0.81rem;
+}
+.kv-row { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
+.kv-label { color: var(--fg-4); font-weight: 600; font-size: 0.74rem; text-transform: uppercase; letter-spacing: 0.03em; }
+.kv-val { font-family: var(--font-mono); color: #FCE39A; font-size: 0.80rem; word-break: break-all; }
+.copy-btn {
+  background: var(--elev); color: var(--fg-2); border: 1px solid var(--line-strong);
+  border-radius: 7px; padding: 3px 9px; font-size: 0.73rem; font-weight: 600; cursor: pointer;
+}
+.copy-btn:hover { border-color: var(--gold-border); color: var(--gold); }
+.pcard__steps { padding-inline-start: 18px; font-size: 0.86rem; color: var(--fg-2); display: flex; flex-direction: column; gap: 4px; }
+.pcard__link {
+  margin-top: auto; display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+  height: 36px; border-radius: 9px; background: var(--elev); border: 1px solid var(--line-strong);
+  color: var(--gold); font-size: 0.83rem; font-weight: 700; text-decoration: none;
+}
+.pcard__link:hover { border-color: var(--gold-border-hover); background: var(--gold-soft); text-decoration: none; }
+
+/* Feature Cards & Matrices */
+.card-grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px; margin: 16px 0; }
+.fcard {
+  padding: 18px; border-radius: var(--r-md);
+  background: var(--card); border: 1px solid var(--line);
+}
+.fcard h3 { color: var(--fg); font-size: 0.98rem; font-weight: 700; margin-bottom: 6px; }
+.fcard p { font-size: 0.88rem; color: var(--fg-3); line-height: 1.6; }
+
+/* Responsive Table */
+.table-wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: var(--r-md); background: var(--card); margin: 16px 0; }
+table { width: 100%; border-collapse: collapse; min-width: 560px; font-size: 0.87rem; }
+th, td { padding: 12px 14px; text-align: start; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { background: var(--surface); color: var(--fg); font-weight: 700; font-size: 0.82rem; letter-spacing: 0.02em; }
+tr:last-child td { border-bottom: none; }
+td strong { color: var(--fg); }
+
+/* FAQ Accordion */
+.faq-list { display: grid; gap: 10px; margin: 16px 0; }
+details.faq {
+  border-radius: var(--r-md); background: var(--card); border: 1px solid var(--line);
+  padding: 14px 18px; transition: border-color 0.2s ease;
+}
+details.faq[open] { border-color: var(--gold-border); }
+details.faq summary {
+  cursor: pointer; list-style: none; font-weight: 700; color: var(--fg); font-size: 0.96rem;
+  display: flex; align-items: center; justify-content: space-between; gap: 12px;
+}
+details.faq summary::-webkit-details-marker { display: none; }
+details.faq summary::after { content: "+"; color: var(--gold); font-family: var(--font-mono); font-size: 1.2rem; font-weight: 700; flex: none; }
+details.faq[open] summary::after { content: "−"; }
+details.faq p { margin-top: 10px; font-size: 0.90rem; color: var(--fg-2); line-height: 1.66; }
+
+/* Footer */
+.footer {
+  margin-top: 32px; padding: 30px 0 48px; border-top: 1px solid var(--line);
+  text-align: center; color: var(--fg-4); font-size: 0.84rem;
+}
+.footer__links { display: flex; flex-wrap: wrap; justify-content: center; gap: 16px; margin-bottom: 12px; }
+.footer__links a { color: var(--fg-3); font-weight: 600; }
+.footer__links a:hover { color: var(--gold); }
+
+@media (max-width: 560px) {
+  .step { grid-template-columns: 32px 1fr; padding: 14px; gap: 11px; }
+  .step__num { width: 32px; height: 32px; font-size: 0.85rem; }
+  .brand span { font-size: 0.9rem; }
+}
+</style>
+</head>
+<body>
+  <div class="read-bar" aria-hidden="true"><div class="read-bar__fill" id="readFill"></div></div>
+
+  <header class="topbar">
+    <div class="topbar__inner">
+      <a class="brand" href="https://supercodeide.app/tl/">
+        <span class="brand__icon" aria-hidden="true">
+          <svg viewBox="16 12 76 76">
+            <path fill="#FFD700" d="M52,28 L56,28 L56,80 L52,80 Z"/>
+            <path fill="#FF4500" d="M48,54 L30,40 L30,46 L44,54 L30,62 L30,68 Z"/>
+            <path fill="#FF4500" d="M60,54 L78,40 L78,46 L64,54 L78,62 L78,68 Z"/>
+            <path fill="#FFF176" d="M54,22m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0"/>
+          </svg>
+        </span>
+        <span>SuperCode IDE</span>
+      </a>
+      <div class="topbar__right">
+        <select class="lang-select" id="langSwitcher" aria-label="Language">
+          <option value="/guide/">English</option>
+          <option value="/zh/guide/">简体中文</option>
+          <option value="/zh-tw/guide/">繁體中文</option>
+          <option value="/ja/guide/">日本語</option>
+          <option value="/ko/guide/">한국어</option>
+          <option value="/es/guide/">Español</option>
+          <option value="/pt/guide/">Português</option>
+          <option value="/fr/guide/">Français</option>
+          <option value="/de/guide/">Deutsch</option>
+          <option value="/ru/guide/">Русский</option>
+          <option value="/it/guide/">Italiano</option>
+          <option value="/hi/guide/">हिन्दी</option>
+          <option value="/id/guide/">Bahasa Indonesia</option>
+          <option value="/vi/guide/">Tiếng Việt</option>
+          <option value="/th/guide/">ไทย</option>
+          <option value="/tr/guide/">Türkçe</option>
+          <option value="/ar/guide/">العربية</option>
+          <option value="/pl/guide/">Polski</option>
+          <option value="/nl/guide/">Nederlands</option>
+          <option value="/sv/guide/">Svenska</option>
+          <option value="/nb/guide/">Norsk Bokmål</option>
+          <option value="/da/guide/">Dansk</option>
+          <option value="/fi/guide/">Suomi</option>
+          <option value="/cs/guide/">Čeština</option>
+          <option value="/uk/guide/">Українська</option>
+          <option value="/ro/guide/">Română</option>
+          <option value="/hu/guide/">Magyar</option>
+          <option value="/el/guide/">Ελληνικά</option>
+          <option value="/he/guide/">עברית</option>
+          <option value="/ms/guide/">Bahasa Melayu</option>
+          <option value="/tl/guide/" selected>Filipino</option>
+          <option value="/bn/guide/">বাংলা</option>
+        </select>
+        <a class="btn-play-top" href="https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor&amp;hl=fil" target="_blank" rel="noopener noreferrer">Google Play</a>
+      </div>
+    </div>
+  </header>
+
+  <nav class="subnav" aria-label="Chapters">
+    <div class="subnav__inner">
+      <a class="nav-pill" href="#ai-copilot">✨ AI Copilot</a>
+      <a class="nav-pill" href="#stage-3d">🎮 3D Stage</a>
+      <a class="nav-pill" href="#export-apk">📦 APK Export</a>
+      <a class="nav-pill" href="#git-workflow">🌿 Git</a>
+      <a class="nav-pill" href="#ftp-sftp">🌐 FTP / SFTP</a>
+      <a class="nav-pill" href="#faq">❓ FAQ</a>
+    </div>
+  </nav>
+
+  <main class="wrap">
+    <section class="hero">
+      <div class="hero__eyebrow">OPISYAL NA GABAY · UPDATED DIS 2026</div>
+      <h1>Kumpletong Gabay sa SuperCode IDE</h1>
+      <p class="hero__sub">Madaling sundan kahit baguhan: mag-setup ng libreng AI key sa loob ng 60 segundo, magpatakbo ng 120 FPS 3D Stage sa 5 wika, gumawa ng APK offline nang walang PC, gumamit ng Git at FTP/SFTP.</p>
+      <div class="quick-grid">
+        <a class="qcard" href="#ai-copilot"><div class="qcard__ico">✨</div><div class="qcard__title">AI Copilot (BYOK)</div><div class="qcard__desc">Libreng Gemini o OpenRouter key sa 60s + 4-layer proteksyon ng file.</div></a>
+        <a class="qcard" href="#stage-3d"><div class="qcard__ico">🎮</div><div class="qcard__title">3D Stage (5 Wika)</div><div class="qcard__desc">Native 120 FPS 3D offline sa Web, C++, Java, Kotlin at Python.</div></a>
+        <a class="qcard" href="#export-apk"><div class="qcard__ico">📦</div><div class="qcard__title">Offline APK Export</div><div class="qcard__desc">Gawing signed Android .apk app ang code mo sa phone nang walang PC.</div></a>
+        <a class="qcard" href="#git-workflow"><div class="qcard__ico">🌿</div><div class="qcard__title">Visual Git Client</div><div class="qcard__desc">Mag-clone sa GitHub, tingnan ang diffs, commit, push, pull at history.</div></a>
+        <a class="qcard" href="#ftp-sftp"><div class="qcard__ico">🌐</div><div class="qcard__title">FTP / SFTP / FTPS</div><div class="qcard__desc">Kumonekta sa VPS/web server, mag-edit nang live at auto-sync sa Save.</div></a>
+      </div>
+    </section>
+
+    <!-- CHAPTER 1: AI CODING COPILOT -->
+    <section class="chapter" id="ai-copilot">
+      <div class="chapter__head">
+        <div class="chapter__tag">01 · BYOK AI COPILOT</div>
+        <h2>1. AI Coding Copilot (BYOK Gabay para sa Baguhan)</h2>
+        <p class="chapter__lead">Bring Your Own Key (BYOK): walang AI subscription sa SuperCode — direktang koneksyon sa 6 opisyal na provider o lokal na Ollama.</p>
+      </div>
+
+      <div class="callout callout--green">
+        <div class="callout__title">Hardware-Encrypted na Seguridad</div>
+        <p>Ang bawat API key ay naka-encrypt nang lokal sa phone mo gamit ang Android Keystore AES-256-GCM at hindi kailanman ina-upload sa server ng SuperCode.</p>
+      </div>
+
+      <h3 class="subhead">Hakbang 1: Pumili ng Provider &amp; Kumuha ng Key (Dis 2026)</h3>
+      <div class="provider-grid">
+
+        <article class="pcard pcard--highlight">
+          <div class="pcard__top">
+            <div class="pcard__name">Google Gemini</div>
+            <span class="badge badge--free">LIBRE</span>
+          </div>
+          <p class="pcard__desc">Pinakamahusay na libreng opsyon para sa baguhan: malaking free tier sa Google AI Studio at 32K output budget.</p>
+          <div class="pcard__kv">
+            <div class="kv-row">
+              <div><div class="kv-label">Default Model (Dis 2026)</div><div class="kv-val">gemini-3.5-flash-lite</div></div>
+              <button type="button" class="copy-btn" data-copy="gemini-3.5-flash-lite">Kopyahin</button>
+            </div>
+            <div class="kv-row">
+              <div><div class="kv-label">API Endpoint</div><div class="kv-val">https://generativelanguage.googleapis.com/v1beta</div></div>
+              <button type="button" class="copy-btn" data-copy="https://generativelanguage.googleapis.com/v1beta">Kopyahin</button>
+            </div>
+          </div>
+          <ol class="pcard__steps"><li>Mag-sign in sa Google AI Studio gamit ang Google account.</li><li>I-tap ang &#x27;Create API key&#x27; at kopyahin ang key (AIza...).</li><li>Sa SuperCode piliin ang Gemini, i-paste at I-save.</li></ol>
+          <a class="pcard__link" href="https://aistudio.google.com/apikey" target="_blank" rel="noopener noreferrer">Kumuha ng Key: aistudio.google.com/apikey ↗</a>
+        </article>
+
+        <article class="pcard pcard--highlight">
+          <div class="pcard__top">
+            <div class="pcard__name">OpenRouter</div>
+            <span class="badge badge--free">LIBRE</span>
+          </div>
+          <p class="pcard__desc">Isang gateway sa daan-daang model. Awtomatikong pumipili ang openrouter/free ng aktibong libreng model nang walang 404.</p>
+          <div class="pcard__kv">
+            <div class="kv-row">
+              <div><div class="kv-label">Default Model (Dis 2026)</div><div class="kv-val">openrouter/free</div></div>
+              <button type="button" class="copy-btn" data-copy="openrouter/free">Kopyahin</button>
+            </div>
+            <div class="kv-row">
+              <div><div class="kv-label">API Endpoint</div><div class="kv-val">https://openrouter.ai/api/v1/chat/completions</div></div>
+              <button type="button" class="copy-btn" data-copy="https://openrouter.ai/api/v1/chat/completions">Kopyahin</button>
+            </div>
+          </div>
+          <ol class="pcard__steps"><li>Mag-sign in sa openrouter.ai/keys gamit ang Google o GitHub.</li><li>Gumawa ng key (sk-or-..., walang credit card para sa libre).</li><li>Piliin ang OpenRouter sa SuperCode, iwanang openrouter/free at I-save.</li></ol>
+          <a class="pcard__link" href="https://openrouter.ai/keys" target="_blank" rel="noopener noreferrer">Kumuha ng Key: openrouter.ai/keys ↗</a>
+        </article>
+
+        <article class="pcard">
+          <div class="pcard__top">
+            <div class="pcard__name">DeepSeek</div>
+            <span class="badge badge--coder">CODING</span>
+          </div>
+          <p class="pcard__desc">Abot-kayang V4.1 coding specialist (deepseek-flash at deepseek-v4-pro) para sa debugging.</p>
+          <div class="pcard__kv">
+            <div class="kv-row">
+              <div><div class="kv-label">Default Model (Dis 2026)</div><div class="kv-val">deepseek-flash</div></div>
+              <button type="button" class="copy-btn" data-copy="deepseek-flash">Kopyahin</button>
+            </div>
+            <div class="kv-row">
+              <div><div class="kv-label">API Endpoint</div><div class="kv-val">https://api.deepseek.com/v1/chat/completions</div></div>
+              <button type="button" class="copy-btn" data-copy="https://api.deepseek.com/v1/chat/completions">Kopyahin</button>
+            </div>
+          </div>
+          <ol class="pcard__steps"><li>Magrehistro sa platform.deepseek.com at buksan ang API Keys.</li><li>Gumawa ng secret key (sk-...) at kopyahin agad.</li><li>Piliin ang DeepSeek sa SuperCode, iwanang deepseek-flash at I-save.</li></ol>
+          <a class="pcard__link" href="https://platform.deepseek.com/api_keys" target="_blank" rel="noopener noreferrer">Kumuha ng Key: platform.deepseek.com/api_keys ↗</a>
+        </article>
+
+        <article class="pcard">
+          <div class="pcard__top">
+            <div class="pcard__name">OpenAI (GPT-6)</div>
+            <span class="badge badge--pro">FLAGSHIP</span>
+          </div>
+          <p class="pcard__desc">Opisyal na OpenAI GPT-6 lineup (Luna, Terra, Sol) na may awtomatikong parameter handling.</p>
+          <div class="pcard__kv">
+            <div class="kv-row">
+              <div><div class="kv-label">Default Model (Dis 2026)</div><div class="kv-val">gpt-6-luna</div></div>
+              <button type="button" class="copy-btn" data-copy="gpt-6-luna">Kopyahin</button>
+            </div>
+            <div class="kv-row">
+              <div><div class="kv-label">API Endpoint</div><div class="kv-val">https://api.openai.com/v1/chat/completions</div></div>
+              <button type="button" class="copy-btn" data-copy="https://api.openai.com/v1/chat/completions">Kopyahin</button>
+            </div>
+          </div>
+          <ol class="pcard__steps"><li>Mag-sign in sa platform.openai.com/api-keys.</li><li>Gumawa ng Project Secret Key (sk-proj-...) at kopyahin.</li><li>Piliin ang OpenAI sa SuperCode, gamitin ang gpt-6-luna at I-save.</li></ol>
+          <a class="pcard__link" href="https://platform.openai.com/api-keys" target="_blank" rel="noopener noreferrer">Kumuha ng Key: platform.openai.com/api-keys ↗</a>
+        </article>
+
+        <article class="pcard">
+          <div class="pcard__top">
+            <div class="pcard__name">Anthropic Claude</div>
+            <span class="badge badge--pro">FLAGSHIP</span>
+          </div>
+          <p class="pcard__desc">Anthropic Claude 5.5 para sa malinis na arkitektura at hanggang 16K code output.</p>
+          <div class="pcard__kv">
+            <div class="kv-row">
+              <div><div class="kv-label">Default Model (Dis 2026)</div><div class="kv-val">claude-sonnet-5-5</div></div>
+              <button type="button" class="copy-btn" data-copy="claude-sonnet-5-5">Kopyahin</button>
+            </div>
+            <div class="kv-row">
+              <div><div class="kv-label">API Endpoint</div><div class="kv-val">https://api.anthropic.com/v1/messages</div></div>
+              <button type="button" class="copy-btn" data-copy="https://api.anthropic.com/v1/messages">Kopyahin</button>
+            </div>
+          </div>
+          <ol class="pcard__steps"><li>Buksan ang console.anthropic.com/settings/keys at mag-sign in.</li><li>Gumawa ng API key (sk-ant-...) at kopyahin.</li><li>Piliin ang Claude sa SuperCode, iwanang claude-sonnet-5-5 at I-save.</li></ol>
+          <a class="pcard__link" href="https://console.anthropic.com/settings/keys" target="_blank" rel="noopener noreferrer">Kumuha ng Key: console.anthropic.com/settings/keys ↗</a>
+        </article>
+
+        <article class="pcard">
+          <div class="pcard__top">
+            <div class="pcard__name">Ollama / Custom</div>
+            <span class="badge badge--local">LOKAL / 0 KEY</span>
+          </div>
+          <p class="pcard__desc">100% pribado sa sariling PC/Wi-Fi (Ollama, LM Studio) o OpenAI proxy. Hindi kailangan ng key.</p>
+          <div class="pcard__kv">
+            <div class="kv-row">
+              <div><div class="kv-label">Default Model (Dis 2026)</div><div class="kv-val">qwen3-coder</div></div>
+              <button type="button" class="copy-btn" data-copy="qwen3-coder">Kopyahin</button>
+            </div>
+            <div class="kv-row">
+              <div><div class="kv-label">API Endpoint</div><div class="kv-val">http://127.0.0.1:11434/v1/chat/completions</div></div>
+              <button type="button" class="copy-btn" data-copy="http://127.0.0.1:11434/v1/chat/completions">Kopyahin</button>
+            </div>
+          </div>
+          <ol class="pcard__steps"><li>Patakbuhin ang &#x27;ollama run qwen3-coder&#x27; sa PC sa parehong Wi-Fi.</li><li>Palitan ang 127.0.0.1 ng lokal na IP ng PC (hal. http://192.168.1.50:11434).</li><li>Iwang blangko ang key, piliin ang Ollama / Custom at I-save.</li></ol>
+          <a class="pcard__link" href="https://ollama.com/library/qwen3-coder" target="_blank" rel="noopener noreferrer">Kumuha ng Key: ollama.com/library/qwen3-coder ↗</a>
+        </article>
+      </div>
+
+      <h3 class="subhead">Hakbang 2: Paano Gamitin ang AI Copilot</h3>
+      <div class="steps">
+        <div class="step"><div class="step__num">01</div><div class="step__body"><h3>Buksan ang AI Kahit Saan</h3><p>I-tap ang ✨ AI sa floating selection bar o sa ibabang toolbar. Awtomatikong pokus ang code na naka-highlight.</p></div></div>
+        <div class="step"><div class="step__num">02</div><div class="step__body"><h3>Mag-setup ng Key sa 10 Segundo</h3><p>I-tap ang &#x27;API Key&#x27; sa itaas, piliin ang libreng Gemini o OpenRouter, i-paste at I-save. Ang ↺ ay nagre-reset sa pinakabagong model.</p></div></div>
+        <div class="step"><div class="step__num">03</div><div class="step__body"><h3>Ligtas na File Context</h3><p>I-tap ang file chip para isama o tanggalin ang kasalukuyang file. Hanggang 64 KB (~1,500 linya) ay ipinapadala nang buo.</p></div></div>
+        <div class="step"><div class="step__num">04</div><div class="step__body"><h3>Quick Chips o Magtanong sa Tagalog</h3><p>Pindutin ang Fix Bugs, Explain, Optimize, APK Game o Python Script — o mag-type ng tanong. I-tap ang Stop anumang oras.</p></div></div>
+        <div class="step"><div class="step__num">05</div><div class="step__body"><h3>Apply, Bagong File o Undo</h3><p>May line count at Copy, New File, Apply ang bawat code block — laging nababalik gamit ang 1-tap Undo.</p></div></div>
+      </div>
+
+      <h3 class="subhead">4-Layer Proteksyon Laban sa Naputol na Code</h3>
+      <div class="card-grid-2">
+        <div class="fcard"><h3>1. 64 KB Context + 32K Output</h3><p>May 32,768 tokens ang Gemini 3.5/4 (Claude 5.5: 16,384) para matapos nang buo ang mahahabang file.</p></div>
+        <div class="fcard"><h3>2. Truncation Lock + Continue</h3><p>Kapag umabot sa MAX_TOKENS / length o naputol sa gitna ng tag (&lt;div), nakakandado ang Apply at lalabas ang &#x27;Continue&#x27;.</p></div>
+        <div class="fcard"><h3>3. Proteksyon ng Orihinal na File</h3><p>Kapag lumiit ng &gt;28% ang code, kulang ang &lt;/html&gt; o may &#x27;... existing code ...&#x27;, iminumungkahi ang &#x27;Open in New File&#x27;.</p></div>
+        <div class="fcard"><h3>4. Instant 1-Tap Undo</h3><p>Kahit piliin ang Overwrite, nananatiling buo ang lumang file sa Undo history ng editor.</p></div>
+      </div>
+
+      <h3 class="subhead">Mabilisang Solusyon sa HTTP Errors</h3>
+      <div class="table-wrap"><table><thead><tr><th>Error</th><th>Kahulugan</th><th>Paano Ayusin sa 5 Segundo</th></tr></thead><tbody><tr><td><strong>HTTP 401 / 403</strong></td><td>Maling key o may sobrang espasyo.</td><td>Kopyahin ulit ang purong key mula sa console at I-save.</td></tr><tr><td><strong>HTTP 404</strong></td><td>Lumang model na tinanggal o maling URL.</td><td>Sa Key settings i-tap ang ↺ para sa Dis 2026 model at I-save.</td></tr><tr><td><strong>HTTP 429</strong></td><td>Naabot ang pansamantalang limit ng libreng tier.</td><td>Maghintay ng 30–60s o lumipat sa openrouter/free.</td></tr><tr><td><strong>HTTP 400</strong></td><td>Masyadong mahabang chat o hindi tugmang parameter.</td><td>I-tap ang &#x27;Clear&#x27; para sa bagong chat o ↺.</td></tr></tbody></table></div>
+    </section>
+
+    <!-- CHAPTER 2: 3D STAGE -->
+    <section class="chapter" id="stage-3d">
+      <div class="chapter__head">
+        <div class="chapter__tag">02 · 120 FPS 3D STAGE</div>
+        <h2>2. 5-Wika 120 FPS Native 3D Stage</h2>
+        <p class="chapter__lead">Magpatakbo ng real-time 3D graphics, shaders at mga laro sa 120 FPS sa Android — 100% offline.</p>
+      </div>
+
+      <div class="table-wrap"><table><thead><tr><th>Wika</th><th>3D Engine</th><th>Pinakamainam Para sa</th></tr></thead><tbody><tr><td><strong>Web (HTML5/JS)</strong></td><td>GPU WebGL2 &amp; Canvas</td><td>3D arcade games, shaders, interactive web apps</td></tr><tr><td><strong>C++17 / C++20</strong></td><td>Offline Clang/NDK + OpenGL ES 3</td><td>120 FPS particles, raymarching, native games</td></tr><tr><td><strong>Java 17</strong></td><td>Lokal na DEX compiler + Activity/Canvas</td><td>Android UI, 3D physics, school projects</td></tr><tr><td><strong>Kotlin 2.2</strong></td><td>Offline Kotlin compiler + Coroutines</td><td>Modernong Android graphics &amp; 3D scenes</td></tr><tr><td><strong>Python 3.11</strong></td><td>Built-in CPython + 2D/3D Visual Bridge</td><td>3D math projections, simulations &amp; mini-games</td></tr></tbody></table></div>
+
+      <h3 class="subhead">Paano Simulan at Kontrolin ang 3D Stage</h3>
+      <div class="steps">
+        <div class="step"><div class="step__num">01</div><div class="step__body"><h3>Buksan ang Built-in 3D Templates</h3><p>Sa kaliwang menu buksan ang &#x27;Code Examples&#x27; → &#x27;3D Stage&#x27; (9 handang demo sa 5 wika).</p></div></div>
+        <div class="step"><div class="step__num">02</div><div class="step__body"><h3>I-tap ang Run (▶)</h3><p>Lokal na kino-compile ng SuperCode at binubuksan ang full-screen 120 FPS stage.</p></div></div>
+        <div class="step"><div class="step__num">03</div><div class="step__body"><h3>Kontrolin nang Live</h3><p>I-drag ang screen para umikot; sa itaas ay may Pause, Restart, Logs, Console at APK button.</p></div></div>
+        <div class="step"><div class="step__num">04</div><div class="step__body"><h3>Pag-close, Balik Diretso sa Code</h3><p>I-tap ang ✕ o Back para isara ang 3D Stage at bumalik agad sa Code Editor.</p></div></div>
+      </div>
+
+      <div class="callout callout--sky">
+        <div class="callout__title">Gusto mo ring makita ang Console?</div>
+        <p>I-tap ang &#x27;Console / TTY&#x27; sa top bar ng 3D Stage para sa stdout; ang ✕ ay laging nagbabalik diretso sa code.</p>
+      </div>
+    </section>
+
+    <!-- CHAPTER 3: OFFLINE APK EXPORT -->
+    <section class="chapter" id="export-apk">
+      <div class="chapter__head">
+        <div class="chapter__tag">03 · OFFLINE APK BUILDER</div>
+        <h2>3. Offline APK Export (5 Engines, Walang PC)</h2>
+        <p class="chapter__lead">Gawing signed Android .apk app ang iyong Web, Java, C++, Kotlin o Python project nang direkta sa phone.</p>
+      </div>
+
+      <div class="steps">
+        <div class="step"><div class="step__num">01</div><div class="step__body"><h3>Buksan ang Suportadong Project</h3><p>Gumamit ng Web, Java, C++, Kotlin o Python.</p></div></div>
+        <div class="step"><div class="step__num">02</div><div class="step__body"><h3>Buksan ang APK Wizard</h3><p>I-tap ang &#x27;Export APK&#x27; sa ibaba o ang &#x27;APK&#x27; sa 3D Stage / Web Preview.</p></div></div>
+        <div class="step"><div class="step__num">03</div><div class="step__body"><h3>I-customize ang App</h3><p>Ilagay ang App Name, Package ID (com.pangalan.app), bersyon, icon at screen orientation.</p></div></div>
+        <div class="step"><div class="step__num">04</div><div class="step__body"><h3>I-build at I-sign Offline</h3><p>I-tap ang &#x27;Build APK&#x27;: compile, 16 KB alignment at v1+v2 signing ay 100% lokal.</p></div></div>
+        <div class="step"><div class="step__num">05</div><div class="step__body"><h3>I-install mula Downloads</h3><p>Naka-save ang APK sa Downloads. I-tap para i-install o ibahagi ang 4:5 achievement poster!</p></div></div>
+      </div>
+
+      <div class="card-grid-2">
+        <div class="fcard"><h3>100% Sumusunod sa Google Play</h3><p>Malinis na pag-install sa pamamagitan ng system Downloads nang walang labis na pahintulot.</p></div>
+        <div class="fcard"><h3>Engine Safety Guard</h3><p>Tanging 5 tunay na APK engine lang ang pwedeng mag-build; ligtas na naka-block ang SQL, Shell at Lua.</p></div>
+      </div>
+
+      <div class="callout">
+        <div class="callout__title">Unang Pag-install ng Sariling APK</div>
+        <p>Sa unang pag-tap ng .apk sa Downloads, hihingi ang Android nang isang beses ng pahintulot para sa &#x27;Install unknown apps&#x27;.</p>
+      </div>
+    </section>
+
+    <!-- CHAPTER 4: VISUAL GIT -->
+    <section class="chapter" id="git-workflow">
+      <div class="chapter__head">
+        <div class="chapter__tag">04 · VISUAL GIT CLIENT</div>
+        <h2>4. Visual Git Version Control</h2>
+        <p class="chapter__lead">Pamahalaan ang GitHub, GitLab at Bitbucket repos nang hindi nagkakabisa ng terminal commands.</p>
+      </div>
+
+      <div class="steps">
+        <div class="step"><div class="step__num">01</div><div class="step__body"><h3>I-clone ang Repository</h3><p>Git menu → &#x27;Clone Repository&#x27;, i-paste ang HTTPS URL at pumili ng folder.</p></div></div>
+        <div class="step"><div class="step__num">02</div><div class="step__body"><h3>Tingnan ang Status</h3><p>Malinaw na makikita ang binago, bago at untracked files sa Git panel.</p></div></div>
+        <div class="step"><div class="step__num">03</div><div class="step__body"><h3>Gumawa ng Commit</h3><p>Maglagay ng malinaw na mensahe at mag-save ng local checkpoint.</p></div></div>
+        <div class="step"><div class="step__num">04</div><div class="step__body"><h3>Pull &amp; Push</h3><p>Mag-Pull bago magsimula at mag-Push pagkatapos mag-commit.</p></div></div>
+        <div class="step"><div class="step__num">05</div><div class="step__body"><h3>Branches &amp; Time Machine</h3><p>Lumipat ng branch at tingnan ang commit history nang visual.</p></div></div>
+      </div>
+
+      <div class="callout callout--rose">
+        <div class="callout__title">Mahalaga: Kailangan ng GitHub ng Personal Access Token (PAT)</div>
+        <p>Hindi na tinatanggap ang normal na password sa GitHub Git HTTPS. Gumawa ng Personal Access Token (Settings → Developer settings → Personal access tokens na may &#x27;repo&#x27;) at i-paste sa Password.</p>
+      </div>
+    </section>
+
+    <!-- CHAPTER 5: REMOTE FTP / SFTP / FTPS -->
+    <section class="chapter" id="ftp-sftp">
+      <div class="chapter__head">
+        <div class="chapter__tag">05 · FTP / SFTP / FTPS</div>
+        <h2>5. Remote Servers: FTP / SFTP / FTPS</h2>
+        <p class="chapter__lead">Kumonekta sa VPS o web hosting, mag-edit nang live at awtomatikong mag-upload sa Save.</p>
+      </div>
+
+      <div class="table-wrap"><table><thead><tr><th>Protocol</th><th>Port</th><th>Seguridad</th><th>Kailan Gagamitin</th></tr></thead><tbody><tr><td><strong>SFTP (Inirerekomenda)</strong></td><td>22</td><td>Buong SSH encryption (Password o Private Key)</td><td>Linux VPS, AWS, DigitalOcean, Ubuntu</td></tr><tr><td><strong>FTPS</strong></td><td>21 / 990</td><td>TLS/SSL encrypted FTP</td><td>Shared hosting cPanel / Plesk na may TLS</td></tr><tr><td><strong>FTP</strong></td><td>21</td><td>Plaintext (LAN lang)</td><td>Home NAS o lumang internal server</td></tr></tbody></table></div>
+
+      <div class="steps">
+        <div class="step"><div class="step__num">01</div><div class="step__body"><h3>Magdagdag ng Server</h3><p>Buksan ang kaliwang File Explorer → Remote Server icon → &#x27;+ Add Server&#x27;.</p></div></div>
+        <div class="step"><div class="step__num">02</div><div class="step__body"><h3>Ilagay ang Detalye</h3><p>Piliin ang SFTP (port 22) o FTPS/FTP, ilagay ang Host/IP, user, password (o SSH key) at root folder.</p></div></div>
+        <div class="step"><div class="step__num">03</div><div class="step__body"><h3>Kumonekta at Mag-browse</h3><p>I-save at i-tap ang server para makita ang remote folder tree.</p></div></div>
+        <div class="step"><div class="step__num">04</div><div class="step__body"><h3>Mag-edit at Auto-Sync</h3><p>Buksan ang remote file at pindutin ang Save — agad itong ia-upload at may live preview ang HTML/PHP!</p></div></div>
+      </div>
+    </section>
+
+    <!-- CHAPTER 6: BEGINNER FAQ -->
+    <section class="chapter" id="faq">
+      <div class="chapter__head">
+        <div class="chapter__tag">06 · FAQ &amp; TROUBLESHOOTING</div>
+        <h2>6. Madalas Itanong (FAQ)</h2>
+      </div>
+      <div class="faq-list">
+        <details class="faq" open><summary>Kailangan ko bang magbayad sa SuperCode para sa AI?</summary><p>Hindi! Sa BYOK, libre mong magagamit ang Google Gemini (gemini-3.5-flash-lite) o OpenRouter (openrouter/free).</p></details>
+        <details class="faq"><summary>Bakit nagbibigay ng HTTP 404 ang lumang model?</summary><p>Tinatanggal ng mga provider ang lumang model. Awtomatikong nag-a-update ang v1.55.18 o i-tap ang ↺.</p></details>
+        <details class="faq"><summary>Gumagana ba ang SuperCode nang 100% offline?</summary><p>Oo! Editor, Python, C++, Java, Kotlin, Web, PHP, Lua, SQLite, 3D Stage at APK Export ay 100% offline.</p></details>
+        <details class="faq"><summary>Bakit kailangan ng &#x27;All Files Access&#x27;?</summary><p>Para gumana nang maayos ang multi-file projects, C++/Java headers at Git nang walang paulit-ulit na picker.</p></details>
+        <details class="faq"><summary>Saan naka-save ang na-export na APK?</summary><p>Direkta sa karaniwang Downloads folder ng iyong Android phone.</p></details>
+        <details class="faq"><summary>Nagta-timeout ang SFTP — ano ang titingnan?</summary><p>Siguraduhing bukas ang port 22 sa firewall, walang espasyo sa IP, at pinapayagan ng SSH ang login mo.</p></details>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer__links">
+        <a href="https://supercodeide.app/tl/">Opisyal na Website</a>
+        <a href="https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor&amp;hl=fil" target="_blank" rel="noopener noreferrer">Google Play</a>
+        <a href="https://supercodeide.app/privacy.html">Patakaran sa Privacy</a>
+      </div>
+      <p>© 2026 Phoenix Global Studios · SuperCode IDE</p>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var sw = document.getElementById('langSwitcher');
+      if (sw) {
+        sw.addEventListener('change', function () {
+          if (sw.value) window.location.href = sw.value;
+        });
+      }
+      var fill = document.getElementById('readFill');
+      var pills = Array.prototype.slice.call(document.querySelectorAll('.nav-pill'));
+      var secs = pills.map(function (p) { return document.querySelector(p.getAttribute('href')); });
+      function onScroll() {
+        var h = document.documentElement;
+        var max = Math.max(1, h.scrollHeight - h.clientHeight);
+        if (fill) fill.style.width = Math.min(100, (window.scrollY / max) * 100) + '%';
+        var cur = 0;
+        for (var i = 0; i < secs.length; i++) {
+          if (secs[i] && secs[i].getBoundingClientRect().top <= 145) cur = i;
+        }
+        pills.forEach(function (p, idx) { p.classList.toggle('is-active', idx === cur); });
+      }
+      window.addEventListener('scroll', onScroll, { passive: true });
+      onScroll();
+
+      var COPY_TXT = "Kopyahin";
+      var COPIED_TXT = "Nakopya ✓";
+      document.querySelectorAll('.copy-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var val = btn.getAttribute('data-copy') || '';
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(val).catch(function () {});
+          } else {
+            var ta = document.createElement('textarea');
+            ta.value = val; document.body.appendChild(ta); ta.select();
+            try { document.execCommand('copy'); } catch (e) {}
+            document.body.removeChild(ta);
+          }
+          btn.textContent = COPIED_TXT;
+          setTimeout(function () { btn.textContent = COPY_TXT; }, 1400);
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
