@@ -65,7 +65,7 @@
   "description": "Podrobný průvodce krok za krokem pro začátečníky v SuperCode IDE na Androidu: bezplatné AI klíče za 60s, 3D scéna 120 FPS v 5 jazycích, offline export APK bez PC, vizuální Git a FTP/SFTP/FTPS.",
   "inLanguage": "cs",
   "url": "https://supercodeide.app/cs/guide/",
-  "dateModified": "2026-12-08",
+  "dateModified": "2026-12-10",
   "author": {
     "@type": "Organization",
     "name": "Phoenix Global Studios",
@@ -454,6 +454,8 @@ details.faq p { margin-top: 10px; font-size: 0.90rem; color: var(--fg-2); line-h
       <a class="nav-pill" href="#export-apk">📦 Export APK</a>
       <a class="nav-pill" href="#git-workflow">🌿 Git</a>
       <a class="nav-pill" href="#ftp-sftp">🌐 FTP / SFTP</a>
+      <a class="nav-pill" href="#storage-cleaner">🧹 Čistič úložiště</a>
+      <a class="nav-pill" href="#pip-manager">🐍 Správce PIP</a>
       <a class="nav-pill" href="#faq">❓ FAQ</a>
     </div>
   </nav>
@@ -469,6 +471,8 @@ details.faq p { margin-top: 10px; font-size: 0.90rem; color: var(--fg-2); line-h
         <a class="qcard" href="#export-apk"><div class="qcard__ico">📦</div><div class="qcard__title">Offline Export APK</div><div class="qcard__desc">Sestavte podepsané Android .apk aplikace přímo v mobilu bez PC.</div></a>
         <a class="qcard" href="#git-workflow"><div class="qcard__ico">🌿</div><div class="qcard__title">Vizuální Git</div><div class="qcard__desc">Klonování GitHubu, diffy, commit, push, pull a časová osa.</div></a>
         <a class="qcard" href="#ftp-sftp"><div class="qcard__ico">🌐</div><div class="qcard__title">FTP / SFTP / FTPS</div><div class="qcard__desc">Připojte se k VPS/hostingu, upravujte živě a synchronizujte uložením.</div></a>
+        <a class="qcard" href="#storage-cleaner"><div class="qcard__ico">🧹</div><div class="qcard__title">Čistič Úložiště</div><div class="qcard__desc">Uvolněte stovky MB jedním klepnutím v 5 jazykových režimech — bez ztráty kódu.</div></a>
+        <a class="qcard" href="#pip-manager"><div class="qcard__ico">🐍</div><div class="qcard__title">Správce Python PIP</div><div class="qcard__desc">Instalujte balíčky z PyPI, importujte requirements.txt, nahrávejte offline .whl a spravujte sandbox.</div></a>
       </div>
     </section>
 
@@ -721,10 +725,66 @@ details.faq p { margin-top: 10px; font-size: 0.90rem; color: var(--fg-2); line-h
       </div>
     </section>
 
-    <!-- CHAPTER 6: BEGINNER FAQ -->
+    <!-- CHAPTER 6: STORAGE SLIMMING MANAGER -->
+    <section class="chapter" id="storage-cleaner">
+      <div class="chapter__head">
+        <div class="chapter__tag">06 · STORAGE SLIMMING MANAGER</div>
+        <h2>6. Čistič Úložiště (Uvolnění Místa na 1 Klepnutí)</h2>
+        <p class="chapter__lead">SuperCode obsahuje plnohodnotné offline překladače pro Python, Javu, C/C++ (LLVM) a Kotlin. Pokud máte málo místa nebo používáte jen jeden jazyk, nepotřebné nástroje bezpečně smažete během vteřin.</p>
+      </div>
+
+      <div class="callout callout--green">
+        <div class="callout__title">100% Záruka Bez Ztráty Dat</div>
+        <p>Čistič NIKDY nemaže vaše zdrojové kódy, motivy, šifrované AI klíče ani předplatné PRO. Smazané překladače lze kdykoli znovu stáhnout.</p>
+      </div>
+
+      <h3 class="subhead">Porovnání 5 Chytrých Režimů</h3>
+      <div class="table-wrap"><table><thead><tr><th>Režim</th><th>Co Zůstane</th><th>Co Se Uvolní</th><th>Ideální Pro</th></tr></thead><tbody><tr><td><strong>Ultra-lehký režim</strong></td><td>7 lehkých enginů + editor a Web náhled</td><td>Velké lokální překladače Python/Java/C++/Kotlin</td><td>Telefony s malou pamětí nebo Web/cloud vývoj</td></tr><tr><td><strong>Zaměřeno na Python</strong></td><td>Python 3 + balíčky PIP + Edge WASM cache</td><td>Nepoužívané Java SDK, C++ LLVM a Kotlin</td><td>Výuka Pythonu, skripty a automatizace</td></tr><tr><td><strong>Zaměřeno na Javu</strong></td><td>Java SDK a lokální Android DEX toolchain</td><td>Cache Pythonu, C++ LLVM a dalších jazyků</td><td>Java algoritmy a export Java APK</td></tr><tr><td><strong>Zaměřeno na C/C++</strong></td><td>Nativní LLVM/Clang C/C++ překladač</td><td>Nepoužívaná data Pythonu, Javy a Kotlinu</td><td>Soutěžní programování, C/C++ a 3D</td></tr><tr><td><strong>Zaměřeno na Kotlin</strong></td><td>Kotlin 2.2 + Coroutines a sdílené Android SDK</td><td>Nepoužívané cache Pythonu a C++</td><td>Moderní Kotlin a export Kotlin APK</td></tr></tbody></table></div>
+
+      <h3 class="subhead">4 Kroky k Uvolnění Místa</h3>
+      <div class="steps">
+        <div class="step"><div class="step__num">01</div><div class="step__body"><h3>Otevřete Čistič úložiště</h3><p>Klepněte na ikonu Nastavení vpravo nahoře, sjeďte na „Úložiště a oprávnění“ a zvolte „Čistič úložiště“.</p></div></div>
+        <div class="step"><div class="step__num">02</div><div class="step__body"><h3>Zkontrolujte 4-Barevný Graf</h3><p>Nahoře hned vidíte, kolik MB zabírá Python, Java, C/C++ a Kotlin a kolik lze uvolnit.</p></div></div>
+        <div class="step"><div class="step__num">03</div><div class="step__body"><h3>Vyberte Svůj Režim</h3><p>Klepněte na jednu z 5 karet (např. „Zaměřeno na Python“ nebo „Ultra-lehký“). Odhad místa se okamžitě přepočítá.</p></div></div>
+        <div class="step"><div class="step__num">04</div><div class="step__body"><h3>Potvrďte a Počkejte na Restart</h3><p>Klepněte na „Potvrdit a vyčistit“. SuperCode bezpečně zavře karty, smaže nadbytečné cache a znovu se spustí.</p></div></div>
+      </div>
+
+      <div class="callout callout--sky">
+        <div class="callout__title">Tip při hlášce „Prostředí uzamčeno“</div>
+        <p>Po kompilaci může Android držet nativní knihovnu v RAM. Otevřete Nastavení systému → Aplikace → SuperCode IDE → Vynutit zastavení (nebo restartujte telefon) a zkuste to znovu.</p>
+      </div>
+    </section>
+
+    <!-- CHAPTER 7: PYTHON PIP PACKAGE MANAGER -->
+    <section class="chapter" id="pip-manager">
+      <div class="chapter__head">
+        <div class="chapter__tag">07 · PYTHON PIP MANAGER</div>
+        <h2>7. Správce Balíčků Python PIP (PyPI i Offline .whl)</h2>
+        <p class="chapter__lead">Instalujte skutečné Python knihovny do lokálního sandboxu SuperCode z PyPI online, hromadně z requirements.txt nebo 100% offline ze souborů .whl.</p>
+      </div>
+
+      <h3 class="subhead">5 Kroků k Instalaci a Správě Balíčků</h3>
+      <div class="steps">
+        <div class="step"><div class="step__num">01</div><div class="step__body"><h3>Otevřete Správce PIP</h3><p>Otevřete libovolný .py soubor nebo panel Pythonu a klepněte na ikonu „PIP“ v liště konzole či v menu.</p></div></div>
+        <div class="step"><div class="step__num">02</div><div class="step__body"><h3>Instalujte z PyPI nebo Populárních Čipů</h3><p>Na kartě „Instalovat“ napište název balíčku (`requests`, `rich`, `beautifulsoup4`, `pyyaml`, `flask`, `colorama`) nebo klepněte na populární čip a stiskněte INSTALOVAT.</p></div></div>
+        <div class="step"><div class="step__num">03</div><div class="step__body"><h3>Importujte requirements.txt Jedním Klepnutím</h3><p>U hotového projektu klepněte na „requirements.txt“ a všechny čistě Python závislosti se nainstalují najednou.</p></div></div>
+        <div class="step"><div class="step__num">04</div><div class="step__body"><h3>Instalujte Lokální .whl Soubory Offline</h3><p>Bez internetu? Klepněte na „Lokální (.whl)“ a vyberte `.whl` soubor ve Stažených nebo Dokumentech pro 100% offline instalaci.</p></div></div>
+        <div class="step"><div class="step__num">05</div><div class="step__body"><h3>Filtrujte, Kontrolujte Velikost a Odebírejte</h3><p>Na kartě „Spravovat“ můžete vyhledávat balíčky, zobrazit verzi a MB, odebrat jeden modul nebo vše vyčistit.</p></div></div>
+      </div>
+
+      <h3 class="subhead">Chytré Směrování a Pravidla Kvót</h3>
+      <div class="table-wrap"><table><thead><tr><th>Typ Balíčku</th><th>Příklady</th><th>Jak to SuperCode Zpracuje</th><th>Síť / Kvóta</th></tr></thead><tbody><tr><td><strong>Čistě Python PyPI Knihovny</strong></td><td>requests, rich, flask, beautifulsoup4, pyyaml, colorama</td><td>Přímá instalace do lokálního Python sandboxu</td><td>Internet jen při instalaci, pak offline</td></tr><tr><td><strong>Již Uložené v Cache</strong></td><td>Knihovny již přítomné v sandboxu</td><td>Okamžitá detekce bez opakovaného stahování</td><td>0 spotřebované kvóty</td></tr><tr><td><strong>Lokální Soubory (.whl)</strong></td><td>Čistě Python `.whl` soubory v telefonu</td><td>Rozbaleno přímo z úložiště do sandboxu</td><td>100% Offline · 0 dat</td></tr><tr><td><strong>Těžké Data Science / C Balíčky</strong></td><td>numpy, pandas, scipy, matplotlib, scikit-learn, torch</td><td>Automaticky běží ve vestavěném Edge WASM / Cloud enginu bez zaplnění mobilu</td><td>Automatické směrování · nula balastu</td></tr></tbody></table></div>
+
+      <div class="callout">
+        <div class="callout__title">Pro Tip: Auto-PIP při Chybějícím Modulu</div>
+        <p>Když skript importuje nenainstalovanou čistě Python knihovnu, Auto-PIP ji rozpozná, doinstaluje a automaticky restartuje konzoli.</p>
+      </div>
+    </section>
+
+    <!-- CHAPTER 8: BEGINNER FAQ -->
     <section class="chapter" id="faq">
       <div class="chapter__head">
-        <div class="chapter__tag">06 · FAQ &amp; TROUBLESHOOTING</div>
+        <div class="chapter__tag">08 · FAQ &amp; TROUBLESHOOTING</div>
         <h2>6. Časté Dotazy (FAQ)</h2>
       </div>
       <div class="faq-list">
@@ -734,6 +794,8 @@ details.faq p { margin-top: 10px; font-size: 0.90rem; color: var(--fg-2); line-h
         <details class="faq"><summary>Proč aplikace žádá &#x27;Přístup ke všem souborům&#x27;?</summary><p>Aby vícesouborové projekty, hlavičky C++/Java a Git fungovaly plynule bez otravných dialogů.</p></details>
         <details class="faq"><summary>Kde najdu exportované APK?</summary><p>Přímo ve standardní složce Downloads (Stažené) vašeho telefonu.</p></details>
         <details class="faq"><summary>SFTP vyprší časový limit — co zkontrolovat?</summary><p>Ověřte otevřený port 22 na firewallu, IP bez mezer a povolené přihlášení v sshd_config.</p></details>
+        <details class="faq"><summary>Smaže Čistič úložiště můj kód nebo předplatné PRO?</summary><p>Nikdy. Odstraňuje jen nepoužívané volitelné překladače; zdrojové kódy, šifrované AI klíče i licence PRO jsou 100% chráněny.</p></details>
+        <details class="faq"><summary>Proč běží numpy, pandas a matplotlib přes Edge WASM / Cloud?</summary><p>Velké vědecké C/Fortran knihovny zabírají na Androidu 500 MB–2 GB. SuperCode je má předpřipravené v Edge WASM a cloudu pro okamžité spuštění bez zabírání místa.</p></details>
       </div>
     </section>
   </main>

@@ -65,7 +65,7 @@
   "description": "Manual paso a paso para principiantes de SuperCode IDE en Android: configura claves IA gratis en 60s, Escenario 3D en 5 lenguajes, exporta APK sin PC, Git visual y FTP/SFTP/FTPS.",
   "inLanguage": "es",
   "url": "https://supercodeide.app/es/guide/",
-  "dateModified": "2026-12-08",
+  "dateModified": "2026-12-10",
   "author": {
     "@type": "Organization",
     "name": "Phoenix Global Studios",
@@ -454,6 +454,8 @@ details.faq p { margin-top: 10px; font-size: 0.90rem; color: var(--fg-2); line-h
       <a class="nav-pill" href="#export-apk">📦 Exportar APK</a>
       <a class="nav-pill" href="#git-workflow">🌿 Git Visual</a>
       <a class="nav-pill" href="#ftp-sftp">🌐 FTP / SFTP</a>
+      <a class="nav-pill" href="#storage-cleaner">🧹 Limpiador de Espacio</a>
+      <a class="nav-pill" href="#pip-manager">🐍 Gestor PIP</a>
       <a class="nav-pill" href="#faq">❓ Preguntas</a>
     </div>
   </nav>
@@ -469,6 +471,8 @@ details.faq p { margin-top: 10px; font-size: 0.90rem; color: var(--fg-2); line-h
         <a class="qcard" href="#export-apk"><div class="qcard__ico">📦</div><div class="qcard__title">Exportar APK Offline</div><div class="qcard__desc">Convierte tu código en apps Android .apk firmadas directo en tu celular.</div></a>
         <a class="qcard" href="#git-workflow"><div class="qcard__ico">🌿</div><div class="qcard__title">Git Visual</div><div class="qcard__desc">Clona repos de GitHub, revisa cambios, haz commit, push y pull fácil.</div></a>
         <a class="qcard" href="#ftp-sftp"><div class="qcard__ico">🌐</div><div class="qcard__title">FTP / SFTP / FTPS</div><div class="qcard__desc">Conecta a tu servidor web, edita archivos en vivo y sincroniza al guardar.</div></a>
+        <a class="qcard" href="#storage-cleaner"><div class="qcard__ico">🧹</div><div class="qcard__title">Gestor de Limpieza</div><div class="qcard__desc">Libera cientos de MB con 5 modos de aislamiento por lenguaje sin perder código.</div></a>
+        <a class="qcard" href="#pip-manager"><div class="qcard__ico">🐍</div><div class="qcard__title">Gestor PIP de Python</div><div class="qcard__desc">Instala paquetes de PyPI, importa requirements.txt, carga .whl sin internet y administra el sandbox.</div></a>
       </div>
     </section>
 
@@ -721,10 +725,66 @@ details.faq p { margin-top: 10px; font-size: 0.90rem; color: var(--fg-2); line-h
       </div>
     </section>
 
-    <!-- CHAPTER 6: BEGINNER FAQ -->
+    <!-- CHAPTER 6: STORAGE SLIMMING MANAGER -->
+    <section class="chapter" id="storage-cleaner">
+      <div class="chapter__head">
+        <div class="chapter__tag">06 · STORAGE SLIMMING MANAGER</div>
+        <h2>6. Gestor de Limpieza de Almacenamiento (Libera Espacio en 1 Toque)</h2>
+        <p class="chapter__lead">SuperCode incluye compiladores offline reales para Python, Java, C/C++ (LLVM) y Kotlin. Si tu teléfono tiene poco espacio o solo programas en un lenguaje, elimina de forma segura las herramientas que no usas en segundos.</p>
+      </div>
+
+      <div class="callout callout--green">
+        <div class="callout__title">Garantía 100% Cero Pérdida de Datos</div>
+        <p>El Gestor de Limpieza NUNCA borra tus archivos de código fuente, temas, claves API cifradas ni tu suscripción PRO. Cualquier paquete de compilación eliminado puede volver a descargarse cuando lo necesites.</p>
+      </div>
+
+      <h3 class="subhead">Comparativa de los 5 Modos Inteligentes</h3>
+      <div class="table-wrap"><table><thead><tr><th>Modo</th><th>Qué se Mantiene</th><th>Qué se Libera</th><th>Ideal Para</th></tr></thead><tbody><tr><td><strong>Modo Ultraligero</strong></td><td>7 motores ligeros + editor completo y vista Web</td><td>Compiladores locales pesados de Python/Java/C++/Kotlin</td><td>Teléfonos con poco espacio o desarrollo Web/en la nube</td></tr><tr><td><strong>Enfoque Python</strong></td><td>Entorno Python 3 + paquetes PIP + caché Edge WASM</td><td>Java SDK, C++ LLVM y paquetes de Kotlin sin usar</td><td>Aprendizaje de Python, scripts y automatización</td></tr><tr><td><strong>Enfoque Java</strong></td><td>Java SDK completo y compilador Android DEX local</td><td>Cachés de Python, C++ LLVM y otros lenguajes</td><td>Algoritmos en Java y exportación de APK Java</td></tr><tr><td><strong>Enfoque C/C++</strong></td><td>Cadena nativa LLVM/Clang para C/C++</td><td>Datos de Python, Java y Kotlin no utilizados</td><td>Programación competitiva, C/C++ y 3D nativo</td></tr><tr><td><strong>Enfoque Kotlin</strong></td><td>Kotlin 2.2 + Corrutinas y Android SDK compartido</td><td>Cachés de Python y C++ sin usar</td><td>Desarrollo moderno en Kotlin y APK Kotlin</td></tr></tbody></table></div>
+
+      <h3 class="subhead">Cómo Liberar Espacio Paso a Paso</h3>
+      <div class="steps">
+        <div class="step"><div class="step__num">01</div><div class="step__body"><h3>Abre el Gestor de Limpieza</h3><p>Toca el ícono de Configuración (engranaje) arriba a la derecha, baja a &#x27;Almacenamiento y permisos&#x27; y toca &#x27;Gestor de limpieza de almacenamiento&#x27;.</p></div></div>
+        <div class="step"><div class="step__num">02</div><div class="step__body"><h3>Revisa la Barra de 4 Colores</h3><p>En la parte superior verás exactamente cuántos MB ocupa cada entorno (Python, Java, C/C++, Kotlin) y cuánto espacio puedes recuperar.</p></div></div>
+        <div class="step"><div class="step__num">03</div><div class="step__body"><h3>Elige tu Modo Ideal</h3><p>Toca una de las 5 tarjetas de modo (por ejemplo, &#x27;Enfoque Python&#x27; o &#x27;Modo Ultraligero&#x27;). El cálculo de espacio recuperable se actualiza al instante.</p></div></div>
+        <div class="step"><div class="step__num">04</div><div class="step__body"><h3>Confirma y Espera el Reinicio Automático</h3><p>Toca &#x27;Confirmar y limpiar&#x27; y acepta el aviso. SuperCode cierra las pestañas con seguridad, elimina las cachés sobrantes y se reinicia limpio automáticamente.</p></div></div>
+      </div>
+
+      <div class="callout callout--sky">
+        <div class="callout__title">Consejo: Si Aparece &#x27;Entorno Bloqueado&#x27;</div>
+        <p>A veces Android mantiene una librería nativa en memoria tras compilar. Ve a Ajustes del sistema → Aplicaciones → SuperCode IDE → Forzar detención (o reinicia el teléfono) y vuelve a ejecutar la limpieza.</p>
+      </div>
+    </section>
+
+    <!-- CHAPTER 7: PYTHON PIP PACKAGE MANAGER -->
+    <section class="chapter" id="pip-manager">
+      <div class="chapter__head">
+        <div class="chapter__tag">07 · PYTHON PIP MANAGER</div>
+        <h2>7. Gestor de Paquetes PIP de Python (PyPI y .whl Sin Internet)</h2>
+        <p class="chapter__lead">Instala librerías reales de Python dentro del sandbox local de SuperCode usando PyPI en línea, archivos requirements.txt o paquetes .whl 100% offline.</p>
+      </div>
+
+      <h3 class="subhead">Cómo Instalar y Administrar Paquetes Paso a Paso</h3>
+      <div class="steps">
+        <div class="step"><div class="step__num">01</div><div class="step__body"><h3>Abre el Gestor PIP</h3><p>Abre cualquier archivo .py o el panel de Python y toca el ícono &#x27;PIP&#x27; en la barra de la consola o el menú.</p></div></div>
+        <div class="step"><div class="step__num">02</div><div class="step__body"><h3>Instala desde PyPI o Chips Populares</h3><p>En la pestaña &#x27;Instalar&#x27;, escribe uno o más paquetes (como `requests`, `rich`, `beautifulsoup4`, `pyyaml`, `flask`, `colorama`) o toca un chip popular y pulsa INSTALAR. Verás el registro en tiempo real.</p></div></div>
+        <div class="step"><div class="step__num">03</div><div class="step__body"><h3>Importación Masiva con requirements.txt</h3><p>¿Trabajas con un proyecto existente? Toca el botón &#x27;requirements.txt&#x27; para detectar e instalar automáticamente todas las dependencias en Python puro.</p></div></div>
+        <div class="step"><div class="step__num">04</div><div class="step__body"><h3>Instala Archivos Locales .whl Sin Conexión</h3><p>¿Sin internet? Toca &#x27;Local (.whl)&#x27; para buscar en Descargas o Documentos e instalar archivos `.whl` en Python puro 100% offline.</p></div></div>
+        <div class="step"><div class="step__num">05</div><div class="step__body"><h3>Filtra, Revisa Tamaño y Desinstala</h3><p>Cambia a la pestaña &#x27;Administrar&#x27; para buscar paquetes, ver versión y MB exactos, borrar uno solo o tocar &#x27;Borrar todo&#x27; para reiniciar el sandbox.</p></div></div>
+      </div>
+
+      <h3 class="subhead">Reglas de Enrutamiento Inteligente y Cuota</h3>
+      <div class="table-wrap"><table><thead><tr><th>Tipo de Paquete</th><th>Ejemplos</th><th>Cómo lo Gestiona SuperCode</th><th>Red / Cuota</th></tr></thead><tbody><tr><td><strong>Librerías PyPI en Python Puro</strong></td><td>requests, rich, flask, beautifulsoup4, pyyaml, colorama</td><td>Descarga e instalación directa en tu sandbox local de Python</td><td>Internet solo al instalar; luego offline</td></tr><tr><td><strong>Paquetes en Caché</strong></td><td>Cualquier librería ya presente en tu sandbox</td><td>Detectado al instante sin volver a descargar</td><td>0 cuota consumida</td></tr><tr><td><strong>Archivos Locales (.whl)</strong></td><td>Paquetes `.whl` en Python puro guardados en el teléfono</td><td>Extraídos localmente directo al sandbox</td><td>100% Offline · 0 datos</td></tr><tr><td><strong>Ciencia de Datos / Extensiones C</strong></td><td>numpy, pandas, scipy, matplotlib, scikit-learn, torch</td><td>Ejecutados mediante el motor Edge WASM / Nube integrado para no llenar tu teléfono</td><td>Enrutamiento automático · cero peso extra</td></tr></tbody></table></div>
+
+      <div class="callout">
+        <div class="callout__title">Truco Pro: Auto-PIP al Faltar un Módulo</div>
+        <p>Al ejecutar un script que importa una librería en Python puro aún no instalada, Auto-PIP detecta el módulo faltante, lo instala y reinicia la consola automáticamente.</p>
+      </div>
+    </section>
+
+    <!-- CHAPTER 8: BEGINNER FAQ -->
     <section class="chapter" id="faq">
       <div class="chapter__head">
-        <div class="chapter__tag">06 · FAQ &amp; TROUBLESHOOTING</div>
+        <div class="chapter__tag">08 · FAQ &amp; TROUBLESHOOTING</div>
         <h2>6. Preguntas Frecuentes (FAQ)</h2>
       </div>
       <div class="faq-list">
@@ -734,6 +794,8 @@ details.faq p { margin-top: 10px; font-size: 0.90rem; color: var(--fg-2); line-h
         <details class="faq"><summary>¿Por qué pide permiso de &#x27;Acceso a todos los archivos&#x27;?</summary><p>Permite abrir proyectos multifichero, compilar cabeceras C++/Java y gestionar repositorios Git sin ventanas molestas en cada guardado.</p></details>
         <details class="faq"><summary>¿Dónde se guardan los APK exportados?</summary><p>Directamente en la carpeta estándar Downloads (Descargas) de tu teléfono.</p></details>
         <details class="faq"><summary>Mi conexión SFTP no responde, ¿qué reviso?</summary><p>Verifica que el puerto 22 esté abierto en el firewall del servidor, que la IP no tenga espacios y que SSH permita tu método de acceso.</p></details>
+        <details class="faq"><summary>¿El Gestor de Limpieza borra mi código o mi suscripción PRO?</summary><p>Nunca. Solo elimina paquetes opcionales de compilación que no usas. Tus carpetas de código, claves API cifradas y licencia PRO permanecen 100% intactos.</p></details>
+        <details class="faq"><summary>¿Por qué numpy, pandas o matplotlib se ejecutan con Edge WASM / Nube?</summary><p>Las librerías científicas compiladas en C/Fortran pesan entre 500 MB y 2 GB en Android. SuperCode las incluye listas en Edge WASM y la nube para que funcionen al instante sin llenar tu almacenamiento.</p></details>
       </div>
     </section>
   </main>

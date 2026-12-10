@@ -65,7 +65,7 @@
   "description": "دليل مبسط خطوة بخطوة للمبتدئين في SuperCode IDE على أندرويد: إعداد مفتاح AI مجاني في 60 ثانية، منصة 3D بـ 5 لغات، تصدير APK أوفلاين بدون كمبيوتر، Git مرئي و FTP/SFTP/FTPS.",
   "inLanguage": "ar",
   "url": "https://supercodeide.app/ar/guide/",
-  "dateModified": "2026-12-08",
+  "dateModified": "2026-12-10",
   "author": {
     "@type": "Organization",
     "name": "Phoenix Global Studios",
@@ -454,6 +454,8 @@ details.faq p { margin-top: 10px; font-size: 0.90rem; color: var(--fg-2); line-h
       <a class="nav-pill" href="#export-apk">📦 تصدير APK</a>
       <a class="nav-pill" href="#git-workflow">🌿 Git المرئي</a>
       <a class="nav-pill" href="#ftp-sftp">🌐 FTP / SFTP</a>
+      <a class="nav-pill" href="#storage-cleaner">🧹 منظّف التخزين</a>
+      <a class="nav-pill" href="#pip-manager">🐍 مدير PIP</a>
       <a class="nav-pill" href="#faq">❓ أسئلة شائعة</a>
     </div>
   </nav>
@@ -469,6 +471,8 @@ details.faq p { margin-top: 10px; font-size: 0.90rem; color: var(--fg-2); line-h
         <a class="qcard" href="#export-apk"><div class="qcard__ico">📦</div><div class="qcard__title">تصدير APK أوفلاين</div><div class="qcard__desc">حوّل كودك إلى تطبيق أندرويد .apk موقّع مباشرة من هاتفك بدون حاسوب.</div></a>
         <a class="qcard" href="#git-workflow"><div class="qcard__ico">🌿</div><div class="qcard__title">عميل Git مرئي</div><div class="qcard__desc">استنساخ GitHub، معاينة التعديلات، Commit و Push و Pull والسجل الزمني.</div></a>
         <a class="qcard" href="#ftp-sftp"><div class="qcard__ico">🌐</div><div class="qcard__title">FTP / SFTP / FTPS</div><div class="qcard__desc">اتصل بخادمك السحابي وعدّل الملفات مباشرة مع مزامنة فورية عند الحفظ.</div></a>
+        <a class="qcard" href="#storage-cleaner"><div class="qcard__ico">🧹</div><div class="qcard__title">مدير تقليص التخزين</div><div class="qcard__desc">حرّر مئات الميجابايت بضغطة واحدة عبر 5 أوضاع لغوية دون فقدان أي كود.</div></a>
+        <a class="qcard" href="#pip-manager"><div class="qcard__ico">🐍</div><div class="qcard__title">مدير حزم Python PIP</div><div class="qcard__desc">ثبّت حزم PyPI، استورد requirements.txt، ثبّت ملفات .whl دون إنترنت وأدِر البيئة المعزولة.</div></a>
       </div>
     </section>
 
@@ -721,10 +725,66 @@ details.faq p { margin-top: 10px; font-size: 0.90rem; color: var(--fg-2); line-h
       </div>
     </section>
 
-    <!-- CHAPTER 6: BEGINNER FAQ -->
+    <!-- CHAPTER 6: STORAGE SLIMMING MANAGER -->
+    <section class="chapter" id="storage-cleaner">
+      <div class="chapter__head">
+        <div class="chapter__tag">06 · STORAGE SLIMMING MANAGER</div>
+        <h2>6. مدير تقليص التخزين (تحرير المساحة بضغطة واحدة)</h2>
+        <p class="chapter__lead">يتضمن SuperCode مترجمات حقيقية تعمل دون إنترنت للغات Python وJava وC/C++ (LLVM) وKotlin. إذا كانت مساحة هاتفك محدودة أو كنت تبرمج بلغة واحدة فقط، أزِل الأدوات غير المستخدمة بأمان خلال ثوانٍ.</p>
+      </div>
+
+      <div class="callout callout--green">
+        <div class="callout__title">ضمان أمان 100% دون فقدان أي بيانات</div>
+        <p>لا يحذف مدير التخزين أبداً ملفات الكود المصدري أو السمات أو مفاتيح AI المشفّرة أو اشتراك PRO. يمكنك إعادة تنزيل أي حزمة مترجم لاحقاً عند الحاجة.</p>
+      </div>
+
+      <h3 class="subhead">مقارنة بين الأوضاع الـ 5 الذكية</h3>
+      <div class="table-wrap"><table><thead><tr><th>الوضع</th><th>ما يتم الاحتفاظ به</th><th>ما يتم تحريره</th><th>الأنسب لـ</th></tr></thead><tbody><tr><td><strong>الوضع فائق الخفة</strong></td><td>7 محركات خفيفة + المحرر الكامل ومعاينة الويب</td><td>مترجمات Python/Java/C++/Kotlin المحلية الثقيلة</td><td>الهواتف ذات المساحة المحدودة أو برمجة الويب والسحابة</td></tr><tr><td><strong>تركيز Python</strong></td><td>بيئة Python 3 الكاملة + حزم PIP + ذاكرة Edge WASM</td><td>حزم Java SDK وC++ LLVM وKotlin غير المستخدمة</td><td>تعلّم Python والسكربتات والأتمتة</td></tr><tr><td><strong>تركيز Java</strong></td><td>حزمة Java SDK وأدوات Android DEX المحلية</td><td>ذاكرة Python وC++ LLVM واللغات الأخرى</td><td>خوارزميات Java وتصدير Java APK</td></tr><tr><td><strong>تركيز C/C++</strong></td><td>سلسلة مترجم LLVM/Clang الأصلية لـ C/C++</td><td>بيانات Python وJava وKotlin غير المستخدمة</td><td>البرمجة التنافسية وC/C++ والرسوميات ثلاثية الأبعاد</td></tr><tr><td><strong>تركيز Kotlin</strong></td><td>Kotlin 2.2 + Coroutines وAndroid SDK المشترك</td><td>ذاكرة Python وC++ غير المستخدمة</td><td>تطوير Kotlin الحديث وتصدير Kotlin APK</td></tr></tbody></table></div>
+
+      <h3 class="subhead">4 خطوات بسيطة لتحرير المساحة</h3>
+      <div class="steps">
+        <div class="step"><div class="step__num">01</div><div class="step__body"><h3>افتح مدير تقليص التخزين</h3><p>اضغط على أيقونة الإعدادات (الترس) في الأعلى، مرّر إلى قسم «التخزين وأذونات الملفات» واختر «مدير تقليص التخزين».</p></div></div>
+        <div class="step"><div class="step__num">02</div><div class="step__body"><h3>راجع شريط المساحة رباعي الألوان</h3><p>في أعلى اللوحة سترى بدقة عدد الميجابايت التي تشغلها Python وJava وC/C++ وKotlin والمساحة القابلة للاسترداد.</p></div></div>
+        <div class="step"><div class="step__num">03</div><div class="step__body"><h3>اختر الوضع المناسب لك</h3><p>اختر إحدى البطاقات الـ 5 (مثل «تركيز Python» أو «الوضع فائق الخفة»)، وسيتحدث تقدير المساحة فوراً.</p></div></div>
+        <div class="step"><div class="step__num">04</div><div class="step__body"><h3>أكّد التنظيف وانتظر إعادة التشغيل</h3><p>اضغط «تأكيد وتقليص الحجم». يغلق SuperCode التبويبات بأمان ويزيل الملفات الزائدة ويعيد التشغيل تلقائياً.</p></div></div>
+      </div>
+
+      <div class="callout callout--sky">
+        <div class="callout__title">نصيحة: عند ظهور «تحذير قفل البيئة»</div>
+        <p>قد يحتفظ نظام Android بمكتبة أصلية في الذاكرة بعد الترجمة. افتح إعدادات الهاتف ← التطبيقات ← SuperCode IDE ← فرض الإيقاف (أو أعد تشغيل الهاتف)، ثم كرر التنظيف.</p>
+      </div>
+    </section>
+
+    <!-- CHAPTER 7: PYTHON PIP PACKAGE MANAGER -->
+    <section class="chapter" id="pip-manager">
+      <div class="chapter__head">
+        <div class="chapter__tag">07 · PYTHON PIP MANAGER</div>
+        <h2>7. مدير حزم Python PIP (PyPI وملفات .whl دون إنترنت)</h2>
+        <p class="chapter__lead">ثبّت مكتبات Python الحقيقية داخل بيئة SuperCode المعزولة عبر PyPI، أو دفعة واحدة من requirements.txt، أو دون إنترنت عبر ملفات .whl.</p>
+      </div>
+
+      <h3 class="subhead">5 خطوات لتثبيت وإدارة حزم Python</h3>
+      <div class="steps">
+        <div class="step"><div class="step__num">01</div><div class="step__body"><h3>افتح مدير حزم PIP</h3><p>افتح أي ملف .py أو لوحة Python، ثم اضغط أيقونة «PIP» في شريط وحدة التحكم أو القائمة.</p></div></div>
+        <div class="step"><div class="step__num">02</div><div class="step__body"><h3>التثبيت من PyPI أو الشرائح الشائعة</h3><p>في تبويب «تثبيت»، اكتب اسم الحزمة (مثل `requests` و`rich` و`beautifulsoup4` و`pyyaml` و`flask` و`colorama`) أو اختر شريحة شائعة واضغط «تثبيت».</p></div></div>
+        <div class="step"><div class="step__num">03</div><div class="step__body"><h3>استيراد requirements.txt بضغطة واحدة</h3><p>لمشروع جاهز، اضغط زر «requirements.txt» لفحص وتثبيت جميع مكتبات Python الصرفة دفعة واحدة.</p></div></div>
+        <div class="step"><div class="step__num">04</div><div class="step__body"><h3>تثبيت ملفات .whl محلياً دون إنترنت</h3><p>دون اتصال؟ اضغط «محلي (.whl)» واختر ملف `.whl` من مجلد التنزيلات أو المستندات للتثبيت دون إنترنت 100%.</p></div></div>
+        <div class="step"><div class="step__num">05</div><div class="step__body"><h3>البحث وفحص الحجم وإزالة الحزم</h3><p>انتقل إلى تبويب «إدارة» للبحث في الحزم المثبتة ومعرفة الإصدار والحجم بالميجابايت، أو إزالة حزمة أو مسح الكل.</p></div></div>
+      </div>
+
+      <h3 class="subhead">قواعد التوجيه الذكي والحصص</h3>
+      <div class="table-wrap"><table><thead><tr><th>نوع الحزمة</th><th>أمثلة</th><th>كيف يعالجها SuperCode</th><th>الشبكة / الحصة</th></tr></thead><tbody><tr><td><strong>مكتبات PyPI بلغة Python صرفة</strong></td><td>requests, rich, flask, beautifulsoup4, pyyaml, colorama</td><td>تنزيل وتثبيت مباشر داخل بيئة Python المحلية</td><td>إنترنت عند التثبيت فقط ثم تعمل دون اتصال</td></tr><tr><td><strong>الحزم المخزنة مؤقتاً مسبقاً</strong></td><td>أي مكتبة مثبتة بالفعل داخل البيئة</td><td>تُكتشف فوراً دون إعادة تنزيل</td><td>0 استهلاك للحصة</td></tr><tr><td><strong>ملفات محلية (.whl)</strong></td><td>ملفات `.whl` بلغة Python صرفة على الهاتف</td><td>تُستخرج مباشرة من التخزين إلى البيئة</td><td>100% دون إنترنت · 0 بيانات</td></tr><tr><td><strong>حزم علم البيانات / امتدادات C الضخمة</strong></td><td>numpy, pandas, scipy, matplotlib, scikit-learn, torch</td><td>تعمل تلقائياً عبر محرك Edge WASM / السحابة المدمج لتفادي تضخم التطبيق</td><td>توجيه تلقائي · دون استهلاك مساحة</td></tr></tbody></table></div>
+
+      <div class="callout">
+        <div class="callout__title">ميزة ذكية: Auto-PIP للتثبيت التلقائي</div>
+        <p>عند تشغيل كود يستورد مكتبة Python صرفة غير مثبتة، يكتشفها Auto-PIP ويثبتها تلقائياً ثم يعيد تشغيل وحدة التحكم لتظهر النتيجة فوراً.</p>
+      </div>
+    </section>
+
+    <!-- CHAPTER 8: BEGINNER FAQ -->
     <section class="chapter" id="faq">
       <div class="chapter__head">
-        <div class="chapter__tag">06 · FAQ &amp; TROUBLESHOOTING</div>
+        <div class="chapter__tag">08 · FAQ &amp; TROUBLESHOOTING</div>
         <h2>6. الأسئلة الشائعة (FAQ)</h2>
       </div>
       <div class="faq-list">
@@ -734,6 +794,8 @@ details.faq p { margin-top: 10px; font-size: 0.90rem; color: var(--fg-2); line-h
         <details class="faq"><summary>لماذا يطلب إذن &#x27;الوصول إلى جميع الملفات&#x27;؟</summary><p>لتمكين ترجمة المشاريع متعددة الملفات وإدارة مستودعات Git بسلاسة دون نوافذ اختيار متكررة.</p></details>
         <details class="faq"><summary>أين تُحفظ ملفات APK المصدّرة؟</summary><p>مباشرة في مجلد Downloads القياسي في هاتفك.</p></details>
         <details class="faq"><summary>انتهت مهلة اتصال SFTP — ماذا أفحص؟</summary><p>تأكد من فتح المنفذ 22 في جدار الحماية وعدم وجود مسافات في عنوان IP وتفعيل تسجيل الدخول في sshd_config.</p></details>
+        <details class="faq"><summary>هل يحذف مدير تقليص التخزين ملفات الكود أو اشتراك PRO؟</summary><p>أبداً. يزيل فقط حزم المترجمات الاختيارية غير المستخدمة؛ بينما تبقى ملفاتك ومفاتيح AI المشفرة واشتراك PRO محمية 100%.</p></details>
+        <details class="faq"><summary>لماذا تُوجَّه مكتبات numpy وpandas وmatplotlib إلى Edge WASM / السحابة؟</summary><p>تستهلك مكتبات C/Fortran العلمية بين 500 ميجابايت و2 جيجابايت على Android. يجهزها SuperCode مسبقاً في Edge WASM والسحابة لتعمل فوراً دون امتلاء هاتفك.</p></details>
       </div>
     </section>
   </main>

@@ -65,7 +65,7 @@
   "description": "Подробная пошаговая инструкция для новичков в SuperCode IDE на Android: бесплатные API-ключи ИИ за 60с, 3D-сцена 120 FPS на 5 языках, офлайн-сборка APK без ПК, визуальный Git и FTP/SFTP/FTPS.",
   "inLanguage": "ru",
   "url": "https://supercodeide.app/ru/guide/",
-  "dateModified": "2026-12-08",
+  "dateModified": "2026-12-10",
   "author": {
     "@type": "Organization",
     "name": "Phoenix Global Studios",
@@ -454,6 +454,8 @@ details.faq p { margin-top: 10px; font-size: 0.90rem; color: var(--fg-2); line-h
       <a class="nav-pill" href="#export-apk">📦 Экспорт APK</a>
       <a class="nav-pill" href="#git-workflow">🌿 Git</a>
       <a class="nav-pill" href="#ftp-sftp">🌐 FTP / SFTP</a>
+      <a class="nav-pill" href="#storage-cleaner">🧹 Очистка памяти</a>
+      <a class="nav-pill" href="#pip-manager">🐍 Менеджер PIP</a>
       <a class="nav-pill" href="#faq">❓ Вопросы</a>
     </div>
   </nav>
@@ -469,6 +471,8 @@ details.faq p { margin-top: 10px; font-size: 0.90rem; color: var(--fg-2); line-h
         <a class="qcard" href="#export-apk"><div class="qcard__ico">📦</div><div class="qcard__title">Офлайн-экспорт APK</div><div class="qcard__desc">Сборка и подпись готовых Android APK прямо на смартфоне без ПК.</div></a>
         <a class="qcard" href="#git-workflow"><div class="qcard__ico">🌿</div><div class="qcard__title">Визуальный Git</div><div class="qcard__desc">Клонирование GitHub, статус изменений, коммиты, push/pull и история.</div></a>
         <a class="qcard" href="#ftp-sftp"><div class="qcard__ico">🌐</div><div class="qcard__title">FTP / SFTP / FTPS</div><div class="qcard__desc">Прямое подключение к VPS/хостингу, редактирование и автосохранение.</div></a>
+        <a class="qcard" href="#storage-cleaner"><div class="qcard__ico">🧹</div><div class="qcard__title">Очистка хранилища</div><div class="qcard__desc">Освободите сотни МБ в 1 касание с 5 языковыми режимами — без потери кода.</div></a>
+        <a class="qcard" href="#pip-manager"><div class="qcard__ico">🐍</div><div class="qcard__title">Менеджер PIP (Python)</div><div class="qcard__desc">Установка пакетов из PyPI, импорт requirements.txt, офлайн .whl и управление песочницей.</div></a>
       </div>
     </section>
 
@@ -721,10 +725,66 @@ details.faq p { margin-top: 10px; font-size: 0.90rem; color: var(--fg-2); line-h
       </div>
     </section>
 
-    <!-- CHAPTER 6: BEGINNER FAQ -->
+    <!-- CHAPTER 6: STORAGE SLIMMING MANAGER -->
+    <section class="chapter" id="storage-cleaner">
+      <div class="chapter__head">
+        <div class="chapter__tag">06 · STORAGE SLIMMING MANAGER</div>
+        <h2>6. Менеджер очистки хранилища (Освобождение места в 1 клик)</h2>
+        <p class="chapter__lead">В SuperCode встроены настоящие офлайн-компиляторы Python, Java, C/C++ (LLVM) и Kotlin. Если на телефоне мало памяти или вы пишете только на одном языке, лишние пакеты можно безопасно удалить за секунды.</p>
+      </div>
+
+      <div class="callout callout--green">
+        <div class="callout__title">100% защита ваших данных и PRO-подписки</div>
+        <p>Очистка НИКОГДА не удаляет ваш исходный код, темы, зашифрованные AI API-ключи и подписку PRO. Любой удалённый компилятор можно загрузить повторно при необходимости.</p>
+      </div>
+
+      <h3 class="subhead">Сравнение 5 умных режимов очистки</h3>
+      <div class="table-wrap"><table><thead><tr><th>Режим</th><th>Что остаётся</th><th>Что освобождается</th><th>Кому подходит</th></tr></thead><tbody><tr><td><strong>Ультралёгкий режим</strong></td><td>7 лёгких движков + редактор и Web-превью</td><td>Тяжёлые локальные компиляторы Python/Java/C++/Kotlin</td><td>Смартфоны с малой памятью и Web/облачная разработка</td></tr><tr><td><strong>Фокус на Python</strong></td><td>Среда Python 3 + пакеты PIP + кэш Edge WASM</td><td>Неиспользуемые Java SDK, C++ LLVM и Kotlin</td><td>Изучение Python, скрипты и автоматизация</td></tr><tr><td><strong>Фокус на Java</strong></td><td>Полный Java SDK и локальная сборка Android DEX</td><td>Кэш Python, C++ LLVM и прочих сред</td><td>Алгоритмы на Java и экспорт Java APK</td></tr><tr><td><strong>Фокус на C/C++</strong></td><td>Нативный компилятор LLVM/Clang для C/C++</td><td>Данные Python, Java и Kotlin</td><td>Олимпиадное программирование, C/C++ и 3D</td></tr><tr><td><strong>Фокус на Kotlin</strong></td><td>Kotlin 2.2 + корутины и общий Android SDK</td><td>Неиспользуемые кэши Python и C++</td><td>Современная разработка на Kotlin и Kotlin APK</td></tr></tbody></table></div>
+
+      <h3 class="subhead">Как освободить место за 4 шага</h3>
+      <div class="steps">
+        <div class="step"><div class="step__num">01</div><div class="step__body"><h3>Откройте менеджер очистки</h3><p>Нажмите на значок настроек (шестерёнка) справа сверху, прокрутите до раздела «Хранилище и доступ» и выберите «Очистка хранилища».</p></div></div>
+        <div class="step"><div class="step__num">02</div><div class="step__body"><h3>Оцените 4-цветную шкалу</h3><p>Вверху панели видно, сколько МБ занимает каждый компилятор (Python, Java, C/C++, Kotlin) и сколько места можно освободить.</p></div></div>
+        <div class="step"><div class="step__num">03</div><div class="step__body"><h3>Выберите нужный режим</h3><p>Нажмите на одну из 5 карточек (например, «Фокус на Python» или «Ультралёгкий»). Объём освобождаемой памяти пересчитается мгновенно.</p></div></div>
+        <div class="step"><div class="step__num">04</div><div class="step__body"><h3>Подтвердите и дождитесь перезапуска</h3><p>Нажмите «Подтвердить очистку». SuperCode безопасно закроет вкладки, удалит лишние кэши и автоматически перезапустится.</p></div></div>
+      </div>
+
+      <div class="callout callout--sky">
+        <div class="callout__title">Если появилось «Предупреждение о блокировке среды»</div>
+        <p>Иногда Android удерживает нативную библиотеку в ОЗУ после компиляции. Откройте системные настройки → Приложения → SuperCode IDE → Остановить (или перезагрузите телефон) и повторите очистку.</p>
+      </div>
+    </section>
+
+    <!-- CHAPTER 7: PYTHON PIP PACKAGE MANAGER -->
+    <section class="chapter" id="pip-manager">
+      <div class="chapter__head">
+        <div class="chapter__tag">07 · PYTHON PIP MANAGER</div>
+        <h2>7. Менеджер пакетов PIP для Python (PyPI и офлайн .whl)</h2>
+        <p class="chapter__lead">Устанавливайте сторонние библиотеки Python прямо в локальную песочницу SuperCode: онлайн из PyPI, списком из requirements.txt или полностью офлайн из файлов .whl.</p>
+      </div>
+
+      <h3 class="subhead">5 шагов по установке и управлению пакетами</h3>
+      <div class="steps">
+        <div class="step"><div class="step__num">01</div><div class="step__body"><h3>Откройте менеджер PIP</h3><p>Откройте любой файл .py или панель Python и нажмите значок «PIP» на панели консоли или в меню.</p></div></div>
+        <div class="step"><div class="step__num">02</div><div class="step__body"><h3>Установите из PyPI или быстрых тегов</h3><p>На вкладке «Установка» введите имя пакета (например `requests`, `rich`, `beautifulsoup4`, `pyyaml`, `flask`, `colorama`) или выберите популярный чип и нажмите «Установить».</p></div></div>
+        <div class="step"><div class="step__num">03</div><div class="step__body"><h3>Массовый импорт requirements.txt</h3><p>Для готового проекта нажмите «requirements.txt» — SuperCode автоматически просканирует файл и установит все зависимости на чистом Python.</p></div></div>
+        <div class="step"><div class="step__num">04</div><div class="step__body"><h3>Офлайн-установка локальных .whl</h3><p>Нет сети? Нажмите «Локальный (.whl)», выберите заранее скачанный файл `.whl` в Загрузках или Документах и установите без интернета.</p></div></div>
+        <div class="step"><div class="step__num">05</div><div class="step__body"><h3>Поиск, размер и удаление</h3><p>На вкладке «Управление» можно фильтровать пакеты, видеть точную версию и размер в МБ, удалять по одному или очистить песочницу кнопкой «Очистить всё».</p></div></div>
+      </div>
+
+      <h3 class="subhead">Умная маршрутизация пакетов и квоты</h3>
+      <div class="table-wrap"><table><thead><tr><th>Тип пакетов</th><th>Примеры</th><th>Обработка в SuperCode</th><th>Сеть / Квота</th></tr></thead><tbody><tr><td><strong>Чистый Python (PyPI)</strong></td><td>requests, rich, flask, beautifulsoup4, pyyaml, colorama</td><td>Прямая установка в локальную песочницу Python</td><td>Интернет один раз, далее офлайн</td></tr><tr><td><strong>Кэшированные пакеты</strong></td><td>Уже установленные в песочнице библиотеки</td><td>Мгновенное определение без повторной загрузки</td><td>0 расхода квоты</td></tr><tr><td><strong>Локальные файлы (.whl)</strong></td><td>Чистые Python `.whl` в памяти телефона</td><td>Распаковка напрямую с устройства в песочницу</td><td>100% офлайн · 0 трафика</td></tr><tr><td><strong>Тяжёлые Data Science / C-пакеты</strong></td><td>numpy, pandas, scipy, matplotlib, scikit-learn, torch</td><td>Автоматически работают во встроенном Edge WASM / облачном научном движке</td><td>Автомаршрут · без раздувания памяти</td></tr></tbody></table></div>
+
+      <div class="callout">
+        <div class="callout__title">Совет: автоматическая доустановка Auto-PIP</div>
+        <p>Если скрипт импортирует неустановленную библиотеку на чистом Python, Auto-PIP сам определит недостающий модуль, установит его и перезапустит консоль.</p>
+      </div>
+    </section>
+
+    <!-- CHAPTER 8: BEGINNER FAQ -->
     <section class="chapter" id="faq">
       <div class="chapter__head">
-        <div class="chapter__tag">06 · FAQ &amp; TROUBLESHOOTING</div>
+        <div class="chapter__tag">08 · FAQ &amp; TROUBLESHOOTING</div>
         <h2>6. Частые вопросы (FAQ)</h2>
       </div>
       <div class="faq-list">
@@ -734,6 +794,8 @@ details.faq p { margin-top: 10px; font-size: 0.90rem; color: var(--fg-2); line-h
         <details class="faq"><summary>Зачем нужен доступ ко всем файлам?</summary><p>Чтобы открывать многофайловые проекты, компилировать заголовки C++/Java и работать с Git без постоянных системных окон.</p></details>
         <details class="faq"><summary>Куда сохраняются собранные APK?</summary><p>В стандартную папку Downloads (Загрузки) вашего устройства.</p></details>
         <details class="faq"><summary>SFTP не подключается по таймауту — что проверить?</summary><p>Проверьте открыт ли порт 22 в файрволе, нет ли пробелов в IP и разрешён ли ваш способ входа в sshd_config.</p></details>
+        <details class="faq"><summary>Удалит ли очистка хранилища мой код или подписку PRO?</summary><p>Нет, никогда. Удаляются только неиспользуемые локальные компиляторы; исходные файлы, зашифрованные AI-ключи и подписка PRO полностью защищены.</p></details>
+        <details class="faq"><summary>Почему numpy, pandas и matplotlib запускаются через Edge WASM / облако?</summary><p>Крупные научные библиотеки на C/Fortran занимают 500 МБ–2 ГБ на Android. В SuperCode они уже готовы в Edge WASM и облачном движке, чтобы не перегружать память телефона.</p></details>
       </div>
     </section>
   </main>

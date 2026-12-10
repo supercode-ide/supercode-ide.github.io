@@ -65,7 +65,7 @@
   "description": "Step-by-step na gabay para sa mga baguhan sa SuperCode IDE sa Android: libreng AI API key sa 60s, 5-wika 120 FPS 3D Stage, offline APK export nang walang PC, visual Git at FTP/SFTP/FTPS.",
   "inLanguage": "fil",
   "url": "https://supercodeide.app/tl/guide/",
-  "dateModified": "2026-12-08",
+  "dateModified": "2026-12-10",
   "author": {
     "@type": "Organization",
     "name": "Phoenix Global Studios",
@@ -454,6 +454,8 @@ details.faq p { margin-top: 10px; font-size: 0.90rem; color: var(--fg-2); line-h
       <a class="nav-pill" href="#export-apk">📦 APK Export</a>
       <a class="nav-pill" href="#git-workflow">🌿 Git</a>
       <a class="nav-pill" href="#ftp-sftp">🌐 FTP / SFTP</a>
+      <a class="nav-pill" href="#storage-cleaner">🧹 Storage Cleaner</a>
+      <a class="nav-pill" href="#pip-manager">🐍 PIP Manager</a>
       <a class="nav-pill" href="#faq">❓ FAQ</a>
     </div>
   </nav>
@@ -469,6 +471,8 @@ details.faq p { margin-top: 10px; font-size: 0.90rem; color: var(--fg-2); line-h
         <a class="qcard" href="#export-apk"><div class="qcard__ico">📦</div><div class="qcard__title">Offline APK Export</div><div class="qcard__desc">Gawing signed Android .apk app ang code mo sa phone nang walang PC.</div></a>
         <a class="qcard" href="#git-workflow"><div class="qcard__ico">🌿</div><div class="qcard__title">Visual Git Client</div><div class="qcard__desc">Mag-clone sa GitHub, tingnan ang diffs, commit, push, pull at history.</div></a>
         <a class="qcard" href="#ftp-sftp"><div class="qcard__ico">🌐</div><div class="qcard__title">FTP / SFTP / FTPS</div><div class="qcard__desc">Kumonekta sa VPS/web server, mag-edit nang live at auto-sync sa Save.</div></a>
+        <a class="qcard" href="#storage-cleaner"><div class="qcard__ico">🧹</div><div class="qcard__title">Storage Slimming Manager</div><div class="qcard__desc">Magbakante ng daan-daang MB gamit ang 5 language mode — 100% ligtas ang code mo.</div></a>
+        <a class="qcard" href="#pip-manager"><div class="qcard__ico">🐍</div><div class="qcard__title">Python PIP Manager</div><div class="qcard__desc">Mag-install ng PyPI packages, mag-import ng requirements.txt, mag-load ng offline .whl at pamahalaan ang sandbox.</div></a>
       </div>
     </section>
 
@@ -721,10 +725,66 @@ details.faq p { margin-top: 10px; font-size: 0.90rem; color: var(--fg-2); line-h
       </div>
     </section>
 
-    <!-- CHAPTER 6: BEGINNER FAQ -->
+    <!-- CHAPTER 6: STORAGE SLIMMING MANAGER -->
+    <section class="chapter" id="storage-cleaner">
+      <div class="chapter__head">
+        <div class="chapter__tag">06 · STORAGE SLIMMING MANAGER</div>
+        <h2>6. Storage Slimming Manager (1-Tap Pagbakante ng Space)</h2>
+        <p class="chapter__lead">May built-in na totoong offline compilers ang SuperCode para sa Python, Java, C/C++ (LLVM), at Kotlin. Kung mababa na ang storage o iisang wika lang ang gamit mo, ligtas na alisin ang hindi kailangang toolchains sa loob ng ilang segundo.</p>
+      </div>
+
+      <div class="callout callout--green">
+        <div class="callout__title">100% Garantiya na Walang Mabuburang Code</div>
+        <p>HINDI kailanman binubura ng Storage Slimming ang iyong project files, themes, naka-encrypt na AI API keys, o PRO subscription. Maaaring i-download ulit anumang oras ang inalis na compiler.</p>
+      </div>
+
+      <h3 class="subhead">Paghahambing ng 5 Smart Slimming Modes</h3>
+      <div class="table-wrap"><table><thead><tr><th>Mode</th><th>Mananatili</th><th>Mababakante</th><th>Pinakaangkop Para Sa</th></tr></thead><tbody><tr><td><strong>Ultra-Light Mode</strong></td><td>7 magagaan na engine + editor at Web preview</td><td>Mabibigat na lokal na Python/Java/C++/Kotlin compilers</td><td>Phones na maliit ang storage o Web/cloud coding</td></tr><tr><td><strong>Python Focused</strong></td><td>Buong Python 3 + PIP packages + Edge WASM cache</td><td>Hindi gamit na Java SDK, C++ LLVM at Kotlin</td><td>Pag-aaral ng Python, scripts at automation</td></tr><tr><td><strong>Java Focused</strong></td><td>Buong Java SDK at lokal na Android DEX toolchain</td><td>Mga cache ng Python, C++ LLVM at iba pa</td><td>Java algorithms at Java APK export</td></tr><tr><td><strong>C/C++ Focused</strong></td><td>Native LLVM/Clang C/C++ compiler</td><td>Hindi gamit na Python, Java at Kotlin data</td><td>Competitive programming, C/C++ at 3D</td></tr><tr><td><strong>Kotlin Focused</strong></td><td>Kotlin 2.2 + Coroutines at shared Android SDK</td><td>Hindi gamit na Python at C++ caches</td><td>Modernong Kotlin at Kotlin APK export</td></tr></tbody></table></div>
+
+      <h3 class="subhead">4 Madaling Hakbang sa Pagbakante ng Storage</h3>
+      <div class="steps">
+        <div class="step"><div class="step__num">01</div><div class="step__body"><h3>Buksan ang Storage Slimming Manager</h3><p>I-tap ang Settings (gear) sa kanang itaas, mag-scroll sa &#x27;Storage &amp; File Permissions&#x27; at i-tap ang &#x27;Storage Slimming Manager&#x27;.</p></div></div>
+        <div class="step"><div class="step__num">02</div><div class="step__body"><h3>Tingnan ang 4-Color Storage Bar</h3><p>Sa itaas, makikita agad kung ilang MB ang gamit ng Python, Java, C/C++, at Kotlin at kung magkano ang mababakante.</p></div></div>
+        <div class="step"><div class="step__num">03</div><div class="step__body"><h3>Piliin ang Nais na Mode</h3><p>I-tap ang isa sa 5 mode cards (hal., &#x27;Python Focused&#x27; o &#x27;Ultra-Light&#x27;). Agad na makikita ang tinatayang mababakanteng MB.</p></div></div>
+        <div class="step"><div class="step__num">04</div><div class="step__body"><h3>Kumpirmahin at Hintayin ang Auto-Restart</h3><p>I-tap ang &#x27;Confirm &amp; Slim Down&#x27;. Ligtas na isasara ang tabs, lilinisin ang sobrang caches, at awtomatikong magre-restart.</p></div></div>
+      </div>
+
+      <div class="callout callout--sky">
+        <div class="callout__title">Tip: Kung Lumabas ang &#x27;Environment Locked Warning&#x27;</div>
+        <p>Minsan hawak pa ng Android RAM ang native library matapos mag-compile. Pumunta sa System Settings → Apps → SuperCode IDE → Force Stop (o i-restart ang phone) at ulitin ang slimming.</p>
+      </div>
+    </section>
+
+    <!-- CHAPTER 7: PYTHON PIP PACKAGE MANAGER -->
+    <section class="chapter" id="pip-manager">
+      <div class="chapter__head">
+        <div class="chapter__tag">07 · PYTHON PIP MANAGER</div>
+        <h2>7. Python PIP Package Manager (PyPI at Offline .whl)</h2>
+        <p class="chapter__lead">Mag-install ng totoong Python libraries sa lokal na sandbox ng SuperCode gamit ang PyPI online, batch requirements.txt, o 100% offline na .whl files.</p>
+      </div>
+
+      <h3 class="subhead">5 Hakbang sa Pag-install at Pamamahala ng Packages</h3>
+      <div class="steps">
+        <div class="step"><div class="step__num">01</div><div class="step__body"><h3>Buksan ang PIP Manager</h3><p>Buksan ang kahit anong .py file o Python panel, at i-tap ang &#x27;PIP&#x27; icon sa console toolbar o menu.</p></div></div>
+        <div class="step"><div class="step__num">02</div><div class="step__body"><h3>Mag-install mula sa PyPI o Popular Chips</h3><p>Sa &#x27;Install&#x27; tab, i-type ang pangalan ng package (`requests`, `rich`, `beautifulsoup4`, `pyyaml`, `flask`, `colorama`) o i-tap ang popular chip at pindutin ang INSTALL.</p></div></div>
+        <div class="step"><div class="step__num">03</div><div class="step__body"><h3>Batch Import ng requirements.txt</h3><p>Para sa may proyekto na, i-tap ang &#x27;requirements.txt&#x27; button para awtomatikong ma-install ang lahat ng pure-Python dependencies.</p></div></div>
+        <div class="step"><div class="step__num">04</div><div class="step__body"><h3>Mag-install ng Lokal na .whl Offline</h3><p>Walang internet? I-tap ang &#x27;Local (.whl)&#x27; at pumili ng `.whl` file sa Download o Documents para sa 100% offline installation.</p></div></div>
+        <div class="step"><div class="step__num">05</div><div class="step__body"><h3>Hanapin, Tingnan ang Laki at I-uninstall</h3><p>Sa &#x27;Manage&#x27; tab, maghanap ng installed packages, tingnan ang bersyon at MB size, magtanggal ng isa, o pindutin ang &#x27;Clear All&#x27;.</p></div></div>
+      </div>
+
+      <h3 class="subhead">Smart Package Routing at Quota Rules</h3>
+      <div class="table-wrap"><table><thead><tr><th>Uri ng Package</th><th>Halimbawa</th><th>Paano Pinoproseso ng SuperCode</th><th>Network / Quota</th></tr></thead><tbody><tr><td><strong>Pure-Python PyPI Libraries</strong></td><td>requests, rich, flask, beautifulsoup4, pyyaml, colorama</td><td>Direktang dina-download at ini-install sa lokal na Python sandbox</td><td>Internet sa pag-install; offline na pagkatapos</td></tr><tr><td><strong>Cached na Packages</strong></td><td>Libraries na nakainstall na sa sandbox</td><td>Agad na nade-detect nang walang muling pag-download</td><td>0 quota ang nagagamit</td></tr><tr><td><strong>Lokal na Wheels (.whl)</strong></td><td>Pure-Python `.whl` files sa phone storage</td><td>Direktang ine-extract mula storage papuntang sandbox</td><td>100% Offline · 0 data</td></tr><tr><td><strong>Mabibigat na Data Science / C Packs</strong></td><td>numpy, pandas, scipy, matplotlib, scikit-learn, torch</td><td>Awtomatikong pinatatakbo sa built-in Edge WASM / Cloud engine para manatiling magaan ang app</td><td>Auto-route · walang bloat</td></tr></tbody></table></div>
+
+      <div class="callout">
+        <div class="callout__title">Pro Tip: Auto-PIP sa Kulang na Module</div>
+        <p>Kapag nag-run ng script na may kulang na pure-Python library, kusang nade-detect at ini-install ito ng Auto-PIP sabay auto-restart ng console.</p>
+      </div>
+    </section>
+
+    <!-- CHAPTER 8: BEGINNER FAQ -->
     <section class="chapter" id="faq">
       <div class="chapter__head">
-        <div class="chapter__tag">06 · FAQ &amp; TROUBLESHOOTING</div>
+        <div class="chapter__tag">08 · FAQ &amp; TROUBLESHOOTING</div>
         <h2>6. Madalas Itanong (FAQ)</h2>
       </div>
       <div class="faq-list">
@@ -734,6 +794,8 @@ details.faq p { margin-top: 10px; font-size: 0.90rem; color: var(--fg-2); line-h
         <details class="faq"><summary>Bakit kailangan ng &#x27;All Files Access&#x27;?</summary><p>Para gumana nang maayos ang multi-file projects, C++/Java headers at Git nang walang paulit-ulit na picker.</p></details>
         <details class="faq"><summary>Saan naka-save ang na-export na APK?</summary><p>Direkta sa karaniwang Downloads folder ng iyong Android phone.</p></details>
         <details class="faq"><summary>Nagta-timeout ang SFTP — ano ang titingnan?</summary><p>Siguraduhing bukas ang port 22 sa firewall, walang espasyo sa IP, at pinapayagan ng SSH ang login mo.</p></details>
+        <details class="faq"><summary>Buburahin ba ng Storage Slimming ang code files o PRO subscription ko?</summary><p>Hindi kailanman. Tanging hindi ginagamit na optional compiler packs ang tinatanggal; 100% ligtas ang code, encrypted AI keys, at PRO license mo.</p></details>
+        <details class="faq"><summary>Bakit sa Edge WASM / Cloud pinatatakbo ang numpy, pandas, at matplotlib?</summary><p>Umaabot ng 500 MB–2 GB ang mabibigat na C/Fortran scientific libraries sa Android. Handa na ang mga ito sa Edge WASM at Cloud para magamit agad nang hindi napupuno ang phone.</p></details>
       </div>
     </section>
   </main>

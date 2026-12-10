@@ -65,7 +65,7 @@
   "description": "초보자도 1분 만에 따라 하는 SuperCode IDE 공식 가이드: 무료 AI API 키 발급, 5개 언어 120 FPS 3D 스테이지, 오프라인 APK 빌드, 비주얼 Git, FTP/SFTP/FTPS 원격 서버 연결.",
   "inLanguage": "ko",
   "url": "https://supercodeide.app/ko/guide/",
-  "dateModified": "2026-12-08",
+  "dateModified": "2026-12-10",
   "author": {
     "@type": "Organization",
     "name": "Phoenix Global Studios",
@@ -454,6 +454,8 @@ details.faq p { margin-top: 10px; font-size: 0.90rem; color: var(--fg-2); line-h
       <a class="nav-pill" href="#export-apk">📦 APK 내보내기</a>
       <a class="nav-pill" href="#git-workflow">🌿 Git 버전관리</a>
       <a class="nav-pill" href="#ftp-sftp">🌐 FTP / SFTP</a>
+      <a class="nav-pill" href="#storage-cleaner">🧹 저장소 슬리밍</a>
+      <a class="nav-pill" href="#pip-manager">🐍 PIP 패키지 관리</a>
       <a class="nav-pill" href="#faq">❓ 자주 묻는 질문</a>
     </div>
   </nav>
@@ -469,6 +471,8 @@ details.faq p { margin-top: 10px; font-size: 0.90rem; color: var(--fg-2); line-h
         <a class="qcard" href="#export-apk"><div class="qcard__ico">📦</div><div class="qcard__title">오프라인 APK 내보내기</div><div class="qcard__desc">PC 없이 스마트폰에서 서명된 독립 Android APK 직접 빌드.</div></a>
         <a class="qcard" href="#git-workflow"><div class="qcard__ico">🌿</div><div class="qcard__title">비주얼 Git 클라이언트</div><div class="qcard__desc">GitHub 클론, 변경 확인, 커밋, 푸시 및 타임머신 이력 관리.</div></a>
         <a class="qcard" href="#ftp-sftp"><div class="qcard__ico">🌐</div><div class="qcard__title">FTP / SFTP / FTPS</div><div class="qcard__desc">원격 서버에 직접 연결해 코드 수정 후 저장 즉시 자동 동기화.</div></a>
+        <a class="qcard" href="#storage-cleaner"><div class="qcard__ico">🧹</div><div class="qcard__title">저장소 슬리밍 관리자</div><div class="qcard__desc">5가지 언어 맞춤 모드로 수백 MB를 안전하게 확보 — 코드 손실 0%.</div></a>
+        <a class="qcard" href="#pip-manager"><div class="qcard__ico">🐍</div><div class="qcard__title">Python PIP 관리자</div><div class="qcard__desc">PyPI 설치, requirements.txt 일괄 가져오기, 오프라인 .whl 설치 및 샌드박스 관리.</div></a>
       </div>
     </section>
 
@@ -721,10 +725,66 @@ details.faq p { margin-top: 10px; font-size: 0.90rem; color: var(--fg-2); line-h
       </div>
     </section>
 
-    <!-- CHAPTER 6: BEGINNER FAQ -->
+    <!-- CHAPTER 6: STORAGE SLIMMING MANAGER -->
+    <section class="chapter" id="storage-cleaner">
+      <div class="chapter__head">
+        <div class="chapter__tag">06 · STORAGE SLIMMING MANAGER</div>
+        <h2>6. 저장소 슬리밍 관리자 (원터치 용량 최적화 가이드)</h2>
+        <p class="chapter__lead">SuperCode에는 Python, Java, C/C++(LLVM), Kotlin 오프라인 컴파일러가 기본 탑재되어 있습니다. 기기 용량이 부족하거나 특정 언어만 사용한다면 불필요한 컴파일러만 안전하게 정리할 수 있습니다.</p>
+      </div>
+
+      <div class="callout callout--green">
+        <div class="callout__title">100% 데이터 무손실 안전 보장</div>
+        <p>저장소 슬리밍은 프로젝트 소스 코드, 커스텀 테마, 암호화된 AI API 키, PRO 구독 정보를 절대 삭제하지 않습니다. 정리한 언어 팩은 필요할 때 언제든 다시 받을 수 있습니다.</p>
+      </div>
+
+      <h3 class="subhead">5가지 스마트 슬리밍 모드 비교</h3>
+      <div class="table-wrap"><table><thead><tr><th>모드</th><th>유지되는 환경</th><th>정리되는 항목</th><th>추천 대상</th></tr></thead><tbody><tr><td><strong>초경량 모드</strong></td><td>경량 7대 엔진 + 핵심 에디터 및 웹 미리보기</td><td>대용량 로컬 Python/Java/C++/Kotlin 컴파일러</td><td>저장 공간이 부족하거나 웹/클라우드 위주 개발자</td></tr><tr><td><strong>Python 집중 모드</strong></td><td>Python 3 런타임 + PIP 패키지 + Edge WASM 캐시</td><td>사용하지 않는 Java SDK, C++ LLVM, Kotlin 팩</td><td>Python 학습, 스크립팅 및 자동화 사용자</td></tr><tr><td><strong>Java 집중 모드</strong></td><td>Java SDK 및 로컬 Android DEX 빌드 도구</td><td>사용하지 않는 Python, C++ LLVM 및 기타 캐시</td><td>Java 알고리즘, 과제 및 Java APK 내보내기</td></tr><tr><td><strong>C/C++ 집중 모드</strong></td><td>네이티브 LLVM/Clang C/C++ 컴파일러</td><td>사용하지 않는 Python, Java, Kotlin 런타임</td><td>알고리즘 대회, C/C++ 및 네이티브 3D 개발</td></tr><tr><td><strong>Kotlin 집중 모드</strong></td><td>Kotlin 2.2 + 코루틴 및 공유 Android SDK</td><td>사용하지 않는 Python 및 C++ 캐시</td><td>최신 Kotlin 개발 및 Kotlin APK 내보내기</td></tr></tbody></table></div>
+
+      <h3 class="subhead">초보자도 4단계로 끝내는 공간 확보</h3>
+      <div class="steps">
+        <div class="step"><div class="step__num">01</div><div class="step__body"><h3>저장소 슬리밍 관리자 열기</h3><p>에디터 우측 상단의 설정(톱니바퀴)을 누르고 &#x27;저장소 및 파일 권한&#x27; 섹션에서 &#x27;저장소 슬리밍 관리자&#x27;를 선택합니다.</p></div></div>
+        <div class="step"><div class="step__num">02</div><div class="step__body"><h3>4색 용량 막대 확인</h3><p>상단의 4색 저장소 바에서 Python, Java, C/C++, Kotlin이 차지하는 용량(MB)과 확보 가능한 공간을 한눈에 확인합니다.</p></div></div>
+        <div class="step"><div class="step__num">03</div><div class="step__body"><h3>원하는 모드 선택</h3><p>5가지 모드 카드 중 내 작업에 맞는 모드(예: Python만 쓰면 &#x27;Python 집중&#x27;)를 탭하면 예상 확보 용량이 즉시 표시됩니다.</p></div></div>
+        <div class="step"><div class="step__num">04</div><div class="step__body"><h3>확인 및 자동 재시작</h3><p>&#x27;🚀 슬리밍 확인 및 공간 확보&#x27;를 누르고 안내를 수락하면 열린 탭을 안전하게 닫은 뒤 불필요한 캐시를 정리하고 자동으로 쾌적하게 재시작합니다.</p></div></div>
+      </div>
+
+      <div class="callout callout--sky">
+        <div class="callout__title">&#x27;환경 잠금 경고&#x27;가 표시될 때 대처법</div>
+        <p>방금 컴파일을 실행한 직후에는 Android 커널이 일부 라이브러리를 메모리에 잡고 있을 수 있습니다. 기기 설정 → 앱 → SuperCode IDE → 강제 중지(또는 기기 재부팅) 후 다시 실행하면 깔끔하게 정리됩니다.</p>
+      </div>
+    </section>
+
+    <!-- CHAPTER 7: PYTHON PIP PACKAGE MANAGER -->
+    <section class="chapter" id="pip-manager">
+      <div class="chapter__head">
+        <div class="chapter__tag">07 · PYTHON PIP MANAGER</div>
+        <h2>7. Python PIP 패키지 관리 시스템 (PyPI 및 오프라인 .whl)</h2>
+        <p class="chapter__lead">복잡한 터미널 명령어를 외울 필요 없이, 시각적 PIP 관리자에서 PyPI 패키지 설치, requirements.txt 일괄 가져오기, 오프라인 .whl 설치까지 손쉽게 처리하세요.</p>
+      </div>
+
+      <h3 class="subhead">5단계로 Python 라이브러리 설치 및 관리</h3>
+      <div class="steps">
+        <div class="step"><div class="step__num">01</div><div class="step__body"><h3>PIP 패키지 관리자 열기</h3><p>Python(.py) 파일을 열거나 Python 실행 패널에서 콘솔 툴바 또는 메뉴의 &#x27;PIP&#x27; 아이콘을 탭합니다.</p></div></div>
+        <div class="step"><div class="step__num">02</div><div class="step__body"><h3>패키지 입력 또는 인기 칩 탭하기</h3><p>&#x27;설치&#x27; 탭에 패키지 이름(예: `requests`, `rich`, `beautifulsoup4`, `pyyaml`, `flask`, `colorama`)을 입력하거나 인기 칩을 누른 뒤 &#x27;설치&#x27;를 탭하세요. 로그 창에서 진행 상황을 실시간 확인할 수 있습니다.</p></div></div>
+        <div class="step"><div class="step__num">03</div><div class="step__body"><h3>requirements.txt 일괄 가져오기</h3><p>기존 Python 프로젝트라면 &#x27;requirements.txt&#x27; 버튼을 눌러 목록에 있는 순수 Python 의존성을 한 번에 설치할 수 있습니다.</p></div></div>
+        <div class="step"><div class="step__num">04</div><div class="step__body"><h3>오프라인 로컬 .whl 설치</h3><p>인터넷이 없는 환경에서는 &#x27;로컬 (.whl)&#x27;을 눌러 Download나 Documents 폴더의 `.whl` 파일을 선택해 100% 오프라인으로 설치하세요.</p></div></div>
+        <div class="step"><div class="step__num">05</div><div class="step__body"><h3>검색·용량 확인 및 삭제</h3><p>&#x27;관리&#x27; 탭에서 설치된 패키지를 검색하고 버전과 MB 크기를 확인할 수 있으며, 개별 삭제 또는 &#x27;전체 삭제&#x27;로 샌드박스를 초기화할 수 있습니다.</p></div></div>
+      </div>
+
+      <h3 class="subhead">스마트 패키지 라우팅 및 쿼터 규칙</h3>
+      <div class="table-wrap"><table><thead><tr><th>패키지 유형</th><th>예시</th><th>SuperCode 처리 방식</th><th>네트워크 / 쿼터</th></tr></thead><tbody><tr><td><strong>순수 Python PyPI 패키지</strong></td><td>requests, rich, flask, beautifulsoup4, pyyaml, colorama</td><td>로컬 Python 샌드박스에 직접 다운로드 및 설치</td><td>설치 시 1회 연결, 이후 영구 오프라인</td></tr><tr><td><strong>이미 캐시된 패키지</strong></td><td>샌드박스에 이미 설치된 라이브러리</td><td>중복 다운로드 없이 즉시 감지</td><td>쿼터 소모 0</td></tr><tr><td><strong>로컬 오프라인 .whl</strong></td><td>기기에 저장된 순수 Python `.whl` 파일</td><td>기기 저장소에서 샌드박스로 바로 압축 해제</td><td>100% 오프라인 · 데이터 0</td></tr><tr><td><strong>대용량 데이터 과학 / C 확장</strong></td><td>numpy, pandas, scipy, matplotlib, scikit-learn, torch</td><td>앱 비대화를 막기 위해 내장 Edge WASM / 클라우드 과학 엔진으로 자동 실행</td><td>자동 라우팅 · 로컬 용량 절약</td></tr></tbody></table></div>
+
+      <div class="callout">
+        <div class="callout__title">꿀팁: Auto-PIP 자동 설치</div>
+        <p>미설치 순수 Python 라이브러리를 import한 스크립트를 실행하면 Auto-PIP가 누락된 모듈을 감지해 자동 설치한 뒤 콘솔을 재시작하여 즉시 실행해 줍니다.</p>
+      </div>
+    </section>
+
+    <!-- CHAPTER 8: BEGINNER FAQ -->
     <section class="chapter" id="faq">
       <div class="chapter__head">
-        <div class="chapter__tag">06 · FAQ &amp; TROUBLESHOOTING</div>
+        <div class="chapter__tag">08 · FAQ &amp; TROUBLESHOOTING</div>
         <h2>6. 자주 묻는 질문 (FAQ)</h2>
       </div>
       <div class="faq-list">
@@ -734,6 +794,8 @@ details.faq p { margin-top: 10px; font-size: 0.90rem; color: var(--fg-2); line-h
         <details class="faq"><summary>&#x27;모든 파일 접근&#x27; 권한이 필요한 이유는?</summary><p>다중 파일 프로젝트 컴파일과 Git 저장소 관리를 매번 시스템 파일 선택기 없이 매끄럽게 처리하기 위함입니다.</p></details>
         <details class="faq"><summary>내보낸 APK는 어디에 저장되나요?</summary><p>기기 기본 Downloads 폴더에 저장되며 완료 팝업의 버튼으로 바로 열 수 있습니다.</p></details>
         <details class="faq"><summary>SFTP 연결 시간이 초과될 때 확인 사항</summary><p>서버 방화벽 22번 포트 개방 여부, IP 앞뒤 공백 유무, sshd_config 인증 허용 설정을 확인해 주세요.</p></details>
+        <details class="faq"><summary>저장소 슬리밍 관리자가 내 코드나 PRO 구독을 지우나요?</summary><p>절대 지우지 않습니다. 사용하지 않는 오프라인 컴파일러 번들만 정리하며, 프로젝트 소스 코드, 암호화된 AI 키, PRO 구독 정보는 완벽히 보호됩니다.</p></details>
+        <details class="faq"><summary>왜 numpy, pandas, matplotlib은 Edge WASM / 클라우드로 실행되나요?</summary><p>무거운 C/Fortran 기반 과학 라이브러리는 모바일에서 500MB~2GB를 차지합니다. 내장 Edge WASM 및 클라우드 엔진에 미리 준비되어 있어 용량 부담 없이 바로 계산하고 그래프를 그릴 수 있습니다.</p></details>
       </div>
     </section>
   </main>

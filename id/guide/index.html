@@ -65,7 +65,7 @@
   "description": "Panduan pemula langkah demi langkah SuperCode IDE di Android: pasang API Key AI gratis dalam 60 detik, Panggung 3D 120 FPS 5 bahasa, ekspor APK offline tanpa PC, Git visual & FTP/SFTP/FTPS.",
   "inLanguage": "id",
   "url": "https://supercodeide.app/id/guide/",
-  "dateModified": "2026-12-08",
+  "dateModified": "2026-12-10",
   "author": {
     "@type": "Organization",
     "name": "Phoenix Global Studios",
@@ -454,6 +454,8 @@ details.faq p { margin-top: 10px; font-size: 0.90rem; color: var(--fg-2); line-h
       <a class="nav-pill" href="#export-apk">📦 Ekspor APK</a>
       <a class="nav-pill" href="#git-workflow">🌿 Git Visual</a>
       <a class="nav-pill" href="#ftp-sftp">🌐 FTP / SFTP</a>
+      <a class="nav-pill" href="#storage-cleaner">🧹 Pembersih Ruang</a>
+      <a class="nav-pill" href="#pip-manager">🐍 Manajer PIP</a>
       <a class="nav-pill" href="#faq">❓ FAQ</a>
     </div>
   </nav>
@@ -469,6 +471,8 @@ details.faq p { margin-top: 10px; font-size: 0.90rem; color: var(--fg-2); line-h
         <a class="qcard" href="#export-apk"><div class="qcard__ico">📦</div><div class="qcard__title">Ekspor APK Offline</div><div class="qcard__desc">Ubah kode di HP jadi aplikasi Android .apk bertanda tangan tanpa PC.</div></a>
         <a class="qcard" href="#git-workflow"><div class="qcard__ico">🌿</div><div class="qcard__title">Klien Git Visual</div><div class="qcard__desc">Clone GitHub, cek diff, commit, push, pull &amp; riwayat Time Machine.</div></a>
         <a class="qcard" href="#ftp-sftp"><div class="qcard__ico">🌐</div><div class="qcard__title">FTP / SFTP / FTPS</div><div class="qcard__desc">Terhubung ke VPS/hosting, edit file langsung &amp; sinkron saat simpan.</div></a>
+        <a class="qcard" href="#storage-cleaner"><div class="qcard__ico">🧹</div><div class="qcard__title">Pembersih Penyimpanan</div><div class="qcard__desc">Kosongkan ratusan MB dengan 5 mode bahasa — 100% aman tanpa hapus kode.</div></a>
+        <a class="qcard" href="#pip-manager"><div class="qcard__ico">🐍</div><div class="qcard__title">Manajer PIP Python</div><div class="qcard__desc">Pasang paket PyPI, impor requirements.txt, muat file .whl offline &amp; kelola sandbox.</div></a>
       </div>
     </section>
 
@@ -721,10 +725,66 @@ details.faq p { margin-top: 10px; font-size: 0.90rem; color: var(--fg-2); line-h
       </div>
     </section>
 
-    <!-- CHAPTER 6: BEGINNER FAQ -->
+    <!-- CHAPTER 6: STORAGE SLIMMING MANAGER -->
+    <section class="chapter" id="storage-cleaner">
+      <div class="chapter__head">
+        <div class="chapter__tag">06 · STORAGE SLIMMING MANAGER</div>
+        <h2>6. Pembersih Penyimpanan (Bebaskan Memori dalam 1 Ketukan)</h2>
+        <p class="chapter__lead">SuperCode membawa kompilator offline asli untuk Python, Java, C/C++ (LLVM), dan Kotlin. Jika memori HP menipis atau Anda hanya memakai satu bahasa, hapus toolchain yang tidak terpakai dengan aman.</p>
+      </div>
+
+      <div class="callout callout--green">
+        <div class="callout__title">Jaminan 100% Nol Kehilangan Data</div>
+        <p>Pembersih Penyimpanan TIDAK PERNAH menghapus file kode proyek, tema, kunci API AI terenkripsi, atau langganan PRO Anda. Paket kompilator yang dibersihkan dapat diunduh ulang kapan saja.</p>
+      </div>
+
+      <h3 class="subhead">Perbandingan 5 Mode Pembersihan</h3>
+      <div class="table-wrap"><table><thead><tr><th>Mode</th><th>Yang Dipertahankan</th><th>Yang Dibersihkan</th><th>Cocok Untuk</th></tr></thead><tbody><tr><td><strong>Mode Ultra-Ringan</strong></td><td>7 mesin ringan + editor penuh &amp; pratinjau Web</td><td>Kompilator lokal besar Python/Java/C++/Kotlin</td><td>HP memori terbatas atau fokus Web/cloud</td></tr><tr><td><strong>Fokus Python</strong></td><td>Runtime Python 3 + paket PIP + cache Edge WASM</td><td>Java SDK, C++ LLVM &amp; paket Kotlin tak terpakai</td><td>Belajar Python, skrip &amp; otomasi</td></tr><tr><td><strong>Fokus Java</strong></td><td>Java SDK lengkap &amp; toolchain Android DEX lokal</td><td>Cache Python, C++ LLVM &amp; lainnya</td><td>Algoritma Java &amp; ekspor APK Java</td></tr><tr><td><strong>Fokus C/C++</strong></td><td>Toolchain native LLVM/Clang C/C++</td><td>Data Python, Java &amp; Kotlin tak terpakai</td><td>Pemrograman kompetitif, C/C++ &amp; 3D</td></tr><tr><td><strong>Fokus Kotlin</strong></td><td>Kotlin 2.2 + Coroutines &amp; Android SDK bersama</td><td>Cache Python &amp; C++ tak terpakai</td><td>Pengembangan Kotlin modern &amp; APK Kotlin</td></tr></tbody></table></div>
+
+      <h3 class="subhead">4 Langkah Mudah Kosongkan Ruang</h3>
+      <div class="steps">
+        <div class="step"><div class="step__num">01</div><div class="step__body"><h3>Buka Pembersih Penyimpanan</h3><p>Ketuk ikon Pengaturan (roda gigi) di kanan atas, gulir ke &#x27;Penyimpanan &amp; Izin File&#x27;, lalu ketuk &#x27;Pembersih Penyimpanan&#x27;.</p></div></div>
+        <div class="step"><div class="step__num">02</div><div class="step__body"><h3>Cek Grafik 4 Warna</h3><p>Di bagian atas terlihat jelas berapa MB yang dipakai Python, Java, C/C++, dan Kotlin beserta total ruang yang bisa dibebaskan.</p></div></div>
+        <div class="step"><div class="step__num">03</div><div class="step__body"><h3>Pilih Mode Pilihan Anda</h3><p>Ketuk salah satu dari 5 kartu mode (mis. &#x27;Fokus Python&#x27; atau &#x27;Mode Ultra-Ringan&#x27;). Estimasi ruang bebas langsung diperbarui.</p></div></div>
+        <div class="step"><div class="step__num">04</div><div class="step__body"><h3>Konfirmasi &amp; Restart Otomatis</h3><p>Ketuk &#x27;Konfirmasi &amp; Bersihkan&#x27;. SuperCode menutup tab dengan aman, menghapus cache berlebih, lalu memulai ulang secara ringan.</p></div></div>
+      </div>
+
+      <div class="callout callout--sky">
+        <div class="callout__title">Tips: Jika Muncul &#x27;Peringatan Lingkungan Terkunci&#x27;</div>
+        <p>Kadang Android menahan pustaka native di RAM setelah kompilasi. Buka Setelan HP → Aplikasi → SuperCode IDE → Paksa Berhenti (atau restart HP), lalu jalankan pembersihan lagi.</p>
+      </div>
+    </section>
+
+    <!-- CHAPTER 7: PYTHON PIP PACKAGE MANAGER -->
+    <section class="chapter" id="pip-manager">
+      <div class="chapter__head">
+        <div class="chapter__tag">07 · PYTHON PIP MANAGER</div>
+        <h2>7. Manajer Paket PIP Python (PyPI &amp; .whl Offline)</h2>
+        <p class="chapter__lead">Pasang pustaka Python asli ke sandbox lokal SuperCode lewat PyPI online, impor batch requirements.txt, atau file .whl 100% offline.</p>
+      </div>
+
+      <h3 class="subhead">5 Langkah Pasang &amp; Kelola Paket Python</h3>
+      <div class="steps">
+        <div class="step"><div class="step__num">01</div><div class="step__body"><h3>Buka Manajer PIP</h3><p>Buka file .py atau panel Python, lalu ketuk ikon &#x27;PIP&#x27; di bilah konsol atau menu.</p></div></div>
+        <div class="step"><div class="step__num">02</div><div class="step__body"><h3>Pasang dari PyPI atau Chip Populer</h3><p>Di tab &#x27;Pasang&#x27;, ketik nama paket (`requests`, `rich`, `beautifulsoup4`, `pyyaml`, `flask`, `colorama`) atau ketuk chip populer, lalu tekan PASANG.</p></div></div>
+        <div class="step"><div class="step__num">03</div><div class="step__body"><h3>Impor requirements.txt Sekaligus</h3><p>Untuk proyek yang sudah ada, ketuk tombol &#x27;requirements.txt&#x27; agar semua dependensi Python murni dipasang otomatis.</p></div></div>
+        <div class="step"><div class="step__num">04</div><div class="step__body"><h3>Pasang File .whl Lokal Offline</h3><p>Tanpa internet? Ketuk &#x27;Lokal (.whl)&#x27; lalu pilih file `.whl` di folder Download atau Documents untuk pemasangan 100% offline.</p></div></div>
+        <div class="step"><div class="step__num">05</div><div class="step__body"><h3>Cari, Cek Ukuran &amp; Copot Paket</h3><p>Buka tab &#x27;Kelola&#x27; untuk mencari paket terpasang, melihat versi dan ukuran MB, menghapus satu paket, atau ketuk &#x27;Hapus Semua&#x27;.</p></div></div>
+      </div>
+
+      <h3 class="subhead">Aturan Routing Pintar &amp; Kuota</h3>
+      <div class="table-wrap"><table><thead><tr><th>Jenis Paket</th><th>Contoh</th><th>Penanganan SuperCode</th><th>Jaringan / Kuota</th></tr></thead><tbody><tr><td><strong>Pustaka PyPI Python Murni</strong></td><td>requests, rich, flask, beautifulsoup4, pyyaml, colorama</td><td>Diunduh &amp; dipasang langsung ke sandbox Python lokal</td><td>Internet sekali saat pasang; lalu offline</td></tr><tr><td><strong>Paket Sudah di Cache</strong></td><td>Pustaka yang sudah ada di sandbox</td><td>Terdeteksi instan tanpa unduh ulang</td><td>0 kuota terpakai</td></tr><tr><td><strong>Wheel Lokal (.whl)</strong></td><td>File `.whl` Python murni di memori HP</td><td>Diekstrak langsung dari penyimpanan ke sandbox</td><td>100% Offline · 0 data</td></tr><tr><td><strong>Data Science / Ekstensi C Berat</strong></td><td>numpy, pandas, scipy, matplotlib, scikit-learn, torch</td><td>Dijalankan otomatis lewat mesin Edge WASM / Cloud bawaan agar HP tetap ringan</td><td>Routing otomatis · bebas penuh</td></tr></tbody></table></div>
+
+      <div class="callout">
+        <div class="callout__title">Tips Pro: Auto-PIP Otomatis</div>
+        <p>Saat menjalankan skrip yang mengimpor pustaka Python murni yang belum terpasang, Auto-PIP mendeteksi modul tersebut, memasangnya otomatis, dan memulai ulang konsol.</p>
+      </div>
+    </section>
+
+    <!-- CHAPTER 8: BEGINNER FAQ -->
     <section class="chapter" id="faq">
       <div class="chapter__head">
-        <div class="chapter__tag">06 · FAQ &amp; TROUBLESHOOTING</div>
+        <div class="chapter__tag">08 · FAQ &amp; TROUBLESHOOTING</div>
         <h2>6. Pertanyaan Umum (FAQ)</h2>
       </div>
       <div class="faq-list">
@@ -734,6 +794,8 @@ details.faq p { margin-top: 10px; font-size: 0.90rem; color: var(--fg-2); line-h
         <details class="faq"><summary>Kenapa perlu izin &#x27;Akses Semua File&#x27;?</summary><p>Agar proyek banyak file, header C++/Java, dan Git berjalan lancar tanpa pemilih file sistem berulang.</p></details>
         <details class="faq"><summary>Di mana file APK hasil ekspor disimpan?</summary><p>Langsung di folder Downloads standar HP Android Anda.</p></details>
         <details class="faq"><summary>Koneksi SFTP timeout — apa yang dicek?</summary><p>Pastikan port 22 terbuka di firewall server, tidak ada spasi di IP, dan SSH mengizinkan metode login Anda.</p></details>
+        <details class="faq"><summary>Apakah Pembersih Penyimpanan menghapus file kode atau langganan PRO saya?</summary><p>Tidak pernah. Hanya paket kompilator opsional yang tidak dipakai yang dihapus. File kode, kunci API terenkripsi, dan PRO tetap aman 100%.</p></details>
+        <details class="faq"><summary>Mengapa numpy, pandas, dan matplotlib dialihkan ke Edge WASM / Cloud?</summary><p>Pustaka ilmiah C/Fortran memakan 500 MB–2 GB di Android. SuperCode menyiapkannya langsung di Edge WASM &amp; Cloud agar siap dipakai tanpa membebani memori HP.</p></details>
       </div>
     </section>
   </main>

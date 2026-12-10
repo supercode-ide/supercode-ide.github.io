@@ -65,7 +65,7 @@
   "description": "מדריך צעד אחר צעד למתחילים ב-SuperCode IDE לאנדרואיד: הגדרת מפתח AI חינמי ב-60 שניות, במת 3D ב-5 שפות ב-120 FPS, ייצוא APK אופליין ללא מחשב, Git חזותי ו-FTP/SFTP/FTPS.",
   "inLanguage": "he",
   "url": "https://supercodeide.app/he/guide/",
-  "dateModified": "2026-12-08",
+  "dateModified": "2026-12-10",
   "author": {
     "@type": "Organization",
     "name": "Phoenix Global Studios",
@@ -454,6 +454,8 @@ details.faq p { margin-top: 10px; font-size: 0.90rem; color: var(--fg-2); line-h
       <a class="nav-pill" href="#export-apk">📦 ייצוא APK</a>
       <a class="nav-pill" href="#git-workflow">🌿 Git חזותי</a>
       <a class="nav-pill" href="#ftp-sftp">🌐 FTP / SFTP</a>
+      <a class="nav-pill" href="#storage-cleaner">🧹 ניקוי אחסון</a>
+      <a class="nav-pill" href="#pip-manager">🐍 מנהל PIP</a>
       <a class="nav-pill" href="#faq">❓ שאלות נפוצות</a>
     </div>
   </nav>
@@ -469,6 +471,8 @@ details.faq p { margin-top: 10px; font-size: 0.90rem; color: var(--fg-2); line-h
         <a class="qcard" href="#export-apk"><div class="qcard__ico">📦</div><div class="qcard__title">ייצוא APK אופליין</div><div class="qcard__desc">בנייה וחתימה של אפליקציות Android .apk ישירות בטלפון ללא מחשב.</div></a>
         <a class="qcard" href="#git-workflow"><div class="qcard__ico">🌿</div><div class="qcard__title">לקוח Git חזותי</div><div class="qcard__desc">שכפול GitHub, השוואת שינויים, Commit, Push, Pull והיסטוריה.</div></a>
         <a class="qcard" href="#ftp-sftp"><div class="qcard__ico">🌐</div><div class="qcard__title">FTP / SFTP / FTPS</div><div class="qcard__desc">התחברות לשרת VPS/אחסון, עריכה חיה וסנכרון אוטומטי בשמירה.</div></a>
+        <a class="qcard" href="#storage-cleaner"><div class="qcard__ico">🧹</div><div class="qcard__title">מנהל צמצום אחסון</div><div class="qcard__desc">פנה מאות MB בלחיצה אחת עם 5 מצבי שפה — 100% ללא אובדן קוד.</div></a>
+        <a class="qcard" href="#pip-manager"><div class="qcard__ico">🐍</div><div class="qcard__title">מנהל Python PIP</div><div class="qcard__desc">התקן חבילות PyPI, ייבא requirements.txt, התקן .whl אופליין ונהל את הסנדבוקס.</div></a>
       </div>
     </section>
 
@@ -721,10 +725,66 @@ details.faq p { margin-top: 10px; font-size: 0.90rem; color: var(--fg-2); line-h
       </div>
     </section>
 
-    <!-- CHAPTER 6: BEGINNER FAQ -->
+    <!-- CHAPTER 6: STORAGE SLIMMING MANAGER -->
+    <section class="chapter" id="storage-cleaner">
+      <div class="chapter__head">
+        <div class="chapter__tag">06 · STORAGE SLIMMING MANAGER</div>
+        <h2>6. מנהל צמצום אחסון (פינוי מקום בלחיצה אחת)</h2>
+        <p class="chapter__lead">SuperCode כולל מהדרים אמיתיים אופליין עבור Python, Java, C/C++ (LLVM) ו-Kotlin. אם המקום בטלפון מוגבל או שאתה כותב בשפה אחת, הסר בבטחה חבילות לא בשימוש תוך שניות.</p>
+      </div>
+
+      <div class="callout callout--green">
+        <div class="callout__title">הגנת 100% אפס אובדן נתונים</div>
+        <p>ניקוי האחסון לעולם אינו מוחק את קבצי הקוד שלך, ערכות הנושא, מפתחות ה-AI המוצפנים או מנוי ה-PRO. ניתן להוריד מחדש כל מהדר בעת הצורך.</p>
+      </div>
+
+      <h3 class="subhead">השוואת 5 המצבים החכמים</h3>
+      <div class="table-wrap"><table><thead><tr><th>מצב</th><th>מה נשאר מותקן</th><th>מה מתפנה</th><th>מתאים ל-</th></tr></thead><tbody><tr><td><strong>מצב אולטרה-קל</strong></td><td>7 מנועים קלים + עורך ותצוגת Web</td><td>מהדרי Python/Java/C++/Kotlin מקומיים כבדים</td><td>טלפונים עם מעט אחסון או פיתוח Web/ענן</td></tr><tr><td><strong>מיקוד Python</strong></td><td>Python 3 מלא + חבילות PIP + מטמון Edge WASM</td><td>חבילות Java SDK, C++ LLVM ו-Kotlin לא בשימוש</td><td>למידת Python, סקריפטים ואוטומציה</td></tr><tr><td><strong>מיקוד Java</strong></td><td>Java SDK מלא וכלי Android DEX מקומי</td><td>מטמוני Python, C++ LLVM ושפות נוספות</td><td>אלגוריתמים ב-Java וייצוא Java APK</td></tr><tr><td><strong>מיקוד C/C++</strong></td><td>מהדר LLVM/Clang מקומי ל-C/C++</td><td>נתוני Python, Java ו-Kotlin לא בשימוש</td><td>תכנות תחרותי, C/C++ ותלת-ממד</td></tr><tr><td><strong>מיקוד Kotlin</strong></td><td>Kotlin 2.2 + Coroutines ו-Android SDK משותף</td><td>מטמוני Python ו-C++ לא בשימוש</td><td>פיתוח Kotlin מודרני וייצוא Kotlin APK</td></tr></tbody></table></div>
+
+      <h3 class="subhead">4 צעדים פשוטים לפינוי מקום</h3>
+      <div class="steps">
+        <div class="step"><div class="step__num">01</div><div class="step__body"><h3>פתח את מנהל צמצום האחסון</h3><p>לחץ על סמל ההגדרות (גלגל שיניים) למעלה, גלול אל «אחסון והרשאות קבצים» ובחר «מנהל צמצום אחסון».</p></div></div>
+        <div class="step"><div class="step__num">02</div><div class="step__body"><h3>בדוק את גרף 4 הצבעים</h3><p>למעלה תראה בדיוק כמה MB תופסות Python, Java, C/C++ ו-Kotlin וכמה מקום ניתן לפנות.</p></div></div>
+        <div class="step"><div class="step__num">03</div><div class="step__body"><h3>בחר את המצב המתאים</h3><p>בחר אחד מ-5 הכרטיסים (למשל «מיקוד Python» או «אולטרה-קל»). הערכת המקום תתעדכן מיד.</p></div></div>
+        <div class="step"><div class="step__num">04</div><div class="step__body"><h3>אשר והמתן להפעלה מחדש</h3><p>לחץ «אשר ונקה». SuperCode סוגר לשוניות בבטחה, מנקה מטמונים מיותרים ומופעל מחדש נקי וקל.</p></div></div>
+      </div>
+
+      <div class="callout callout--sky">
+        <div class="callout__title">טיפ: אם מופיעה אזהרת «סביבה נעולה»</div>
+        <p>אחרי הידור Android עשוי להחזיק ספרייה בזיכרון RAM. היכנס להגדרות מערכת ← אפליקציות ← SuperCode IDE ← עצור בכוח (או אתחל את הטלפון) ונסה שוב.</p>
+      </div>
+    </section>
+
+    <!-- CHAPTER 7: PYTHON PIP PACKAGE MANAGER -->
+    <section class="chapter" id="pip-manager">
+      <div class="chapter__head">
+        <div class="chapter__tag">07 · PYTHON PIP MANAGER</div>
+        <h2>7. מנהל חבילות Python PIP (PyPI ו-.whl אופליין)</h2>
+        <p class="chapter__lead">התקן ספריות Python אמיתיות בסנדבוקס המקומי של SuperCode מ-PyPI, בבת אחת דרך requirements.txt או 100% אופליין מקבצי .whl.</p>
+      </div>
+
+      <h3 class="subhead">5 צעדים להתקנה וניהול חבילות Python</h3>
+      <div class="steps">
+        <div class="step"><div class="step__num">01</div><div class="step__body"><h3>פתח את מנהל PIP</h3><p>פתח קובץ .py או את לוח Python ולחץ על סמל «PIP» בסרגל הקונסול או בתפריט.</p></div></div>
+        <div class="step"><div class="step__num">02</div><div class="step__body"><h3>התקן מ-PyPI או מתגיות פופולריות</h3><p>בלשונית «התקנה» הקלד שם חבילה (`requests`, `rich`, `beautifulsoup4`, `pyyaml`, `flask`, `colorama`) או לחץ על תגית פופולרית ואז על התקן.</p></div></div>
+        <div class="step"><div class="step__num">03</div><div class="step__body"><h3>ייבוא requirements.txt בלחיצה</h3><p>לפרויקט קיים לחץ על «requirements.txt» לסריקה והתקנה אוטומטית של כל תלויות ה-Python הטהורות.</p></div></div>
+        <div class="step"><div class="step__num">04</div><div class="step__body"><h3>התקנת קבצי .whl מקומיים אופליין</h3><p>ללא אינטרנט? לחץ «מקומי (.whl)» ובחר קובץ `.whl` מתיקיית הורדות או מסמכים להתקנה 100% אופליין.</p></div></div>
+        <div class="step"><div class="step__num">05</div><div class="step__body"><h3>חיפוש, בדיקת גודל והסרה</h3><p>בלשונית «ניהול» חפש חבילות מותקנות, בדוק גרסה וגודל ב-MB, הסר חבילה בודדת או לחץ «נקה הכל».</p></div></div>
+      </div>
+
+      <h3 class="subhead">ניתוב חכם וכללי מכסה</h3>
+      <div class="table-wrap"><table><thead><tr><th>סוג חבילה</th><th>דוגמאות</th><th>טיפול ב-SuperCode</th><th>רשת / מכסה</th></tr></thead><tbody><tr><td><strong>ספריות PyPI ב-Python טהור</strong></td><td>requests, rich, flask, beautifulsoup4, pyyaml, colorama</td><td>הורדה והתקנה ישירה לסנדבוקס המקומי</td><td>אינטרנט בהתקנה; אחר כך אופליין</td></tr><tr><td><strong>חבילות שכבר במטמון</strong></td><td>ספריות שכבר קיימות בסנדבוקס</td><td>זיהוי מיידי ללא הורדה חוזרת</td><td>0 מכסה נצרכת</td></tr><tr><td><strong>קבצים מקומיים (.whl)</strong></td><td>קבצי `.whl` ב-Python טהור על הטלפון</td><td>חילוץ ישיר מהאחסון לסנדבוקס</td><td>100% אופליין · 0 נתונים</td></tr><tr><td><strong>מדעי הנתונים / הרחבות C כבדות</strong></td><td>numpy, pandas, scipy, matplotlib, scikit-learn, torch</td><td>רצות אוטומטית במנוע Edge WASM / ענן המובנה כדי לא להעמיס על הטלפון</td><td>ניתוב אוטומטי · אפס ניפוח</td></tr></tbody></table></div>
+
+      <div class="callout">
+        <div class="callout__title">טיפ מקצועי: Auto-PIP אוטומטי</div>
+        <p>בהרצת סקריפט המייבא ספריית Python טהורה שטרם הותקנה, Auto-PIP מזהה אותה, מתקין אוטומטית ומפעיל מחדש את הקונסול.</p>
+      </div>
+    </section>
+
+    <!-- CHAPTER 8: BEGINNER FAQ -->
     <section class="chapter" id="faq">
       <div class="chapter__head">
-        <div class="chapter__tag">06 · FAQ &amp; TROUBLESHOOTING</div>
+        <div class="chapter__tag">08 · FAQ &amp; TROUBLESHOOTING</div>
         <h2>6. שאלות נפוצות (FAQ)</h2>
       </div>
       <div class="faq-list">
@@ -734,6 +794,8 @@ details.faq p { margin-top: 10px; font-size: 0.90rem; color: var(--fg-2); line-h
         <details class="faq"><summary>למה נדרשת הרשאת &#x27;גישה לכל הקבצים&#x27;?</summary><p>כדי לאפשר קומפילציה של פרויקטים מרובי קבצים וניהול Git חלק בלי בורר קבצים חוזר.</p></details>
         <details class="faq"><summary>איפה נשמרים קובצי ה-APK המיוצאים?</summary><p>ישירות בתיקיית Downloads התקנית בטלפון.</p></details>
         <details class="faq"><summary>חיבור SFTP פג תוקף — מה לבדוק?</summary><p>ודאו שפורט 22 פתוח בחומת האש, שאין רווחים ב-IP וש-SSH מתיר את שיטת ההתחברות.</p></details>
+        <details class="faq"><summary>האם מנהל צמצום האחסון מוחק קוד או את מנוי ה-PRO שלי?</summary><p>לעולם לא. הוא מסיר רק חבילות מהדרים אופציונליות שאינן בשימוש; קבצי הקוד, מפתחות ה-AI המוצפנים ומנוי ה-PRO מוגנים 100%.</p></details>
+        <details class="faq"><summary>למה numpy, pandas ו-matplotlib רצות דרך Edge WASM / ענן?</summary><p>ספריות מדעיות ב-C/Fortran תופסות 500 MB עד 2 GB באנדרואיד. SuperCode מכין אותן מראש ב-Edge WASM ובענן לשימוש מיידי ללא מילוי האחסון.</p></details>
       </div>
     </section>
   </main>

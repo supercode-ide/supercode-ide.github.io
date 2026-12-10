@@ -65,7 +65,7 @@
   "description": "Android'de SuperCode IDE için adım adım başlangıç rehberi: 60 saniyede ücretsiz AI API anahtarı, 5 dilde 120 FPS 3D Sahne, PC'siz çevrimdışı APK oluşturma, görsel Git ve FTP/SFTP/FTPS.",
   "inLanguage": "tr",
   "url": "https://supercodeide.app/tr/guide/",
-  "dateModified": "2026-12-08",
+  "dateModified": "2026-12-10",
   "author": {
     "@type": "Organization",
     "name": "Phoenix Global Studios",
@@ -454,6 +454,8 @@ details.faq p { margin-top: 10px; font-size: 0.90rem; color: var(--fg-2); line-h
       <a class="nav-pill" href="#export-apk">📦 APK Oluştur</a>
       <a class="nav-pill" href="#git-workflow">🌿 Git</a>
       <a class="nav-pill" href="#ftp-sftp">🌐 FTP / SFTP</a>
+      <a class="nav-pill" href="#storage-cleaner">🧹 Depolama Temizleyici</a>
+      <a class="nav-pill" href="#pip-manager">🐍 PIP Yöneticisi</a>
       <a class="nav-pill" href="#faq">❓ SSS</a>
     </div>
   </nav>
@@ -469,6 +471,8 @@ details.faq p { margin-top: 10px; font-size: 0.90rem; color: var(--fg-2); line-h
         <a class="qcard" href="#export-apk"><div class="qcard__ico">📦</div><div class="qcard__title">Çevrimdışı APK</div><div class="qcard__desc">PC olmadan telefonunuzdan imzalı Android .apk uygulamaları üretin.</div></a>
         <a class="qcard" href="#git-workflow"><div class="qcard__ico">🌿</div><div class="qcard__title">Görsel Git İstemcisi</div><div class="qcard__desc">GitHub klonlayın, farkları görün, commit, push, pull ve geçmiş.</div></a>
         <a class="qcard" href="#ftp-sftp"><div class="qcard__ico">🌐</div><div class="qcard__title">FTP / SFTP / FTPS</div><div class="qcard__desc">VPS/web sunucunuza bağlanın, canlı düzenleyin ve kaydedince eşitleyin.</div></a>
+        <a class="qcard" href="#storage-cleaner"><div class="qcard__ico">🧹</div><div class="qcard__title">Depolama Temizleyici</div><div class="qcard__desc">5 dil moduyla yüzlerce MB alan açın — %100 sıfır kod kaybı.</div></a>
+        <a class="qcard" href="#pip-manager"><div class="qcard__ico">🐍</div><div class="qcard__title">Python PIP Yöneticisi</div><div class="qcard__desc">PyPI paketleri kurun, requirements.txt içe aktarın, çevrimdışı .whl yükleyin ve sandbox yönetin.</div></a>
       </div>
     </section>
 
@@ -721,10 +725,66 @@ details.faq p { margin-top: 10px; font-size: 0.90rem; color: var(--fg-2); line-h
       </div>
     </section>
 
-    <!-- CHAPTER 6: BEGINNER FAQ -->
+    <!-- CHAPTER 6: STORAGE SLIMMING MANAGER -->
+    <section class="chapter" id="storage-cleaner">
+      <div class="chapter__head">
+        <div class="chapter__tag">06 · STORAGE SLIMMING MANAGER</div>
+        <h2>6. Depolama Temizleyici (Tek Dokunuşla Yer Açma Rehberi)</h2>
+        <p class="chapter__lead">SuperCode, Python, Java, C/C++ (LLVM) ve Kotlin için gerçek çevrimdışı derleyiciler içerir. Telefonunuzda yer azaldıysa veya tek bir dil kullanıyorsanız kullanılmayan araçları saniyeler içinde güvenle temizleyin.</p>
+      </div>
+
+      <div class="callout callout--green">
+        <div class="callout__title">%100 Veri Kaybı Olmama Garantisi</div>
+        <p>Depolama Temizleyici; proje kodlarınızı, temalarınızı, şifreli AI API anahtarlarınızı veya PRO aboneliğinizi ASLA silmez. Temizlenen derleyici paketleri istendiğinde tekrar indirilebilir.</p>
+      </div>
+
+      <h3 class="subhead">5 Akıllı Temizleme Modu Karşılaştırması</h3>
+      <div class="table-wrap"><table><thead><tr><th>Mod</th><th>Korunanlar</th><th>Temizlenenler</th><th>Kimler İçin Uygun</th></tr></thead><tbody><tr><td><strong>Ultra Hafif Mod</strong></td><td>7 hafif motor + tam düzenleyici ve Web önizleme</td><td>Ağır yerel Python/Java/C++/Kotlin derleyicileri</td><td>Depolaması az telefonlar veya Web/bulut geliştirme</td></tr><tr><td><strong>Python Odaklı</strong></td><td>Tam Python 3 + PIP paketleri + Edge WASM önbelleği</td><td>Kullanılmayan Java SDK, C++ LLVM ve Kotlin paketleri</td><td>Python öğrenme, betikler ve otomasyon</td></tr><tr><td><strong>Java Odaklı</strong></td><td>Tam Java SDK ve yerel Android DEX derleyici</td><td>Kullanılmayan Python, C++ LLVM önbellekleri</td><td>Java algoritmaları ve Java APK dışa aktarma</td></tr><tr><td><strong>C/C++ Odaklı</strong></td><td>Yerel LLVM/Clang C/C++ derleyici zinciri</td><td>Kullanılmayan Python, Java ve Kotlin verileri</td><td>Yarışma programlama, C/C++ ve yerel 3D</td></tr><tr><td><strong>Kotlin Odaklı</strong></td><td>Kotlin 2.2 + Coroutines ve paylaşımlı Android SDK</td><td>Kullanılmayan Python ve C++ önbellekleri</td><td>Modern Kotlin geliştirme ve Kotlin APK</td></tr></tbody></table></div>
+
+      <h3 class="subhead">4 Adımda Güvenle Yer Açın</h3>
+      <div class="steps">
+        <div class="step"><div class="step__num">01</div><div class="step__body"><h3>Depolama Temizleyiciyi Açın</h3><p>Sağ üstteki Ayarlar (dişli) simgesine dokunun, &#x27;Depolama ve Dosya İzinleri&#x27; bölümüne inin ve &#x27;Depolama Temizleyici&#x27;yi seçin.</p></div></div>
+        <div class="step"><div class="step__num">02</div><div class="step__body"><h3>4 Renkli Depolama Çubuğunu İnceleyin</h3><p>Üst kısımda Python, Java, C/C++ ve Kotlin&#x27;in kaç MB kapladığını ve ne kadar alan açılabileceğini anında görün.</p></div></div>
+        <div class="step"><div class="step__num">03</div><div class="step__body"><h3>İdeal Modunuzu Seçin</h3><p>5 mod kartından birine dokunun (ör. sadece Python için &#x27;Python Odaklı&#x27; veya maksimum alan için &#x27;Ultra Hafif&#x27;).</p></div></div>
+        <div class="step"><div class="step__num">04</div><div class="step__body"><h3>Onaylayın ve Yeniden Başlamayı Bekleyin</h3><p>&#x27;Onayla ve Temizle&#x27;ye dokunun. SuperCode açık sekmeleri güvenle kapatır, fazla önbellekleri temizler ve hafifçe yeniden başlar.</p></div></div>
+      </div>
+
+      <div class="callout callout--sky">
+        <div class="callout__title">İpucu: &#x27;Ortam Kilitli Uyarısı&#x27; Görürseniz</div>
+        <p>Derlemeden hemen sonra Android bir yerel kitaplığı RAM&#x27;de tutabilir. Sistem Ayarları → Uygulamalar → SuperCode IDE → Zorla Durdur yapın (veya telefonu yeniden başlatın) ve temizliği tekrarlayın.</p>
+      </div>
+    </section>
+
+    <!-- CHAPTER 7: PYTHON PIP PACKAGE MANAGER -->
+    <section class="chapter" id="pip-manager">
+      <div class="chapter__head">
+        <div class="chapter__tag">07 · PYTHON PIP MANAGER</div>
+        <h2>7. Python PIP Paket Yöneticisi (PyPI ve Çevrimdışı .whl)</h2>
+        <p class="chapter__lead">SuperCode yerel Python sandbox içine PyPI üzerinden çevrimiçi, requirements.txt ile toplu veya .whl dosyalarıyla %100 çevrimdışı gerçek Python kütüphaneleri kurun.</p>
+      </div>
+
+      <h3 class="subhead">5 Adımda Python Paketi Kurma ve Yönetme</h3>
+      <div class="steps">
+        <div class="step"><div class="step__num">01</div><div class="step__body"><h3>PIP Yöneticisini Açın</h3><p>Herhangi bir .py dosyasını veya Python panelini açın, ardından konsol araç çubuğundaki &#x27;PIP&#x27; simgesine dokunun.</p></div></div>
+        <div class="step"><div class="step__num">02</div><div class="step__body"><h3>PyPI veya Popüler Çiplerden Kurun</h3><p>&#x27;Kur&#x27; sekmesinde paket adı yazın (`requests`, `rich`, `beautifulsoup4`, `pyyaml`, `flask`, `colorama`) veya popüler bir çipe dokunup KUR&#x27;a basın.</p></div></div>
+        <div class="step"><div class="step__num">03</div><div class="step__body"><h3>requirements.txt ile Toplu İçe Aktarın</h3><p>Hazır bir projeniz mi var? &#x27;requirements.txt&#x27; düğmesine dokunun; tüm saf Python bağımlılıkları tek seferde kurulur.</p></div></div>
+        <div class="step"><div class="step__num">04</div><div class="step__body"><h3>Yerel .whl Dosyalarını Çevrimdışı Kurun</h3><p>İnternet yok mu? &#x27;Yerel (.whl)&#x27;e dokunun, İndirilenler veya Belgeler&#x27;deki `.whl` dosyasını seçip %100 çevrimdışı kurun.</p></div></div>
+        <div class="step"><div class="step__num">05</div><div class="step__body"><h3>Filtreleyin, Boyutu Görün ve Kaldırın</h3><p>&#x27;Yönet&#x27; sekmesinde kurulu paketleri arayın, sürüm ve MB boyutunu görün, tek paket kaldırın veya &#x27;Tümünü Temizle&#x27; ile sandbox&#x27;ı sıfırlayın.</p></div></div>
+      </div>
+
+      <h3 class="subhead">Akıllı Yönlendirme ve Kota Kuralları</h3>
+      <div class="table-wrap"><table><thead><tr><th>Paket Türü</th><th>Örnekler</th><th>SuperCode İşleyişi</th><th>Ağ / Kota</th></tr></thead><tbody><tr><td><strong>Saf Python PyPI Kütüphaneleri</strong></td><td>requests, rich, flask, beautifulsoup4, pyyaml, colorama</td><td>Doğrudan yerel Python sandbox&#x27;a indirilir ve kurulur</td><td>Kurulumda internet; sonra hep çevrimdışı</td></tr><tr><td><strong>Önbellekteki Paketler</strong></td><td>Sandbox&#x27;ta zaten bulunan kütüphaneler</td><td>Tekrar indirmeden anında algılanır</td><td>0 kota harcanır</td></tr><tr><td><strong>Yerel Çevrimdışı .whl</strong></td><td>Telefonda kayıtlı saf Python `.whl` dosyaları</td><td>Depolamadan doğrudan sandbox&#x27;a çıkarılır</td><td>%100 Çevrimdışı · 0 veri</td></tr><tr><td><strong>Ağır Veri Bilimi / C Paketleri</strong></td><td>numpy, pandas, scipy, matplotlib, scikit-learn, torch</td><td>Telefonu şişirmemek için dahili Edge WASM / Bulut motorunda otomatik çalışır</td><td>Otomatik yönlendirme · sıfır şişme</td></tr></tbody></table></div>
+
+      <div class="callout">
+        <div class="callout__title">Pro İpucu: Eksik Modülde Auto-PIP</div>
+        <p>Kurulu olmayan saf Python kütüphanesi içeren bir kod çalıştırdığınızda Auto-PIP eksik modülü algılar, kurar ve konsolu otomatik yeniden başlatır.</p>
+      </div>
+    </section>
+
+    <!-- CHAPTER 8: BEGINNER FAQ -->
     <section class="chapter" id="faq">
       <div class="chapter__head">
-        <div class="chapter__tag">06 · FAQ &amp; TROUBLESHOOTING</div>
+        <div class="chapter__tag">08 · FAQ &amp; TROUBLESHOOTING</div>
         <h2>6. Sıkça Sorulan Sorular (SSS)</h2>
       </div>
       <div class="faq-list">
@@ -734,6 +794,8 @@ details.faq p { margin-top: 10px; font-size: 0.90rem; color: var(--fg-2); line-h
         <details class="faq"><summary>&#x27;Tüm Dosyalara Erişim&#x27; izni neden gerekli?</summary><p>Çok dosyalı projelerin, C++/Java başlıklarının ve Git depolarının kesintisiz çalışması için gereklidir.</p></details>
         <details class="faq"><summary>Dışa aktarılan APK&#x27;lar nereye kaydedilir?</summary><p>Doğrudan cihazınızın standart Downloads (İndirilenler) klasörüne.</p></details>
         <details class="faq"><summary>SFTP zaman aşımına uğruyor — neyi kontrol edeyim?</summary><p>Güvenlik duvarında port 22&#x27;nin açık olduğunu, IP&#x27;de boşluk olmadığını ve sshd_config giriş ayarlarını kontrol edin.</p></details>
+        <details class="faq"><summary>Depolama Temizleyici kod dosyalarımı veya PRO aboneliğimi siler mi?</summary><p>Asla. Yalnızca kullanılmayan isteğe bağlı derleyici paketleri temizlenir; kaynak kodlarınız, şifreli AI anahtarlarınız ve PRO lisansınız tamamen korunur.</p></details>
+        <details class="faq"><summary>PIP Yöneticisi neden numpy, pandas ve matplotlib&#x27;i Edge WASM / Bulut&#x27;a yönlendirir?</summary><p>Ağır C/Fortran bilimsel kütüphaneleri Android&#x27;de 500 MB–2 GB yer kaplar. SuperCode bunları Edge WASM ve Bulut motorunda hazır tutarak yer kaplamadan anında çalıştırmanızı sağlar.</p></details>
       </div>
     </section>
   </main>

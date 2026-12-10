@@ -65,7 +65,7 @@
   "description": "Trinn-for-trinn nybegynnerguide for SuperCode IDE på Android: gratis AI-nøkler på 60s, 5-språks 120 FPS 3D-scene, offline APK-bygging uten PC, visuell Git og FTP/SFTP/FTPS.",
   "inLanguage": "nb",
   "url": "https://supercodeide.app/nb/guide/",
-  "dateModified": "2026-12-08",
+  "dateModified": "2026-12-10",
   "author": {
     "@type": "Organization",
     "name": "Phoenix Global Studios",
@@ -454,6 +454,8 @@ details.faq p { margin-top: 10px; font-size: 0.90rem; color: var(--fg-2); line-h
       <a class="nav-pill" href="#export-apk">📦 APK-Eksport</a>
       <a class="nav-pill" href="#git-workflow">🌿 Git</a>
       <a class="nav-pill" href="#ftp-sftp">🌐 FTP / SFTP</a>
+      <a class="nav-pill" href="#storage-cleaner">🧹 Lagringsrydder</a>
+      <a class="nav-pill" href="#pip-manager">🐍 PIP-behandler</a>
       <a class="nav-pill" href="#faq">❓ FAQ</a>
     </div>
   </nav>
@@ -469,6 +471,8 @@ details.faq p { margin-top: 10px; font-size: 0.90rem; color: var(--fg-2); line-h
         <a class="qcard" href="#export-apk"><div class="qcard__ico">📦</div><div class="qcard__title">Offline APK-Eksport</div><div class="qcard__desc">Bygg signerte Android .apk-apper på mobilen helt uten PC.</div></a>
         <a class="qcard" href="#git-workflow"><div class="qcard__ico">🌿</div><div class="qcard__title">Visuell Git</div><div class="qcard__desc">Klon GitHub, sjekk endringer, gjør commit, push, pull og historikk.</div></a>
         <a class="qcard" href="#ftp-sftp"><div class="qcard__ico">🌐</div><div class="qcard__title">FTP / SFTP / FTPS</div><div class="qcard__desc">Koble til server, rediger filer live og synkroniser ved lagring.</div></a>
+        <a class="qcard" href="#storage-cleaner"><div class="qcard__ico">🧹</div><div class="qcard__title">Lagringsrydder</div><div class="qcard__desc">Frigjør hundrevis av MB med 5 språkmoduser — 100% uten kodetap.</div></a>
+        <a class="qcard" href="#pip-manager"><div class="qcard__ico">🐍</div><div class="qcard__title">Python PIP-behandler</div><div class="qcard__desc">Installer PyPI-pakker, importer requirements.txt, last inn offline .whl-filer og administrer sandkassen.</div></a>
       </div>
     </section>
 
@@ -721,10 +725,66 @@ details.faq p { margin-top: 10px; font-size: 0.90rem; color: var(--fg-2); line-h
       </div>
     </section>
 
-    <!-- CHAPTER 6: BEGINNER FAQ -->
+    <!-- CHAPTER 6: STORAGE SLIMMING MANAGER -->
+    <section class="chapter" id="storage-cleaner">
+      <div class="chapter__head">
+        <div class="chapter__tag">06 · STORAGE SLIMMING MANAGER</div>
+        <h2>6. Lagringsrydder (Frigjør Plass med 1 Trykk)</h2>
+        <p class="chapter__lead">SuperCode inneholder ekte offline-kompilatorer for Python, Java, C/C++ (LLVM) og Kotlin. Har du lite plass eller koder bare i ett språk, kan du trygt fjerne ubrukte verktøy på sekunder.</p>
+      </div>
+
+      <div class="callout callout--green">
+        <div class="callout__title">100% Sikkerhet Mot Datatap</div>
+        <p>Lagringsrydderen sletter ALDRI kildekoden din, temaer, krypterte AI-nøkler eller PRO-abonnementet. Fjernede pakker kan lastes ned igjen når som helst.</p>
+      </div>
+
+      <h3 class="subhead">Sammenligning av 5 Smarte Moduser</h3>
+      <div class="table-wrap"><table><thead><tr><th>Modus</th><th>Beholdes</th><th>Frigjøres</th><th>Best For</th></tr></thead><tbody><tr><td><strong>Ultralett modus</strong></td><td>7 lette motorer + editor &amp; nettforhåndsvisning</td><td>Tunge lokale Python/Java/C++/Kotlin-kompilatorer</td><td>Lite lagringsplass eller web-/skyutvikling</td></tr><tr><td><strong>Python-fokus</strong></td><td>Python 3 + PIP-pakker + Edge WASM-hurtigbuffer</td><td>Ubrukt Java SDK, C++ LLVM &amp; Kotlin</td><td>Python-læring, skript og automatisering</td></tr><tr><td><strong>Java-fokus</strong></td><td>Java SDK &amp; lokal Android DEX-verktøykjede</td><td>Python-, C++ LLVM- og andre buffere</td><td>Java-algoritmer og Java APK-eksport</td></tr><tr><td><strong>C/C++-fokus</strong></td><td>Innebygd LLVM/Clang C/C++-kompilator</td><td>Ubrukte Python-, Java- og Kotlin-data</td><td>Konkurranseprogrammering, C/C++ &amp; 3D</td></tr><tr><td><strong>Kotlin-fokus</strong></td><td>Kotlin 2.2 + Coroutines &amp; delt Android SDK</td><td>Ubrukte Python- og C++-buffere</td><td>Moderne Kotlin og Kotlin APK-eksport</td></tr></tbody></table></div>
+
+      <h3 class="subhead">4 Enkle Steg for å Frigjøre Plass</h3>
+      <div class="steps">
+        <div class="step"><div class="step__num">01</div><div class="step__body"><h3>Åpne Lagringsrydderen</h3><p>Trykk på Innstillinger øverst til høyre, bla til &#x27;Lagring og filtillatelser&#x27; og velg &#x27;Lagringsrydder&#x27;.</p></div></div>
+        <div class="step"><div class="step__num">02</div><div class="step__body"><h3>Se 4-Fargers Lagringslinje</h3><p>Øverst ser du hvor mange MB Python, Java, C/C++ og Kotlin bruker, og hvor mye som kan frigjøres.</p></div></div>
+        <div class="step"><div class="step__num">03</div><div class="step__body"><h3>Velg Din Modus</h3><p>Trykk på ett av de 5 kortene (f.eks. &#x27;Python-fokus&#x27; eller &#x27;Ultralett&#x27;). Estimert besparelse oppdateres straks.</p></div></div>
+        <div class="step"><div class="step__num">04</div><div class="step__body"><h3>Bekreft og Automatisk Omstart</h3><p>Trykk &#x27;Bekreft og rydd&#x27;. SuperCode lukker faner trygt, rydder overflødige buffere og starter lett opp igjen.</p></div></div>
+      </div>
+
+      <div class="callout callout--sky">
+        <div class="callout__title">Tips hvis &#x27;Miljø låst&#x27; vises</div>
+        <p>Android kan holde et bibliotek i RAM rett etter kompilering. Gå til Systeminnstillinger → Apper → SuperCode IDE → Tving stopp (eller start mobilen på nytt) og prøv igjen.</p>
+      </div>
+    </section>
+
+    <!-- CHAPTER 7: PYTHON PIP PACKAGE MANAGER -->
+    <section class="chapter" id="pip-manager">
+      <div class="chapter__head">
+        <div class="chapter__tag">07 · PYTHON PIP MANAGER</div>
+        <h2>7. Python PIP-pakkebehandler (PyPI og Offline .whl)</h2>
+        <p class="chapter__lead">Installer ekte Python-biblioteker i SuperCodes lokale sandkasse fra PyPI, samlet via requirements.txt eller 100% offline fra .whl-filer.</p>
+      </div>
+
+      <h3 class="subhead">5 Steg for å Installere og Administrere Pakker</h3>
+      <div class="steps">
+        <div class="step"><div class="step__num">01</div><div class="step__body"><h3>Åpne PIP-behandleren</h3><p>Åpne en .py-fil eller Python-panelet og trykk på &#x27;PIP&#x27;-ikonet i konsollinjen eller menyen.</p></div></div>
+        <div class="step"><div class="step__num">02</div><div class="step__body"><h3>Installer fra PyPI eller Populære Valg</h3><p>Skriv pakkenavn i fanen &#x27;Installer&#x27; (`requests`, `rich`, `beautifulsoup4`, `pyyaml`, `flask`, `colorama`) eller trykk på en populær brikke og velg INSTALLER.</p></div></div>
+        <div class="step"><div class="step__num">03</div><div class="step__body"><h3>Importer requirements.txt med 1 Trykk</h3><p>For eksisterende prosjekter trykker du på &#x27;requirements.txt&#x27; for å installere alle rene Python-avhengigheter i én omgang.</p></div></div>
+        <div class="step"><div class="step__num">04</div><div class="step__body"><h3>Installer Lokale .whl-filer Offline</h3><p>Uten nett? Trykk &#x27;Lokal (.whl)&#x27; og velg en `.whl`-fil i Nedlastinger eller Dokumenter for 100% offline installasjon.</p></div></div>
+        <div class="step"><div class="step__num">05</div><div class="step__body"><h3>Søk, Sjekk Størrelse og Avinstaller</h3><p>I fanen &#x27;Administrer&#x27; kan du søke i pakker, se versjon og MB, fjerne enkeltpakker eller tømme alt.</p></div></div>
+      </div>
+
+      <h3 class="subhead">Smart Ruting og Kvoteregler</h3>
+      <div class="table-wrap"><table><thead><tr><th>Pakketype</th><th>Eksempler</th><th>Slik Håndterer SuperCode Det</th><th>Nettverk / Kvote</th></tr></thead><tbody><tr><td><strong>Rene Python PyPI-pakker</strong></td><td>requests, rich, flask, beautifulsoup4, pyyaml, colorama</td><td>Installeres direkte i den lokale Python-sandkassen</td><td>Nett ved installasjon; deretter offline</td></tr><tr><td><strong>Hurtigbufrede Pakker</strong></td><td>Biblioteker som allerede ligger i sandkassen</td><td>Oppdages umiddelbart uten ny nedlasting</td><td>0 kvote brukt</td></tr><tr><td><strong>Lokale Wheels (.whl)</strong></td><td>Rene Python `.whl`-filer lagret på enheten</td><td>Pakkes ut direkte fra lagring til sandkassen</td><td>100% Offline · 0 data</td></tr><tr><td><strong>Tunge Data Science / C-pakker</strong></td><td>numpy, pandas, scipy, matplotlib, scikit-learn, torch</td><td>Kjøres automatisk via innebygd Edge WASM / Skymotor for å spare plass</td><td>Autoruting · ingen lokal oppblåsing</td></tr></tbody></table></div>
+
+      <div class="callout">
+        <div class="callout__title">Profftips: Auto-PIP ved Manglende Modul</div>
+        <p>Hvis et skript importerer et manglende rent Python-bibliotek, oppdager Auto-PIP det, installerer pakken og starter konsollen på nytt automatisk.</p>
+      </div>
+    </section>
+
+    <!-- CHAPTER 8: BEGINNER FAQ -->
     <section class="chapter" id="faq">
       <div class="chapter__head">
-        <div class="chapter__tag">06 · FAQ &amp; TROUBLESHOOTING</div>
+        <div class="chapter__tag">08 · FAQ &amp; TROUBLESHOOTING</div>
         <h2>6. Ofte Stilte Spørsmål (FAQ)</h2>
       </div>
       <div class="faq-list">
@@ -734,6 +794,8 @@ details.faq p { margin-top: 10px; font-size: 0.90rem; color: var(--fg-2); line-h
         <details class="faq"><summary>Hvorfor trengs &#x27;Tilgang til alle filer&#x27;?</summary><p>For at flerfilsprosjekter, C++/Java-headere og Git skal fungere sømløst uten gjentatte systemvelgere.</p></details>
         <details class="faq"><summary>Hvor lagres eksporterte APK-filer?</summary><p>Direkte i telefonens standard Downloads-mappe.</p></details>
         <details class="faq"><summary>SFTP får tidsavbrudd — hva sjekker jeg?</summary><p>Sjekk at port 22 er åpen i brannmuren, ingen mellomrom i IP og at SSH tillater innloggingsmetoden.</p></details>
+        <details class="faq"><summary>Sletter Lagringsrydderen koden min eller PRO-abonnementet?</summary><p>Aldri. Kun ubrukte valgfrie kompilatorpakker fjernes; kodefiler, krypterte AI-nøkler og PRO er 100% beskyttet.</p></details>
+        <details class="faq"><summary>Hvorfor rutes numpy, pandas og matplotlib til Edge WASM / Sky?</summary><p>Tunge C/Fortran-pakker bruker 500 MB–2 GB på Android. SuperCode har dem klare i Edge WASM og skyen slik at du slipper å fylle telefonen.</p></details>
       </div>
     </section>
   </main>

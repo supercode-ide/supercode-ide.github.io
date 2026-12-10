@@ -65,7 +65,7 @@
   "description": "Vaiheittainen aloittelijan opas SuperCode IDE:lle Androidilla: ilmaiset AI-avaimet 60s:ssa, 5 kielen 120 FPS 3D-lava, offline APK-vienti ilman tietokonetta, visuaalinen Git ja FTP/SFTP/FTPS.",
   "inLanguage": "fi",
   "url": "https://supercodeide.app/fi/guide/",
-  "dateModified": "2026-12-08",
+  "dateModified": "2026-12-10",
   "author": {
     "@type": "Organization",
     "name": "Phoenix Global Studios",
@@ -454,6 +454,8 @@ details.faq p { margin-top: 10px; font-size: 0.90rem; color: var(--fg-2); line-h
       <a class="nav-pill" href="#export-apk">📦 APK-Vienti</a>
       <a class="nav-pill" href="#git-workflow">🌿 Git</a>
       <a class="nav-pill" href="#ftp-sftp">🌐 FTP / SFTP</a>
+      <a class="nav-pill" href="#storage-cleaner">🧹 Tallennustilan siivous</a>
+      <a class="nav-pill" href="#pip-manager">🐍 PIP-hallinta</a>
       <a class="nav-pill" href="#faq">❓ UKK</a>
     </div>
   </nav>
@@ -469,6 +471,8 @@ details.faq p { margin-top: 10px; font-size: 0.90rem; color: var(--fg-2); line-h
         <a class="qcard" href="#export-apk"><div class="qcard__ico">📦</div><div class="qcard__title">Offline APK-Vienti</div><div class="qcard__desc">Rakenna allekirjoitettu Android .apk suoraan puhelimella ilman PC:tä.</div></a>
         <a class="qcard" href="#git-workflow"><div class="qcard__ico">🌿</div><div class="qcard__title">Visuaalinen Git</div><div class="qcard__desc">Kloonaa GitHub, tarkista erot, tee commit, push, pull ja historia.</div></a>
         <a class="qcard" href="#ftp-sftp"><div class="qcard__ico">🌐</div><div class="qcard__title">FTP / SFTP / FTPS</div><div class="qcard__desc">Yhdistä palvelimeen, muokkaa livenä ja synkronoi tallentaessa.</div></a>
+        <a class="qcard" href="#storage-cleaner"><div class="qcard__ico">🧹</div><div class="qcard__title">Tallennustilan Siivous</div><div class="qcard__desc">Vapauta satoja megatavuja 5 kielitilalla — 100% ilman koodin menetystä.</div></a>
+        <a class="qcard" href="#pip-manager"><div class="qcard__ico">🐍</div><div class="qcard__title">Python PIP-hallinta</div><div class="qcard__desc">Asenna PyPI-paketteja, tuo requirements.txt, lataa offline .whl-tiedostoja ja hallitse hiekkalaatikkoa.</div></a>
       </div>
     </section>
 
@@ -721,10 +725,66 @@ details.faq p { margin-top: 10px; font-size: 0.90rem; color: var(--fg-2); line-h
       </div>
     </section>
 
-    <!-- CHAPTER 6: BEGINNER FAQ -->
+    <!-- CHAPTER 6: STORAGE SLIMMING MANAGER -->
+    <section class="chapter" id="storage-cleaner">
+      <div class="chapter__head">
+        <div class="chapter__tag">06 · STORAGE SLIMMING MANAGER</div>
+        <h2>6. Tallennustilan Siivous (Vapauta Tilaa Yhdellä Napautuksella)</h2>
+        <p class="chapter__lead">SuperCode sisältää oikeat offline-kääntäjät Pythonille, Javalle, C/C++:lle (LLVM) ja Kotlinille. Jos tila on vähissä tai käytät vain yhtä kieltä, poista tarpeettomat työkalut turvallisesti sekunneissa.</p>
+      </div>
+
+      <div class="callout callout--green">
+        <div class="callout__title">100% Tietoturvatakuu — Ei Koodin Menetystä</div>
+        <p>Siivous ei KOSKAAN poista lähdekoodejasi, teemoja, salattuja AI-avaimia tai PRO-tilaustasi. Poistetut paketit voi ladata myöhemmin uudelleen.</p>
+      </div>
+
+      <h3 class="subhead">5 Älykkään Tilan Vertailu</h3>
+      <div class="table-wrap"><table><thead><tr><th>Tila</th><th>Säilytetään</th><th>Vapautetaan</th><th>Paras Käyttö</th></tr></thead><tbody><tr><td><strong>Erittäin kevyt tila</strong></td><td>7 kevyttä moottoria + editori &amp; web-esikatselu</td><td>Raskaat paikalliset Python/Java/C++/Kotlin-kääntäjät</td><td>Vähän tilaa tai web-/pilvikoodaus</td></tr><tr><td><strong>Python-keskitetty</strong></td><td>Python 3 + PIP-paketit + Edge WASM -välimuisti</td><td>Käyttämättömät Java SDK, C++ LLVM &amp; Kotlin</td><td>Python-opiskelu, skriptit ja automaatio</td></tr><tr><td><strong>Java-keskitetty</strong></td><td>Java SDK &amp; paikallinen Android DEX -ketju</td><td>Python-, C++ LLVM- ja muut välimuistit</td><td>Java-algoritmit &amp; Java APK -vienti</td></tr><tr><td><strong>C/C++-keskitetty</strong></td><td>Natiivi LLVM/Clang C/C++ -kääntäjä</td><td>Käyttämättömät Python-, Java- &amp; Kotlin-tiedot</td><td>Kilpaohjelmointi, C/C++ &amp; 3D</td></tr><tr><td><strong>Kotlin-keskitetty</strong></td><td>Kotlin 2.2 + Coroutines &amp; jaettu Android SDK</td><td>Käyttämättömät Python- &amp; C++-välimuistit</td><td>Moderni Kotlin &amp; Kotlin APK -vienti</td></tr></tbody></table></div>
+
+      <h3 class="subhead">4 Helppoa Vaihetta Tilan Vapauttamiseen</h3>
+      <div class="steps">
+        <div class="step"><div class="step__num">01</div><div class="step__body"><h3>Avaa Tallennustilan Siivous</h3><p>Napauta Asetukset-kuvaketta oikeasta yläkulmasta, vieritä kohtaan &#x27;Tallennustila ja käyttöoikeudet&#x27; ja valitse &#x27;Tallennustilan siivous&#x27;.</p></div></div>
+        <div class="step"><div class="step__num">02</div><div class="step__body"><h3>Tarkista 4-Värinen Palkki</h3><p>Ylhäältä näet heti, kuinka monta MB Python, Java, C/C++ ja Kotlin vievät ja paljonko tilaa vapautuu.</p></div></div>
+        <div class="step"><div class="step__num">03</div><div class="step__body"><h3>Valitse Sopiva Tila</h3><p>Napauta yhtä 5 kortista (esim. &#x27;Python-keskitetty&#x27; tai &#x27;Erittäin kevyt&#x27;). Säästöarvio päivittyy heti.</p></div></div>
+        <div class="step"><div class="step__num">04</div><div class="step__body"><h3>Vahvista ja Odota Uudelleenkäynnistystä</h3><p>Napauta &#x27;Vahvista ja siivoa&#x27;. SuperCode sulkee välilehdet turvallisesti, poistaa ylimääräiset välimuistit ja käynnistyy kevyenä.</p></div></div>
+      </div>
+
+      <div class="callout callout--sky">
+        <div class="callout__title">Vinkki: Jos &#x27;Ympäristö lukittu&#x27; -varoitus näkyy</div>
+        <p>Android voi pitää kirjastoa RAM-muistissa käännöksen jälkeen. Avaa Järjestelmäasetukset → Sovellukset → SuperCode IDE → Pakota lopetus (tai käynnistä puhelin uudelleen) ja yritä uudelleen.</p>
+      </div>
+    </section>
+
+    <!-- CHAPTER 7: PYTHON PIP PACKAGE MANAGER -->
+    <section class="chapter" id="pip-manager">
+      <div class="chapter__head">
+        <div class="chapter__tag">07 · PYTHON PIP MANAGER</div>
+        <h2>7. Python PIP-pakettien Hallinta (PyPI &amp; Offline .whl)</h2>
+        <p class="chapter__lead">Asenna oikeita Python-kirjastoja SuperCoden paikalliseen hiekkalaatikkoon PyPI:stä, eräajona requirements.txt-tiedostosta tai 100% offline .whl-tiedostoista.</p>
+      </div>
+
+      <h3 class="subhead">5 Vaihetta Pakettien Asennukseen ja Hallintaan</h3>
+      <div class="steps">
+        <div class="step"><div class="step__num">01</div><div class="step__body"><h3>Avaa PIP-hallinta</h3><p>Avaa .py-tiedosto tai Python-paneeli ja napauta &#x27;PIP&#x27;-kuvaketta konsolipalkissa tai valikossa.</p></div></div>
+        <div class="step"><div class="step__num">02</div><div class="step__body"><h3>Asenna PyPI:stä tai Suosituista Pikavalinnoista</h3><p>Kirjoita &#x27;Asenna&#x27;-välilehdellä paketin nimi (`requests`, `rich`, `beautifulsoup4`, `pyyaml`, `flask`, `colorama`) tai napauta suosikkia ja valitse ASENNA.</p></div></div>
+        <div class="step"><div class="step__num">03</div><div class="step__body"><h3>Tuo requirements.txt Yhdellä Painalluksella</h3><p>Napauta &#x27;requirements.txt&#x27; asentaaksesi kaikki projektisi puhtaat Python-riippuvuudet kerralla.</p></div></div>
+        <div class="step"><div class="step__num">04</div><div class="step__body"><h3>Asenna Paikalliset .whl-tiedostot Offline</h3><p>Ei nettiä? Napauta &#x27;Paikallinen (.whl)&#x27; ja valitse `.whl`-tiedosto Latauksista tai Asiakirjoista 100% offline-asennusta varten.</p></div></div>
+        <div class="step"><div class="step__num">05</div><div class="step__body"><h3>Hae, Tarkista Koko &amp; Poista</h3><p>&#x27;Hallinta&#x27;-välilehdellä haet paketteja, näet version ja MB-koon, poistat yksittäisen paketin tai tyhjennät kaiken.</p></div></div>
+      </div>
+
+      <h3 class="subhead">Älykäs Reititys &amp; Kiintiösäännöt</h3>
+      <div class="table-wrap"><table><thead><tr><th>Pakettityyppi</th><th>Esimerkit</th><th>Miten SuperCode Käsittelee</th><th>Verkko / Kiintiö</th></tr></thead><tbody><tr><td><strong>Puhtaat Python PyPI-kirjastot</strong></td><td>requests, rich, flask, beautifulsoup4, pyyaml, colorama</td><td>Asennetaan suoraan paikalliseen Python-hiekkalaatikkoon</td><td>Netti vain asennuksessa; sitten offline</td></tr><tr><td><strong>Välimuistissa Olevat Paketit</strong></td><td>Jo hiekkalaatikkoon asennetut kirjastot</td><td>Tunnistetaan heti ilman uudelleenlatausta</td><td>0 kiintiötä kuluu</td></tr><tr><td><strong>Paikalliset .whl-paketit</strong></td><td>Puhtaat Python `.whl`-tiedostot laitteella</td><td>Puretaan suoraan tallennustilasta hiekkalaatikkoon</td><td>100% Offline · 0 dataa</td></tr><tr><td><strong>Raskaat Data Science / C-paketit</strong></td><td>numpy, pandas, scipy, matplotlib, scikit-learn, torch</td><td>Ajetaan automaattisesti sisäisessä Edge WASM / Pilvimoottorissa ilman tilan täyttymistä</td><td>Automaattireititys · ei turhaa tilankulutusta</td></tr></tbody></table></div>
+
+      <div class="callout">
+        <div class="callout__title">Pro-vinkki: Auto-PIP Puuttuville Moduuleille</div>
+        <p>Jos skripti tuo asentamattoman puhtaan Python-kirjaston, Auto-PIP tunnistaa sen, asentaa paketin ja käynnistää konsolin uudelleen automaattisesti.</p>
+      </div>
+    </section>
+
+    <!-- CHAPTER 8: BEGINNER FAQ -->
     <section class="chapter" id="faq">
       <div class="chapter__head">
-        <div class="chapter__tag">06 · FAQ &amp; TROUBLESHOOTING</div>
+        <div class="chapter__tag">08 · FAQ &amp; TROUBLESHOOTING</div>
         <h2>6. Usein Kysytyt Kysymykset (UKK)</h2>
       </div>
       <div class="faq-list">
@@ -734,6 +794,8 @@ details.faq p { margin-top: 10px; font-size: 0.90rem; color: var(--fg-2); line-h
         <details class="faq"><summary>Miksi tarvitaan &#x27;Kaikkien tiedostojen käyttöoikeus&#x27;?</summary><p>Jotta monitiedostoprojektit, C++/Java-otsikot ja Git toimivat ilman jatkuvia järjestelmävalitsimia.</p></details>
         <details class="faq"><summary>Minne viedyt APK:t tallentuvat?</summary><p>Suoraan puhelimen normaaliin Downloads-kansioon.</p></details>
         <details class="faq"><summary>SFTP aikakatkaisee — mitä tarkistaa?</summary><p>Tarkista että portti 22 on auki palomuurissa, IP:ssä ei ole välilyöntejä ja SSH sallii kirjautumistapasi.</p></details>
+        <details class="faq"><summary>Poistaako Tallennustilan siivous koodini tai PRO-tilaukseni?</summary><p>Ei koskaan. Vain käyttämättömät valinnaiset kääntäjäpaketit poistetaan; kooditiedostot, salatut AI-avaimet ja PRO pysyvät täysin turvassa.</p></details>
+        <details class="faq"><summary>Miksi numpy, pandas ja matplotlib ajetaan Edge WASM:ssa / Pilvessä?</summary><p>Raskaat C/Fortran-kirjastot vievät 500 MB–2 GB Androidissa. SuperCode tarjoaa ne valmiina Edge WASM:ssa ja pilvessä ilman puhelimen täyttämistä.</p></details>
       </div>
     </section>
   </main>

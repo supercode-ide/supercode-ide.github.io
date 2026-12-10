@@ -65,7 +65,7 @@
   "description": "SuperCode IDE 零基础小白也能秒懂的完整中文使用说明：免费申请AI API Key配置指南、5大语言120FPS 3D舞台、手机离线打包APK、可视化Git与远程FTP/SFTP/FTPS连接教程。",
   "inLanguage": "zh-Hans",
   "url": "https://supercodeide.app/zh/guide/",
-  "dateModified": "2026-12-08",
+  "dateModified": "2026-12-10",
   "author": {
     "@type": "Organization",
     "name": "Phoenix Global Studios",
@@ -454,6 +454,8 @@ details.faq p { margin-top: 10px; font-size: 0.90rem; color: var(--fg-2); line-h
       <a class="nav-pill" href="#export-apk">📦 导出APK</a>
       <a class="nav-pill" href="#git-workflow">🌿 Git版本控制</a>
       <a class="nav-pill" href="#ftp-sftp">🌐 FTP / SFTP</a>
+      <a class="nav-pill" href="#storage-cleaner">🧹 存储瘦身管家</a>
+      <a class="nav-pill" href="#pip-manager">🐍 PIP 包管理</a>
       <a class="nav-pill" href="#faq">❓ 常见问题</a>
     </div>
   </nav>
@@ -469,6 +471,8 @@ details.faq p { margin-top: 10px; font-size: 0.90rem; color: var(--fg-2); line-h
         <a class="qcard" href="#export-apk"><div class="qcard__ico">📦</div><div class="qcard__title">离线导出 APK</div><div class="qcard__desc">无需电脑，手机直接编译签名并导出可安装的独立安卓 APK 应用。</div></a>
         <a class="qcard" href="#git-workflow"><div class="qcard__ico">🌿</div><div class="qcard__title">可视化 Git</div><div class="qcard__desc">一键克隆 GitHub 仓库、看差异、提交代码、拉取推送与历史回溯。</div></a>
         <a class="qcard" href="#ftp-sftp"><div class="qcard__ico">🌐</div><div class="qcard__title">FTP / SFTP / FTPS</div><div class="qcard__desc">直连云端 Linux / 网站服务器，手机在线改代码保存即刻同步。</div></a>
+        <a class="qcard" href="#storage-cleaner"><div class="qcard__ico">🧹</div><div class="qcard__title">存储瘦身管家</div><div class="qcard__desc">5 种语言专属隔离模式一键释放数百 MB 空间，100% 零代码丢失。</div></a>
+        <a class="qcard" href="#pip-manager"><div class="qcard__ico">🐍</div><div class="qcard__title">Python PIP 包管理器</div><div class="qcard__desc">支持 PyPI 在线安装、requirements.txt 批量导入、离线 .whl 安装与沙盒资产管理。</div></a>
       </div>
     </section>
 
@@ -721,10 +725,66 @@ details.faq p { margin-top: 10px; font-size: 0.90rem; color: var(--fg-2); line-h
       </div>
     </section>
 
-    <!-- CHAPTER 6: BEGINNER FAQ -->
+    <!-- CHAPTER 6: STORAGE SLIMMING MANAGER -->
+    <section class="chapter" id="storage-cleaner">
+      <div class="chapter__head">
+        <div class="chapter__tag">06 · STORAGE SLIMMING MANAGER</div>
+        <h2>6. 存储瘦身管家（小白一键释放手机空间指南）</h2>
+        <p class="chapter__lead">SuperCode 内置了真正的离线 Python、Java、C/C++（LLVM）与 Kotlin 编译器。如果手机剩余空间紧张，或者您平时只写其中 1 种语言，用「存储瘦身管家」几秒钟就能安全清理掉不需要的重型编译包。</p>
+      </div>
+
+      <div class="callout callout--green">
+        <div class="callout__title">100% 安全护盾：绝不误删您的代码与 PRO 权益</div>
+        <p>存储瘦身管家只会清理可选的语言编译环境缓存，绝对不会删除您的项目源码、自定义主题、Keystore 加密的 AI API Key 以及 PRO 订阅凭证。清理掉的编译环境以后随时可以按需重新装回。</p>
+      </div>
+
+      <h3 class="subhead">5 大智能瘦身模式对比（按需对号入座）</h3>
+      <div class="table-wrap"><table><thead><tr><th>瘦身模式</th><th>保留的核心环境</th><th>一键清理的内容</th><th>最适合哪类用户</th></tr></thead><tbody><tr><td><strong>极致轻量化模式</strong></td><td>7 大轻量极速引擎 + 完整代码编辑器与 Web 预览</td><td>全部重型本地 Python/Java/C++/Kotlin 编译包</td><td>手机空间极小、主攻前端/Web 或偏好云端运行的用户</td></tr><tr><td><strong>Python 专属瘦身</strong></td><td>完整 Python 3 环境 + 已装 PIP 包 + Edge WASM 缓存</td><td>闲置的 Java SDK、C++ LLVM 与 Kotlin 扩展</td><td>专注 Python 学习、爬虫、自动化脚本的用户</td></tr><tr><td><strong>Java 专属瘦身</strong></td><td>完整 Java SDK 与本地安卓 DEX 编译链</td><td>闲置的 Python、C++ LLVM 与其它语言缓存</td><td>专注 Java 算法、课程作业与 Java 打包 APK 的用户</td></tr><tr><td><strong>C/C++ 极客专属瘦身</strong></td><td>底层原生 LLVM/Clang C/C++ 编译链</td><td>闲置的 Python、Java 与 Kotlin 运行时数据</td><td>算法竞赛（OI/ACM）、C/C++ 与原生 3D 开发者</td></tr><tr><td><strong>专注 Kotlin 模式</strong></td><td>Kotlin 2.2 + 协程与共享 Android SDK</td><td>闲置的 Python 与 C++ 编译器缓存</td><td>现代 Kotlin 开发与 Kotlin 打包 APK 用户</td></tr></tbody></table></div>
+
+      <h3 class="subhead">保姆级操作步骤（4 步搞定空间释放）</h3>
+      <div class="steps">
+        <div class="step"><div class="step__num">01</div><div class="step__body"><h3>打开存储瘦身管家</h3><p>点击编辑器右上角「设置」齿轮图标，向下滑动找到【存储与文件权限】分组，点击「存储瘦身管家」。</p></div></div>
+        <div class="step"><div class="step__num">02</div><div class="step__body"><h3>查看 4 色存储占比条</h3><p>面板顶部会自动扫描并用 4 色进度条直观展示 Python、Java、C/C++、Kotlin 各自占用的 MB 体积，同时明确标出当前「可释放 XX MB」。</p></div></div>
+        <div class="step"><div class="step__num">03</div><div class="step__body"><h3>点选 1 个适合您的模式</h3><p>根据您常用的语言点击上方 5 张模式卡片之一（例如只学 Python 就选「Python 专属瘦身」；想腾出最大空间就选「极致轻量化」）。点击后底部会自动实时算出预计释放体积。</p></div></div>
+        <div class="step"><div class="step__num">04</div><div class="step__body"><h3>确认瘦身并等待热重启</h3><p>点击底部「🚀 确认瘦身并释放空间」并在安全弹窗点确认。SuperCode 会先安全归档并关闭已打开的标签页，随后粉碎多余编译包并自动热重启，重启后即享纯净轻盈环境。</p></div></div>
+      </div>
+
+      <div class="callout callout--sky">
+        <div class="callout__title">遇到「环境占用警告」怎么办？</div>
+        <p>若您刚刚运行过 C++/Java 编译，Android 内核可能暂时锁定了某个底层库文件。此时只需按提示前往手机【系统设置 → 应用管理 → SuperCode IDE → 强行停止】（或重启一次手机），再重新打开 SuperCode 执行瘦身即可 100% 彻底清理。</p>
+      </div>
+    </section>
+
+    <!-- CHAPTER 7: PYTHON PIP PACKAGE MANAGER -->
+    <section class="chapter" id="pip-manager">
+      <div class="chapter__head">
+        <div class="chapter__tag">07 · PYTHON PIP MANAGER</div>
+        <h2>7. Python PIP 包管理系统（在线 PyPI + 离线 .whl 全攻略）</h2>
+        <p class="chapter__lead">无需电脑、无需敲复杂终端命令！SuperCode 内置可视化「PIP 包管理器」，让您像逛应用商店一样为本地 Python 沙盒安装、批量导入和卸载第三方扩展包。</p>
+      </div>
+
+      <h3 class="subhead">保姆级操作步骤（5 步玩转 Python 第三方库）</h3>
+      <div class="steps">
+        <div class="step"><div class="step__num">01</div><div class="step__body"><h3>打开 PIP 包管理器</h3><p>打开任意 `.py` 文件进入 Python 运行面板，点击控制台工具栏或菜单中的「PIP 包管理器」图标即可唤出可视化窗口。</p></div></div>
+        <div class="step"><div class="step__num">02</div><div class="step__body"><h3>在线安装或点选热门库</h3><p>在【云端安装】标签页输入框键入包名（如 `requests`、`rich`、`beautifulsoup4`、`pyyaml`、`flask`、`colorama`、`telebot`），或直接点一下下方「快捷安装」热门胶囊，再点「安装」即可；展开日志终端可实时查看下载进度。</p></div></div>
+        <div class="step"><div class="step__num">03</div><div class="step__body"><h3>一键导入 requirements.txt</h3><p>从 GitHub 拉取了别人的 Python 工程？直接点击「requirements.txt」按钮，系统会自动扫描工程里的依赖清单并一次性批量装好所有纯 Python 扩展库。</p></div></div>
+        <div class="step"><div class="step__num">04</div><div class="step__body"><h3>断网也能装：本地文件 (.whl)</h3><p>在无网环境或已下载好离线包？点击「本地文件 (.whl)」，直接在 Download / Documents / Storage 目录选中 `.whl` 安装包即可 100% 离线装进沙盒。</p></div></div>
+        <div class="step"><div class="step__num">05</div><div class="step__body"><h3>随时检索、查体积与卸载</h3><p>切换到【资产管理】标签页，可以搜索已装包名、查看精确版本号与占用大小；点单个包旁的删除键可精准卸载，点「清空全部」可一键还原纯净 Python 沙盒。</p></div></div>
+      </div>
+
+      <h3 class="subhead">智能分流与配额规则一眼看懂</h3>
+      <div class="table-wrap"><table><thead><tr><th>扩展包类型</th><th>常见示例</th><th>SuperCode 智能处理方式</th><th>网络与配额消耗</th></tr></thead><tbody><tr><td><strong>纯 Python 扩展库</strong></td><td>requests, rich, flask, beautifulsoup4, pyyaml, colorama</td><td>直接从 PyPI 安装到本地 Python 沙盒，装完即可离线导入使用</td><td>仅安装时需联网，后续永久离线</td></tr><tr><td><strong>本地已缓存的包</strong></td><td>沙盒内已存在或刚装过的第三方库</td><td>系统秒级识别命中缓存，无需重复拉取</td><td>0 配额消耗</td></tr><tr><td><strong>本地离线包 (.whl)</strong></td><td>手机存储中自备的纯 Python `.whl` 文件</td><td>直接本地解压挂载到沙盒 `site-packages`</td><td>100% 离线 · 0 流量</td></tr><tr><td><strong>超重型数据科学 / C 扩展包</strong></td><td>numpy, pandas, scipy, matplotlib, scikit-learn, torch</td><td>为防止手机瞬间膨胀 1~2 GB，已预置在内置 Edge WASM 与云端科学算力集群，写代码直接 `import` 自动满血运行</td><td>智能分流 · 手机零膨胀</td></tr></tbody></table></div>
+
+      <div class="callout">
+        <div class="callout__title">省心彩蛋：Auto-PIP 自动补包</div>
+        <p>直接运行一段 `import` 了未装纯 Python 库的代码时，SuperCode 的 Auto-PIP 会自动识别缺失模块并引导安装，装完后自动重启控制台跑出结果，小白再也不用对着 `ModuleNotFoundError` 发愁！</p>
+      </div>
+    </section>
+
+    <!-- CHAPTER 8: BEGINNER FAQ -->
     <section class="chapter" id="faq">
       <div class="chapter__head">
-        <div class="chapter__tag">06 · FAQ &amp; TROUBLESHOOTING</div>
+        <div class="chapter__tag">08 · FAQ &amp; TROUBLESHOOTING</div>
         <h2>六、新手高频问题解答 (FAQ)</h2>
       </div>
       <div class="faq-list">
@@ -734,6 +794,8 @@ details.faq p { margin-top: 10px; font-size: 0.90rem; color: var(--fg-2); line-h
         <details class="faq"><summary>为什么要授予「所有文件访问权限」？</summary><p>开启后 SuperCode 才能直接读写完整的多文件项目目录、流畅编译跨文件 C/C++/Java/Kotlin 工程并管理 Git 仓库，不用每次保存都繁琐地弹出系统文件选择器。</p></details>
         <details class="faq"><summary>导出的 APK 文件保存在手机哪里？</summary><p>所有打包好的 APK 都直接保存在手机系统标准的「Downloads（下载）」文件夹里，打包完成弹窗上也有一键直达按钮。</p></details>
         <details class="faq"><summary>连接 SFTP 一直超时怎么办？</summary><p>请检查：① 云服务器安全组/防火墙是否放行了 22 端口（或自定义 SSH 端口）；② 服务器 IP 前后有没有多打空格；③ Linux 的 /etc/ssh/sshd_config 是否允许了密码或密钥登录。</p></details>
+        <details class="faq"><summary>使用「存储瘦身管家」会误删我的代码文件或 PRO 会员吗？</summary><p>绝对不会！瘦身管家只清理您未使用的重型本地编译工具链（如闲置的 C++/Java/Python/Kotlin 扩展包）。您的项目源码文件夹、加密 AI Key、编辑器设置与 PRO 订阅凭据均受底层白名单死锁保护。</p></details>
+        <details class="faq"><summary>为什么 PIP 管理器提示 numpy / pandas / matplotlib 使用 Edge WASM 或云端引擎？</summary><p>这类包含庞大 C/Fortran 二进制的数据科学库在安卓本地动辄占用 500 MB～2 GB 且极易编译失败。SuperCode 已在内置 Edge WASM 与云端算力中预装好完整科学计算全家桶，直接运行即可零等待出图与计算。</p></details>
       </div>
     </section>
   </main>

@@ -65,7 +65,7 @@
   "description": "Stapsgewijze beginnershandleiding voor SuperCode IDE op Android: gratis AI-sleutels in 60s, 5-talen 120 FPS 3D-podium, offline APK bouwen zonder pc, visuele Git en FTP/SFTP/FTPS.",
   "inLanguage": "nl",
   "url": "https://supercodeide.app/nl/guide/",
-  "dateModified": "2026-12-08",
+  "dateModified": "2026-12-10",
   "author": {
     "@type": "Organization",
     "name": "Phoenix Global Studios",
@@ -454,6 +454,8 @@ details.faq p { margin-top: 10px; font-size: 0.90rem; color: var(--fg-2); line-h
       <a class="nav-pill" href="#export-apk">📦 APK-Export</a>
       <a class="nav-pill" href="#git-workflow">🌿 Git</a>
       <a class="nav-pill" href="#ftp-sftp">🌐 FTP / SFTP</a>
+      <a class="nav-pill" href="#storage-cleaner">🧹 Opslag Opschonen</a>
+      <a class="nav-pill" href="#pip-manager">🐍 PIP-beheerder</a>
       <a class="nav-pill" href="#faq">❓ FAQ</a>
     </div>
   </nav>
@@ -469,6 +471,8 @@ details.faq p { margin-top: 10px; font-size: 0.90rem; color: var(--fg-2); line-h
         <a class="qcard" href="#export-apk"><div class="qcard__ico">📦</div><div class="qcard__title">Offline APK-Export</div><div class="qcard__desc">Bouw gesigneerde Android .apk-apps op je telefoon zonder pc.</div></a>
         <a class="qcard" href="#git-workflow"><div class="qcard__ico">🌿</div><div class="qcard__title">Visuele Git-Client</div><div class="qcard__desc">GitHub klonen, diffs bekijken, committen, pushen en geschiedenis.</div></a>
         <a class="qcard" href="#ftp-sftp"><div class="qcard__ico">🌐</div><div class="qcard__title">FTP / SFTP / FTPS</div><div class="qcard__desc">Verbind met je VPS/webhost, bewerk live en synchroniseer bij opslaan.</div></a>
+        <a class="qcard" href="#storage-cleaner"><div class="qcard__ico">🧹</div><div class="qcard__title">Opslag Opschonen</div><div class="qcard__desc">Win honderden MB&#x27;s terug met 5 taalmodi — 100% zonder codeverlies.</div></a>
+        <a class="qcard" href="#pip-manager"><div class="qcard__ico">🐍</div><div class="qcard__title">Python PIP-beheerder</div><div class="qcard__desc">Installeer PyPI-pakketten, importeer requirements.txt, laad offline .whl-bestanden en beheer je sandbox.</div></a>
       </div>
     </section>
 
@@ -721,10 +725,66 @@ details.faq p { margin-top: 10px; font-size: 0.90rem; color: var(--fg-2); line-h
       </div>
     </section>
 
-    <!-- CHAPTER 6: BEGINNER FAQ -->
+    <!-- CHAPTER 6: STORAGE SLIMMING MANAGER -->
+    <section class="chapter" id="storage-cleaner">
+      <div class="chapter__head">
+        <div class="chapter__tag">06 · STORAGE SLIMMING MANAGER</div>
+        <h2>6. Opslag Opschonen (Ruimte Vrijmaken met 1 Tik)</h2>
+        <p class="chapter__lead">SuperCode bevat echte offline compilers voor Python, Java, C/C++ (LLVM) en Kotlin. Heb je weinig opslag of gebruik je maar één taal? Verwijder ongebruikte pakketten veilig in seconden.</p>
+      </div>
+
+      <div class="callout callout--green">
+        <div class="callout__title">100% Veilig — Geen Gegevensverlies</div>
+        <p>Opslag Opschonen verwijdert NOOIT je broncode, thema&#x27;s, versleutelde AI-API-sleutels of PRO-abonnement. Verwijderde compilers kun je later op verzoek opnieuw downloaden.</p>
+      </div>
+
+      <h3 class="subhead">De 5 Slimme Modi Vergeleken</h3>
+      <div class="table-wrap"><table><thead><tr><th>Modus</th><th>Blijft Geïnstalleerd</th><th>Wordt Vrijgemaakt</th><th>Ideaal Voor</th></tr></thead><tbody><tr><td><strong>Ultra-Licht</strong></td><td>7 lichte engines + editor &amp; Web-preview</td><td>Zware lokale Python/Java/C++/Kotlin-compilers</td><td>Beperkte opslag of Web-/cloudontwikkeling</td></tr><tr><td><strong>Python-Focus</strong></td><td>Python 3 + PIP-pakketten + Edge WASM-cache</td><td>Ongebruikte Java SDK, C++ LLVM &amp; Kotlin</td><td>Python leren, scripts &amp; automatisering</td></tr><tr><td><strong>Java-Focus</strong></td><td>Java SDK &amp; lokale Android DEX-toolchain</td><td>Python-, C++ LLVM- &amp; overige caches</td><td>Java-algoritmen &amp; Java APK-export</td></tr><tr><td><strong>C/C++-Focus</strong></td><td>Native LLVM/Clang C/C++-toolchain</td><td>Ongebruikte Python-, Java- &amp; Kotlin-data</td><td>Wedstrijdprogrammeren, C/C++ &amp; 3D</td></tr><tr><td><strong>Kotlin-Focus</strong></td><td>Kotlin 2.2 + Coroutines &amp; Android SDK</td><td>Ongebruikte Python- &amp; C++-caches</td><td>Modern Kotlin &amp; Kotlin APK-export</td></tr></tbody></table></div>
+
+      <h3 class="subhead">In 4 Stappen Opslag Vrijmaken</h3>
+      <div class="steps">
+        <div class="step"><div class="step__num">01</div><div class="step__body"><h3>Open Opslag Opschonen</h3><p>Tik rechtsboven op Instellingen (tandwiel), scrol naar &#x27;Opslag &amp; bestandsrechten&#x27; en tik op &#x27;Opslag opschonen&#x27;.</p></div></div>
+        <div class="step"><div class="step__num">02</div><div class="step__body"><h3>Bekijk de 4-Kleurenbalk</h3><p>Bovenaan zie je direct hoeveel MB Python, Java, C/C++ en Kotlin innemen en hoeveel ruimte vrijkomt.</p></div></div>
+        <div class="step"><div class="step__num">03</div><div class="step__body"><h3>Kies Jouw Modus</h3><p>Tik op een van de 5 kaarten (bijv. &#x27;Python-Focus&#x27; of &#x27;Ultra-Licht&#x27;). De besparing wordt direct bijgewerkt.</p></div></div>
+        <div class="step"><div class="step__num">04</div><div class="step__body"><h3>Bevestig &amp; Automatisch Herstarten</h3><p>Tik op &#x27;Bevestigen &amp; opschonen&#x27;. SuperCode sluit tabbladen veilig, ruimt caches op en herstart licht en schoon.</p></div></div>
+      </div>
+
+      <div class="callout callout--sky">
+        <div class="callout__title">Tip bij &#x27;Omgeving Vergrendeld&#x27;</div>
+        <p>Na een compilatie kan Android een bibliotheek in RAM vasthouden. Ga naar Systeeminstellingen → Apps → SuperCode IDE → Geforceerd stoppen (of herstart het toestel) en probeer opnieuw.</p>
+      </div>
+    </section>
+
+    <!-- CHAPTER 7: PYTHON PIP PACKAGE MANAGER -->
+    <section class="chapter" id="pip-manager">
+      <div class="chapter__head">
+        <div class="chapter__tag">07 · PYTHON PIP MANAGER</div>
+        <h2>7. Python PIP-pakketbeheerder (PyPI &amp; Offline .whl)</h2>
+        <p class="chapter__lead">Installeer echte Python-bibliotheken in de lokale SuperCode-sandbox via PyPI online, batchgewijs met requirements.txt of 100% offline met .whl-bestanden.</p>
+      </div>
+
+      <h3 class="subhead">In 5 Stappen Pakketten Installeren &amp; Beheren</h3>
+      <div class="steps">
+        <div class="step"><div class="step__num">01</div><div class="step__body"><h3>Open de PIP-beheerder</h3><p>Open een .py-bestand of het Python-paneel en tik op het &#x27;PIP&#x27;-icoon in de consolebalk of het menu.</p></div></div>
+        <div class="step"><div class="step__num">02</div><div class="step__body"><h3>Installeer via PyPI of Populaire Chips</h3><p>Typ op het tabblad &#x27;Installeren&#x27; een pakketnaam (`requests`, `rich`, `beautifulsoup4`, `pyyaml`, `flask`, `colorama`) of tik een chip aan en druk op INSTALLEREN.</p></div></div>
+        <div class="step"><div class="step__num">03</div><div class="step__body"><h3>Importeer requirements.txt in 1 Klik</h3><p>Voor bestaande projecten tik je op &#x27;requirements.txt&#x27; om alle pure-Python-afhankelijkheden in één keer te installeren.</p></div></div>
+        <div class="step"><div class="step__num">04</div><div class="step__body"><h3>Installeer Lokale .whl-bestanden Offline</h3><p>Geen internet? Tik op &#x27;Lokaal (.whl)&#x27; en kies een `.whl`-bestand uit Downloads of Documenten voor 100% offline installatie.</p></div></div>
+        <div class="step"><div class="step__num">05</div><div class="step__body"><h3>Filteren, Grootte Bekijken &amp; Verwijderen</h3><p>Op het tabblad &#x27;Beheren&#x27; zoek je pakketten, zie je versie en MB-grootte, verwijder je een module of wis je alles.</p></div></div>
+      </div>
+
+      <h3 class="subhead">Slimme Routing &amp; Quotumregels</h3>
+      <div class="table-wrap"><table><thead><tr><th>Pakkettype</th><th>Voorbeelden</th><th>Hoe SuperCode dit Verwerkt</th><th>Netwerk / Quotum</th></tr></thead><tbody><tr><td><strong>Pure-Python PyPI-pakketten</strong></td><td>requests, rich, flask, beautifulsoup4, pyyaml, colorama</td><td>Direct geïnstalleerd in de lokale Python-sandbox</td><td>Internet eenmalig; daarna offline</td></tr><tr><td><strong>Gecachete Pakketten</strong></td><td>Bibliotheken al aanwezig in sandbox</td><td>Direct herkend zonder opnieuw downloaden</td><td>0 quotum verbruikt</td></tr><tr><td><strong>Lokale Wheels (.whl)</strong></td><td>Pure-Python `.whl`-bestanden op je toestel</td><td>Direct vanuit opslag uitgepakt in sandbox</td><td>100% Offline · 0 data</td></tr><tr><td><strong>Zware Data Science / C-pakketten</strong></td><td>numpy, pandas, scipy, matplotlib, scikit-learn, torch</td><td>Draaien automatisch via de ingebouwde Edge WASM / Cloud-engine zonder extra opslag</td><td>Auto-routing · geen opslagbelasting</td></tr></tbody></table></div>
+
+      <div class="callout">
+        <div class="callout__title">Pro-tip: Auto-PIP bij Ontbrekende Modules</div>
+        <p>Start je een script met een ontbrekende pure-Python-bibliotheek, dan herkent Auto-PIP deze, installeert het pakket en herstart de console automatisch.</p>
+      </div>
+    </section>
+
+    <!-- CHAPTER 8: BEGINNER FAQ -->
     <section class="chapter" id="faq">
       <div class="chapter__head">
-        <div class="chapter__tag">06 · FAQ &amp; TROUBLESHOOTING</div>
+        <div class="chapter__tag">08 · FAQ &amp; TROUBLESHOOTING</div>
         <h2>6. Veelgestelde Vragen (FAQ)</h2>
       </div>
       <div class="faq-list">
@@ -734,6 +794,8 @@ details.faq p { margin-top: 10px; font-size: 0.90rem; color: var(--fg-2); line-h
         <details class="faq"><summary>Waarom vraagt de app &#x27;Toegang tot alle bestanden&#x27;?</summary><p>Zodat projecten met meerdere bestanden, C++/Java-headers en Git werken zonder telkens systeemvensters te openen.</p></details>
         <details class="faq"><summary>Waar worden geëxporteerde APK&#x27;s opgeslagen?</summary><p>Direct in de standaard Downloads-map van je telefoon.</p></details>
         <details class="faq"><summary>SFTP krijgt een time-out — wat controleren?</summary><p>Controleer of poort 22 openstaat in de firewall, het IP geen spaties bevat en SSH je aanmeldmethode toestaat.</p></details>
+        <details class="faq"><summary>Verwijdert Opslag Opschonen mijn code of PRO-abonnement?</summary><p>Nooit. Alleen ongebruikte optionele compilerpakketten worden verwijderd. Broncode, versleutelde API-sleutels en PRO blijven 100% veilig.</p></details>
+        <details class="faq"><summary>Waarom draaien numpy, pandas en matplotlib via Edge WASM / Cloud?</summary><p>Zware C/Fortran-bibliotheken nemen 500 MB tot 2 GB in op Android. SuperCode biedt ze voorgeïnstalleerd via Edge WASM en de cloud zodat je direct kunt rekenen en plotten.</p></details>
       </div>
     </section>
   </main>

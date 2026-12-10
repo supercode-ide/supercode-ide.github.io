@@ -65,7 +65,7 @@
   "description": "初心者でも迷わず使えるSuperCode IDE公式マニュアル：無料AI APIキー設定、5言語120FPS 3Dステージ、オフラインAPK生成、ビジュアルGit、FTP/SFTP/FTPS接続手順を詳しく解説。",
   "inLanguage": "ja",
   "url": "https://supercodeide.app/ja/guide/",
-  "dateModified": "2026-12-08",
+  "dateModified": "2026-12-10",
   "author": {
     "@type": "Organization",
     "name": "Phoenix Global Studios",
@@ -454,6 +454,8 @@ details.faq p { margin-top: 10px; font-size: 0.90rem; color: var(--fg-2); line-h
       <a class="nav-pill" href="#export-apk">📦 APK書き出し</a>
       <a class="nav-pill" href="#git-workflow">🌿 Git管理</a>
       <a class="nav-pill" href="#ftp-sftp">🌐 FTP / SFTP</a>
+      <a class="nav-pill" href="#storage-cleaner">🧹 ストレージ最適化</a>
+      <a class="nav-pill" href="#pip-manager">🐍 PIP パッケージ管理</a>
       <a class="nav-pill" href="#faq">❓ よくある質問</a>
     </div>
   </nav>
@@ -469,6 +471,8 @@ details.faq p { margin-top: 10px; font-size: 0.90rem; color: var(--fg-2); line-h
         <a class="qcard" href="#export-apk"><div class="qcard__ico">📦</div><div class="qcard__title">オフラインAPK作成</div><div class="qcard__desc">スマホだけで署名済みAndroid APKを直接ビルドしてインストール。</div></a>
         <a class="qcard" href="#git-workflow"><div class="qcard__ico">🌿</div><div class="qcard__title">ビジュアルGit</div><div class="qcard__desc">GitHubのクローン、差分確認、コミット、プッシュを直感操作。</div></a>
         <a class="qcard" href="#ftp-sftp"><div class="qcard__ico">🌐</div><div class="qcard__title">FTP / SFTP / FTPS</div><div class="qcard__desc">クラウドサーバーに直接接続し、保存と同時に自動同期。</div></a>
+        <a class="qcard" href="#storage-cleaner"><div class="qcard__ico">🧹</div><div class="qcard__title">ストレージ最適化マネージャー</div><div class="qcard__desc">5つの言語特化モードで不要なコンパイラを安全削除。ソースコードは100%保護。</div></a>
+        <a class="qcard" href="#pip-manager"><div class="qcard__ico">🐍</div><div class="qcard__title">Python PIP マネージャー</div><div class="qcard__desc">PyPI オンライン導入・requirements.txt 一括導入・オフライン .whl に対応。</div></a>
       </div>
     </section>
 
@@ -721,10 +725,66 @@ details.faq p { margin-top: 10px; font-size: 0.90rem; color: var(--fg-2); line-h
       </div>
     </section>
 
-    <!-- CHAPTER 6: BEGINNER FAQ -->
+    <!-- CHAPTER 6: STORAGE SLIMMING MANAGER -->
+    <section class="chapter" id="storage-cleaner">
+      <div class="chapter__head">
+        <div class="chapter__tag">06 · STORAGE SLIMMING MANAGER</div>
+        <h2>6. ストレージ最適化マネージャー（ワンタップ容量解放ガイド）</h2>
+        <p class="chapter__lead">SuperCode には Python・Java・C/C++（LLVM）・Kotlin の本格的なオフラインコンパイラが内蔵されています。端末容量を節約したい場合、使わない言語パックだけを安全に削除できます。</p>
+      </div>
+
+      <div class="callout callout--green">
+        <div class="callout__title">100% データ保護：コードも PRO 権利も消えません</div>
+        <p>削除されるのは未使用のローカルコンパイラ環境のみです。プロジェクトのソースコード、暗号化された AI API キー、カスタム設定、PRO サブスクリプション情報は一切削除されず、削除した言語パックも後から再取得できます。</p>
+      </div>
+
+      <h3 class="subhead">5つの最適化モード比較</h3>
+      <div class="table-wrap"><table><thead><tr><th>モード</th><th>残る環境</th><th>解放されるデータ</th><th>おすすめの用途</th></tr></thead><tbody><tr><td><strong>ウルトラライトモード</strong></td><td>7つの軽量エンジン＋エディタ＋Webプレビュー</td><td>大型ローカル Python/Java/C++/Kotlin コンパイラ</td><td>容量を最大限に空けたい端末・Web/クラウド中心の開発</td></tr><tr><td><strong>Python 特化モード</strong></td><td>Python 3 実行環境＋PIP パッケージ＋Edge WASM</td><td>未使用の Java SDK・C++ LLVM・Kotlin パック</td><td>Python 学習・自動化スクリプト作成</td></tr><tr><td><strong>Java 特化モード</strong></td><td>Java SDK＋ローカル Android DEX ビルド環境</td><td>未使用の Python・C++ LLVM・その他キャッシュ</td><td>Java 学習・Android Java APK 書き出し</td></tr><tr><td><strong>C/C++ 特化モード</strong></td><td>ネイティブ LLVM/Clang コンパイラ一式</td><td>未使用の Python・Java・Kotlin ランタイム</td><td>競技プログラミング・C/C++・3D 開発</td></tr><tr><td><strong>Kotlin 特化モード</strong></td><td>Kotlin 2.2＋コルーチン＋共有 Android SDK</td><td>未使用の Python・C++ キャッシュ</td><td>モダン Kotlin 開発・Kotlin APK 書き出し</td></tr></tbody></table></div>
+
+      <h3 class="subhead">4ステップで容量を解放する手順</h3>
+      <div class="steps">
+        <div class="step"><div class="step__num">01</div><div class="step__body"><h3>最適化マネージャーを開く</h3><p>右上の設定（歯車）を開き、「ストレージとファイル権限」内の「ストレージ最適化マネージャー」をタップします。</p></div></div>
+        <div class="step"><div class="step__num">02</div><div class="step__body"><h3>4色ストレージバーを確認</h3><p>上部の色分けバーで Python・Java・C/C++・Kotlin が占める MB 数と解放可能な容量を一目で確認できます。</p></div></div>
+        <div class="step"><div class="step__num">03</div><div class="step__body"><h3>好みのモードを選択</h3><p>5つのモードカードから使いたい環境（例：Python のみ使うなら「Python 特化」）を選ぶと、解放見込み容量が即座に更新されます。</p></div></div>
+        <div class="step"><div class="step__num">04</div><div class="step__body"><h3>実行して自動再起動</h3><p>「🚀 最適化を実行」をタップして確認すると、開いているタブを安全に閉じた上でクリーンアップを行い、自動で軽快に再起動します。</p></div></div>
+      </div>
+
+      <div class="callout callout--sky">
+        <div class="callout__title">「環境ロック警告」が表示された場合</div>
+        <p>コンパイル直後は Android カーネルがライブラリを一時保持している場合があります。端末の「設定 → アプリ → SuperCode IDE → 強制停止」（または端末の再起動）後に再実行すると完全に解放できます。</p>
+      </div>
+    </section>
+
+    <!-- CHAPTER 7: PYTHON PIP PACKAGE MANAGER -->
+    <section class="chapter" id="pip-manager">
+      <div class="chapter__head">
+        <div class="chapter__tag">07 · PYTHON PIP MANAGER</div>
+        <h2>7. Python PIP パッケージ管理システム（PyPI ＆ オフライン .whl）</h2>
+        <p class="chapter__lead">コマンドを暗記しなくても大丈夫。ビジュアル PIP マネージャーから、PyPI オンライン導入・requirements.txt 一括導入・オフライン .whl 導入まで数タップで完結します。</p>
+      </div>
+
+      <h3 class="subhead">5ステップで Python パッケージを導入・管理</h3>
+      <div class="steps">
+        <div class="step"><div class="step__num">01</div><div class="step__body"><h3>PIP マネージャーを開く</h3><p>Python（.py）ファイルを開き、コンソールツールバーまたはメニューの「PIP」アイコンをタップします。</p></div></div>
+        <div class="step"><div class="step__num">02</div><div class="step__body"><h3>パッケージ名を入力または人気チップを選択</h3><p>「インストール」タブに `requests` や `rich`、`flask`、`beautifulsoup4`、`pyyaml` などを入力（または人気チップをタップ）し、「インストール」を押します。ログ領域で進行状況をリアルタイム確認できます。</p></div></div>
+        <div class="step"><div class="step__num">03</div><div class="step__body"><h3>requirements.txt を一括インポート</h3><p>既存プロジェクトを開く際は「requirements.txt」ボタンをタップするだけで、純粋な Python 依存関係をまとめて導入できます。</p></div></div>
+        <div class="step"><div class="step__num">04</div><div class="step__body"><h3>オフラインでローカル .whl を導入</h3><p>通信できない環境では「ローカル (.whl)」から Download や Documents 内の `.whl` ファイルを選び、完全オフラインでサンドボックスに追加できます。</p></div></div>
+        <div class="step"><div class="step__num">05</div><div class="step__body"><h3>検索・容量確認・アンインストール</h3><p>「管理」タブで導入済みパッケージを検索し、バージョンや MB サイズを確認できます。個別削除も「すべて削除」もワンタップです。</p></div></div>
+      </div>
+
+      <h3 class="subhead">スマート自動ルーティングとクォータの仕組み</h3>
+      <div class="table-wrap"><table><thead><tr><th>パッケージ種別</th><th>具体例</th><th>SuperCode の処理</th><th>通信・クォータ</th></tr></thead><tbody><tr><td><strong>純 Python PyPI ライブラリ</strong></td><td>requests, rich, flask, beautifulsoup4, pyyaml, colorama</td><td>ローカル Python サンドボックスへ直接インストール</td><td>初回導入時のみ通信・以後オフライン利用可</td></tr><tr><td><strong>キャッシュ済みパッケージ</strong></td><td>すでにサンドボックス内にあるライブラリ</td><td>即座に検出して再ダウンロードをスキップ</td><td>クォータ消費 0</td></tr><tr><td><strong>ローカル .whl ファイル</strong></td><td>端末に保存済みの純 Python `.whl` パッケージ</td><td>端末ストレージから直接展開してマウント</td><td>100% オフライン・通信量 0</td></tr><tr><td><strong>大型データ科学・C 拡張</strong></td><td>numpy, pandas, scipy, matplotlib, scikit-learn, torch</td><td>端末肥大化を防ぐため内蔵 Edge WASM / クラウド科学エンジンで自動実行</td><td>自動ルーティング・容量圧迫ゼロ</td></tr></tbody></table></div>
+
+      <div class="callout">
+        <div class="callout__title">便利機能：Auto-PIP 自動補完</div>
+        <p>未導入の純 Python ライブラリを import したまま実行しても、Auto-PIP が不足モジュールを検知してインストールし、コンソールを自動再起動してそのまま実行してくれます。</p>
+      </div>
+    </section>
+
+    <!-- CHAPTER 8: BEGINNER FAQ -->
     <section class="chapter" id="faq">
       <div class="chapter__head">
-        <div class="chapter__tag">06 · FAQ &amp; TROUBLESHOOTING</div>
+        <div class="chapter__tag">08 · FAQ &amp; TROUBLESHOOTING</div>
         <h2>6. よくある質問 (FAQ)</h2>
       </div>
       <div class="faq-list">
@@ -734,6 +794,8 @@ details.faq p { margin-top: 10px; font-size: 0.90rem; color: var(--fg-2); line-h
         <details class="faq"><summary>「すべてのファイルへのアクセス」権限が必要な理由は？</summary><p>複数ファイル構成のC++/Java/KotlinプロジェクトやGitリポジトリを、毎回システムピッカーを開かず快適に扱うためです。</p></details>
         <details class="faq"><summary>書き出したAPKはどこに保存されますか？</summary><p>端末標準の「Downloads」フォルダに保存され、完了画面のボタンからすぐ開けます。</p></details>
         <details class="faq"><summary>SFTP接続がタイムアウトします</summary><p>サーバーのファイアウォールで22番ポートが開いているか、IPアドレスに空白が混じっていないか、sshd_configの認証設定を確認してください。</p></details>
+        <details class="faq"><summary>ストレージ最適化を使うとソースコードや PRO 契約が消えますか？</summary><p>いいえ、絶対に消えません。削除対象は未使用のローカルコンパイラ環境のみで、コードファイル・暗号化 AI キー・PRO サブスクリプションは完全に保護されます。</p></details>
+        <details class="faq"><summary>なぜ numpy や pandas は Edge WASM / クラウドで実行されるのですか？</summary><p>C/Fortran 系の大型データ科学ライブラリは Android ローカルで 500MB〜2GB 消費するためです。内蔵の Edge WASM とクラウド科学環境を使うことで、容量を増やさず即座に計算・グラフ描画が可能です。</p></details>
       </div>
     </section>
   </main>

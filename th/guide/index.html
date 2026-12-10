@@ -65,7 +65,7 @@
   "description": "คู่มือทีละขั้นตอนสำหรับมือใหม่ใน SuperCode IDE บน Android: ตั้งค่า API Key AI ฟรีใน 60 วิ, เวที 3D 120 FPS 5 ภาษา, สร้าง APK ออฟไลน์ไม่ใช้คอม, Git แบบภาพ และ FTP/SFTP/FTPS",
   "inLanguage": "th",
   "url": "https://supercodeide.app/th/guide/",
-  "dateModified": "2026-12-08",
+  "dateModified": "2026-12-10",
   "author": {
     "@type": "Organization",
     "name": "Phoenix Global Studios",
@@ -454,6 +454,8 @@ details.faq p { margin-top: 10px; font-size: 0.90rem; color: var(--fg-2); line-h
       <a class="nav-pill" href="#export-apk">📦 ส่งออก APK</a>
       <a class="nav-pill" href="#git-workflow">🌿 Git</a>
       <a class="nav-pill" href="#ftp-sftp">🌐 FTP / SFTP</a>
+      <a class="nav-pill" href="#storage-cleaner">🧹 ล้างพื้นที่จัดเก็บ</a>
+      <a class="nav-pill" href="#pip-manager">🐍 จัดการแพ็กเกจ PIP</a>
       <a class="nav-pill" href="#faq">❓ คำถามพบบ่อย</a>
     </div>
   </nav>
@@ -469,6 +471,8 @@ details.faq p { margin-top: 10px; font-size: 0.90rem; color: var(--fg-2); line-h
         <a class="qcard" href="#export-apk"><div class="qcard__ico">📦</div><div class="qcard__title">ส่งออก APK ออฟไลน์</div><div class="qcard__desc">คอมไพล์และเซ็นชื่อแอป Android .apk บนมือถือโดยไม่ต้องใช้ PC</div></a>
         <a class="qcard" href="#git-workflow"><div class="qcard__ico">🌿</div><div class="qcard__title">Git แบบภาพ</div><div class="qcard__desc">Clone GitHub, ดูความต่าง, Commit, Push, Pull และย้อนดูประวัติ</div></a>
         <a class="qcard" href="#ftp-sftp"><div class="qcard__ico">🌐</div><div class="qcard__title">FTP / SFTP / FTPS</div><div class="qcard__desc">เชื่อมต่อ VPS/โฮสติ้ง แก้โค้ดสดและซิงก์อัตโนมัติเมื่อบันทึก</div></a>
+        <a class="qcard" href="#storage-cleaner"><div class="qcard__ico">🧹</div><div class="qcard__title">ผู้จัดการล้างพื้นที่</div><div class="qcard__desc">คืนพื้นที่หลายร้อย MB ด้วย 5 โหมดแยกภาษา ปลอดภัย 100% โค้ดไม่หาย</div></a>
+        <a class="qcard" href="#pip-manager"><div class="qcard__ico">🐍</div><div class="qcard__title">ผู้จัดการ Python PIP</div><div class="qcard__desc">ติดตั้งแพ็กเกจจาก PyPI, นำเข้า requirements.txt, ติดตั้ง .whl ออฟไลน์ และจัดการแซนด์บ็อกซ์</div></a>
       </div>
     </section>
 
@@ -721,10 +725,66 @@ details.faq p { margin-top: 10px; font-size: 0.90rem; color: var(--fg-2); line-h
       </div>
     </section>
 
-    <!-- CHAPTER 6: BEGINNER FAQ -->
+    <!-- CHAPTER 6: STORAGE SLIMMING MANAGER -->
+    <section class="chapter" id="storage-cleaner">
+      <div class="chapter__head">
+        <div class="chapter__tag">06 · STORAGE SLIMMING MANAGER</div>
+        <h2>6. ผู้จัดการล้างพื้นที่จัดเก็บ (คืนพื้นที่มือถือในคลิกเดียว)</h2>
+        <p class="chapter__lead">SuperCode มาพร้อมคอมไพเลอร์ออฟไลน์จริงสำหรับ Python, Java, C/C++ (LLVM) และ Kotlin หากพื้นที่เครื่องเหลือน้อยหรือคุณเขียนแค่ภาษาเดียว สามารถลบชุดเครื่องมือที่ไม่ได้ใช้ออกอย่างปลอดภัยในไม่กี่วินาที</p>
+      </div>
+
+      <div class="callout callout--green">
+        <div class="callout__title">รับประกันความปลอดภัย 100% ข้อมูลไม่สูญหาย</div>
+        <p>ระบบล้างพื้นที่จะไม่ลบไฟล์ซอร์สโค้ด ธีม คีย์ AI ที่เข้ารหัส หรือสิทธิ์ PRO ของคุณเด็ดขาด และสามารถดาวน์โหลดชุดภาษาที่ลบไปกลับมาใหม่ได้ทุกเมื่อ</p>
+      </div>
+
+      <h3 class="subhead">เปรียบเทียบ 5 โหมดล้างพื้นที่อัจฉริยะ</h3>
+      <div class="table-wrap"><table><thead><tr><th>โหมด</th><th>สิ่งที่เก็บไว้</th><th>สิ่งที่ลบเพื่อคืนพื้นที่</th><th>เหมาะสำหรับ</th></tr></thead><tbody><tr><td><strong>โหมดบางเบาพิเศษ</strong></td><td>7 เอนจินขนาดเล็ก + ตัวแก้ไขและพรีวิวเว็บ</td><td>คอมไพเลอร์ขนาดใหญ่ Python/Java/C++/Kotlin</td><td>มือถือพื้นที่น้อย หรือเขียนเว็บ/คลาวด์เป็นหลัก</td></tr><tr><td><strong>เน้น Python</strong></td><td>Python 3 เต็มรูปแบบ + แพ็กเกจ PIP + แคช Edge WASM</td><td>Java SDK, C++ LLVM และ Kotlin ที่ไม่ได้ใช้</td><td>เรียน Python, สคริปต์ และระบบอัตโนมัติ</td></tr><tr><td><strong>เน้น Java</strong></td><td>Java SDK และชุดสร้าง Android DEX ในเครื่อง</td><td>แคชของ Python, C++ LLVM และภาษาอื่น</td><td>อัลกอริทึม Java และส่งออก APK Java</td></tr><tr><td><strong>เน้น C/C++</strong></td><td>คอมไพเลอร์ LLVM/Clang C/C++ ในเครื่อง</td><td>ข้อมูล Python, Java และ Kotlin ที่ไม่ได้ใช้</td><td>แข่งเขียนโปรแกรม, C/C++ และ 3D</td></tr><tr><td><strong>เน้น Kotlin</strong></td><td>Kotlin 2.2 + Coroutines และ Android SDK</td><td>แคชของ Python และ C++ ที่ไม่ได้ใช้</td><td>พัฒนา Kotlin สมัยใหม่ และส่งออก APK Kotlin</td></tr></tbody></table></div>
+
+      <h3 class="subhead">4 ขั้นตอนง่ายๆ ในการคืนพื้นที่</h3>
+      <div class="steps">
+        <div class="step"><div class="step__num">01</div><div class="step__body"><h3>เปิดผู้จัดการล้างพื้นที่</h3><p>แตะไอคอนตั้งค่า (รูปเฟือง) มุมขวาบน เลื่อนไปที่หัวข้อ &#x27;พื้นที่จัดเก็บและสิทธิ์ไฟล์&#x27; แล้วแตะ &#x27;ผู้จัดการล้างพื้นที่&#x27;</p></div></div>
+        <div class="step"><div class="step__num">02</div><div class="step__body"><h3>ดูแถบพื้นที่ 4 สี</h3><p>ด้านบนจะแสดงจำนวน MB ที่ Python, Java, C/C++ และ Kotlin ใช้งาน พร้อมยอดพื้นที่ที่สามารถคืนได้</p></div></div>
+        <div class="step"><div class="step__num">03</div><div class="step__body"><h3>เลือกโหมดที่ต้องการ</h3><p>แตะการ์ด 1 ใน 5 โหมด (เช่น &#x27;เน้น Python&#x27; หรือ &#x27;บางเบาพิเศษ&#x27;) ระบบจะคำนวณพื้นที่คืนให้ทันที</p></div></div>
+        <div class="step"><div class="step__num">04</div><div class="step__body"><h3>ยืนยันและรอรีสตาร์ตอัตโนมัติ</h3><p>แตะ &#x27;ยืนยันและล้างพื้นที่&#x27; SuperCode จะปิดแท็บอย่างปลอดภัย ลบแคชส่วนเกิน และรีสตาร์ตใหม่อย่างลื่นไหล</p></div></div>
+      </div>
+
+      <div class="callout callout--sky">
+        <div class="callout__title">เคล็ดลับ: หากพบคำเตือน &#x27;สภาพแวดล้อมถูกล็อก&#x27;</div>
+        <p>บางครั้ง Android ยังเก็บไลบรารีไว้ใน RAM หลังคอมไพล์ ให้ไปที่ ตั้งค่าเครื่อง → แอป → SuperCode IDE → บังคับหยุด (หรือรีสตาร์ตเครื่อง) แล้วกลับมาล้างพื้นที่อีกครั้ง</p>
+      </div>
+    </section>
+
+    <!-- CHAPTER 7: PYTHON PIP PACKAGE MANAGER -->
+    <section class="chapter" id="pip-manager">
+      <div class="chapter__head">
+        <div class="chapter__tag">07 · PYTHON PIP MANAGER</div>
+        <h2>7. ระบบจัดการแพ็กเกจ Python PIP (PyPI และ .whl ออฟไลน์)</h2>
+        <p class="chapter__lead">ติดตั้งไลบรารี Python จริงลงในแซนด์บ็อกซ์ของ SuperCode ได้ง่ายๆ ทั้งออนไลน์จาก PyPI, นำเข้า requirements.txt หรือติดตั้งไฟล์ .whl แบบออฟไลน์ 100%</p>
+      </div>
+
+      <h3 class="subhead">5 ขั้นตอนติดตั้งและจัดการแพ็กเกจ Python</h3>
+      <div class="steps">
+        <div class="step"><div class="step__num">01</div><div class="step__body"><h3>เปิดผู้จัดการ PIP</h3><p>เปิดไฟล์ .py หรือแผงรัน Python แล้วแตะไอคอน &#x27;PIP&#x27; บนแถบเครื่องมือคอนโซลหรือเมนู</p></div></div>
+        <div class="step"><div class="step__num">02</div><div class="step__body"><h3>ติดตั้งจาก PyPI หรือปุ่มยอดนิยม</h3><p>ในแท็บ &#x27;ติดตั้ง&#x27; พิมพ์ชื่อแพ็กเกจ (เช่น `requests`, `rich`, `beautifulsoup4`, `pyyaml`, `flask`, `colorama`) หรือแตะชิปยอดนิยมแล้วกด &#x27;ติดตั้ง&#x27;</p></div></div>
+        <div class="step"><div class="step__num">03</div><div class="step__body"><h3>นำเข้า requirements.txt ในคลิกเดียว</h3><p>มีโปรเจกต์อยู่แล้ว? แตะปุ่ม &#x27;requirements.txt&#x27; เพื่อสแกนและติดตั้งไลบรารี Python ล้วนทั้งหมดในครั้งเดียว</p></div></div>
+        <div class="step"><div class="step__num">04</div><div class="step__body"><h3>ติดตั้งไฟล์ .whl ในเครื่องแบบออฟไลน์</h3><p>ไม่มีอินเทอร์เน็ต? แตะ &#x27;ในเครื่อง (.whl)&#x27; เพื่อเลือกไฟล์ `.whl` จากโฟลเดอร์ Download หรือ Documents แล้วติดตั้งแบบออฟไลน์ 100%</p></div></div>
+        <div class="step"><div class="step__num">05</div><div class="step__body"><h3>ค้นหา ดูขนาด และถอนการติดตั้ง</h3><p>สลับไปแท็บ &#x27;จัดการ&#x27; เพื่อค้นหาแพ็กเกจที่ติดตั้งไว้ ดูเวอร์ชันและขนาด MB ลบทีละตัว หรือแตะ &#x27;ล้างทั้งหมด&#x27;</p></div></div>
+      </div>
+
+      <h3 class="subhead">กฎการเลือกเส้นทางอัจฉริยะและโควตา</h3>
+      <div class="table-wrap"><table><thead><tr><th>ประเภทแพ็กเกจ</th><th>ตัวอย่าง</th><th>การทำงานของ SuperCode</th><th>เครือข่าย / โควตา</th></tr></thead><tbody><tr><td><strong>ไลบรารี PyPI แบบ Python ล้วน</strong></td><td>requests, rich, flask, beautifulsoup4, pyyaml, colorama</td><td>ดาวน์โหลดและติดตั้งลงแซนด์บ็อกซ์ Python ในเครื่อง</td><td>ใช้เน็ตตอนติดตั้ง จากนั้นใช้ออฟไลน์ได้ตลอด</td></tr><tr><td><strong>แพ็กเกจที่มีแคชแล้ว</strong></td><td>ไลบรารีที่ติดตั้งอยู่ในแซนด์บ็อกซ์แล้ว</td><td>ตรวจพบทันที ไม่ต้องดาวน์โหลดซ้ำ</td><td>ใช้โควตา 0</td></tr><tr><td><strong>ไฟล์ออฟไลน์ (.whl)</strong></td><td>ไฟล์ `.whl` แบบ Python ล้วนในเครื่อง</td><td>แตกไฟล์จากที่เก็บข้อมูลลงแซนด์บ็อกซ์โดยตรง</td><td>ออฟไลน์ 100% · ไม่เสียเน็ต</td></tr><tr><td><strong>แพ็กเกจวิทยาการข้อมูล / C ขนาดใหญ่</strong></td><td>numpy, pandas, scipy, matplotlib, scikit-learn, torch</td><td>รันอัตโนมัติผ่านเอนจิน Edge WASM / คลาวด์ในตัวเพื่อไม่ให้เครื่องเต็ม</td><td>จัดเส้นทางอัตโนมัติ · เครื่องไม่หนัก</td></tr></tbody></table></div>
+
+      <div class="callout">
+        <div class="callout__title">เคล็ดลับโปร: Auto-PIP ติดตั้งให้อัตโนมัติ</div>
+        <p>เมื่อรันโค้ดที่ import ไลบรารี Python ล้วนที่ยังไม่ได้ติดตั้ง Auto-PIP จะตรวจจับ ติดตั้งให้ และรีสตาร์ตคอนโซลเพื่อรันต่อทันที</p>
+      </div>
+    </section>
+
+    <!-- CHAPTER 8: BEGINNER FAQ -->
     <section class="chapter" id="faq">
       <div class="chapter__head">
-        <div class="chapter__tag">06 · FAQ &amp; TROUBLESHOOTING</div>
+        <div class="chapter__tag">08 · FAQ &amp; TROUBLESHOOTING</div>
         <h2>6. คำถามที่พบบ่อย (FAQ)</h2>
       </div>
       <div class="faq-list">
@@ -734,6 +794,8 @@ details.faq p { margin-top: 10px; font-size: 0.90rem; color: var(--fg-2); line-h
         <details class="faq"><summary>ทำไมต้องขอสิทธิ์เข้าถึงไฟล์ทั้งหมด?</summary><p>เพื่อให้คอมไพล์โปรเจกต์หลายไฟล์, เฮดเดอร์ C++/Java และใช้ Git ได้ลื่นไหลโดยไม่เด้งหน้าต่างเลือกไฟล์ซ้ำๆ</p></details>
         <details class="faq"><summary>ไฟล์ APK ที่ส่งออกเก็บไว้ที่ไหน?</summary><p>อยู่ในโฟลเดอร์ Downloads มาตรฐานของเครื่อง Android คุณ</p></details>
         <details class="faq"><summary>เชื่อมต่อ SFTP หมดเวลา (Timeout) แก้อย่างไร?</summary><p>ตรวจดูว่าไฟร์วอลล์เปิดพอร์ต 22 แล้ว ไม่มีเว้นวรรคใน IP และ SSH อนุญาตวิธีเข้าสู่ระบบของคุณ</p></details>
+        <details class="faq"><summary>ผู้จัดการล้างพื้นที่จะลบโค้ดหรือสิทธิ์ PRO ของฉันหรือไม่?</summary><p>ไม่มีทางลบเด็ดขาด ระบบลบเฉพาะชุดคอมไพเลอร์เสริมที่ไม่ได้ใช้ ไฟล์โค้ด คีย์ AI ที่เข้ารหัส และสิทธิ์ PRO ปลอดภัย 100%</p></details>
+        <details class="faq"><summary>ทำไม numpy, pandas และ matplotlib ถึงรันผ่าน Edge WASM / คลาวด์?</summary><p>ไลบรารีวิทยาศาสตร์ C/Fortran บน Android ใช้พื้นที่มากถึง 500 MB–2 GB SuperCode จึงเตรียมไว้ให้พร้อมใน Edge WASM และคลาวด์เพื่อให้ใช้งานได้ทันทีโดยไม่เปลืองพื้นที่เครื่อง</p></details>
       </div>
     </section>
   </main>

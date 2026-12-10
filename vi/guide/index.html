@@ -65,7 +65,7 @@
   "description": "Cẩm nang từng bước cho người mới dùng SuperCode IDE trên Android: lấy AI API Key miễn phí trong 60 giây, Sân khấu 3D 120 FPS 5 ngôn ngữ, xuất APK offline không cần PC, Git trực quan & FTP/SFTP/FTPS.",
   "inLanguage": "vi",
   "url": "https://supercodeide.app/vi/guide/",
-  "dateModified": "2026-12-08",
+  "dateModified": "2026-12-10",
   "author": {
     "@type": "Organization",
     "name": "Phoenix Global Studios",
@@ -454,6 +454,8 @@ details.faq p { margin-top: 10px; font-size: 0.90rem; color: var(--fg-2); line-h
       <a class="nav-pill" href="#export-apk">📦 Xuất APK</a>
       <a class="nav-pill" href="#git-workflow">🌿 Git Trực Quan</a>
       <a class="nav-pill" href="#ftp-sftp">🌐 FTP / SFTP</a>
+      <a class="nav-pill" href="#storage-cleaner">🧹 Dọn dẹp bộ nhớ</a>
+      <a class="nav-pill" href="#pip-manager">🐍 Quản lý PIP</a>
       <a class="nav-pill" href="#faq">❓ Hỏi Đáp</a>
     </div>
   </nav>
@@ -469,6 +471,8 @@ details.faq p { margin-top: 10px; font-size: 0.90rem; color: var(--fg-2); line-h
         <a class="qcard" href="#export-apk"><div class="qcard__ico">📦</div><div class="qcard__title">Xuất APK Offline</div><div class="qcard__desc">Biên dịch &amp; ký số file .apk Android ngay trên điện thoại không cần PC.</div></a>
         <a class="qcard" href="#git-workflow"><div class="qcard__ico">🌿</div><div class="qcard__title">Git Trực Quan</div><div class="qcard__desc">Clone GitHub, xem thay đổi, Commit, Push, Pull và lịch sử.</div></a>
         <a class="qcard" href="#ftp-sftp"><div class="qcard__ico">🌐</div><div class="qcard__title">FTP / SFTP / FTPS</div><div class="qcard__desc">Kết nối VPS/hosting, sửa code trực tiếp và đồng bộ ngay khi lưu.</div></a>
+        <a class="qcard" href="#storage-cleaner"><div class="qcard__ico">🧹</div><div class="qcard__title">Trình Dọn Dẹp Bộ Nhớ</div><div class="qcard__desc">Giải phóng hàng trăm MB với 5 chế độ theo ngôn ngữ — an toàn 100%, không mất mã.</div></a>
+        <a class="qcard" href="#pip-manager"><div class="qcard__ico">🐍</div><div class="qcard__title">Trình Quản Lý PIP Python</div><div class="qcard__desc">Cài gói từ PyPI, nhập requirements.txt, cài file .whl ngoại tuyến và quản lý sandbox.</div></a>
       </div>
     </section>
 
@@ -721,10 +725,66 @@ details.faq p { margin-top: 10px; font-size: 0.90rem; color: var(--fg-2); line-h
       </div>
     </section>
 
-    <!-- CHAPTER 6: BEGINNER FAQ -->
+    <!-- CHAPTER 6: STORAGE SLIMMING MANAGER -->
+    <section class="chapter" id="storage-cleaner">
+      <div class="chapter__head">
+        <div class="chapter__tag">06 · STORAGE SLIMMING MANAGER</div>
+        <h2>6. Trình Dọn Dẹp Bộ Nhớ (Giải Phóng Dung Lượng 1 Chạm)</h2>
+        <p class="chapter__lead">SuperCode tích hợp sẵn trình biên dịch ngoại tuyến thật cho Python, Java, C/C++ (LLVM) và Kotlin. Nếu máy sắp đầy bộ nhớ hoặc bạn chỉ dùng 1 ngôn ngữ, hãy gỡ an toàn các gói không dùng trong vài giây.</p>
+      </div>
+
+      <div class="callout callout--green">
+        <div class="callout__title">Cam Kết 100% Không Mất Dữ Liệu</div>
+        <p>Trình dọn dẹp KHÔNG BAO GIỜ xóa mã nguồn dự án, giao diện, khóa AI API mã hóa hay gói PRO của bạn. Các gói trình biên dịch đã xóa có thể tải lại bất cứ lúc nào.</p>
+      </div>
+
+      <h3 class="subhead">So Sánh 5 Chế Độ Dọn Dẹp Thông Minh</h3>
+      <div class="table-wrap"><table><thead><tr><th>Chế độ</th><th>Giữ lại</th><th>Giải phóng</th><th>Phù hợp nhất</th></tr></thead><tbody><tr><td><strong>Chế độ Siêu Nhẹ</strong></td><td>7 công cụ nhẹ + trình soạn thảo &amp; xem trước Web</td><td>Các gói biên dịch nặng Python/Java/C++/Kotlin</td><td>Máy dung lượng thấp hoặc lập trình Web/đám mây</td></tr><tr><td><strong>Chuyên Python</strong></td><td>Python 3 đầy đủ + gói PIP + bộ đệm Edge WASM</td><td>Java SDK, C++ LLVM &amp; Kotlin không dùng</td><td>Học Python, viết script &amp; tự động hóa</td></tr><tr><td><strong>Chuyên Java</strong></td><td>Java SDK đầy đủ &amp; bộ biên dịch Android DEX</td><td>Bộ đệm Python, C++ LLVM và ngôn ngữ khác</td><td>Thuật toán Java &amp; xuất APK Java</td></tr><tr><td><strong>Chuyên C/C++</strong></td><td>Bộ biên dịch gốc LLVM/Clang C/C++</td><td>Dữ liệu Python, Java &amp; Kotlin không dùng</td><td>Lập trình thi đấu, C/C++ &amp; 3D gốc</td></tr><tr><td><strong>Chuyên Kotlin</strong></td><td>Kotlin 2.2 + Coroutines &amp; Android SDK chung</td><td>Bộ đệm Python &amp; C++ không dùng</td><td>Phát triển Kotlin hiện đại &amp; xuất APK Kotlin</td></tr></tbody></table></div>
+
+      <h3 class="subhead">4 Bước Giải Phóng Bộ Nhớ Dễ Hiểu</h3>
+      <div class="steps">
+        <div class="step"><div class="step__num">01</div><div class="step__body"><h3>Mở Trình Dọn Dẹp Bộ Nhớ</h3><p>Chạm biểu tượng Cài đặt (bánh răng) ở góc trên phải, cuộn đến mục &#x27;Lưu trữ &amp; Quyền tệp&#x27; và chọn &#x27;Trình dọn dẹp bộ nhớ&#x27;.</p></div></div>
+        <div class="step"><div class="step__num">02</div><div class="step__body"><h3>Xem Thanh Dung Lượng 4 Màu</h3><p>Ở đầu bảng, xem ngay Python, Java, C/C++ và Kotlin đang chiếm bao nhiêu MB và có thể giải phóng bao nhiêu.</p></div></div>
+        <div class="step"><div class="step__num">03</div><div class="step__body"><h3>Chọn Chế Độ Phù Hợp</h3><p>Chạm một trong 5 thẻ chế độ (ví dụ &#x27;Chuyên Python&#x27; hoặc &#x27;Siêu Nhẹ&#x27;). Dung lượng dự kiến giải phóng cập nhật ngay lập tức.</p></div></div>
+        <div class="step"><div class="step__num">04</div><div class="step__body"><h3>Xác Nhận &amp; Tự Động Khởi Động Lại</h3><p>Chạm &#x27;Xác nhận &amp; Dọn dẹp&#x27;. SuperCode đóng an toàn các tab đang mở, dọn bộ đệm thừa và tự khởi động lại nhẹ nhàng.</p></div></div>
+      </div>
+
+      <div class="callout callout--sky">
+        <div class="callout__title">Mẹo: Khi Gặp Cảnh Báo &#x27;Môi Trường Đang Bị Khóa&#x27;</div>
+        <p>Đôi khi Android giữ thư viện gốc trong RAM sau khi biên dịch. Vào Cài đặt điện thoại → Ứng dụng → SuperCode IDE → Buộc dừng (hoặc khởi động lại máy), rồi chạy dọn dẹp lại.</p>
+      </div>
+    </section>
+
+    <!-- CHAPTER 7: PYTHON PIP PACKAGE MANAGER -->
+    <section class="chapter" id="pip-manager">
+      <div class="chapter__head">
+        <div class="chapter__tag">07 · PYTHON PIP MANAGER</div>
+        <h2>7. Trình Quản Lý Gói PIP Python (PyPI &amp; .whl Ngoại Tuyến)</h2>
+        <p class="chapter__lead">Cài đặt thư viện Python thật vào sandbox cục bộ của SuperCode qua PyPI trực tuyến, nhập hàng loạt từ requirements.txt hoặc file .whl 100% ngoại tuyến.</p>
+      </div>
+
+      <h3 class="subhead">5 Bước Cài Đặt &amp; Quản Lý Gói Python</h3>
+      <div class="steps">
+        <div class="step"><div class="step__num">01</div><div class="step__body"><h3>Mở Trình Quản Lý PIP</h3><p>Mở tệp .py bất kỳ hoặc bảng chạy Python, sau đó chạm biểu tượng &#x27;PIP&#x27; trên thanh bảng điều khiển hoặc menu.</p></div></div>
+        <div class="step"><div class="step__num">02</div><div class="step__body"><h3>Cài từ PyPI hoặc Thẻ Phổ Biến</h3><p>Trong tab &#x27;Cài đặt&#x27;, nhập tên gói (`requests`, `rich`, `beautifulsoup4`, `pyyaml`, `flask`, `colorama`) hoặc chạm thẻ gợi ý phổ biến rồi nhấn CÀI ĐẶT.</p></div></div>
+        <div class="step"><div class="step__num">03</div><div class="step__body"><h3>Nhập Hàng Loạt requirements.txt</h3><p>Với dự án có sẵn, chạm nút &#x27;requirements.txt&#x27; để tự động quét và cài toàn bộ thư viện thuần Python chỉ trong một lượt.</p></div></div>
+        <div class="step"><div class="step__num">04</div><div class="step__body"><h3>Cài Tệp .whl Cục Bộ Ngoại Tuyến</h3><p>Không có mạng? Chạm &#x27;Cục bộ (.whl)&#x27; để chọn tệp `.whl` trong Download hoặc Documents và cài đặt 100% ngoại tuyến.</p></div></div>
+        <div class="step"><div class="step__num">05</div><div class="step__body"><h3>Tìm Kiếm, Xem Dung Lượng &amp; Gỡ Cài Đặt</h3><p>Sang tab &#x27;Quản lý&#x27; để lọc gói đã cài, xem phiên bản và MB chiếm dụng, gỡ từng gói hoặc chạm &#x27;Xóa tất cả&#x27;.</p></div></div>
+      </div>
+
+      <h3 class="subhead">Quy Tắc Định Tuyến Thông Minh &amp; Hạn Mức</h3>
+      <div class="table-wrap"><table><thead><tr><th>Loại gói</th><th>Ví dụ</th><th>Cách SuperCode xử lý</th><th>Mạng / Hạn mức</th></tr></thead><tbody><tr><td><strong>Thư viện PyPI thuần Python</strong></td><td>requests, rich, flask, beautifulsoup4, pyyaml, colorama</td><td>Tải và cài trực tiếp vào sandbox Python cục bộ</td><td>Cần mạng khi cài, sau đó chạy ngoại tuyến</td></tr><tr><td><strong>Gói đã có sẵn bộ đệm</strong></td><td>Thư viện đã tồn tại trong sandbox</td><td>Nhận diện ngay lập tức, không tải lại</td><td>0 hạn mức tiêu tốn</td></tr><tr><td><strong>Gói cục bộ (.whl)</strong></td><td>Tệp `.whl` thuần Python lưu trên điện thoại</td><td>Giải nén trực tiếp từ bộ nhớ máy vào sandbox</td><td>100% Ngoại tuyến · 0 lưu lượng</td></tr><tr><td><strong>Khoa học dữ liệu / Gói C nặng</strong></td><td>numpy, pandas, scipy, matplotlib, scikit-learn, torch</td><td>Tự động chạy bằng động cơ Edge WASM / Đám mây tích hợp giúp app luôn nhẹ</td><td>Tự định tuyến · không phình bộ nhớ</td></tr></tbody></table></div>
+
+      <div class="callout">
+        <div class="callout__title">Mẹo Hay: Auto-PIP Tự Động Bổ Sung</div>
+        <p>Khi bạn chạy mã import thư viện thuần Python chưa cài, Auto-PIP sẽ tự phát hiện, cài đặt vào sandbox và tự khởi động lại bảng điều khiển.</p>
+      </div>
+    </section>
+
+    <!-- CHAPTER 8: BEGINNER FAQ -->
     <section class="chapter" id="faq">
       <div class="chapter__head">
-        <div class="chapter__tag">06 · FAQ &amp; TROUBLESHOOTING</div>
+        <div class="chapter__tag">08 · FAQ &amp; TROUBLESHOOTING</div>
         <h2>6. Câu Hỏi Thường Gặp (FAQ)</h2>
       </div>
       <div class="faq-list">
@@ -734,6 +794,8 @@ details.faq p { margin-top: 10px; font-size: 0.90rem; color: var(--fg-2); line-h
         <details class="faq"><summary>Tại sao cần quyền &#x27;Truy cập tất cả tệp&#x27;?</summary><p>Giúp biên dịch dự án nhiều file, header C++/Java và quản lý Git mượt mà không cần chọn lại file mỗi lần lưu.</p></details>
         <details class="faq"><summary>File APK xuất ra nằm ở đâu?</summary><p>Nằm ngay trong thư mục Downloads mặc định trên máy Android của bạn.</p></details>
         <details class="faq"><summary>Kết nối SFTP bị hết thời gian — kiểm tra gì?</summary><p>Kiểm tra tường lửa đã mở cổng 22 chưa, IP có dư dấu cách không và cấu hình SSH trong sshd_config.</p></details>
+        <details class="faq"><summary>Trình dọn dẹp bộ nhớ có xóa mã nguồn hoặc gói PRO của tôi không?</summary><p>Tuyệt đối không. Chỉ các gói trình biên dịch tùy chọn không dùng mới bị xóa; thư mục mã nguồn, khóa AI mã hóa và gói PRO được bảo vệ hoàn toàn.</p></details>
+        <details class="faq"><summary>Vì sao numpy, pandas, matplotlib được chuyển sang Edge WASM / Đám mây?</summary><p>Các thư viện khoa học C/Fortran chiếm tới 500 MB–2 GB trên Android. SuperCode tích hợp sẵn chúng trong Edge WASM &amp; Đám mây để bạn chạy ngay mà không làm đầy máy.</p></details>
       </div>
     </section>
   </main>

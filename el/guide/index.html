@@ -65,7 +65,7 @@
   "description": "Αναλυτικός οδηγός βήμα-βήμα για αρχάριους στο SuperCode IDE για Android: δωρεάν κλειδιά AI σε 60δ, Σκηνή 3D 120 FPS σε 5 γλώσσες, offline APK χωρίς PC, οπτικό Git & FTP/SFTP/FTPS.",
   "inLanguage": "el",
   "url": "https://supercodeide.app/el/guide/",
-  "dateModified": "2026-12-08",
+  "dateModified": "2026-12-10",
   "author": {
     "@type": "Organization",
     "name": "Phoenix Global Studios",
@@ -454,6 +454,8 @@ details.faq p { margin-top: 10px; font-size: 0.90rem; color: var(--fg-2); line-h
       <a class="nav-pill" href="#export-apk">📦 Εξαγωγή APK</a>
       <a class="nav-pill" href="#git-workflow">🌿 Git</a>
       <a class="nav-pill" href="#ftp-sftp">🌐 FTP / SFTP</a>
+      <a class="nav-pill" href="#storage-cleaner">🧹 Καθαρισμός Χώρου</a>
+      <a class="nav-pill" href="#pip-manager">🐍 Διαχείριση PIP</a>
       <a class="nav-pill" href="#faq">❓ Συχνές Ερωτήσεις</a>
     </div>
   </nav>
@@ -469,6 +471,8 @@ details.faq p { margin-top: 10px; font-size: 0.90rem; color: var(--fg-2); line-h
         <a class="qcard" href="#export-apk"><div class="qcard__ico">📦</div><div class="qcard__title">Offline Εξαγωγή APK</div><div class="qcard__desc">Δημιουργήστε υπογεγραμμένες εφαρμογές Android .apk χωρίς υπολογιστή.</div></a>
         <a class="qcard" href="#git-workflow"><div class="qcard__ico">🌿</div><div class="qcard__title">Οπτικό Git</div><div class="qcard__desc">Κλωνοποίηση GitHub, diffs, commit, push, pull &amp; ιστορικό.</div></a>
         <a class="qcard" href="#ftp-sftp"><div class="qcard__ico">🌐</div><div class="qcard__title">FTP / SFTP / FTPS</div><div class="qcard__desc">Σύνδεση σε VPS/web hosting, ζωντανή επεξεργασία και συγχρονισμός.</div></a>
+        <a class="qcard" href="#storage-cleaner"><div class="qcard__ico">🧹</div><div class="qcard__title">Διαχείριση Καθαρισμού Χώρου</div><div class="qcard__desc">Ελευθερώστε εκατοντάδες MB με 5 λειτουργίες γλώσσας — 100% χωρίς απώλεια κώδικα.</div></a>
+        <a class="qcard" href="#pip-manager"><div class="qcard__ico">🐍</div><div class="qcard__title">Διαχείριση Python PIP</div><div class="qcard__desc">Εγκατάσταση πακέτων PyPI, εισαγωγή requirements.txt, offline .whl και διαχείριση sandbox.</div></a>
       </div>
     </section>
 
@@ -721,10 +725,66 @@ details.faq p { margin-top: 10px; font-size: 0.90rem; color: var(--fg-2); line-h
       </div>
     </section>
 
-    <!-- CHAPTER 6: BEGINNER FAQ -->
+    <!-- CHAPTER 6: STORAGE SLIMMING MANAGER -->
+    <section class="chapter" id="storage-cleaner">
+      <div class="chapter__head">
+        <div class="chapter__tag">06 · STORAGE SLIMMING MANAGER</div>
+        <h2>6. Διαχείριση Καθαρισμού Αποθηκευτικού Χώρου (Με 1 Άγγιγμα)</h2>
+        <p class="chapter__lead">Το SuperCode διαθέτει πραγματικούς offline μεταγλωττιστές για Python, Java, C/C++ (LLVM) και Kotlin. Αν έχετε λίγο χώρο ή χρησιμοποιείτε μία γλώσσα, αφαιρέστε με ασφάλεια τα περιττά εργαλεία σε δευτερόλεπτα.</p>
+      </div>
+
+      <div class="callout callout--green">
+        <div class="callout__title">Εγγύηση 100% Μηδενικής Απώλειας Δεδομένων</div>
+        <p>Ο καθαρισμός ΔΕΝ διαγράφει ποτέ τα αρχεία κώδικα, τα θέματα, τα κρυπτογραφημένα κλειδιά AI ή τη συνδρομή PRO. Κάθε πακέτο που αφαιρείται μπορεί να ληφθεί ξανά όποτε χρειαστεί.</p>
+      </div>
+
+      <h3 class="subhead">Σύγκριση των 5 Έξυπνων Λειτουργιών</h3>
+      <div class="table-wrap"><table><thead><tr><th>Λειτουργία</th><th>Τι Παραμένει</th><th>Τι Απελευθερώνεται</th><th>Ιδανικό Για</th></tr></thead><tbody><tr><td><strong>Υπερελαφριά</strong></td><td>7 ελαφριές μηχανές + επεξεργαστής &amp; Web προεπισκόπηση</td><td>Βαριοί τοπικοί μεταγλωττιστές Python/Java/C++/Kotlin</td><td>Τηλέφωνα με λίγο χώρο ή Web/cloud κώδικα</td></tr><tr><td><strong>Εστίαση Python</strong></td><td>Python 3 + πακέτα PIP + cache Edge WASM</td><td>Αχρησιμοποίητα Java SDK, C++ LLVM &amp; Kotlin</td><td>Εκμάθηση Python, scripts &amp; αυτοματισμούς</td></tr><tr><td><strong>Εστίαση Java</strong></td><td>Πλήρες Java SDK &amp; τοπικό Android DEX</td><td>Cache Python, C++ LLVM και άλλων γλωσσών</td><td>Αλγόριθμοι Java &amp; εξαγωγή Java APK</td></tr><tr><td><strong>Εστίαση C/C++</strong></td><td>Εγγενής μεταγλωττιστής LLVM/Clang C/C++</td><td>Αχρησιμοποίητα δεδομένα Python, Java &amp; Kotlin</td><td>Διαγωνιστικός προγραμματισμός, C/C++ &amp; 3D</td></tr><tr><td><strong>Εστίαση Kotlin</strong></td><td>Kotlin 2.2 + Coroutines &amp; κοινό Android SDK</td><td>Αχρησιμοποίητα cache Python &amp; C++</td><td>Σύγχρονη Kotlin &amp; εξαγωγή Kotlin APK</td></tr></tbody></table></div>
+
+      <h3 class="subhead">4 Απλά Βήματα για Απελευθέρωση Χώρου</h3>
+      <div class="steps">
+        <div class="step"><div class="step__num">01</div><div class="step__body"><h3>Ανοίξτε τον Καθαρισμό Χώρου</h3><p>Πατήστε το εικονίδιο Ρυθμίσεων πάνω δεξιά, κυλήστε στο «Αποθήκευση και άδειες» και επιλέξτε «Καθαρισμός χώρου».</p></div></div>
+        <div class="step"><div class="step__num">02</div><div class="step__body"><h3>Δείτε τη Μπάρα 4 Χρωμάτων</h3><p>Επάνω φαίνονται τα MB που καταλαμβάνουν Python, Java, C/C++ και Kotlin και πόσος χώρος ελευθερώνεται.</p></div></div>
+        <div class="step"><div class="step__num">03</div><div class="step__body"><h3>Επιλέξτε τη Λειτουργία σας</h3><p>Πατήστε μία από τις 5 κάρτες (π.χ. «Εστίαση Python» ή «Υπερελαφριά»). Η εκτίμηση ενημερώνεται αμέσως.</p></div></div>
+        <div class="step"><div class="step__num">04</div><div class="step__body"><h3>Επιβεβαίωση &amp; Αυτόματη Επανεκκίνηση</h3><p>Πατήστε «Επιβεβαίωση και καθαρισμός». Το SuperCode κλείνει με ασφάλεια τις καρτέλες, καθαρίζει τα περιττά και επανεκκινεί.</p></div></div>
+      </div>
+
+      <div class="callout callout--sky">
+        <div class="callout__title">Συμβουλή: Αν Εμφανιστεί «Κλειδωμένο Περιβάλλον»</div>
+        <p>Μετά τη μεταγλώττιση, το Android μπορεί να κρατά μια βιβλιοθήκη στη RAM. Πηγαίνετε Ρυθμίσεις → Εφαρμογές → SuperCode IDE → Αναγκαστική διακοπή (ή επανεκκινήστε) και ξαναδοκιμάστε.</p>
+      </div>
+    </section>
+
+    <!-- CHAPTER 7: PYTHON PIP PACKAGE MANAGER -->
+    <section class="chapter" id="pip-manager">
+      <div class="chapter__head">
+        <div class="chapter__tag">07 · PYTHON PIP MANAGER</div>
+        <h2>7. Διαχείριση Πακέτων Python PIP (PyPI &amp; Offline .whl)</h2>
+        <p class="chapter__lead">Εγκαταστήστε πραγματικές βιβλιοθήκες Python στο τοπικό sandbox του SuperCode από το PyPI, μαζικά με requirements.txt ή 100% offline από αρχεία .whl.</p>
+      </div>
+
+      <h3 class="subhead">5 Βήματα Εγκατάστασης &amp; Διαχείρισης Πακέτων</h3>
+      <div class="steps">
+        <div class="step"><div class="step__num">01</div><div class="step__body"><h3>Ανοίξτε τη Διαχείριση PIP</h3><p>Ανοίξτε ένα αρχείο .py ή το πάνελ Python και πατήστε το εικονίδιο «PIP» στη γραμμή κονσόλας ή στο μενού.</p></div></div>
+        <div class="step"><div class="step__num">02</div><div class="step__body"><h3>Εγκατάσταση από PyPI ή Δημοφιλείς Επιλογές</h3><p>Στην καρτέλα «Εγκατάσταση» γράψτε όνομα πακέτου (`requests`, `rich`, `beautifulsoup4`, `pyyaml`, `flask`, `colorama`) ή πατήστε ένα δημοφιλές τσιπ και επιλέξτε ΕΓΚΑΤΑΣΤΑΣΗ.</p></div></div>
+        <div class="step"><div class="step__num">03</div><div class="step__body"><h3>Μαζική Εισαγωγή requirements.txt</h3><p>Πατήστε «requirements.txt» για αυτόματη σάρωση και εγκατάσταση όλων των καθαρών εξαρτήσεων Python του έργου σας.</p></div></div>
+        <div class="step"><div class="step__num">04</div><div class="step__body"><h3>Offline Εγκατάσταση Τοπικών .whl</h3><p>Χωρίς internet; Πατήστε «Τοπικό (.whl)» και επιλέξτε αρχείο `.whl` από Λήψεις ή Έγγραφα για 100% offline εγκατάσταση.</p></div></div>
+        <div class="step"><div class="step__num">05</div><div class="step__body"><h3>Αναζήτηση, Έλεγχος Μεγέθους &amp; Απεγκατάσταση</h3><p>Στην καρτέλα «Διαχείριση» αναζητήστε πακέτα, δείτε έκδοση και MB, διαγράψτε ένα ή πατήστε «Καθαρισμός όλων».</p></div></div>
+      </div>
+
+      <h3 class="subhead">Έξυπνη Δρομολόγηση &amp; Κανόνες Ορίου</h3>
+      <div class="table-wrap"><table><thead><tr><th>Τύπος Πακέτου</th><th>Παραδείγματα</th><th>Χειρισμός από SuperCode</th><th>Δίκτυο / Όριο</th></tr></thead><tbody><tr><td><strong>Καθαρές Βιβλιοθήκες PyPI Python</strong></td><td>requests, rich, flask, beautifulsoup4, pyyaml, colorama</td><td>Άμεση εγκατάσταση στο τοπικό sandbox Python</td><td>Internet μόνο στην εγκατάσταση· μετά offline</td></tr><tr><td><strong>Ήδη Αποθηκευμένα Πακέτα</strong></td><td>Βιβλιοθήκες ήδη παρούσες στο sandbox</td><td>Άμεση ανίχνευση χωρίς νέα λήψη</td><td>0 κατανάλωση ορίου</td></tr><tr><td><strong>Τοπικά Αρχεία (.whl)</strong></td><td>Καθαρά Python `.whl` στη συσκευή</td><td>Αποσυμπίεση απευθείας από τον χώρο στο sandbox</td><td>100% Offline · 0 δεδομένα</td></tr><tr><td><strong>Βαριά Πακέτα Data Science / C</strong></td><td>numpy, pandas, scipy, matplotlib, scikit-learn, torch</td><td>Εκτελούνται αυτόματα στην ενσωματωμένη μηχανή Edge WASM / Cloud χωρίς να γεμίζουν τη συσκευή</td><td>Αυτόματη δρομολόγηση · μηδέν φόρτος</td></tr></tbody></table></div>
+
+      <div class="callout">
+        <div class="callout__title">Pro Tip: Auto-PIP για Ελλιπείς Βιβλιοθήκες</div>
+        <p>Όταν ένα script κάνει import καθαρής βιβλιοθήκης Python που λείπει, το Auto-PIP την ανιχνεύει, την εγκαθιστά και επανεκκινεί αυτόματα την κονσόλα.</p>
+      </div>
+    </section>
+
+    <!-- CHAPTER 8: BEGINNER FAQ -->
     <section class="chapter" id="faq">
       <div class="chapter__head">
-        <div class="chapter__tag">06 · FAQ &amp; TROUBLESHOOTING</div>
+        <div class="chapter__tag">08 · FAQ &amp; TROUBLESHOOTING</div>
         <h2>6. Συχνές Ερωτήσεις (FAQ)</h2>
       </div>
       <div class="faq-list">
@@ -734,6 +794,8 @@ details.faq p { margin-top: 10px; font-size: 0.90rem; color: var(--fg-2); line-h
         <details class="faq"><summary>Γιατί χρειάζεται &#x27;Πρόσβαση σε όλα τα αρχεία&#x27;;</summary><p>Για απρόσκοπτη μεταγλώττιση έργων πολλών αρχείων, C++/Java headers και Git.</p></details>
         <details class="faq"><summary>Πού αποθηκεύονται τα APK;</summary><p>Απευθείας στον τυπικό φάκελο Downloads του κινητού σας.</p></details>
         <details class="faq"><summary>Το SFTP λήγει (timeout) — τι να ελέγξω;</summary><p>Ελέγξτε τη θύρα 22 στο firewall, κενά στην IP και τις ρυθμίσεις SSH στο sshd_config.</p></details>
+        <details class="faq"><summary>Θα διαγράψει ο Καθαρισμός Χώρου τον κώδικα ή τη συνδρομή PRO μου;</summary><p>Ποτέ. Αφαιρεί μόνο αχρησιμοποίητα προαιρετικά πακέτα μεταγλωττιστών· ο κώδικας, τα κρυπτογραφημένα κλειδιά AI και το PRO προστατεύονται 100%.</p></details>
+        <details class="faq"><summary>Γιατί τα numpy, pandas και matplotlib εκτελούνται μέσω Edge WASM / Cloud;</summary><p>Οι βαριές επιστημονικές βιβλιοθήκες C/Fortran καταλαμβάνουν 500 MB–2 GB στο Android. Το SuperCode τις έχει έτοιμες σε Edge WASM και Cloud για άμεση χρήση.</p></details>
       </div>
     </section>
   </main>
