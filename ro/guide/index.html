@@ -689,40 +689,59 @@ details.faq p { margin-top: 10px; font-size: 0.90rem; color: var(--fg-2); line-h
     <section class="chapter" id="git-workflow">
       <div class="chapter__head">
         <div class="chapter__tag">04 · VISUAL GIT CLIENT</div>
-        <h2>4. Control al Versiunilor Git Vizual</h2>
-        <p class="chapter__lead">Gestionează depozite GitHub, GitLab și Bitbucket fără a memora comenzi de terminal.</p>
+        <h2>4. Controlul Versiunilor Git Vizual (Ghid Complet)</h2>
+        <p class="chapter__lead">Administrează repozitorii GitHub, GitLab, Gitee sau Bitbucket direct din Panoul Tactic Git al SuperCode fără a memora comenzi: clone, diff, commit, pull, push, ramuri și istoric vizual.</p>
       </div>
 
+      <h3 class="subhead">Controalele cheie din Panoul Tactic Git</h3>
+      <div class="table-wrap"><table><thead><tr><th>Control / Card</th><th>Ce face</th><th>Când să îl folosești</th></tr></thead><tbody><tr><td><strong>Comutator Repo (Sus)</strong></td><td>Afișează repo-ul și ramura activă; atinge pentru a comuta între repo-uri locale sau a inițializa Git.</td><td>Când lucrezi la mai multe proiecte sau un folder clonat</td></tr><tr><td><strong>Clonează (Git Clone)</strong></td><td>Lipește URL HTTPS .git; numele folderului se completează automat cu progres JGit live.</td><td>Pentru a descărca un proiect de pe GitHub sau GitLab</td></tr><tr><td><strong>Stare &amp; Previzualizare Diff</strong></td><td>Listează fișierele Modificate (M), Adăugate (A), Șterse (D) și Neurmărite (?) înainte de commit.</td><td>Chiar înainte de commit pentru a verifica modificările</td></tr><tr><td><strong>Commit &amp; Autor</strong></td><td>Salvează automat Numele/Emailul Git și creează un punct local sigur.</td><td>După fiecare funcționalitate mică sau reparație</td></tr><tr><td><strong>Sincronizare Pull / Push</strong></td><td>Aduce și îmbină actualizările de pe server (Pull) sau publică commit-urile tale (Push).</td><td>Pull înainte de lucru; Push după commit</td></tr><tr><td><strong>Ramuri &amp; Mașina Timpului</strong></td><td>Creează/schimbă ramuri fără a strica main, explorează istoricul și ieși din Detached HEAD.</td><td>Pentru modificări mari sau verificarea versiunilor vechi</td></tr></tbody></table></div>
+
+      <h3 class="subhead">Fluxul Git Vizual în 6 pași</h3>
       <div class="steps">
-        <div class="step"><div class="step__num">01</div><div class="step__body"><h3>Clonează depozitul</h3><p>Meniu Git → &#x27;Clonează&#x27;, lipește URL-ul HTTPS și alege folderul local.</p></div></div>
-        <div class="step"><div class="step__num">02</div><div class="step__body"><h3>Verifică Status</h3><p>Vezi clar fișierele modificate, adăugate sau neurmărite în panoul Git.</p></div></div>
-        <div class="step"><div class="step__num">03</div><div class="step__body"><h3>Creează un Commit</h3><p>Scrie un mesaj clar și salvează un punct de control local.</p></div></div>
-        <div class="step"><div class="step__num">04</div><div class="step__body"><h3>Pull și Push</h3><p>Fă Pull înainte de lucru și Push după commit pentru publicare.</p></div></div>
-        <div class="step"><div class="step__num">05</div><div class="step__body"><h3>Ramuri și Time Machine</h3><p>Schimbă ramurile și explorează vizual istoricul commit-urilor.</p></div></div>
+        <div class="step"><div class="step__num">01</div><div class="step__body"><h3>Deschide Panoul Tactic Git</h3><p>Atinge pictograma Git din meniul de sus sau sertarul stâng. Butonul &#x27;?&#x27; de lângă închidere te aduce oricând la acest ghid.</p></div></div>
+        <div class="step"><div class="step__num">02</div><div class="step__body"><h3>Clonează sau Inițializează Repo</h3><p>Atinge &#x27;Git Clone&#x27;, lipește URL-ul HTTPS (ex. https://github.com/user/repo.git), alege folderul și introdu PAT dacă e privat. Pentru proiect nou atinge &#x27;Inițializează Git&#x27;.</p></div></div>
+        <div class="step"><div class="step__num">03</div><div class="step__body"><h3>Editează Codul &amp; Verifică Starea</h3><p>Modifică fișierele normal; panoul Git afișează live numărul de modificări și diferența față de server.</p></div></div>
+        <div class="step"><div class="step__num">04</div><div class="step__body"><h3>Setează Autorul &amp; Fă Commit</h3><p>Introdu Numele și Emailul Git (reținute automat), scrie un mesaj clar și atinge Commit.</p></div></div>
+        <div class="step"><div class="step__num">05</div><div class="step__body"><h3>Întâi Pull, apoi Push</h3><p>Pe repo-uri partajate, atinge Pull mai întâi pentru a îmbina noutățile, apoi Push.</p></div></div>
+        <div class="step"><div class="step__num">06</div><div class="step__body"><h3>Ramuri &amp; Istoric</h3><p>Creează o ramură separată pentru teste și folosește Mașina Timpului pentru a compara commit-uri anterioare.</p></div></div>
       </div>
 
       <div class="callout callout--rose">
-        <div class="callout__title">Important: GitHub necesită Personal Access Token (PAT)</div>
-        <p>Parola normală GitHub nu mai funcționează pentru Git HTTPS. Generează un Personal Access Token (Settings → Developer settings → Personal access tokens cu &#x27;repo&#x27;) și lipește-l la Parolă.</p>
+        <div class="callout__title">Important: GitHub necesită Personal Access Token (PAT) în loc de parolă</div>
+        <p>GitHub a dezactivat parolele obișnuite pentru Git HTTPS. Intră pe github.com → Settings → Developer settings → Personal access tokens → generează un token cu permisiunea &#x27;repo&#x27; (citire/scriere Contents), copiază șirul ghp_... sau github_pat_... și lipește-l în câmpul Parolă/Token din SuperCode.</p>
       </div>
+
+      <h3 class="subhead">Erori Git Frecvente &amp; Soluții Rapide</h3>
+      <div class="table-wrap"><table><thead><tr><th>Mesaj de eroare</th><th>Cauză frecventă</th><th>Rezolvare imediată</th></tr></thead><tbody><tr><td><strong>401 / 403 Autentificare Eșuată</strong></td><td>Parolă obișnuită folosită, token expirat sau lipsă permisiune &#x27;repo&#x27;.</td><td>Generează un PAT nou cu drept de scriere &#x27;repo&#x27; și lipește-l în câmpul Token.</td></tr><tr><td><strong>Non-fast-forward / Push Respins</strong></td><td>Ramura de pe server are commit-uri mai noi decât telefonul tău.</td><td>Execută întâi Pull pentru a îmbina actualizările, apoi încearcă din nou Push.</td></tr><tr><td><strong>Conflict de Îmbinare (&lt;&lt;&lt;&lt;&lt;&lt;&lt;)</strong></td><td>Aceleași linii au fost editate atât local cât și pe server.</td><td>Deschide fișierul, păstrează codul corect, șterge &lt;&lt;&lt;&lt;&lt;&lt;&lt; / ======= / &gt;&gt;&gt;&gt;&gt;&gt;&gt;, apoi Commit și Push.</td></tr><tr><td><strong>Detached HEAD / Nu e Repo Git</strong></td><td>Checkout direct pe un commit vechi sau folder în afara rădăcinii .git.</td><td>Selectează rădăcina corectă din Comutatorul Repo de sus sau revino pe ramura main.</td></tr></tbody></table></div>
     </section>
 
     <!-- CHAPTER 5: REMOTE FTP / SFTP / FTPS -->
     <section class="chapter" id="ftp-sftp">
       <div class="chapter__head">
         <div class="chapter__tag">05 · FTP / SFTP / FTPS</div>
-        <h2>5. Servere la Distanță: FTP / SFTP / FTPS</h2>
-        <p class="chapter__lead">Conectează-te la VPS sau găzduire web, editează fișiere și sincronizează automat la salvare.</p>
+        <h2>5. Servere la Distanță: FTP / FTPS / SFTP (Editare Cloud Live)</h2>
+        <p class="chapter__lead">Conectează Android direct la VPS-ul tău Linux, server cloud, găzduire cPanel/Plesk sau NAS local: navighează prin foldere, editează în file native și încarcă automat la fiecare Salvare.</p>
       </div>
 
-      <div class="table-wrap"><table><thead><tr><th>Protocol</th><th>Port</th><th>Securitate</th><th>Când se folosește</th></tr></thead><tbody><tr><td><strong>SFTP (Recomandat)</strong></td><td>22</td><td>Criptare SSH completă (Parolă sau cheie privată)</td><td>VPS Linux, AWS, DigitalOcean, Ubuntu</td></tr><tr><td><strong>FTPS</strong></td><td>21 / 990</td><td>FTP criptat TLS/SSL</td><td>Găzduire cPanel / Plesk cu TLS</td></tr><tr><td><strong>FTP</strong></td><td>21</td><td>Ne-criptat (doar LAN)</td><td>NAS local sau servere interne vechi</td></tr></tbody></table></div>
+      <h3 class="subhead">Alege protocolul potrivit (Port &amp; Criptare)</h3>
+      <div class="table-wrap"><table><thead><tr><th>Protocol</th><th>Port implicit</th><th>Securitate &amp; Autentificare</th><th>Ideal pentru</th></tr></thead><tbody><tr><td><strong>SFTP (Recomandat)</strong></td><td>22</td><td>Criptare SSH-2 completă · Parolă sau Cheie Privată SSH (Ed25519 / RSA)</td><td>Linux VPS, Ubuntu/Debian, AWS, DigitalOcean, servere cloud</td></tr><tr><td><strong>FTPS (TLS Explicit)</strong></td><td>21</td><td>Conectare pe portul 21 cu trecere la TLS prin AUTH TLS</td><td>Găzduire web modernă cu cPanel, Plesk, DirectAdmin</td></tr><tr><td><strong>FTPS (TLS Implicit)</strong></td><td>990</td><td>Handshake TLS criptat încă de la primul octet</td><td>Gateway-uri FTP stricte pe portul 990</td></tr><tr><td><strong>FTP (Clasic)</strong></td><td>21</td><td>Text necriptat (doar rețea locală sigură)</td><td>Stocare USB pe router sau NAS local LAN</td></tr></tbody></table></div>
 
+      <h3 class="subhead">Conectare &amp; Sincronizare Live în 5 pași</h3>
       <div class="steps">
-        <div class="step"><div class="step__num">01</div><div class="step__body"><h3>Adaugă un server</h3><p>Deschide Explorer stânga → iconița Server Distanță → &#x27;+ Adaugă server&#x27;.</p></div></div>
-        <div class="step"><div class="step__num">02</div><div class="step__body"><h3>Completează datele</h3><p>Alege SFTP (port 22) sau FTPS/FTP, introdu Host/IP, utilizator, parolă (sau cheie SSH) și folder inițial.</p></div></div>
-        <div class="step"><div class="step__num">03</div><div class="step__body"><h3>Conectează-te</h3><p>Salvează și atinge serverul pentru a naviga în folderele de pe server.</p></div></div>
-        <div class="step"><div class="step__num">04</div><div class="step__body"><h3>Editează și sincronizează</h3><p>Deschide un fișier și salvează — modificarea urcă instant, iar HTML/PHP are previzualizare live!</p></div></div>
+        <div class="step"><div class="step__num">01</div><div class="step__body"><h3>Deschide Panoul Servere la Distanță</h3><p>Deschide exploratorul stâng → pictograma Cloud/Server → &#x27;+ Adaugă server&#x27;. Butonul &#x27;?&#x27; din stânga jos te aduce mereu la acest ghid.</p></div></div>
+        <div class="step"><div class="step__num">02</div><div class="step__body"><h3>Alege Protocolul, Gazda &amp; Portul</h3><p>Selectează SFTP (recomandat), FTPS Explicit, FTPS Implicit (990) sau FTP — portul se completează singur. Introdu IP/domeniul fără &#x27;http://&#x27; și Utilizatorul.</p></div></div>
+        <div class="step"><div class="step__num">03</div><div class="step__body"><h3>Parolă sau Cheie Privată SSH</h3><p>Introdu parola sau comută la &#x27;Cheie Privată SSH&#x27; pentru a alege fișierul local id_ed25519, id_rsa sau .pem (cu fraza de acces dacă există).</p></div></div>
+        <div class="step"><div class="step__num">04</div><div class="step__body"><h3>Testează &amp; Aprobă Amprenta Serverului</h3><p>Atinge &#x27;Testează conexiunea&#x27; pentru jurnalul live de diagnostic. La prima conectare SFTP verifică și aprobă amprenta SSH (TOFU).</p></div></div>
+        <div class="step"><div class="step__num">05</div><div class="step__body"><h3>Editează &amp; Încarcă Automat la Salvare</h3><p>Atinge serverul salvat pentru a monta arborele de directoare. Fiecare salvare a fișierelor .html, .php, .js, .py sau config se încarcă instant pe server!</p></div></div>
       </div>
+
+      <div class="callout callout--sky">
+        <div class="callout__title">Scut de Securitate: Seif AES-256-GCM &amp; Gardian TOFU</div>
+        <p>Toate parolele, frazele SSH și ciornele sunt criptate local prin Android Keystore AES-256-GCM și nu părăsesc niciodată telefonul. SFTP TOFU memorează amprenta serverului și avertizează imediat la modificări neașteptate ale cheii.</p>
+      </div>
+
+      <h3 class="subhead">Erori Comune FTP / SFTP &amp; Soluții Rapide</h3>
+      <div class="table-wrap"><table><thead><tr><th>Eroare / Simptom</th><th>Cauză probabilă</th><th>Cum rezolvi</th></tr></thead><tbody><tr><td><strong>Timp Expirat (Timeout)</strong></td><td>Firewall-ul serverului blochează portul 22/21 sau greșeală în Host.</td><td>Deschide TCP 22 (SFTP) sau 21/990 (FTPS) în firewall și elimină spațiile/&#x27;http://&#x27; din Host.</td></tr><tr><td><strong>Conexiune Refuzată</strong></td><td>Serviciul SSH/FTP este oprit sau folosește un port personalizat.</td><td>Verifică dacă sshd/vsftpd rulează și introdu portul personalizat exact.</td></tr><tr><td><strong>Autentificare Eșuată / Cheie Respinsă</strong></td><td>Date greșite, fișier PuTTY .ppk nesuportat sau SSH restricționat.</td><td>Verifică utilizatorul (root/ubuntu), folosește chei OpenSSH/PEM (nu .ppk) și verifică /etc/ssh/sshd_config.</td></tr><tr><td><strong>Cheia Gazdei Schimbată (TOFU)</strong></td><td>OS-ul VPS a fost reinstalat sau posibilă interceptare în rețea.</td><td>Dacă ai reinstalat VPS-ul, verifică noua amprentă în consola cloud și actualizează încrederea; altfel oprește conexiunea.</td></tr></tbody></table></div>
     </section>
 
     <!-- CHAPTER 6: STORAGE SLIMMING MANAGER -->

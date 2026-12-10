@@ -689,40 +689,59 @@ details.faq p { margin-top: 10px; font-size: 0.90rem; color: var(--fg-2); line-h
     <section class="chapter" id="git-workflow">
       <div class="chapter__head">
         <div class="chapter__tag">04 · VISUAL GIT CLIENT</div>
-        <h2>4. Kawalan Versi Git Visual</h2>
-        <p class="chapter__lead">Urus repositori GitHub, GitLab dan Bitbucket tanpa menghafal arahan terminal.</p>
+        <h2>4. Kawalan Versi Git Visual (Panduan Lengkap)</h2>
+        <p class="chapter__lead">Urus repositori GitHub, GitLab, Gitee atau Bitbucket terus dari Panel Taktikal Git SuperCode tanpa menghafal arahan terminal: klon, semak diff, commit, pull, push, cabang dan sejarah visual.</p>
       </div>
 
+      <h3 class="subhead">Fungsi Utama Panel Taktikal Git</h3>
+      <div class="table-wrap"><table><thead><tr><th>Kawalan / Kad</th><th>Fungsi</th><th>Bila Digunakan</th></tr></thead><tbody><tr><td><strong>Penukar Repo (Atas)</strong></td><td>Papar repo &amp; cabang aktif; ketik untuk tukar antara repo tempatan atau mulakan Git.</td><td>Apabila mengurus banyak projek atau folder yang diklon</td></tr><tr><td><strong>Klon Repo (Git Clone)</strong></td><td>Tampal URL HTTPS .git — nama folder diisi automatik dengan kemajuan JGit secara langsung.</td><td>Untuk memuat turun projek dari GitHub atau GitLab</td></tr><tr><td><strong>Status &amp; Pratonton Diff</strong></td><td>Senaraikan fail Diubah (M), Ditambah (A), Dipadam (D) dan Belum dijejak (?) sebelum commit.</td><td>Sejurus sebelum commit untuk semak perubahan</td></tr><tr><td><strong>Commit &amp; Identiti Pengarang</strong></td><td>Simpan Nama/E-mel Git secara automatik dan cipta titik simpan tempatan yang selamat.</td><td>Selepas setiap ciri kecil atau pembaikan pepijat</td></tr><tr><td><strong>Segerak Pull / Push</strong></td><td>Tarik &amp; gabung kemas kini jauh (Pull) atau muat naik commit anda (Push).</td><td>Pull sebelum mula; Push selepas commit</td></tr><tr><td><strong>Cabang &amp; Mesin Masa</strong></td><td>Cipta/tukar cabang tanpa menjejaskan main, semak sejarah dan pulih dari Detached HEAD.</td><td>Untuk eksperimen besar atau menyemak versi lama</td></tr></tbody></table></div>
+
+      <h3 class="subhead">Aliran Kerja Git Visual dalam 6 Langkah</h3>
       <div class="steps">
-        <div class="step"><div class="step__num">01</div><div class="step__body"><h3>Klon Repositori</h3><p>Menu Git → &#x27;Klon Repositori&#x27;, tampal URL HTTPS dan pilih folder tempatan.</p></div></div>
-        <div class="step"><div class="step__num">02</div><div class="step__body"><h3>Semak Status</h3><p>Lihat fail diubah, ditambah atau tidak dijejak dengan jelas.</p></div></div>
-        <div class="step"><div class="step__num">03</div><div class="step__body"><h3>Buat Commit</h3><p>Tulis mesej jelas dan simpan titik semak tempatan.</p></div></div>
-        <div class="step"><div class="step__num">04</div><div class="step__body"><h3>Pull &amp; Push</h3><p>Guna Pull sebelum bekerja dan Push selepas commit.</p></div></div>
-        <div class="step"><div class="step__num">05</div><div class="step__body"><h3>Cabang &amp; Time Machine</h3><p>Tukar cabang dan semak sejarah commit secara visual.</p></div></div>
+        <div class="step"><div class="step__num">01</div><div class="step__body"><h3>Buka Panel Taktikal Git</h3><p>Ketik ikon cabang Git di menu atas atau laci kiri. Butang &#x27;?&#x27; bersebelahan butang tutup membawa anda kembali ke panduan ini bila-bila masa.</p></div></div>
+        <div class="step"><div class="step__num">02</div><div class="step__body"><h3>Klon atau Mulakan Repo</h3><p>Ketik &#x27;Git Clone&#x27;, tampal URL HTTPS (cth. https://github.com/user/repo.git), pilih folder dan masukkan PAT jika peribadi. Untuk projek baharu pilih &#x27;Mulakan Git&#x27;.</p></div></div>
+        <div class="step"><div class="step__num">03</div><div class="step__body"><h3>Sunting Kod &amp; Semak Status</h3><p>Ubah fail seperti biasa; panel Git memaparkan bilangan fail berubah dan perbezaan commit secara langsung.</p></div></div>
+        <div class="step"><div class="step__num">04</div><div class="step__body"><h3>Tetapkan Pengarang &amp; Commit</h3><p>Masukkan Nama &amp; E-mel Git (disimpan automatik), tulis mesej ringkas yang jelas dan ketik Commit.</p></div></div>
+        <div class="step"><div class="step__num">05</div><div class="step__body"><h3>Pull Dahulu, Kemudian Push</h3><p>Bagi repo berkongsi atau guna PC + telefon, lakukan Pull dahulu untuk menggabung kemas kini sebelum Push.</p></div></div>
+        <div class="step"><div class="step__num">06</div><div class="step__body"><h3>Cabang &amp; Sejarah Visual</h3><p>Cipta cabang berasingan untuk ciri baharu dan gunakan Mesin Masa untuk membandingkan versi terdahulu.</p></div></div>
       </div>
 
       <div class="callout callout--rose">
-        <div class="callout__title">Penting: GitHub Memerlukan Personal Access Token (PAT)</div>
-        <p>Kata laluan biasa GitHub tidak lagi berfungsi untuk Git HTTPS. Jana Personal Access Token (Settings → Developer settings → Personal access tokens dengan &#x27;repo&#x27;) dan tampal di ruangan Kata Laluan.</p>
+        <div class="callout__title">Penting: GitHub Memerlukan Personal Access Token (PAT), Bukan Kata Laluan</div>
+        <p>GitHub telah menamatkan kata laluan akaun biasa untuk Git HTTPS. Buka github.com → Settings → Developer settings → Personal access tokens → jana token dengan kebenaran &#x27;repo&#x27; (baca &amp; tulis Contents), salin rentetan ghp_... atau github_pat_... dan tampal di medan Kata Laluan/Token SuperCode.</p>
       </div>
+
+      <h3 class="subhead">Ralat Git Lazim &amp; Penyelesaian 10 Saat</h3>
+      <div class="table-wrap"><table><thead><tr><th>Mesej Ralat</th><th>Punca Lazim</th><th>Penyelesaian Segera</th></tr></thead><tbody><tr><td><strong>401 / 403 Pengesahan Gagal</strong></td><td>Guna kata laluan biasa, token tamat tempoh atau tiada skop &#x27;repo&#x27;.</td><td>Cipta PAT baharu dengan kebenaran tulis &#x27;repo&#x27; dan tampal semula di medan Token.</td></tr><tr><td><strong>Non-fast-forward / Push Ditolak</strong></td><td>Cabang jauh mempunyai commit lebih baharu daripada telefon anda.</td><td>Ketik Pull dahulu untuk menggabung kemas kini, kemudian cuba Push semula.</td></tr><tr><td><strong>Konflik Gabungan (&lt;&lt;&lt;&lt;&lt;&lt;&lt;)</strong></td><td>Baris yang sama diubah pada peranti dan pelayan.</td><td>Buka fail, kekalkan kod yang betul, padam baris &lt;&lt;&lt;&lt;&lt;&lt;&lt; / ======= / &gt;&gt;&gt;&gt;&gt;&gt;&gt;, lalu Commit &amp; Push.</td></tr><tr><td><strong>Detached HEAD / Bukan Repo Git</strong></td><td>Checkout commit lama secara terus atau folder di luar akar .git.</td><td>Pilih akar betul di Penukar Repo atas atau kembali ke cabang main.</td></tr></tbody></table></div>
     </section>
 
     <!-- CHAPTER 5: REMOTE FTP / SFTP / FTPS -->
     <section class="chapter" id="ftp-sftp">
       <div class="chapter__head">
         <div class="chapter__tag">05 · FTP / SFTP / FTPS</div>
-        <h2>5. Pelayan Jauh: FTP / SFTP / FTPS</h2>
-        <p class="chapter__lead">Sambung ke VPS atau hos web, sunting fail secara langsung dan muat naik automatik bila simpan.</p>
+        <h2>5. Pelayan Jauh: FTP / FTPS / SFTP (Suntingan Awan Langsung)</h2>
+        <p class="chapter__lead">Sambungkan Android terus ke VPS Linux, pelayan awan, pengehosan cPanel/Plesk atau NAS tempatan: layari folder, sunting dalam tab asli dan muat naik automatik setiap kali Simpan.</p>
       </div>
 
-      <div class="table-wrap"><table><thead><tr><th>Protokol</th><th>Port</th><th>Keselamatan</th><th>Kegunaan</th></tr></thead><tbody><tr><td><strong>SFTP (Disyorkan)</strong></td><td>22</td><td>Penyulitan SSH penuh (Kata laluan atau kunci peribadi)</td><td>Linux VPS, AWS, DigitalOcean, Ubuntu</td></tr><tr><td><strong>FTPS</strong></td><td>21 / 990</td><td>FTP disulitkan TLS/SSL</td><td>Hos kongsi cPanel / Plesk dengan TLS</td></tr><tr><td><strong>FTP</strong></td><td>21</td><td>Teks biasa (LAN sahaja)</td><td>NAS rumah atau pelayan dalaman lama</td></tr></tbody></table></div>
+      <h3 class="subhead">Pilih Protokol Tepat (Port &amp; Penyulitan)</h3>
+      <div class="table-wrap"><table><thead><tr><th>Protokol</th><th>Port Lalai</th><th>Keselamatan &amp; Log Masuk</th><th>Terbaik Untuk</th></tr></thead><tbody><tr><td><strong>SFTP (Disyorkan)</strong></td><td>22</td><td>Penyulitan SSH-2 penuh · Kata laluan atau Kunci Peribadi SSH (Ed25519 / RSA)</td><td>VPS Linux, Ubuntu/Debian, AWS, DigitalOcean, pelayan awan</td></tr><tr><td><strong>FTPS (TLS Eksplisit)</strong></td><td>21</td><td>Sambung di port 21 dan naik taraf TLS melalui AUTH TLS</td><td>Pengehosan web moden cPanel, Plesk, DirectAdmin</td></tr><tr><td><strong>FTPS (TLS Implisit)</strong></td><td>990</td><td>Jabat tangan TLS serta-merta dari bait pertama</td><td>Gerbang FTP korporat ketat yang mewajibkan port 990</td></tr><tr><td><strong>FTP (Klasik)</strong></td><td>21</td><td>Teks biasa tanpa penyulitan (LAN dipercayai sahaja)</td><td>Storan USB penghala atau NAS LAN tempatan</td></tr></tbody></table></div>
 
+      <h3 class="subhead">Sambungan &amp; Segerak Langsung dalam 5 Langkah</h3>
       <div class="steps">
-        <div class="step"><div class="step__num">01</div><div class="step__body"><h3>Tambah Pelayan</h3><p>Buka Peneroka Fail kiri → ikon Pelayan Jauh → &#x27;+ Tambah Pelayan&#x27;.</p></div></div>
-        <div class="step"><div class="step__num">02</div><div class="step__body"><h3>Isi Maklumat</h3><p>Pilih SFTP (port 22) atau FTPS/FTP, masukkan Host/IP, pengguna, kata laluan (atau kunci SSH) dan folder mula.</p></div></div>
-        <div class="step"><div class="step__num">03</div><div class="step__body"><h3>Sambung &amp; Layari</h3><p>Simpan dan ketik pelayan untuk membuka pokok folder jauh.</p></div></div>
-        <div class="step"><div class="step__num">04</div><div class="step__body"><h3>Sunting &amp; Selaras</h3><p>Buka mana-mana fail jauh dan ketik Simpan — perubahan dimuat naik serta-merta dengan pratonton HTML/PHP!</p></div></div>
+        <div class="step"><div class="step__num">01</div><div class="step__body"><h3>Buka Panel Pelayan Jauh</h3><p>Buka laci Fail di kiri → ikon Awan/Pelayan → &#x27;+ Tambah Pelayan&#x27;. Butang &#x27;?&#x27; di kiri bawah sentiasa membuka panduan ini.</p></div></div>
+        <div class="step"><div class="step__num">02</div><div class="step__body"><h3>Pilih Protokol, Hos &amp; Port</h3><p>Pilih SFTP (disyorkan), FTPS Eksplisit, FTPS Implisit (990) atau FTP — port diisi automatik. Masukkan IP/domain tanpa &#x27;http://&#x27; dan Nama Pengguna.</p></div></div>
+        <div class="step"><div class="step__num">03</div><div class="step__body"><h3>Kata Laluan atau Kunci Peribadi SSH</h3><p>Masukkan kata laluan atau tukar ke &#x27;Kunci Peribadi SSH&#x27; untuk memilih fail id_ed25519, id_rsa atau .pem di telefon anda (termasuk frasa laluan jika ada).</p></div></div>
+        <div class="step"><div class="step__num">04</div><div class="step__body"><h3>Uji Sambungan &amp; Sahkan Cap Jari</h3><p>Ketik &#x27;Uji Sambungan&#x27; untuk melihat log diagnostik langsung. Pada log masuk SFTP pertama, semak dan percayai cap jari SSH pelayan (TOFU).</p></div></div>
+        <div class="step"><div class="step__num">05</div><div class="step__body"><h3>Sunting &amp; Muat Naik Automatik Bila Simpan</h3><p>Ketik pelayan tersimpan untuk memuatkan pokok direktori. Setiap kali anda menyimpan fail .html, .php, .js, .py atau konfigurasi, ia terus dimuat naik ke pelayan!</p></div></div>
       </div>
+
+      <div class="callout callout--sky">
+        <div class="callout__title">Perisai Keselamatan: Peti AES-256-GCM &amp; Pengawal TOFU</div>
+        <p>Semua kata laluan, frasa SSH dan draf disulitkan secara tempatan menggunakan Android Keystore AES-256-GCM dan tidak pernah meninggalkan telefon anda. SFTP TOFU mengingati cap jari hos dan memberi amaran segera jika kunci berubah.</p>
+      </div>
+
+      <h3 class="subhead">Ralat FTP / SFTP Lazim &amp; Penyelesaian Pantas</h3>
+      <div class="table-wrap"><table><thead><tr><th>Ralat / Gejala</th><th>Kemungkinan Punca</th><th>Cara Membaiki</th></tr></thead><tbody><tr><td><strong>Tamat Masa (Timeout)</strong></td><td>Tembok api pelayan menyekat port 22/21 atau silap taip Hos.</td><td>Buka TCP 22 (SFTP) atau 21/990 (FTPS) di tembok api dan buang ruang/&#x27;http://&#x27; daripada Hos.</td></tr><tr><td><strong>Sambungan Ditolak</strong></td><td>Perkhidmatan SSH/FTP berhenti atau guna port tersuai.</td><td>Pastikan sshd/vsftpd aktif dan masukkan nombor port tersuai yang betul.</td></tr><tr><td><strong>Pengesahan Gagal / Kunci Ditolak</strong></td><td>Butiran salah, fail PuTTY .ppk tidak disokong atau SSH disekat.</td><td>Semak nama pengguna (root/ubuntu), guna kunci OpenSSH/PEM (bukan .ppk) dan periksa /etc/ssh/sshd_config.</td></tr><tr><td><strong>Kunci Hos Berubah (TOFU)</strong></td><td>OS VPS dipasang semula atau risiko pintasan rangkaian.</td><td>Jika anda baru memasang semula VPS, sahkan cap jari baharu di konsol awan dan kemas kini kepercayaan; jika tidak, hentikan.</td></tr></tbody></table></div>
     </section>
 
     <!-- CHAPTER 6: STORAGE SLIMMING MANAGER -->

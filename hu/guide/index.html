@@ -689,40 +689,59 @@ details.faq p { margin-top: 10px; font-size: 0.90rem; color: var(--fg-2); line-h
     <section class="chapter" id="git-workflow">
       <div class="chapter__head">
         <div class="chapter__tag">04 · VISUAL GIT CLIENT</div>
-        <h2>4. Vizuális Git Verziókezelés</h2>
-        <p class="chapter__lead">Kezelj GitHub, GitLab és Bitbucket tárolókat terminálparancsok bemagolása nélkül.</p>
+        <h2>4. Vizuális Git Verziókezelés (Teljes Útmutató)</h2>
+        <p class="chapter__lead">Kezelj GitHub, GitLab, Gitee vagy Bitbucket tárolókat közvetlenül a SuperCode Git Taktikai Paneljéről parancsok magolása nélkül: klónozás, diff, commit, pull, push, ágak és előzmények.</p>
       </div>
 
+      <h3 class="subhead">A Git Taktikai Panel fő funkciói</h3>
+      <div class="table-wrap"><table><thead><tr><th>Vezérlő / Kártya</th><th>Mit csinál</th><th>Mikor használd</th></tr></thead><tbody><tr><td><strong>Tárolóváltó (Felül)</strong></td><td>Mutatja az aktív tárolót és ágat; válts helyi tárolók között vagy inicializálj új Gitet.</td><td>Több projekt vagy már klónozott mappa megnyitásakor</td></tr><tr><td><strong>Klónozás (Git Clone)</strong></td><td>Illessz be HTTPS .git URL-t: a mappanév automatikus, a JGit folyamat élőben látszik.</td><td>GitHub vagy GitLab projekt letöltéséhez</td></tr><tr><td><strong>Állapot &amp; Diff Előnézet</strong></td><td>Listázza a Módosított (M), Új (A), Törölt (D) és Követetlen (?) fájlokat commit előtt.</td><td>Közvetlenül commit előtt a változások ellenőrzéséhez</td></tr><tr><td><strong>Commit &amp; Szerző</strong></td><td>Elmenti a Git Neved/E-mailed és biztonságos helyi mentési pontot készít.</td><td>Minden kész funkció vagy hibajavítás után</td></tr><tr><td><strong>Pull / Push Szinkron</strong></td><td>Letölti és egyesíti a távoli frissítéseket (Pull) vagy feltölti a commitjaidat (Push).</td><td>Pull munkakezdés előtt; Push commit után</td></tr><tr><td><strong>Ágak &amp; Időgép</strong></td><td>Hozz létre/válts ágat a main veszélyeztetése nélkül, nézd az előzményeket és lépj ki Detached HEAD-ből.</td><td>Nagyobb átalakításokhoz vagy korábbi verziókhoz</td></tr></tbody></table></div>
+
+      <h3 class="subhead">Vizuális Git munkafolyamat 6 lépésben</h3>
       <div class="steps">
-        <div class="step"><div class="step__num">01</div><div class="step__body"><h3>Tároló klónozása</h3><p>Git menü → &#x27;Klónozás&#x27;, illeszd be a HTTPS linket és válassz helyi mappát.</p></div></div>
-        <div class="step"><div class="step__num">02</div><div class="step__body"><h3>Állapot ellenőrzése (Status)</h3><p>A Git panelen átláthatóan látod a módosított, új és nem követett fájlokat.</p></div></div>
-        <div class="step"><div class="step__num">03</div><div class="step__body"><h3>Commit készítése</h3><p>Írj érthető üzenetet és mentsd el a helyi pillanatképet.</p></div></div>
-        <div class="step"><div class="step__num">04</div><div class="step__body"><h3>Pull és Push</h3><p>Munka előtt Pull, commit után Push a távoli szinkronhoz.</p></div></div>
-        <div class="step"><div class="step__num">05</div><div class="step__body"><h3>Ágak és Time Machine</h3><p>Válts ágat és böngészd vizuálisan a commit előzményeket.</p></div></div>
+        <div class="step"><div class="step__num">01</div><div class="step__body"><h3>Nyisd meg a Git Taktikai Panelt</h3><p>Koppints a Git ikonra a felső menüben vagy bal oldalsávon. A bezárás melletti &#x27;?&#x27; gomb bármikor visszahoz ide.</p></div></div>
+        <div class="step"><div class="step__num">02</div><div class="step__body"><h3>Klónozz vagy inicializálj tárolót</h3><p>Koppints a &#x27;Git Clone&#x27;-ra, illeszd be a HTTPS URL-t (pl. https://github.com/user/repo.git), válassz mappát és adj meg PAT-ot privát tárolóhoz. Új projekthez válaszd a &#x27;Git inicializálása&#x27; gombot.</p></div></div>
+        <div class="step"><div class="step__num">03</div><div class="step__body"><h3>Szerkessz kódot &amp; nézd az állapotot</h3><p>Szerkeszd a fájlokat szokás szerint; a Git panel élőben mutatja a módosításokat és a távoli eltérést.</p></div></div>
+        <div class="step"><div class="step__num">04</div><div class="step__body"><h3>Add meg a szerzőt &amp; készíts Commitot</h3><p>Írd be Git Neved és E-mailed (automatikusan megjegyzi), adj világos üzenetet, majd koppints a Commitra.</p></div></div>
+        <div class="step"><div class="step__num">05</div><div class="step__body"><h3>Előbb Pull, aztán Push</h3><p>Közös vagy PC+mobil tárolóknál előbb húzd le Pull-lal a távoli változásokat, majd Push-sal töltsd fel a sajátjaidat.</p></div></div>
+        <div class="step"><div class="step__num">06</div><div class="step__body"><h3>Ágak &amp; Előzmények</h3><p>Készíts külön ágat az új ötletekhez, és hasonlítsd össze a korábbi commitokat az Időgépben.</p></div></div>
       </div>
 
       <div class="callout callout--rose">
-        <div class="callout__title">Fontos: a GitHub Personal Access Token-t (PAT) igényel</div>
-        <p>A sima GitHub jelszó nem működik Git HTTPS-hez. Hozz létre Personal Access Token-t (Settings → Developer settings → Personal access tokens, &#x27;repo&#x27; joggal) és illeszd a Jelszó mezőbe.</p>
+        <div class="callout__title">Fontos: A GitHub jelszó helyett Personal Access Tokent (PAT) kér</div>
+        <p>A GitHub megszüntette a sima fiókjelszavakat a HTTPS Git műveleteknél. Lépj a github.com → Settings → Developer settings → Personal access tokens oldalra, készíts tokent &#x27;repo&#x27; (Contents írás/olvasás) joggal, másold ki a ghp_... vagy github_pat_... kódot és illeszd be a SuperCode Jelszó/Token mezőjébe.</p>
       </div>
+
+      <h3 class="subhead">Gyakori Git hibák &amp; 10 másodperces javítások</h3>
+      <div class="table-wrap"><table><thead><tr><th>Hibaüzenet</th><th>Gyakori ok</th><th>Azonnali megoldás</th></tr></thead><tbody><tr><td><strong>401 / 403 Sikertelen hitelesítés</strong></td><td>Sima jelszó, lejárt token vagy hiányzó &#x27;repo&#x27; jog.</td><td>Készíts új PAT-ot &#x27;repo&#x27; írási joggal és illeszd be a Token mezőbe.</td></tr><tr><td><strong>Non-fast-forward / Push elutasítva</strong></td><td>A távoli ágon újabb commitok vannak, mint a telefonodon.</td><td>Futtass előbb Pullt a frissítések egyesítéséhez, majd próbáld újra a Pusht.</td></tr><tr><td><strong>Összevonási ütközés (&lt;&lt;&lt;&lt;&lt;&lt;&lt;)</strong></td><td>Ugyanazokat a sorokat helyben és távol is módosították.</td><td>Nyisd meg a fájlt, tartsd meg a jó kódot, töröld a &lt;&lt;&lt;&lt;&lt;&lt;&lt; / ======= / &gt;&gt;&gt;&gt;&gt;&gt;&gt; sorokat, majd Commit és Push.</td></tr><tr><td><strong>Detached HEAD / Nem Git tároló</strong></td><td>Régi commit közvetlen megnyitása vagy .git gyökéren kívüli mappa.</td><td>Válaszd ki a helyes gyökeret a felső Tárolóváltóban vagy térj vissza a main ágra.</td></tr></tbody></table></div>
     </section>
 
     <!-- CHAPTER 5: REMOTE FTP / SFTP / FTPS -->
     <section class="chapter" id="ftp-sftp">
       <div class="chapter__head">
         <div class="chapter__tag">05 · FTP / SFTP / FTPS</div>
-        <h2>5. Távoli Szerverek: FTP / SFTP / FTPS</h2>
-        <p class="chapter__lead">Csatlakozz VPS-hez vagy webtárhelyhez, szerkessz élőben és szinkronizálj mentéskor.</p>
+        <h2>5. Távoli Szerverek: FTP / FTPS / SFTP (Élő Felhőszerkesztés)</h2>
+        <p class="chapter__lead">Csatlakozz Androidról közvetlenül Linux VPS-hez, felhőszerverhez, cPanel/Plesk tárhelyhez vagy helyi NAS-hoz: böngéssz mappákban, szerkessz füleken és tölts fel automatikusan minden Mentéskor.</p>
       </div>
 
-      <div class="table-wrap"><table><thead><tr><th>Protokoll</th><th>Port</th><th>Biztonság</th><th>Mikor használd</th></tr></thead><tbody><tr><td><strong>SFTP (Ajánlott)</strong></td><td>22</td><td>Teljes SSH titkosítás (Jelszó vagy privát kulcs)</td><td>Linux VPS, AWS, DigitalOcean, Ubuntu</td></tr><tr><td><strong>FTPS</strong></td><td>21 / 990</td><td>TLS/SSL titkosított FTP</td><td>cPanel / Plesk megosztott tárhely TLS-sel</td></tr><tr><td><strong>FTP</strong></td><td>21</td><td>Titkosítatlan (csak LAN)</td><td>Helyi NAS vagy régi belső szerver</td></tr></tbody></table></div>
+      <h3 class="subhead">Melyik protokollt válaszd? (Port &amp; Titkosítás)</h3>
+      <div class="table-wrap"><table><thead><tr><th>Protokoll</th><th>Alapért. port</th><th>Biztonság &amp; Bejelentkezés</th><th>Ideális használat</th></tr></thead><tbody><tr><td><strong>SFTP (Ajánlott)</strong></td><td>22</td><td>Teljes SSH-2 titkosítás · Jelszó vagy SSH privát kulcs (Ed25519 / RSA)</td><td>Linux VPS, Ubuntu/Debian, AWS, DigitalOcean, felhőszerverek</td></tr><tr><td><strong>FTPS (Explicit TLS)</strong></td><td>21</td><td>21-es porton indul és AUTH TLS-sel vált titkosításra</td><td>Modern cPanel, Plesk és DirectAdmin webtárhelyek</td></tr><tr><td><strong>FTPS (Implicit TLS)</strong></td><td>990</td><td>Azonnali TLS titkosítás az első bájttól</td><td>Szigorú vállalati FTP átjárók 990-es porton</td></tr><tr><td><strong>FTP (Klasszikus)</strong></td><td>21</td><td>Titkosítatlan (csak megbízható helyi LAN-on)</td><td>Router USB meghajtó vagy otthoni LAN NAS</td></tr></tbody></table></div>
 
+      <h3 class="subhead">Csatlakozás &amp; Élő Szinkron 5 lépésben</h3>
       <div class="steps">
-        <div class="step"><div class="step__num">01</div><div class="step__body"><h3>Szerver hozzáadása</h3><p>Nyisd meg a bal Fájlkezelőt → Távoli szerver ikon → &#x27;+ Szerver hozzáadása&#x27;.</p></div></div>
-        <div class="step"><div class="step__num">02</div><div class="step__body"><h3>Adatok megadása</h3><p>Válassz SFTP (22) vagy FTPS/FTP protokollt, add meg a Host/IP-t, felhasználót, jelszót (vagy SSH kulcsot) és kezdőmappát.</p></div></div>
-        <div class="step"><div class="step__num">03</div><div class="step__body"><h3>Kapcsolódás</h3><p>Mentsd és koppints a szerverre a távoli mappafa megnyitásához.</p></div></div>
-        <div class="step"><div class="step__num">04</div><div class="step__body"><h3>Szerkesztés és auto-szinkron</h3><p>Nyiss meg egy távoli fájlt és mentsd: a változás azonnal feltöltődik, a HTML/PHP élőben is megtekinthető!</p></div></div>
+        <div class="step"><div class="step__num">01</div><div class="step__body"><h3>Nyisd meg a Távoli Szerverek panelt</h3><p>Nyisd ki a bal oldali fájlkezelőt → Felhő/Szerver ikon → &#x27;+ Szerver hozzáadása&#x27;. A bal alsó &#x27;?&#x27; gomb bármikor megnyitja ezt az útmutatót.</p></div></div>
+        <div class="step"><div class="step__num">02</div><div class="step__body"><h3>Add meg a Protokollt, Gazdagépet &amp; Portot</h3><p>Válassz SFTP (ajánlott), FTPS Explicit, FTPS Implicit (990) vagy FTP módot — a port magától kitöltődik. Írd be az IP/domaint &#x27;http://&#x27; nélkül és a felhasználónevet.</p></div></div>
+        <div class="step"><div class="step__num">03</div><div class="step__body"><h3>Jelszó vagy SSH Privát Kulcs</h3><p>Add meg a jelszavad vagy válts &#x27;SSH privát kulcsra&#x27; és válaszd ki a helyi id_ed25519, id_rsa vagy .pem fájlt (ha van, a jelmondattal együtt).</p></div></div>
+        <div class="step"><div class="step__num">04</div><div class="step__body"><h3>Kapcsolat Tesztelése &amp; Ujjlenyomat</h3><p>Koppints a &#x27;Kapcsolat tesztelése&#x27; gombra az élő diagnosztikai naplóhoz. Első SFTP belépéskor ellenőrizd és fogadd el az SSH ujjlenyomatot (TOFU).</p></div></div>
+        <div class="step"><div class="step__num">05</div><div class="step__body"><h3>Szerkesztés &amp; Automatikus Feltöltés Mentéskor</h3><p>Koppints a mentett szerverre a távoli mappafa csatolásához. Minden .html, .php, .js, .py vagy konfig fájl mentése azonnal feltöltődik a szerverre!</p></div></div>
       </div>
+
+      <div class="callout callout--sky">
+        <div class="callout__title">Biztonsági Pajzs: AES-256-GCM Széf &amp; TOFU Ujjlenyomat-védelem</div>
+        <p>Minden jelszó, SSH kulcsjelmondat és piszkozat helyben titkosítva marad az Android Keystore AES-256-GCM rendszerével. Az SFTP TOFU megjegyzi a szerver ujjlenyomatát és azonnal figyelmeztet váratlan kulcsváltozás esetén.</p>
+      </div>
+
+      <h3 class="subhead">Gyakori FTP / SFTP hibák &amp; Gyors Megoldások</h3>
+      <div class="table-wrap"><table><thead><tr><th>Hiba / Tünet</th><th>Valószínű ok</th><th>Azonnali javítás</th></tr></thead><tbody><tr><td><strong>Kapcsolat Időtúllépés</strong></td><td>A tűzfal blokkolja a 22/21 portot vagy elírás van a Host mezőben.</td><td>Nyisd meg a TCP 22 (SFTP) vagy 21/990 (FTPS) portot a tűzfalon, és töröld a szóközöket/&#x27;http://&#x27;-t.</td></tr><tr><td><strong>Kapcsolat Elutasítva</strong></td><td>Az SSH/FTP szolgáltatás leállt vagy egyedi porton fut.</td><td>Ellenőrizd az sshd/vsftpd futását és add meg a pontos egyedi portszámot.</td></tr><tr><td><strong>Belépés Sikertelen / Kulcs Elutasítva</strong></td><td>Hibás adatok, nem támogatott PuTTY .ppk vagy letiltott SSH mód.</td><td>Ellenőrizd a felhasználónevet (root/ubuntu), használj OpenSSH/PEM kulcsot (.ppk helyett) és nézd meg az /etc/ssh/sshd_config fájlt.</td></tr><tr><td><strong>Szerverkulcs Megváltozott (TOFU)</strong></td><td>VPS OS újratelepítés vagy hálózati lehallgatás kockázata.</td><td>Ha most telepítetted újra a VPS-t, ellenőrizd az új ujjlenyomatot a felhőkonzolon és frissítsd; különben szakítsd meg.</td></tr></tbody></table></div>
     </section>
 
     <!-- CHAPTER 6: STORAGE SLIMMING MANAGER -->

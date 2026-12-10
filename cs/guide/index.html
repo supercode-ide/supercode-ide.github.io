@@ -689,40 +689,59 @@ details.faq p { margin-top: 10px; font-size: 0.90rem; color: var(--fg-2); line-h
     <section class="chapter" id="git-workflow">
       <div class="chapter__head">
         <div class="chapter__tag">04 · VISUAL GIT CLIENT</div>
-        <h2>4. Vizuální Správa Verzí Git</h2>
-        <p class="chapter__lead">Spravujte repozitáře GitHub, GitLab a Bitbucket bez memorování příkazů.</p>
+        <h2>4. Vizuální Správa Verzí Git (Kompletní Průvodce)</h2>
+        <p class="chapter__lead">Spravujte repozitáře GitHub, GitLab, Gitee i Bitbucket přímo v Taktickém panelu Git v SuperCode bez učení příkazů: klonování, diff, commit, pull, push, větve i vizuální historie.</p>
       </div>
 
+      <h3 class="subhead">Přehled Taktického panelu Git</h3>
+      <div class="table-wrap"><table><thead><tr><th>Ovládání / Karta</th><th>Co dělá</th><th>Kdy použít</th></tr></thead><tbody><tr><td><strong>Přepínač Repo (Nahoře)</strong></td><td>Zobrazuje aktivní repo a větev; klepnutím přepnete lokální repozitáře nebo inicializujete Git.</td><td>Při práci na více projektech nebo otevření klonované složky</td></tr><tr><td><strong>Klonovat (Git Clone)</strong></td><td>Vložte HTTPS .git URL; název složky se doplní sám s živým průběhem JGit.</td><td>Při stažení projektu z GitHubu či GitLabu</td></tr><tr><td><strong>Stav &amp; Náhled Diff</strong></td><td>Ukáže Upravené (M), Přidané (A), Smazané (D) a Nesledované (?) soubory před commitem.</td><td>Těsně před commitem pro kontrolu změn</td></tr><tr><td><strong>Commit &amp; Autor</strong></td><td>Automaticky uloží Git Jméno/E-mail a vytvoří bezpečný lokální bod obnovení.</td><td>Po dokončení každé funkce nebo opravy</td></tr><tr><td><strong>Synchronizace Pull / Push</strong></td><td>Stáhne a sloučí vzdálené změny (Pull) nebo nahraje vaše commity (Push).</td><td>Pull před začátkem práce; Push po commitu</td></tr><tr><td><strong>Větve &amp; Stroj času</strong></td><td>Vytvářejte/přepínejte větve bez poškození main, prohlížejte historii a opusťte Detached HEAD.</td><td>Při větších úpravách nebo kontrole starších verzí</td></tr></tbody></table></div>
+
+      <h3 class="subhead">Vizuální práce s Gitem v 6 krocích</h3>
       <div class="steps">
-        <div class="step"><div class="step__num">01</div><div class="step__body"><h3>Klonovat repozitář</h3><p>Menu Git → &#x27;Klonovat repozitář&#x27;, vložte HTTPS adresu a vyberte místní složku.</p></div></div>
-        <div class="step"><div class="step__num">02</div><div class="step__body"><h3>Zkontrolovat Status</h3><p>V panelu Git přehledně uvidíte upravené, nové a nesledované soubory.</p></div></div>
-        <div class="step"><div class="step__num">03</div><div class="step__body"><h3>Vytvořit Commit</h3><p>Napište srozumitelnou zprávu a uložte lokální snímek.</p></div></div>
-        <div class="step"><div class="step__num">04</div><div class="step__body"><h3>Pull a Push</h3><p>Před prací použijte Pull, po commitu Push pro nahrání na server.</p></div></div>
-        <div class="step"><div class="step__num">05</div><div class="step__body"><h3>Větve a Time Machine</h3><p>Přepínejte větve a procházejte historii commitů vizuálně.</p></div></div>
+        <div class="step"><div class="step__num">01</div><div class="step__body"><h3>Otevřete Taktický panel Git</h3><p>Klepněte na ikonu Git v horním menu nebo levém panelu. Tlačítko &#x27;?&#x27; vedle tlačítka zavření vás kdykoli vrátí k tomuto návodu.</p></div></div>
+        <div class="step"><div class="step__num">02</div><div class="step__body"><h3>Naklonujte nebo inicializujte repo</h3><p>Klepněte na &#x27;Git Clone&#x27;, vložte HTTPS URL (např. https://github.com/user/repo.git), vyberte složku a zadejte PAT pro privátní repo. Pro nový projekt zvolte &#x27;Inicializovat Git&#x27;.</p></div></div>
+        <div class="step"><div class="step__num">03</div><div class="step__body"><h3>Upravujte kód &amp; kontrolujte stav</h3><p>Upravujte soubory v editoru; Git panel ihned ukáže upravené soubory a rozdíl oproti serveru.</p></div></div>
+        <div class="step"><div class="step__num">04</div><div class="step__body"><h3>Nastavte autora &amp; udělejte Commit</h3><p>Zadejte Git jméno a e-mail (uloží se automaticky), napište jasnou zprávu a klepněte na Commit.</p></div></div>
+        <div class="step"><div class="step__num">05</div><div class="step__body"><h3>Nejprve Pull, poté Push</h3><p>U sdílených repozitářů nejprve klepněte na Pull ke sloučení změn a poté na Push.</p></div></div>
+        <div class="step"><div class="step__num">06</div><div class="step__body"><h3>Větve &amp; Historie</h3><p>Vytvořte samostatnou větev pro novinky a porovnávejte starší verze ve Stroji času.</p></div></div>
       </div>
 
       <div class="callout callout--rose">
-        <div class="callout__title">Důležité: GitHub vyžaduje Personal Access Token (PAT)</div>
-        <p>Běžné heslo GitHubu nefunguje pro Git HTTPS. Vytvořte Personal Access Token (Settings → Developer settings → Personal access tokens s právem &#x27;repo&#x27;) a vložte jej jako heslo.</p>
+        <div class="callout__title">Důležité: GitHub vyžaduje Personal Access Token (PAT) místo hesla</div>
+        <p>GitHub zrušil běžná hesla účtu pro HTTPS Git. Otevřete github.com → Settings → Developer settings → Personal access tokens → vygenerujte token s oprávněním &#x27;repo&#x27; (čtení/zápis Contents), zkopírujte ghp_... nebo github_pat_... a vložte jej do pole Heslo/Token v SuperCode.</p>
       </div>
+
+      <h3 class="subhead">Časté chyby Git &amp; Rychlé Opravy</h3>
+      <div class="table-wrap"><table><thead><tr><th>Chyba</th><th>Běžná příčina</th><th>Okamžité řešení</th></tr></thead><tbody><tr><td><strong>401 / 403 Ověření selhalo</strong></td><td>Použito běžné heslo, token vypršel nebo chybí právo &#x27;repo&#x27;.</td><td>Vygenerujte nový PAT s právem zápisu &#x27;repo&#x27; a vložte do pole Token.</td></tr><tr><td><strong>Non-fast-forward / Push zamítnut</strong></td><td>Vzdálená větev má novější commity než váš telefon.</td><td>Nejprve spusťte Pull ke sloučení novinek a pak zkuste Push znovu.</td></tr><tr><td><strong>Konflikt sloučení (&lt;&lt;&lt;&lt;&lt;&lt;&lt;)</strong></td><td>Stejné řádky byly změněny lokálně i vzdáleně.</td><td>Otevřete soubor, ponechte správný kód, smažte &lt;&lt;&lt;&lt;&lt;&lt;&lt; / ======= / &gt;&gt;&gt;&gt;&gt;&gt;&gt;, udělejte Commit a Push.</td></tr><tr><td><strong>Detached HEAD / Není Git repo</strong></td><td>Přímo otevřený starý commit nebo složka mimo kořen .git.</td><td>Vyberte správný kořen v horním přepínači nebo se přepněte zpět na větev main.</td></tr></tbody></table></div>
     </section>
 
     <!-- CHAPTER 5: REMOTE FTP / SFTP / FTPS -->
     <section class="chapter" id="ftp-sftp">
       <div class="chapter__head">
         <div class="chapter__tag">05 · FTP / SFTP / FTPS</div>
-        <h2>5. Vzdálené Servery: FTP / SFTP / FTPS</h2>
-        <p class="chapter__lead">Připojte se k VPS nebo hostingu, upravujte soubory živě a synchronizujte při uložení.</p>
+        <h2>5. Vzdálené Servery: FTP / FTPS / SFTP (Živá Cloudová Editace)</h2>
+        <p class="chapter__lead">Připojte se z Androidu přímo k Linux VPS, cloudovému serveru, hostingu cPanel/Plesk nebo lokálnímu NAS: procházejte složky, upravujte v panelech a automaticky nahrávejte při každém uložení.</p>
       </div>
 
-      <div class="table-wrap"><table><thead><tr><th>Protokol</th><th>Port</th><th>Zabezpečení</th><th>Kdy použít</th></tr></thead><tbody><tr><td><strong>SFTP (Doporučeno)</strong></td><td>22</td><td>Plné SSH šifrování (Heslo nebo soukromý klíč)</td><td>Linux VPS, AWS, DigitalOcean, Ubuntu</td></tr><tr><td><strong>FTPS</strong></td><td>21 / 990</td><td>FTP šifrované TLS/SSL</td><td>Sdílený webhosting cPanel / Plesk s TLS</td></tr><tr><td><strong>FTP</strong></td><td>21</td><td>Nešifrované (jen LAN)</td><td>Domácí NAS nebo starší lokální servery</td></tr></tbody></table></div>
+      <h3 class="subhead">Volba správného protokolu (Porty &amp; Šifrování)</h3>
+      <div class="table-wrap"><table><thead><tr><th>Protokol</th><th>Výchozí port</th><th>Zabezpečení &amp; Přihlášení</th><th>Nejlepší pro</th></tr></thead><tbody><tr><td><strong>SFTP (Doporučeno)</strong></td><td>22</td><td>Plné šifrování SSH-2 · Heslo nebo soukromý SSH klíč (Ed25519 / RSA)</td><td>Linux VPS, Ubuntu/Debian, AWS, DigitalOcean, Wedos/Forpsi VPS</td></tr><tr><td><strong>FTPS (Explicitní TLS)</strong></td><td>21</td><td>Připojí se na port 21 a přepne na TLS přes AUTH TLS</td><td>Moderní sdílený webhosting (cPanel, Plesk, DirectAdmin)</td></tr><tr><td><strong>FTPS (Implicitní TLS)</strong></td><td>990</td><td>Okamžité TLS šifrování od prvního bajtu</td><td>Přísné firemní FTP brány vyžadující port 990</td></tr><tr><td><strong>FTP (Klasické)</strong></td><td>21</td><td>Nešifrovaný text (pouze důvěryhodná LAN)</td><td>USB disk v routeru nebo domácí LAN NAS</td></tr></tbody></table></div>
 
+      <h3 class="subhead">Nastavení a živá synchronizace v 5 krocích</h3>
       <div class="steps">
-        <div class="step"><div class="step__num">01</div><div class="step__body"><h3>Přidejte server</h3><p>Otevřete levý Průzkumník → ikona Vzdálený server → &#x27;+ Přidat server&#x27;.</p></div></div>
-        <div class="step"><div class="step__num">02</div><div class="step__body"><h3>Vyplňte údaje</h3><p>Zvolte SFTP (port 22) nebo FTPS/FTP, zadejte Host/IP, uživatele, heslo (nebo SSH klíč) a výchozí složku.</p></div></div>
-        <div class="step"><div class="step__num">03</div><div class="step__body"><h3>Připojte se</h3><p>Uložte a klepněte na server — vzdálený strom složek se otevře ihned.</p></div></div>
-        <div class="step"><div class="step__num">04</div><div class="step__body"><h3>Upravujte a ukládejte</h3><p>Otevřete libovolný vzdálený soubor a uložte: změny se automaticky nahrají a HTML/PHP lze živě zobrazit!</p></div></div>
+        <div class="step"><div class="step__num">01</div><div class="step__body"><h3>Otevřete Panel Vzdálených Serverů</h3><p>Otevřete levý průzkumník souborů → ikona Cloudu/Serveru → &#x27;+ Přidat server&#x27;. Tlačítko &#x27;?&#x27; vlevo dole vás kdykoli vrátí k tomuto návodu.</p></div></div>
+        <div class="step"><div class="step__num">02</div><div class="step__body"><h3>Zvolte Protokol, Hostitele &amp; Port</h3><p>Vyberte SFTP (doporučeno), FTPS Explicitní, FTPS Implicitní (990) nebo FTP — port se doplní sám. Zadejte IP/doménu bez &#x27;http://&#x27; a uživatelské jméno.</p></div></div>
+        <div class="step"><div class="step__num">03</div><div class="step__body"><h3>Heslo nebo Soukromý SSH klíč</h3><p>Zadejte heslo nebo přepněte na &#x27;Soukromý SSH klíč&#x27; a vyberte místní soubor id_ed25519, id_rsa či .pem (případně s přístupovou frází).</p></div></div>
+        <div class="step"><div class="step__num">04</div><div class="step__body"><h3>Otestujte &amp; Schvalte Otisk Serveru</h3><p>Klepněte na &#x27;Test připojení&#x27; pro živý diagnostický výpis. Při prvním SFTP přihlášení ověřte a schvalte SSH otisk serveru (TOFU).</p></div></div>
+        <div class="step"><div class="step__num">05</div><div class="step__body"><h3>Upravujte s Auto-nahráním při Uložení</h3><p>Klepněte na uložený server pro připojení adresářového stromu. Každé uložení .html, .php, .js, .py nebo konfigurace se ihned nahraje na server!</p></div></div>
       </div>
+
+      <div class="callout callout--sky">
+        <div class="callout__title">Bezpečnostní Štít: Trezor AES-256-GCM &amp; Ochrana TOFU</div>
+        <p>Všechna hesla, fráze SSH klíčů i koncepty jsou šifrovány lokálně v Android Keystore AES-256-GCM a nikdy neopouští telefon. SFTP TOFU hlídá otisk serveru a ihned varuje při neočekávané změně klíče.</p>
+      </div>
+
+      <h3 class="subhead">Časté chyby FTP / SFTP &amp; Rychlá Řešení</h3>
+      <div class="table-wrap"><table><thead><tr><th>Chyba / Příznak</th><th>Pravděpodobná příčina</th><th>Jak ihned opravit</th></tr></thead><tbody><tr><td><strong>Vypršení času (Timeout)</strong></td><td>Firewall serveru blokuje port 22/21 nebo překlep v Host.</td><td>Povolte TCP 22 (SFTP) nebo 21/990 (FTPS) ve firewallu a smažte mezery/&#x27;http://&#x27; z pole Host.</td></tr><tr><td><strong>Připojení Odmítnuto</strong></td><td>Služba SSH/FTP neběží nebo poslouchá na vlastním portu.</td><td>Ověřte běh sshd/vsftpd na serveru a zadejte přesný vlastní port.</td></tr><tr><td><strong>Selhání Ověření / Odmítnutý Klíč</strong></td><td>Špatné údaje, nepodporovaný PuTTY .ppk nebo omezení SSH.</td><td>Ověřte uživatele (root/ubuntu), použijte klíč OpenSSH/PEM (ne .ppk) a zkontrolujte /etc/ssh/sshd_config.</td></tr><tr><td><strong>Změněný Klíč Serveru (TOFU)</strong></td><td>Přeinstalace OS VPS nebo možný odposlech sítě.</td><td>Pokud jste VPS přeinstalovali, ověřte nový otisk v cloudové konzoli a aktualizujte důvěru; jinak připojení ukončete.</td></tr></tbody></table></div>
     </section>
 
     <!-- CHAPTER 6: STORAGE SLIMMING MANAGER -->

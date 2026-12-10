@@ -689,40 +689,59 @@ details.faq p { margin-top: 10px; font-size: 0.90rem; color: var(--fg-2); line-h
     <section class="chapter" id="git-workflow">
       <div class="chapter__head">
         <div class="chapter__tag">04 · VISUAL GIT CLIENT</div>
-        <h2>4. Client Git Visivo Integrato</h2>
-        <p class="chapter__lead">Gestisci repository GitHub, GitLab e Bitbucket senza imparare comandi a memoria.</p>
+        <h2>4. Controllo Versione Git Visivo (Guida Completa)</h2>
+        <p class="chapter__lead">Gestisci repository GitHub, GitLab, Gitee o Bitbucket dal Pannello Tattico Git di SuperCode senza memorizzare comandi: clona, verifica diff, esegui commit, pull, push, cambia branch e sfoglia la cronologia.</p>
       </div>
 
+      <h3 class="subhead">Funzioni del Pannello Tattico Git</h3>
+      <div class="table-wrap"><table><thead><tr><th>Controllo / Scheda</th><th>Cosa fa</th><th>Quando usarlo</th></tr></thead><tbody><tr><td><strong>Selettore Repo (In alto)</strong></td><td>Mostra repo e branch attivi; tocca per passare tra più repo locali o inizializzare Git.</td><td>Quando lavori su più progetti o apri una cartella clonata</td></tr><tr><td><strong>Clona Repository (Git Clone)</strong></td><td>Incolla URL HTTPS .git: nome cartella automatico e avanzamento JGit in tempo reale.</td><td>Per scaricare un progetto da GitHub, GitLab o Bitbucket</td></tr><tr><td><strong>Stato &amp; Anteprima Diff</strong></td><td>Elenca file Modificati (M), Aggiunti (A), Eliminati (D) e Non tracciati (?) prima del commit.</td><td>Subito prima del commit per controllare le modifiche</td></tr><tr><td><strong>Commit &amp; Identità Autore</strong></td><td>Salva Nome ed Email Git e crea uno snapshot locale sicuro con messaggio chiaro.</td><td>Al termine di ogni funzione o correzione</td></tr><tr><td><strong>Sincronizza Pull / Push</strong></td><td>Scarica e unisce aggiornamenti remoti (Pull) o invia i tuoi commit al server (Push).</td><td>Pull prima di iniziare; Push dopo il Commit</td></tr><tr><td><strong>Branch &amp; Macchina del Tempo</strong></td><td>Crea o cambia branch senza rompere main, consulta la cronologia e ripristina Detached HEAD.</td><td>Per testare modifiche importanti o rivedere versioni precedenti</td></tr></tbody></table></div>
+
+      <h3 class="subhead">Flusso Git Visivo in 6 Passaggi</h3>
       <div class="steps">
-        <div class="step"><div class="step__num">01</div><div class="step__body"><h3>Clona un repository</h3><p>Menu Git → &#x27;Clona repository&#x27;, incolla l&#x27;URL HTTPS e scegli la cartella locale.</p></div></div>
-        <div class="step"><div class="step__num">02</div><div class="step__body"><h3>Controlla lo Stato</h3><p>Verifica subito file modificati, aggiunti o non tracciati nel pannello Git.</p></div></div>
-        <div class="step"><div class="step__num">03</div><div class="step__body"><h3>Crea un Commit</h3><p>Scrivi un messaggio chiaro e salva un punto di ripristino locale.</p></div></div>
-        <div class="step"><div class="step__num">04</div><div class="step__body"><h3>Pull e Push</h3><p>Usa Pull prima di iniziare e Push dopo il commit per aggiornare il remoto.</p></div></div>
-        <div class="step"><div class="step__num">05</div><div class="step__body"><h3>Branch e Time Machine</h3><p>Cambia branch ed esplora la cronologia dei commit visivamente.</p></div></div>
+        <div class="step"><div class="step__num">01</div><div class="step__body"><h3>Apri il Pannello Tattico Git</h3><p>Tocca l&#x27;icona Git nel menu superiore o nel pannello laterale. Il pulsante &#x27;?&#x27; accanto al pulsante di chiusura ti riporta qui in qualsiasi momento.</p></div></div>
+        <div class="step"><div class="step__num">02</div><div class="step__body"><h3>Clona o Inizializza un Repo</h3><p>Tocca &#x27;Clona&#x27;, incolla l&#x27;URL HTTPS (es. https://github.com/user/repo.git), scegli la cartella e inserisci il Token (PAT) se privato. Per un nuovo progetto tocca &#x27;Inizializza Git&#x27;.</p></div></div>
+        <div class="step"><div class="step__num">03</div><div class="step__body"><h3>Modifica e Controlla lo Stato</h3><p>Modifica i file nell&#x27;editor. Nel pannello Git vedi subito file modificati, non tracciati e commit avanti/indietro.</p></div></div>
+        <div class="step"><div class="step__num">04</div><div class="step__body"><h3>Imposta Autore ed Esegui Commit</h3><p>Inserisci Nome ed Email Git (salvati automaticamente), scrivi un messaggio chiaro e tocca Commit.</p></div></div>
+        <div class="step"><div class="step__num">05</div><div class="step__body"><h3>Prima Pull, poi Push</h3><p>Su repository condivisi, tocca prima Pull per unire eventuali aggiornamenti remoti, poi Push per pubblicare i tuoi commit.</p></div></div>
+        <div class="step"><div class="step__num">06</div><div class="step__body"><h3>Branch e Cronologia Visiva</h3><p>Crea un branch dedicato per nuove funzioni e usa la Cronologia per confrontare commit passati.</p></div></div>
       </div>
 
       <div class="callout callout--rose">
-        <div class="callout__title">Importante: su GitHub serve il Personal Access Token (PAT)</div>
-        <p>GitHub non accetta più la password account per Git HTTPS. Genera un Personal Access Token (Settings → Developer settings → Personal access tokens con permesso &#x27;repo&#x27;) e incollalo nel campo Password.</p>
+        <div class="callout__title">Importante: GitHub richiede Personal Access Token (PAT)</div>
+        <p>GitHub ha disabilitato le password normali per Git HTTPS. Vai su github.com → Settings → Developer settings → Personal access tokens → crea un token con permesso &#x27;repo&#x27; (lettura/scrittura Contents), copia la stringa ghp_... o github_pat_... e incollala nel campo Password/Token di SuperCode.</p>
       </div>
+
+      <h3 class="subhead">Errori Git Comuni e Soluzioni Rapide</h3>
+      <div class="table-wrap"><table><thead><tr><th>Errore</th><th>Causa Comune</th><th>Soluzione Immediata</th></tr></thead><tbody><tr><td><strong>401 / 403 Autenticazione Fallita</strong></td><td>Password normale usata, token scaduto o permesso &#x27;repo&#x27; mancante.</td><td>Genera un nuovo PAT con permessi &#x27;repo&#x27; completi e incollalo nel campo Token.</td></tr><tr><td><strong>Non-fast-forward / Push Rifiutato</strong></td><td>Il branch remoto ha commit più recenti non ancora presenti sul telefono.</td><td>Tocca prima Pull per unire gli aggiornamenti remoti e riprova Push.</td></tr><tr><td><strong>Conflitto di Merge (&lt;&lt;&lt;&lt;&lt;&lt;&lt;)</strong></td><td>Le stesse righe sono state modificate sia in locale che in remoto.</td><td>Apri il file, mantieni il codice corretto, elimina i marcatori &lt;&lt;&lt;&lt;&lt;&lt;&lt; / ======= / &gt;&gt;&gt;&gt;&gt;&gt;&gt;, poi Commit e Push.</td></tr><tr><td><strong>Detached HEAD / Non è un Repo</strong></td><td>Checkout di un vecchio commit o cartella fuori dalla root .git.</td><td>Usa il Selettore Repo in alto per scegliere la cartella giusta o torna al branch main.</td></tr></tbody></table></div>
     </section>
 
     <!-- CHAPTER 5: REMOTE FTP / SFTP / FTPS -->
     <section class="chapter" id="ftp-sftp">
       <div class="chapter__head">
         <div class="chapter__tag">05 · FTP / SFTP / FTPS</div>
-        <h2>5. Server Remoti: FTP / SFTP / FTPS</h2>
-        <p class="chapter__lead">Connettiti al tuo VPS o hosting web, modifica i file e sincronizza automaticamente al salvataggio.</p>
+        <h2>5. Server Remoti: FTP / FTPS / SFTP (Modifica Live su Cloud)</h2>
+        <p class="chapter__lead">Collegati direttamente da Android al tuo VPS Linux, server cloud, hosting cPanel/Plesk o NAS locale: esplora le cartelle, modifica nelle schede native e carica automaticamente a ogni salvataggio.</p>
       </div>
 
-      <div class="table-wrap"><table><thead><tr><th>Protocollo</th><th>Porta</th><th>Sicurezza</th><th>Quando usarlo</th></tr></thead><tbody><tr><td><strong>SFTP (Consigliato)</strong></td><td>22</td><td>Crittografia SSH completa (Password o chiave privata)</td><td>VPS Linux, AWS, DigitalOcean, Ubuntu</td></tr><tr><td><strong>FTPS</strong></td><td>21 / 990</td><td>FTP cifrato TLS/SSL</td><td>Hosting condivisi cPanel / Plesk con TLS</td></tr><tr><td><strong>FTP</strong></td><td>21</td><td>In chiaro (solo LAN)</td><td>NAS domestico o vecchi server interni</td></tr></tbody></table></div>
+      <h3 class="subhead">Quale Protocollo Scegliere (Porte &amp; Crittografia)</h3>
+      <div class="table-wrap"><table><thead><tr><th>Protocollo</th><th>Porta</th><th>Sicurezza &amp; Autenticazione</th><th>Ideale Per</th></tr></thead><tbody><tr><td><strong>SFTP (Consigliato)</strong></td><td>22</td><td>Crittografia SSH-2 completa · Password o Chiave Privata SSH (Ed25519 / RSA)</td><td>VPS Linux, Ubuntu/Debian, AWS, DigitalOcean, Aruba/Hetzner VPS</td></tr><tr><td><strong>FTPS (TLS Esplicito)</strong></td><td>21</td><td>Connessione porta 21 con upgrade TLS tramite AUTH TLS</td><td>Hosting web condivisi moderni con cPanel, Plesk o DirectAdmin</td></tr><tr><td><strong>FTPS (TLS Implicito)</strong></td><td>990</td><td>Handshake TLS immediato dal primo byte</td><td>Gateway FTP aziendali o legacy rigorosi su porta 990</td></tr><tr><td><strong>FTP (Classico)</strong></td><td>21</td><td>Testo in chiaro (solo rete locale fidata)</td><td>Storage USB router domestico, NAS LAN o vecchi dispositivi interni</td></tr></tbody></table></div>
 
+      <h3 class="subhead">Configurazione e Sincronizzazione Live in 5 Passaggi</h3>
       <div class="steps">
-        <div class="step"><div class="step__num">01</div><div class="step__body"><h3>Aggiungi un server</h3><p>Apri l&#x27;Esplora file a sinistra → icona Server Remoto → &#x27;+ Aggiungi server&#x27;.</p></div></div>
-        <div class="step"><div class="step__num">02</div><div class="step__body"><h3>Inserisci i dati</h3><p>Scegli SFTP (porta 22) o FTPS/FTP, inserisci Host/IP, utente, password (o chiave SSH) e cartella iniziale.</p></div></div>
-        <div class="step"><div class="step__num">03</div><div class="step__body"><h3>Connetti ed esplora</h3><p>Salva e tocca il server per sfogliare le cartelle remote come fossero locali.</p></div></div>
-        <div class="step"><div class="step__num">04</div><div class="step__body"><h3>Modifica e sincronizza</h3><p>Apri qualsiasi file remoto e salva: le modifiche tornano subito online con anteprima Web live per HTML/PHP.</p></div></div>
+        <div class="step"><div class="step__num">01</div><div class="step__body"><h3>Apri il Pannello Server Remoti</h3><p>Apri il cassetto file a sinistra → tocca l&#x27;icona Cloud / Server Remoto → &#x27;+ Aggiungi Server&#x27;. Il pulsante &#x27;?&#x27; in basso a sinistra ti riporta sempre a questa guida.</p></div></div>
+        <div class="step"><div class="step__num">02</div><div class="step__body"><h3>Scegli Protocollo, Host e Porta</h3><p>Seleziona SFTP (consigliato), FTPS Esplicito, FTPS Implicito (990) o FTP: la porta si compila automaticamente. Inserisci IP o dominio senza &#x27;http://&#x27; e Nome utente.</p></div></div>
+        <div class="step"><div class="step__num">03</div><div class="step__body"><h3>Password o Chiave Privata SSH</h3><p>Inserisci la password o passa a &#x27;Chiave Privata SSH&#x27; per selezionare il file locale id_ed25519, id_rsa o .pem (con eventuale passphrase).</p></div></div>
+        <div class="step"><div class="step__num">04</div><div class="step__body"><h3>Testa e Approva l&#x27;Impronta Host</h3><p>Tocca &#x27;Test Connessione&#x27; per leggere il log diagnostico live. Al primo accesso SFTP, verifica e accetta l&#x27;impronta SSH del server (TOFU).</p></div></div>
+        <div class="step"><div class="step__num">05</div><div class="step__body"><h3>Modifica e Carica al Salvataggio</h3><p>Tocca il server salvato per montarne le cartelle. Apri qualsiasi .html, .php, .js, .py o config: ogni salvataggio carica subito sul server, con anteprima web live!</p></div></div>
       </div>
+
+      <div class="callout callout--sky">
+        <div class="callout__title">Scudo Sicurezza: Cassaforte AES-256-GCM e Controllo TOFU</div>
+        <p>Password, passphrase SSH e bozze sono cifrate localmente tramite Android Keystore AES-256-GCM e non lasciano mai il telefono. Per SFTP, TOFU memorizza l&#x27;impronta del server e avvisa subito se la chiave cambia inaspettatamente.</p>
+      </div>
+
+      <h3 class="subhead">Errori FTP / SFTP Comuni e Soluzioni</h3>
+      <div class="table-wrap"><table><thead><tr><th>Errore / Sintomo</th><th>Causa Probabile</th><th>Come Risolvere</th></tr></thead><tbody><tr><td><strong>Timeout Connessione</strong></td><td>Firewall server che blocca la porta 22/21 o errore nell&#x27;Host.</td><td>Apri TCP 22 (SFTP) o 21/990 (FTPS) nel firewall cloud e rimuovi spazi o &#x27;http://&#x27; dall&#x27;Host.</td></tr><tr><td><strong>Connessione Rifiutata</strong></td><td>Servizio SSH/FTP fermo o in ascolto su una porta personalizzata.</td><td>Verifica che sshd/vsftpd sia attivo e inserisci la porta esatta fornita dal provider.</td></tr><tr><td><strong>Auth Fallita / Chiave Rifiutata</strong></td><td>Credenziali errate, file PuTTY .ppk non supportato o SSH disabilitato.</td><td>Controlla utente (root/ubuntu), usa chiavi OpenSSH/PEM (non .ppk) e verifica /etc/ssh/sshd_config.</td></tr><tr><td><strong>Chiave Host Cambiata (TOFU)</strong></td><td>OS del VPS reinstallato o possibile intercettazione di rete.</td><td>Se hai appena reinstallato il VPS, verifica la nuova impronta nella console cloud e aggiorna la fiducia; altrimenti interrompi.</td></tr></tbody></table></div>
     </section>
 
     <!-- CHAPTER 6: STORAGE SLIMMING MANAGER -->

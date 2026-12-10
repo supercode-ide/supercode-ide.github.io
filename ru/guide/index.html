@@ -689,40 +689,59 @@ details.faq p { margin-top: 10px; font-size: 0.90rem; color: var(--fg-2); line-h
     <section class="chapter" id="git-workflow">
       <div class="chapter__head">
         <div class="chapter__tag">04 · VISUAL GIT CLIENT</div>
-        <h2>4. Визуальный Git-клиент</h2>
-        <p class="chapter__lead">Управляйте репозиториями GitHub, GitLab и Bitbucket без заучивания консольных команд.</p>
+        <h2>4. Визуальный контроль версий Git (Полное руководство)</h2>
+        <p class="chapter__lead">Управляйте репозиториями GitHub, GitLab, Gitee или Bitbucket прямо из Тактической панели Git в SuperCode без заучивания команд: клонирование, diff, коммиты, pull/push, ветки и визуальная история.</p>
       </div>
 
+      <h3 class="subhead">Основные разделы Тактической панели Git</h3>
+      <div class="table-wrap"><table><thead><tr><th>Элемент / Карточка</th><th>Назначение</th><th>Когда использовать</th></tr></thead><tbody><tr><td><strong>Переключатель репозитория</strong></td><td>Показывает активный репозиторий и ветку; позволяет мгновенно переключаться между локальными репо или инициализировать Git.</td><td>При работе с несколькими проектами или открытии клонированной папки</td></tr><tr><td><strong>Клонировать (Git Clone)</strong></td><td>Вставьте HTTPS URL: имя папки определится автоматически, а прогресс JGit отобразится в реальном времени.</td><td>Для загрузки проекта с GitHub, GitLab или Bitbucket</td></tr><tr><td><strong>Статус и предпросмотр Diff</strong></td><td>Показывает изменённые (M), новые (A), удалённые (D) и неотслеживаемые (?) файлы до коммита.</td><td>Перед каждым коммитом для проверки изменений</td></tr><tr><td><strong>Коммит и автор</strong></td><td>Сохраняет имя и email автора Git и фиксирует надёжный локальный снимок проекта.</td><td>После завершения каждой задачи или исправления бага</td></tr><tr><td><strong>Синхронизация Pull / Push</strong></td><td>Загружает и сливает обновления с сервера (Pull) или отправляет ваши коммиты (Push).</td><td>Pull до начала работы; Push после коммита</td></tr><tr><td><strong>Ветки и Машина времени</strong></td><td>Создание и переключение веток, визуальный журнал коммитов и безопасный выход из Detached HEAD.</td><td>Для экспериментов без риска сломать main</td></tr></tbody></table></div>
+
+      <h3 class="subhead">Пошаговая работа с Git за 6 шагов</h3>
       <div class="steps">
-        <div class="step"><div class="step__num">01</div><div class="step__body"><h3>Клонировать репозиторий</h3><p>Меню Git → «Клонировать», вставьте HTTPS-ссылку и выберите локальную папку.</p></div></div>
-        <div class="step"><div class="step__num">02</div><div class="step__body"><h3>Проверить статус</h3><p>В панели Git сразу видны изменённые, добавленные и неотслеживаемые файлы.</p></div></div>
-        <div class="step"><div class="step__num">03</div><div class="step__body"><h3>Сделать коммит</h3><p>Напишите понятное описание и нажмите Commit для сохранения локальной версии.</p></div></div>
-        <div class="step"><div class="step__num">04</div><div class="step__body"><h3>Pull и Push</h3><p>Нажмите Pull перед началом работы и Push после коммита для отправки на сервер.</p></div></div>
-        <div class="step"><div class="step__num">05</div><div class="step__body"><h3>Ветки и Time Machine</h3><p>Переключайте ветки и просматривайте историю коммитов визуально.</p></div></div>
+        <div class="step"><div class="step__num">01</div><div class="step__body"><h3>Откройте Тактическую панель Git</h3><p>Нажмите значок ветки Git в верхнем меню или левой панели. Кнопка &#x27;?&#x27; рядом с кнопкой закрытия в любой момент вернёт вас к этой инструкции.</p></div></div>
+        <div class="step"><div class="step__num">02</div><div class="step__body"><h3>Клонируйте или инициализируйте репозиторий</h3><p>Нажмите «Клонировать», вставьте HTTPS URL (например https://github.com/user/repo.git), выберите папку и введите PAT для приватного репо. Для нового проекта нажмите «Инициализировать Git».</p></div></div>
+        <div class="step"><div class="step__num">03</div><div class="step__body"><h3>Редактируйте код и проверяйте статус</h3><p>Редактируйте файлы как обычно. В панели Git сразу видны счётчики изменённых файлов и расхождение с сервером.</p></div></div>
+        <div class="step"><div class="step__num">04</div><div class="step__body"><h3>Укажите автора и сделайте Commit</h3><p>Введите имя и email Git (сохранятся автоматически), напишите понятное сообщение и нажмите Commit.</p></div></div>
+        <div class="step"><div class="step__num">05</div><div class="step__body"><h3>Сначала Pull, затем Push</h3><p>При совместной работе или работе с ПК и телефона сначала нажмите Pull для слияния обновлений, затем Push для отправки коммитов.</p></div></div>
+        <div class="step"><div class="step__num">06</div><div class="step__body"><h3>Ветки и История коммитов</h3><p>Создавайте отдельные ветки под новые функции и просматривайте прошлые коммиты в Машине времени.</p></div></div>
       </div>
 
       <div class="callout callout--rose">
-        <div class="callout__title">Важно: для GitHub нужен Personal Access Token (PAT)</div>
-        <p>GitHub отключил вход по обычному паролю для Git HTTPS. Создайте Personal Access Token (Settings → Developer settings → Personal access tokens с правом &#x27;repo&#x27;) и вставьте его в поле Пароль.</p>
+        <div class="callout__title">Важно: GitHub требует Personal Access Token (PAT) вместо пароля</div>
+        <p>GitHub отключил обычные пароли аккаунта для Git по HTTPS. Откройте github.com → Settings → Developer settings → Personal access tokens → создайте токен с правом &#x27;repo&#x27; (чтение и запись Contents), скопируйте строку ghp_... или github_pat_... и вставьте в поле Пароль/Токен в SuperCode. Токены GitLab и Gitee вводятся туда же.</p>
       </div>
+
+      <h3 class="subhead">Частые ошибки Git и быстрое исправление</h3>
+      <div class="table-wrap"><table><thead><tr><th>Ошибка</th><th>Причина</th><th>Как исправить за 10 секунд</th></tr></thead><tbody><tr><td><strong>401 / 403 Ошибка авторизации</strong></td><td>Введён обычный пароль GitHub, токен истёк или нет права &#x27;repo&#x27;.</td><td>Создайте новый PAT с правом записи &#x27;repo&#x27; и вставьте в поле Токен.</td></tr><tr><td><strong>Non-fast-forward / Push отклонён</strong></td><td>На сервере есть более свежие коммиты, которых нет на телефоне.</td><td>Сначала нажмите Pull для слияния изменений, затем снова нажмите Push.</td></tr><tr><td><strong>Конфликт слияния (&lt;&lt;&lt;&lt;&lt;&lt;&lt;)</strong></td><td>Одни и те же строки изменены и локально, и на сервере.</td><td>Откройте файл, оставьте нужный код, удалите маркеры &lt;&lt;&lt;&lt;&lt;&lt;&lt; / ======= / &gt;&gt;&gt;&gt;&gt;&gt;&gt; и выполните Commit + Push.</td></tr><tr><td><strong>Detached HEAD / Не Git-репозиторий</strong></td><td>Открыт старый коммит напрямую или папка вне корня с .git.</td><td>Выберите правильный корень в верхнем переключателе или переключитесь на ветку main.</td></tr></tbody></table></div>
     </section>
 
     <!-- CHAPTER 5: REMOTE FTP / SFTP / FTPS -->
     <section class="chapter" id="ftp-sftp">
       <div class="chapter__head">
         <div class="chapter__tag">05 · FTP / SFTP / FTPS</div>
-        <h2>5. Удалённые серверы: FTP / SFTP / FTPS</h2>
-        <p class="chapter__lead">Подключайтесь к VPS или веб-хостингу, редактируйте файлы прямо в SuperCode и синхронизируйте при сохранении.</p>
+        <h2>5. Удалённые серверы: FTP / FTPS / SFTP (Прямое редактирование)</h2>
+        <p class="chapter__lead">Подключайтесь с Android напрямую к Linux VPS, облачному серверу, хостингу cPanel/Plesk или локальному NAS: просматривайте файлы, редактируйте в вкладках и автоматически загружайте при каждом сохранении.</p>
       </div>
 
-      <div class="table-wrap"><table><thead><tr><th>Протокол</th><th>Порт</th><th>Безопасность</th><th>Когда использовать</th></tr></thead><tbody><tr><td><strong>SFTP (Рекомендуется)</strong></td><td>22</td><td>Полное SSH-шифрование (пароль или ключ)</td><td>Linux VPS, Ubuntu/Debian, AWS, DigitalOcean</td></tr><tr><td><strong>FTPS</strong></td><td>21 / 990</td><td>FTP с шифрованием TLS/SSL</td><td>Виртуальный хостинг cPanel / Plesk с TLS</td></tr><tr><td><strong>FTP</strong></td><td>21</td><td>Без шифрования (только LAN)</td><td>Домашний NAS или локальные серверы</td></tr></tbody></table></div>
+      <h3 class="subhead">Выбор протокола (Порты и шифрование)</h3>
+      <div class="table-wrap"><table><thead><tr><th>Протокол</th><th>Порт</th><th>Безопасность и вход</th><th>Для чего подходит</th></tr></thead><tbody><tr><td><strong>SFTP (Рекомендуется)</strong></td><td>22</td><td>Полное шифрование SSH-2 · Пароль или приватный SSH-ключ (Ed25519 / RSA)</td><td>Linux VPS, Ubuntu/Debian, AWS, DigitalOcean, Timeweb, Selectel</td></tr><tr><td><strong>FTPS (Явный TLS)</strong></td><td>21</td><td>Подключение к порту 21 с переходом на TLS через AUTH TLS</td><td>Современный веб-хостинг с cPanel, ISPmanager, Plesk</td></tr><tr><td><strong>FTPS (Неявный TLS)</strong></td><td>990</td><td>Принудительное TLS-шифрование с первого байта</td><td>Корпоративные или строгие TLS-шлюзы на порту 990</td></tr><tr><td><strong>FTP (Обычный)</strong></td><td>21</td><td>Открытый текст без шифрования (только локальная сеть)</td><td>Роутер с USB-диском, домашний NAS, старое внутреннее оборудование</td></tr></tbody></table></div>
 
+      <h3 class="subhead">Подключение и живая синхронизация за 5 шагов</h3>
       <div class="steps">
-        <div class="step"><div class="step__num">01</div><div class="step__body"><h3>Добавьте сервер</h3><p>Откройте левый проводник → иконка удалённого сервера → «+ Добавить сервер».</p></div></div>
-        <div class="step"><div class="step__num">02</div><div class="step__body"><h3>Введите параметры</h3><p>Выберите SFTP (порт 22) или FTPS/FTP, укажите Host/IP, логин, пароль (или SSH-ключ) и корневую папку.</p></div></div>
-        <div class="step"><div class="step__num">03</div><div class="step__body"><h3>Подключитесь</h3><p>Сохраните и нажмите на сервер — дерево удалённых папок откроется как локальное.</p></div></div>
-        <div class="step"><div class="step__num">04</div><div class="step__body"><h3>Редактируйте и сохраняйте</h3><p>Откройте любой удалённый файл и нажмите Сохранить: изменения сразу загрузятся обратно, а HTML/PHP можно смотреть в превью!</p></div></div>
+        <div class="step"><div class="step__num">01</div><div class="step__body"><h3>Откройте панель удалённых серверов</h3><p>Откройте левую панель файлов → нажмите значок Облако / Сервер → «+ Добавить сервер». Кнопка &#x27;?&#x27; внизу слева в любой момент откроет эту справку.</p></div></div>
+        <div class="step"><div class="step__num">02</div><div class="step__body"><h3>Выберите протокол, хост и порт</h3><p>Выберите SFTP (рекомендуется), FTPS Явный, FTPS Неявный (990) или FTP — порт подставится сам. Введите IP или домен без &#x27;http://&#x27; и логин.</p></div></div>
+        <div class="step"><div class="step__num">03</div><div class="step__body"><h3>Настройте пароль или SSH-ключ</h3><p>Введите пароль либо выберите «Приватный ключ SSH» и укажите файл id_ed25519, id_rsa или .pem на телефоне (плюс парольную фразу при наличии).</p></div></div>
+        <div class="step"><div class="step__num">04</div><div class="step__body"><h3>Проверьте соединение и отпечаток</h3><p>Нажмите «Проверить» для просмотра живого лога рукопожатия. При первом входе по SFTP подтвердите SSH-отпечаток сервера (TOFU).</p></div></div>
+        <div class="step"><div class="step__num">05</div><div class="step__body"><h3>Редактируйте с автозагрузкой при сохранении</h3><p>Нажмите на сохранённый сервер для монтирования дерева каталогов. Открывайте .html, .php, .js, .py или конфиги — каждое сохранение сразу отправляет файл обратно на сервер.</p></div></div>
       </div>
+
+      <div class="callout callout--sky">
+        <div class="callout__title">Защита: Аппаратное шифрование AES-256-GCM и контроль отпечатка TOFU</div>
+        <p>Все пароли, парольные фразы SSH и черновики шифруются локально через Android Keystore AES-256-GCM и никогда не покидают устройство. Для SFTP механизм TOFU запоминает отпечаток хоста и мгновенно предупреждает о подмене ключа.</p>
+      </div>
+
+      <h3 class="subhead">Частые ошибки FTP / SFTP и быстрые решения</h3>
+      <div class="table-wrap"><table><thead><tr><th>Ошибка / Симптом</th><th>Вероятная причина</th><th>Как исправить</th></tr></thead><tbody><tr><td><strong>Превышено время ожидания</strong></td><td>Файрвол сервера блокирует порт 22/21 или ошибка в адресе хоста.</td><td>Откройте TCP 22 (SFTP) или 21/990 (FTPS) в файрволе облака и уберите пробелы или &#x27;http://&#x27; из поля Хост.</td></tr><tr><td><strong>Соединение отклонено</strong></td><td>Служба SSH/FTP остановлена или использует нестандартный порт.</td><td>Проверьте работу sshd/vsftpd и укажите точный пользовательский порт сервера.</td></tr><tr><td><strong>Ошибка входа / Ключ отклонён</strong></td><td>Неверный логин/пароль, неподдерживаемый формат PuTTY .ppk или запрет в sshd.</td><td>Проверьте логин (root/ubuntu), используйте ключ OpenSSH/PEM (не .ppk) и проверьте /etc/ssh/sshd_config.</td></tr><tr><td><strong>Ключ хоста изменился (TOFU)</strong></td><td>Переустановка ОС на VPS или риск перехвата трафика.</td><td>Если вы сами переустановили VPS, сверьте новый отпечаток в панели хостера и обновите доверие; иначе прервите подключение.</td></tr></tbody></table></div>
     </section>
 
     <!-- CHAPTER 6: STORAGE SLIMMING MANAGER -->

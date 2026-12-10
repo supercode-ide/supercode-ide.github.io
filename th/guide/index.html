@@ -689,40 +689,59 @@ details.faq p { margin-top: 10px; font-size: 0.90rem; color: var(--fg-2); line-h
     <section class="chapter" id="git-workflow">
       <div class="chapter__head">
         <div class="chapter__tag">04 · VISUAL GIT CLIENT</div>
-        <h2>4. จัดการเวอร์ชัน Git แบบภาพ</h2>
-        <p class="chapter__lead">จัดการคลังโค้ด GitHub, GitLab และ Bitbucket โดยไม่ต้องจำคำสั่งเทอร์มินัล</p>
+        <h2>4. ระบบควบคุมเวอร์ชัน Git แบบภาพ (คู่มือละเอียดสำหรับทุกคน)</h2>
+        <p class="chapter__lead">จัดการรีโป GitHub, GitLab, Gitee หรือ Bitbucket จากแผงควบคุม Git ของ SuperCode โดยไม่ต้องจำคำสั่ง: โคลน, ดู Diff, Commit, Pull, Push, สลับสาขา และดูประวัติย้อนหลังได้ครบจบในแอปเดียว</p>
       </div>
 
+      <h3 class="subhead">ฟังก์ชันหลักในแผงควบคุม Git</h3>
+      <div class="table-wrap"><table><thead><tr><th>ปุ่ม / การ์ด</th><th>หน้าที่</th><th>ใช้เมื่อไร</th></tr></thead><tbody><tr><td><strong>ตัวสลับรีโป (ด้านบน)</strong></td><td>แสดงรีโปและสาขาปัจจุบัน แตะเพื่อสลับระหว่างรีโปในเครื่องหรือเริ่ม Git ใหม่</td><td>เมื่อทำงานหลายโปรเจกต์หรือเปิดโฟลเดอร์ที่โคลนไว้</td></tr><tr><td><strong>โคลนรีโป (Git Clone)</strong></td><td>วางลิงก์ HTTPS .git ระบบดึงชื่อโฟลเดอร์ให้อัตโนมัติพร้อมแสดงความคืบหน้า JGit สด</td><td>เมื่อดาวน์โหลดโปรเจกต์จาก GitHub หรือ GitLab</td></tr><tr><td><strong>สถานะ &amp; ดู Diff</strong></td><td>แสดงไฟล์ที่แก้ไข (M), เพิ่มใหม่ (A), ลบ (D) และยังไม่ติดตาม (?) ก่อนยืนยัน</td><td>ก่อนกด Commit เพื่อตรวจสอบความถูกต้อง</td></tr><tr><td><strong>Commit &amp; ข้อมูลผู้เขียน</strong></td><td>บันทึกชื่อ/อีเมล Git อัตโนมัติและสร้างจุดบันทึกที่ปลอดภัยในเครื่อง</td><td>เมื่อทำฟีเจอร์ย่อยหรือแก้บั๊กเสร็จ</td></tr><tr><td><strong>ซิงก์ Pull / Push</strong></td><td>ดึงและผสานการเปลี่ยนแปลงจากรีโมต (Pull) หรืออัปโหลด Commit ขึ้นเซิร์ฟเวอร์ (Push)</td><td>Pull ก่อนเริ่มงาน และ Push หลัง Commit</td></tr><tr><td><strong>สาขา &amp; ไทม์แมชชีน</strong></td><td>สร้าง/สลับสาขาโดยไม่กระทบ main ดูประวัติย้อนหลัง และแก้ Detached HEAD ได้อย่างปลอดภัย</td><td>เมื่อทดลองแก้ไขใหญ่หรือย้อนดูเวอร์ชันเก่า</td></tr></tbody></table></div>
+
+      <h3 class="subhead">ขั้นตอนใช้งาน Git แบบภาพ 6 ขั้น</h3>
       <div class="steps">
-        <div class="step"><div class="step__num">01</div><div class="step__body"><h3>โคลนคลังโค้ด (Clone)</h3><p>เมนู Git → &#x27;Clone Repository&#x27; วางลิงก์ HTTPS และเลือกโฟลเดอร์ในเครื่อง</p></div></div>
-        <div class="step"><div class="step__num">02</div><div class="step__body"><h3>ตรวจสถานะ (Status)</h3><p>ดูไฟล์ที่แก้ไข เพิ่มใหม่ หรือยังไม่ติดตามได้ชัดเจนในแผง Git</p></div></div>
-        <div class="step"><div class="step__num">03</div><div class="step__body"><h3>บันทึก Commit</h3><p>พิมพ์ข้อความสรุปแล้วแตะ Commit เพื่อเก็บจุดบันทึก</p></div></div>
-        <div class="step"><div class="step__num">04</div><div class="step__body"><h3>Pull และ Push</h3><p>กด Pull ก่อนเริ่มงาน และ Push หลัง Commit เพื่ออัปขึ้นคลาวด์</p></div></div>
-        <div class="step"><div class="step__num">05</div><div class="step__body"><h3>จัดการ Branch &amp; Time Machine</h3><p>สลับกิ่งและดูประวัติการแก้ไขย้อนหลังแบบภาพ</p></div></div>
+        <div class="step"><div class="step__num">01</div><div class="step__body"><h3>เปิดแผงควบคุม Git</h3><p>แตะไอคอนสาขา Git ที่เมนูด้านบนหรือแถบซ้าย แตะปุ่ม &#x27;?&#x27; ข้างปุ่มปิดมุมขวาบนได้ตลอดเวลาเพื่อกลับมาที่คู่มือนี้</p></div></div>
+        <div class="step"><div class="step__num">02</div><div class="step__body"><h3>โคลนหรือเริ่มรีโปใหม่</h3><p>แตะ &#x27;Git Clone&#x27; วาง HTTPS URL (เช่น https://github.com/user/repo.git) เลือกโฟลเดอร์ปลายทาง และใส่ PAT หากเป็นรีโปส่วนตัว สำหรับโปรเจกต์ใหม่แตะ &#x27;เริ่ม Git&#x27;</p></div></div>
+        <div class="step"><div class="step__num">03</div><div class="step__body"><h3>แก้โค้ดและตรวจสถานะ</h3><p>แก้ไขไฟล์ตามปกติในตัวแก้ไข แล้วเปิดแผง Git เพื่อดูจำนวนไฟล์ที่เปลี่ยนและสถานะเทียบกับรีโมตแบบเรียลไทม์</p></div></div>
+        <div class="step"><div class="step__num">04</div><div class="step__body"><h3>ตั้งค่าผู้เขียนและ Commit</h3><p>กรอกชื่อและอีเมล Git (บันทึกให้อัตโนมัติ) พิมพ์ข้อความอธิบายสั้น ๆ แล้วแตะ Commit</p></div></div>
+        <div class="step"><div class="step__num">05</div><div class="step__body"><h3>Pull ก่อน แล้วค่อย Push</h3><p>หากใช้งานร่วมกับทีมหรือหลายเครื่อง ให้แตะ Pull เพื่อรวมโค้ดล่าสุดก่อน แล้วจึงแตะ Push ขึ้น GitHub/GitLab</p></div></div>
+        <div class="step"><div class="step__num">06</div><div class="step__body"><h3>จัดการสาขาและดูประวัติ</h3><p>สร้างสาขาใหม่สำหรับฟีเจอร์ทดลอง และเปิดประวัติ Commit เพื่อตรวจสอบการเปลี่ยนแปลงย้อนหลัง</p></div></div>
       </div>
 
       <div class="callout callout--rose">
-        <div class="callout__title">สำคัญ: GitHub ต้องใช้ Personal Access Token (PAT)</div>
-        <p>GitHub ยกเลิกรหัสผ่านปกติสำหรับ Git HTTPS แล้ว ให้สร้าง Personal Access Token (Settings → Developer settings → Personal access tokens สิทธิ์ &#x27;repo&#x27;) แล้ววางในช่องรหัสผ่าน</p>
+        <div class="callout__title">สำคัญ: GitHub เลิกใช้รหัสผ่านปกติแล้ว ต้องใช้ Personal Access Token (PAT)</div>
+        <p>GitHub ไม่อนุญาตให้ใช้รหัสผ่านบัญชีปกติกับ Git HTTPS อีกต่อไป ให้เข้าไปที่ github.com → Settings → Developer settings → Personal access tokens → สร้างโทเค็นโดยเลือกสิทธิ์ &#x27;repo&#x27; (อ่านและเขียน Contents) คัดลอกรหัส ghp_... หรือ github_pat_... มาวางในช่องรหัสผ่าน/โทเค็นของ SuperCode</p>
       </div>
+
+      <h3 class="subhead">แก้ปัญหา Git ยอดฮิตใน 10 วินาที</h3>
+      <div class="table-wrap"><table><thead><tr><th>ข้อความผิดพลาด</th><th>สาเหตุหลัก</th><th>วิธีแก้ทันที</th></tr></thead><tbody><tr><td><strong>401 / 403 ยืนยันตัวตนไม่ผ่าน</strong></td><td>ใช้รหัสผ่านปกติ โทเค็นหมดอายุ หรือไม่ได้ให้สิทธิ์ &#x27;repo&#x27;</td><td>สร้าง PAT ใหม่พร้อมสิทธิ์อ่าน/เขียน &#x27;repo&#x27; แล้ววางในช่องโทเค็น</td></tr><tr><td><strong>Non-fast-forward / Push ถูกปฏิเสธ</strong></td><td>รีโมตมี Commit ใหม่กว่าที่ยังไม่ได้ดึงลงมือถือ</td><td>แตะ Pull เพื่อรวมโค้ดล่าสุดก่อน แล้วค่อยแตะ Push อีกครั้ง</td></tr><tr><td><strong>Merge Conflict (&lt;&lt;&lt;&lt;&lt;&lt;&lt;)</strong></td><td>มีการแก้ไขบรรทัดเดียวกันทั้งในเครื่องและบนรีโมต</td><td>เปิดไฟล์ เลือกโค้ดที่ต้องการ ลบบรรทัด &lt;&lt;&lt;&lt;&lt;&lt;&lt; / ======= / &gt;&gt;&gt;&gt;&gt;&gt;&gt; แล้ว Commit และ Push</td></tr><tr><td><strong>Detached HEAD / ไม่ใช่รีโป Git</strong></td><td>เปิดดู Commit เก่าโดยตรง หรือโฟลเดอร์อยู่นอกราก .git</td><td>แตะตัวสลับรีโปด้านบนเพื่อเลือกโฟลเดอร์ที่ถูกต้อง หรือสลับกลับไปที่สาขา main</td></tr></tbody></table></div>
     </section>
 
     <!-- CHAPTER 5: REMOTE FTP / SFTP / FTPS -->
     <section class="chapter" id="ftp-sftp">
       <div class="chapter__head">
         <div class="chapter__tag">05 · FTP / SFTP / FTPS</div>
-        <h2>5. เซิร์ฟเวอร์ระยะไกล: FTP / SFTP / FTPS</h2>
-        <p class="chapter__lead">เชื่อมตรง VPS หรือเว็บโฮสติ้ง แก้ไขไฟล์สดและอัปโหลดทันทีเมื่อกดบันทึก</p>
+        <h2>5. เซิร์ฟเวอร์ระยะไกล: FTP / FTPS / SFTP (แก้ไขโค้ดบนคลาวด์สด)</h2>
+        <p class="chapter__lead">เชื่อมต่อ Android โดยตรงไปยัง Linux VPS, คลาวด์เซิร์ฟเวอร์, โฮสติ้ง cPanel/Plesk หรือ NAS ในวงแลน เปิดดูโฟลเดอร์ แก้โค้ดในแท็บ และอัปโหลดอัตโนมัติทุกครั้งที่กดบันทึก</p>
       </div>
 
-      <div class="table-wrap"><table><thead><tr><th>โปรโตคอล</th><th>พอร์ต</th><th>ความปลอดภัย</th><th>เหมาะสำหรับ</th></tr></thead><tbody><tr><td><strong>SFTP (แนะนำ)</strong></td><td>22</td><td>เข้ารหัส SSH เต็มรูปแบบ (รหัสผ่านหรือคีย์)</td><td>Linux VPS, AWS, DigitalOcean, Ubuntu</td></tr><tr><td><strong>FTPS</strong></td><td>21 / 990</td><td>FTP เข้ารหัส TLS/SSL</td><td>แชร์โฮสติ้ง cPanel / Plesk ที่ใช้ TLS</td></tr><tr><td><strong>FTP</strong></td><td>21</td><td>ไม่เข้ารหัส (ใช้ในวง LAN เท่านั้น)</td><td>NAS ในบ้านหรือเซิร์ฟเวอร์ภายในเก่า</td></tr></tbody></table></div>
+      <h3 class="subhead">เลือกโปรโตคอลที่เหมาะกับเซิร์ฟเวอร์ (พอร์ตและการเข้ารหัส)</h3>
+      <div class="table-wrap"><table><thead><tr><th>โปรโตคอล</th><th>พอร์ตเริ่มต้น</th><th>ความปลอดภัยและการเข้าสู่ระบบ</th><th>เหมาะสำหรับ</th></tr></thead><tbody><tr><td><strong>SFTP (แนะนำ)</strong></td><td>22</td><td>เข้ารหัส SSH-2 เต็มรูปแบบ · รหัสผ่านหรือคีย์ส่วนตัว SSH (Ed25519 / RSA)</td><td>Linux VPS, Ubuntu/Debian, AWS, DigitalOcean, คลาวด์เซิร์ฟเวอร์</td></tr><tr><td><strong>FTPS (Explicit TLS)</strong></td><td>21</td><td>เชื่อมต่อพอร์ต 21 แล้วอัปเกรดเข้ารหัสด้วย AUTH TLS</td><td>เว็บโฮสติ้งยุคใหม่ที่ใช้ cPanel, Plesk, DirectAdmin</td></tr><tr><td><strong>FTPS (Implicit TLS)</strong></td><td>990</td><td>เข้ารหัส TLS ทันทีตั้งแต่ไบต์แรก</td><td>เซิร์ฟเวอร์องค์กรที่บังคับพอร์ต 990 เท่านั้น</td></tr><tr><td><strong>FTP (ทั่วไป)</strong></td><td>21</td><td>ไม่เข้ารหัส (ใช้เฉพาะเครือข่าย LAN ที่เชื่อถือได้)</td><td>ฮาร์ดดิสก์เราเตอร์หรือ NAS ภายในบ้าน</td></tr></tbody></table></div>
 
+      <h3 class="subhead">5 ขั้นตอนเชื่อมต่อและซิงก์อัตโนมัติ</h3>
       <div class="steps">
-        <div class="step"><div class="step__num">01</div><div class="step__body"><h3>เพิ่มเซิร์ฟเวอร์</h3><p>เปิดแถบไฟล์ด้านซ้าย → ไอคอนเซิร์ฟเวอร์ระยะไกล → &#x27;+ เพิ่มเซิร์ฟเวอร์&#x27;</p></div></div>
-        <div class="step"><div class="step__num">02</div><div class="step__body"><h3>กรอกข้อมูลเชื่อมต่อ</h3><p>เลือก SFTP (พอร์ต 22) หรือ FTPS/FTP ใส่ Host/IP, ชื่อผู้ใช้, รหัสผ่าน (หรือคีย์ SSH) และโฟลเดอร์เริ่มต้น</p></div></div>
-        <div class="step"><div class="step__num">03</div><div class="step__body"><h3>เชื่อมต่อและเปิดดูไฟล์</h3><p>บันทึกแล้วแตะเซิร์ฟเวอร์เพื่อเปิดดูโครงสร้างโฟลเดอร์</p></div></div>
-        <div class="step"><div class="step__num">04</div><div class="step__body"><h3>แก้ไขและซิงก์อัตโนมัติ</h3><p>เปิดไฟล์แล้วกดบันทึก ระบบจะอัปโหลดกลับทันที พร้อมพรีวิวเว็บสดสำหรับ HTML/PHP!</p></div></div>
+        <div class="step"><div class="step__num">01</div><div class="step__body"><h3>เปิดแผงเซิร์ฟเวอร์ระยะไกล</h3><p>เปิดแถบไฟล์ด้านซ้าย → แตะไอคอนคลาวด์/เซิร์ฟเวอร์ → &#x27;+ เพิ่มเซิร์ฟเวอร์&#x27; ปุ่ม &#x27;?&#x27; มุมล่างซ้ายพาคุณกลับมาที่คู่มือนี้ได้ทุกเมื่อ</p></div></div>
+        <div class="step"><div class="step__num">02</div><div class="step__body"><h3>เลือกโปรโตคอล โฮสต์ และพอร์ต</h3><p>เลือก SFTP (แนะนำ), FTPS Explicit, FTPS Implicit (990) หรือ FTP พอร์ตจะกรอกให้อัตโนมัติ ใส่ IP หรือโดเมนโดยไม่ต้องมี &#x27;http://&#x27; และชื่อผู้ใช้</p></div></div>
+        <div class="step"><div class="step__num">03</div><div class="step__body"><h3>ตั้งรหัสผ่านหรือคีย์ส่วนตัว SSH</h3><p>กรอกรหัสผ่าน หรือสลับเป็น &#x27;คีย์ส่วนตัว SSH&#x27; เพื่อเลือกไฟล์ id_ed25519, id_rsa หรือ .pem ในเครื่อง (พร้อมรหัสผ่านคีย์หากมี)</p></div></div>
+        <div class="step"><div class="step__num">04</div><div class="step__body"><h3>ทดสอบการเชื่อมต่อและยืนยันลายนิ้วมือ</h3><p>แตะ &#x27;ทดสอบการเชื่อมต่อ&#x27; เพื่อดูล็อกวินิจฉัยแบบเรียลไทม์ การเชื่อมต่อ SFTP ครั้งแรกให้ตรวจสอบและเชื่อถือลายนิ้วมือ SSH (TOFU)</p></div></div>
+        <div class="step"><div class="step__num">05</div><div class="step__body"><h3>แก้ไขและอัปโหลดทันทีเมื่อบันทึก</h3><p>แตะเซิร์ฟเวอร์ที่บันทึกไว้เพื่อเปิดโครงสร้างไฟล์ เปิดแก้ .html, .php, .js, .py หรือไฟล์ตั้งค่า ทุกครั้งที่กดบันทึกจะอัปโหลดกลับเซิร์ฟเวอร์ทันที</p></div></div>
       </div>
+
+      <div class="callout callout--sky">
+        <div class="callout__title">เกราะความปลอดภัย: การเข้ารหัสฮาร์ดแวร์ AES-256-GCM และระบบเตือน TOFU</div>
+        <p>รหัสผ่าน คีย์ SSH และข้อมูลร่างทั้งหมดถูกเข้ารหัสในเครื่องด้วย Android Keystore AES-256-GCM โดยไม่ส่งออกภายนอก และ SFTP TOFU จะจำลายนิ้วมือเซิร์ฟเวอร์พร้อมแจ้งเตือนทันทีหากคีย์เปลี่ยนผิดปกติ</p>
+      </div>
+
+      <h3 class="subhead">แก้ปัญหาเชื่อมต่อ FTP / SFTP ที่พบบ่อย</h3>
+      <div class="table-wrap"><table><thead><tr><th>อาการ / ข้อผิดพลาด</th><th>สาเหตุที่เป็นไปได้</th><th>วิธีแก้ด่วน</th></tr></thead><tbody><tr><td><strong>หมดเวลาเชื่อมต่อ (Timeout)</strong></td><td>ไฟร์วอลล์บล็อกพอร์ต 22/21 หรือพิมพ์ Host ผิด/มีช่องว่าง</td><td>เปิดพอร์ต TCP 22 (SFTP) หรือ 21/990 (FTPS) ในไฟร์วอลล์คลาวด์ และลบ &#x27;http://&#x27; หรือช่องว่างออก</td></tr><tr><td><strong>การเชื่อมต่อถูกปฏิเสธ</strong></td><td>บริการ SSH/FTP หยุดทำงาน หรือใช้พอร์ตกำหนดเอง</td><td>ตรวจสอบว่า sshd/vsftpd ทำงานอยู่ และกรอกหมายเลขพอร์ตที่ถูกต้อง</td></tr><tr><td><strong>ยืนยันตัวตนไม่ผ่าน / คีย์ถูกปฏิเสธ</strong></td><td>ชื่อผู้ใช้/รหัสผ่านผิด ใช้ไฟล์ PuTTY .ppk หรือปิดสิทธิ์ล็อกอินไว้</td><td>ตรวจสอบชื่อผู้ใช้ (root/ubuntu) ใช้คีย์ OpenSSH/PEM (ไม่ใช่ .ppk) และตรวจ /etc/ssh/sshd_config</td></tr><tr><td><strong>คีย์โฮสต์เปลี่ยน (คำเตือน TOFU)</strong></td><td>ลงระบบ VPS ใหม่ หรืออาจมีการดักจับสัญญาณ</td><td>หากเพิ่งลง VPS ใหม่ให้เช็กลายนิ้วมือใหม่ในคอนโซลคลาวด์แล้วกดอัปเดต มิฉะนั้นให้ยกเลิกการเชื่อมต่อ</td></tr></tbody></table></div>
     </section>
 
     <!-- CHAPTER 6: STORAGE SLIMMING MANAGER -->

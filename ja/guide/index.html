@@ -689,40 +689,59 @@ details.faq p { margin-top: 10px; font-size: 0.90rem; color: var(--fg-2); line-h
     <section class="chapter" id="git-workflow">
       <div class="chapter__head">
         <div class="chapter__tag">04 · VISUAL GIT CLIENT</div>
-        <h2>4. ビジュアルGitバージョン管理</h2>
-        <p class="chapter__lead">複雑なコマンドを覚えずにGitHub・GitLabリポジトリをスマホから快適に操作できます。</p>
+        <h2>4. ビジュアル Git バージョン管理（初心者〜実践完全ガイド）</h2>
+        <p class="chapter__lead">コマンドを暗記しなくても、SuperCode の「Git コマンドパネル」から GitHub・GitLab・Bitbucket などのリポジトリを直感的に操作できます。クローン、差分確認、コミット、プル／プッシュ、ブランチ切替、履歴確認までスマホだけで完結します。</p>
       </div>
 
+      <h3 class="subhead">Git コマンドパネル主要機能一覧</h3>
+      <div class="table-wrap"><table><thead><tr><th>コントロール / カード</th><th>できること</th><th>使うタイミング</th></tr></thead><tbody><tr><td><strong>上部リポジトリ切替ピル</strong></td><td>現在のリポジトリとブランチを表示。複数のローカルリポジトリを瞬時に切替、または新規 Git 初期化が可能。</td><td>複数プロジェクトを行き来するときや既存フォルダを開くとき</td></tr><tr><td><strong>Git クローン (Clone)</strong></td><td>HTTPS URL を貼るだけでフォルダ名を自動抽出し、保存先を選んでリアルタイム進捗付きでクローン。</td><td>GitHub / GitLab から既存リポジトリを取り込むとき</td></tr><tr><td><strong>ステータス &amp; 差分確認</strong></td><td>変更 (M)・追加 (A)・削除 (D)・未追跡 (?) ファイルを一覧表示し、コミット前に変更点を確認。</td><td>コミット直前に不要な変更が混ざっていないか確認するとき</td></tr><tr><td><strong>コミット &amp; 作成者設定</strong></td><td>Git ユーザー名・メールを保存し、明確なメッセージ付きで安全なローカル履歴スナップショットを作成。</td><td>1つの機能追加やバグ修正が区切りついたとき</td></tr><tr><td><strong>プル / プッシュ同期</strong></td><td>リモートの最新変更を取得・マージ (Pull) し、ローカルのコミットをリモートへ送信 (Push)。</td><td>作業前に Pull、コミット完了後に Push</td></tr><tr><td><strong>ブランチ &amp; 履歴タイムマシン</strong></td><td>安全にブランチを作成・切替し、過去のコミット履歴を視覚的に確認。Detached HEAD からの復帰も安心。</td><td>大きな変更を別ブランチで試すときや過去版を確認するとき</td></tr></tbody></table></div>
+
+      <h3 class="subhead">6 ステップでわかるビジュアル Git の使い方</h3>
       <div class="steps">
-        <div class="step"><div class="step__num">01</div><div class="step__body"><h3>リポジトリをクローン</h3><p>Gitメニューから「クローン」を選び、HTTPS URLと保存先フォルダを指定します。</p></div></div>
-        <div class="step"><div class="step__num">02</div><div class="step__body"><h3>変更ファイルを一覧確認</h3><p>コード編集後、Gitステータスで変更・新規・未追跡ファイルを視覚的に確認できます。</p></div></div>
-        <div class="step"><div class="step__num">03</div><div class="step__body"><h3>コミットでスナップショット保存</h3><p>わかりやすいコミットメッセージを入力してコミットすれば安全に履歴を残せます。</p></div></div>
-        <div class="step"><div class="step__num">04</div><div class="step__body"><h3>プル＆プッシュで同期</h3><p>作業前にPullで最新取得、コミット後にPushでリモートへ公開します。</p></div></div>
-        <div class="step"><div class="step__num">05</div><div class="step__body"><h3>ブランチ＆タイムマシン履歴</h3><p>ブランチ切替や過去コミットの閲覧もビジュアル操作で完結します。</p></div></div>
+        <div class="step"><div class="step__num">01</div><div class="step__body"><h3>Git コマンドパネルを開く</h3><p>上部メニューまたは左ドロワーの Git アイコンをタップします。迷ったときはパネル右上の閉じるボタン横にある「?」ボタンからいつでもこのガイドを開けます。</p></div></div>
+        <div class="step"><div class="step__num">02</div><div class="step__body"><h3>リポジトリをクローンまたは初期化</h3><p>既存リポジトリは「クローン」から HTTPS URL（例: https://github.com/user/repo.git）を貼り付け、保存先を選択します。非公開リポジトリでは PAT を入力します。新規作成は「Git 初期化」をタップします。</p></div></div>
+        <div class="step"><div class="step__num">03</div><div class="step__body"><h3>コードを編集して変更状態を確認</h3><p>通常どおりエディタでコードを編集し、Git パネルを開くと変更・未追跡ファイル数やリモートとの差分を一目で確認できます。</p></div></div>
+        <div class="step"><div class="step__num">04</div><div class="step__body"><h3>作成者情報を設定してコミット</h3><p>初回は Git 作成者名とメールアドレスを入力（自動保存）し、「ジャンプ判定を修正」など分かりやすいメッセージを入れてコミットします。</p></div></div>
+        <div class="step"><div class="step__num">05</div><div class="step__body"><h3>先に Pull してから Push</h3><p>PC やチームと共有しているリポジトリでは、まず Pull で最新を取り込み、問題なければ Push で GitHub / GitLab に反映します。</p></div></div>
+        <div class="step"><div class="step__num">06</div><div class="step__body"><h3>ブランチ切替と履歴タイムマシン</h3><p>新機能を試すときはブランチを作成して main を保護し、コミット履歴から過去の変更内容をいつでも振り返れます。</p></div></div>
       </div>
 
       <div class="callout callout--rose">
-        <div class="callout__title">重要：GitHubへのプッシュはPAT（トークン）が必須</div>
-        <p>GitHubでは通常のアカウントパスワードによるGit HTTPS認証が廃止されています。GitHubのSettings → Developer settings → Personal access tokensでrepo権限付きトークンを発行し、パスワード欄へ貼り付けてください。</p>
+        <div class="callout__title">重要：GitHub はパスワード認証を廃止済み（PAT を使用してください）</div>
+        <p>GitHub の HTTPS 操作では通常のログインパスワードは使えません。github.com → Settings → Developer settings → Personal access tokens から「repo（Contents 読み書き）」権限付きのトークンを発行し、ghp_... または github_pat_... の文字列を SuperCode のトークン／パスワード欄に貼り付けてください。GitLab / Gitee でも同じ欄にアクセストークンを入力できます。</p>
       </div>
+
+      <h3 class="subhead">よくある Git エラーと 10 秒解決法</h3>
+      <div class="table-wrap"><table><thead><tr><th>エラー内容</th><th>主な原因</th><th>すぐできる対処法</th></tr></thead><tbody><tr><td><strong>401 / 403 認証エラー</strong></td><td>通常のログインパスワードを入力した、トークン期限切れ、または repo 権限不足。</td><td>repo 読み書き権限付きの新規 PAT を発行し、トークン欄へ正確に貼り直してください。</td></tr><tr><td><strong>Non-fast-forward / Push 拒否</strong></td><td>リモート側にまだスマホへ取り込んでいない新しいコミットがある。</td><td>先に「Pull」を実行して最新をマージしてから、再度「Push」をタップしてください。</td></tr><tr><td><strong>マージ競合 (&lt;&lt;&lt;&lt;&lt;&lt;&lt;)</strong></td><td>同じファイルの同じ行をローカルとリモート双方で編集した。</td><td>該当ファイルを開いて残したいコードを選び、&lt;&lt;&lt;&lt;&lt;&lt;&lt; / ======= / &gt;&gt;&gt;&gt;&gt;&gt;&gt; 行を削除後コミット＆プッシュします。</td></tr><tr><td><strong>Detached HEAD / リポジトリ未検出</strong></td><td>過去のコミットを直接チェックアウトしたか、.git ルート外のフォルダを開いている。</td><td>上部リポジトリ切替ピルから正しいルートを選ぶか、ブランチ一覧から main に戻してください。</td></tr></tbody></table></div>
     </section>
 
     <!-- CHAPTER 5: REMOTE FTP / SFTP / FTPS -->
     <section class="chapter" id="ftp-sftp">
       <div class="chapter__head">
         <div class="chapter__tag">05 · FTP / SFTP / FTPS</div>
-        <h2>5. リモートサーバー接続（FTP / SFTP / FTPS）</h2>
-        <p class="chapter__lead">VPSやレンタルサーバーに直接接続し、ライブファイルをその場で編集・保存同期できます。</p>
+        <h2>5. リモートサーバー：FTP / FTPS / SFTP（スマホ直結クラウド編集）</h2>
+        <p class="chapter__lead">Android から Linux VPS、AWS・さくら・ConoHa 等のサーバー、cPanel/Plesk レンタルサーバー、LAN 内 NAS に直接接続。フォルダを閲覧し、エディタで編集して保存するだけで自動アップロードできます。</p>
       </div>
 
-      <div class="table-wrap"><table><thead><tr><th>プロトコル</th><th>標準ポート</th><th>セキュリティ</th><th>おすすめの用途</th></tr></thead><tbody><tr><td><strong>SFTP（推奨）</strong></td><td>22</td><td>SSH完全暗号化（パスワード・秘密鍵対応）</td><td>Linux VPS、AWS、GCP、さくら/ConoHa等のクラウドサーバー</td></tr><tr><td><strong>FTPS</strong></td><td>21 / 990</td><td>TLS/SSL暗号化FTP</td><td>暗号化必須の共用レンタルサーバー（cPanel/Plesk等）</td></tr><tr><td><strong>FTP</strong></td><td>21</td><td>平文（LAN内・旧機器限定）</td><td>ローカルNASや社内テスト環境</td></tr></tbody></table></div>
+      <h3 class="subhead">4 つの接続プロトコル比較（ポート &amp; 暗号化）</h3>
+      <div class="table-wrap"><table><thead><tr><th>プロトコル</th><th>標準ポート</th><th>暗号化・認証方式</th><th>おすすめの用途</th></tr></thead><tbody><tr><td><strong>SFTP（推奨）</strong></td><td>22</td><td>完全な SSH-2 暗号化・パスワードまたは SSH 秘密鍵 (Ed25519 / RSA)</td><td>Linux VPS、Ubuntu/Debian、AWS、DigitalOcean、各種クラウドサーバー</td></tr><tr><td><strong>FTPS (明示的 TLS)</strong></td><td>21</td><td>ポート 21 で接続後に AUTH TLS で暗号化へアップグレード</td><td>cPanel・Plesk や TLS 対応の共用レンタルサーバー</td></tr><tr><td><strong>FTPS (暗黙的 TLS)</strong></td><td>990</td><td>接続開始直後から強制的に TLS ハンドシェイクを実施</td><td>ポート 990 を必須とする企業向け・厳格 TLS FTP サーバー</td></tr><tr><td><strong>FTP (従来方式)</strong></td><td>21</td><td>平文通信（信頼できる家庭内 LAN 専用）</td><td>ルーター接続ストレージや社内 LAN の古い NAS 等</td></tr></tbody></table></div>
 
+      <h3 class="subhead">5 ステップでリモートサーバーへ接続・リアルタイム編集</h3>
       <div class="steps">
-        <div class="step"><div class="step__num">01</div><div class="step__body"><h3>サーバー設定を追加</h3><p>左ファイルツリー上部のリモートサーバーアイコンから「+ サーバー追加」をタップ。</p></div></div>
-        <div class="step"><div class="step__num">02</div><div class="step__body"><h3>接続情報を入力</h3><p>SFTP（ポート22）またはFTPS/FTPを選び、ホスト名/IP・ユーザー名・パスワード（またはSSH鍵）・初期パスを入力します。</p></div></div>
-        <div class="step"><div class="step__num">03</div><div class="step__body"><h3>接続してフォルダを閲覧</h3><p>保存して接続すると、リモートディレクトリがローカル同様にツリー表示されます。</p></div></div>
-        <div class="step"><div class="step__num">04</div><div class="step__body"><h3>編集して保存即アップロード</h3><p>HTML・PHP・CSS・JS・Pythonなどを開き、保存を押すだけでサーバーへ自動同期。リモートWebのライブプレビューも可能です。</p></div></div>
+        <div class="step"><div class="step__num">01</div><div class="step__body"><h3>リモートサーバーパネルを開く</h3><p>左のファイルツリーを開き、クラウド／サーバーアイコン → 右下の「+ サーバーを追加」をタップします。左下の「?」ボタンからいつでもこの手順に戻れます。</p></div></div>
+        <div class="step"><div class="step__num">02</div><div class="step__body"><h3>プロトコル・ホスト・ポートを入力</h3><p>SFTP（推奨）・FTPS 明示・FTPS 暗黙 (990)・FTP から選ぶと標準ポートが自動入力されます。ホスト欄には http:// を付けず IP またはドメインのみ入力し、ユーザー名を設定します。</p></div></div>
+        <div class="step"><div class="step__num">03</div><div class="step__body"><h3>パスワードまたは SSH 秘密鍵を設定</h3><p>パスワード認証ならパスワードを入力。鍵認証の場合は「SSH 秘密鍵」へ切替え、端末内の id_ed25519 / id_rsa / .pem ファイルを選びます（パスフレーズがあれば入力）。</p></div></div>
+        <div class="step"><div class="step__num">04</div><div class="step__body"><h3>接続テスト &amp; ホスト指紋を承認</h3><p>「接続テスト」でリアルタイム診断ログを確認します。初回 SFTP 接続時はサーバーの SSH 指紋 (TOFU) を確認して信頼します。</p></div></div>
+        <div class="step"><div class="step__num">05</div><div class="step__body"><h3>リモート編集 &amp; 保存時に自動同期</h3><p>保存済みサーバーをタップすると左ツリーにリモートフォルダが展開されます。.html / .php / .js / .py 等を開いて保存するだけで即座にサーバーへ反映され、ライブプレビューも可能です。</p></div></div>
       </div>
+
+      <div class="callout callout--sky">
+        <div class="callout__title">セキュリティ保護：ハードウェア AES-256-GCM 暗号化 &amp; TOFU 指紋監視</div>
+        <p>保存したパスワード・SSH 秘密鍵パスフレーズ・入力下書きは Android Keystore の AES-256-GCM で端末内に厳重暗号化され、外部送信されません。SFTP では TOFU によりホスト指紋を記憶し、予期せぬ鍵変更があれば即座に警告します。</p>
+      </div>
+
+      <h3 class="subhead">よくある FTP / SFTP エラーと即解決ガイド</h3>
+      <div class="table-wrap"><table><thead><tr><th>エラー症状</th><th>よくある原因</th><th>対処方法</th></tr></thead><tbody><tr><td><strong>接続タイムアウト</strong></td><td>クラウドのファイアウォールで 22/21 番ポートが閉じている、または IP 誤記。</td><td>セキュリティグループで TCP 22 (SFTP) または 21/990 (FTPS) を開放し、ホスト欄の空白や http:// を削除してください。</td></tr><tr><td><strong>接続拒否 (Refused)</strong></td><td>SSH/FTP デーモンが停止中、またはカスタムポート番号で待ち受けている。</td><td>サーバー側で sshd/vsftpd が起動中か確認し、正しいカスタムポート番号を入力してください。</td></tr><tr><td><strong>認証失敗 / 鍵拒否</strong></td><td>ユーザー名やパスワード誤り、非対応の PuTTY .ppk 形式、または SSH 設定制限。</td><td>ユーザー名 (root/ubuntu 等) を確認し、OpenSSH/PEM 形式の秘密鍵を使用し、/etc/ssh/sshd_config を確認してください。</td></tr><tr><td><strong>ホスト鍵変更警告 (TOFU)</strong></td><td>VPS の OS 再インストールで鍵が変わったか、通信経路の異常。</td><td>OS 再構築直後であれば管理画面で新指紋を確認して信頼を更新し、心当たりがなければ接続を中止してください。</td></tr></tbody></table></div>
     </section>
 
     <!-- CHAPTER 6: STORAGE SLIMMING MANAGER -->

@@ -689,40 +689,59 @@ details.faq p { margin-top: 10px; font-size: 0.90rem; color: var(--fg-2); line-h
     <section class="chapter" id="git-workflow">
       <div class="chapter__head">
         <div class="chapter__tag">04 · VISUAL GIT CLIENT</div>
-        <h2>4. Quản Lý Phiên Bản Git Trực Quan</h2>
-        <p class="chapter__lead">Làm việc với GitHub, GitLab và Bitbucket dễ dàng mà không cần nhớ lệnh terminal.</p>
+        <h2>4. Quản Lý Phiên Bản Git Trực Quan (Hướng Dẫn Chi Tiết)</h2>
+        <p class="chapter__lead">Quản lý kho mã nguồn GitHub, GitLab, Gitee hoặc Bitbucket ngay trong Bảng Điều Khiển Git của SuperCode mà không cần nhớ lệnh: clone, xem diff, commit, pull, push, đổi nhánh và xem lịch sử trực quan.</p>
       </div>
 
+      <h3 class="subhead">Các tính năng chính trong Bảng Điều Khiển Git</h3>
+      <div class="table-wrap"><table><thead><tr><th>Nút / Thẻ</th><th>Chức năng</th><th>Khi nào nên dùng</th></tr></thead><tbody><tr><td><strong>Bộ chuyển kho (Phía trên)</strong></td><td>Hiển thị kho và nhánh hiện tại; chạm để chuyển nhanh giữa nhiều kho nội bộ hoặc khởi tạo Git.</td><td>Khi làm nhiều dự án hoặc mở thư mục đã clone sẵn</td></tr><tr><td><strong>Clone Kho (Git Clone)</strong></td><td>Dán URL HTTPS .git, tự lấy tên thư mục và hiển thị tiến trình JGit trực tiếp.</td><td>Khi tải dự án từ GitHub, GitLab hoặc Bitbucket</td></tr><tr><td><strong>Trạng thái &amp; Xem Diff</strong></td><td>Liệt kê tệp Đã sửa (M), Mới thêm (A), Đã xóa (D), Chưa theo dõi (?) trước khi commit.</td><td>Ngay trước khi commit để kiểm tra thay đổi</td></tr><tr><td><strong>Commit &amp; Danh tính Tác giả</strong></td><td>Tự động lưu Tên/Email Git và tạo điểm lưu cục bộ an toàn với mô tả rõ ràng.</td><td>Sau mỗi tính năng nhỏ hoặc bản sửa lỗi</td></tr><tr><td><strong>Đồng bộ Pull / Push</strong></td><td>Tải &amp; gộp cập nhật từ xa (Pull) hoặc đẩy commit của bạn lên máy chủ (Push).</td><td>Pull trước khi code; Push sau khi Commit</td></tr><tr><td><strong>Nhánh &amp; Cỗ máy Thời gian</strong></td><td>Tạo/chuyển nhánh an toàn, xem lịch sử trực quan và thoát trạng thái Detached HEAD dễ dàng.</td><td>Khi thử nghiệm thay đổi lớn mà không ảnh hưởng nhánh main</td></tr></tbody></table></div>
+
+      <h3 class="subhead">Quy trình Git Trực Quan 6 Bước</h3>
       <div class="steps">
-        <div class="step"><div class="step__num">01</div><div class="step__body"><h3>Clone Kho Mã (Repository)</h3><p>Menu Git → &#x27;Clone Repository&#x27;, dán link HTTPS và chọn thư mục lưu.</p></div></div>
-        <div class="step"><div class="step__num">02</div><div class="step__body"><h3>Xem Trạng Thái (Status)</h3><p>Theo dõi rõ các file đã sửa, mới thêm hoặc chưa theo dõi.</p></div></div>
-        <div class="step"><div class="step__num">03</div><div class="step__body"><h3>Lưu Commit</h3><p>Nhập mô tả rõ ràng rồi chạm Commit để tạo mốc lưu trữ an toàn.</p></div></div>
-        <div class="step"><div class="step__num">04</div><div class="step__body"><h3>Pull &amp; Push</h3><p>Dùng Pull trước khi làm việc và Push sau khi commit để đồng bộ lên mây.</p></div></div>
-        <div class="step"><div class="step__num">05</div><div class="step__body"><h3>Nhánh &amp; Time Machine</h3><p>Chuyển nhánh và xem lại toàn bộ lịch sử commit trực quan.</p></div></div>
+        <div class="step"><div class="step__num">01</div><div class="step__body"><h3>Mở Bảng Điều Khiển Git</h3><p>Chạm biểu tượng nhánh Git trên thanh menu trên hoặc ngăn kéo trái. Nhấn nút &#x27;?&#x27; cạnh nút đóng bất cứ lúc nào để mở lại hướng dẫn này.</p></div></div>
+        <div class="step"><div class="step__num">02</div><div class="step__body"><h3>Clone hoặc Khởi tạo Kho</h3><p>Chạm &#x27;Git Clone&#x27;, dán URL HTTPS (vd: https://github.com/user/repo.git), chọn thư mục lưu và nhập PAT nếu là kho riêng tư. Với dự án mới, chạm &#x27;Khởi tạo Git&#x27;.</p></div></div>
+        <div class="step"><div class="step__num">03</div><div class="step__body"><h3>Sửa mã &amp; Kiểm tra Trạng thái</h3><p>Chỉnh sửa tệp bình thường trong trình soạn thảo. Mở lại bảng Git để xem ngay số tệp thay đổi và chênh lệch commit.</p></div></div>
+        <div class="step"><div class="step__num">04</div><div class="step__body"><h3>Nhập Tác giả &amp; Commit</h3><p>Nhập Tên và Email Git (tự lưu cho các lần sau), viết mô tả ngắn gọn và chạm Commit.</p></div></div>
+        <div class="step"><div class="step__num">05</div><div class="step__body"><h3>Pull Trước, Push Sau</h3><p>Với kho dùng chung hoặc đồng bộ giữa máy tính và điện thoại, hãy Pull trước để gộp thay đổi mới rồi mới Push.</p></div></div>
+        <div class="step"><div class="step__num">06</div><div class="step__body"><h3>Quản lý Nhánh &amp; Lịch sử</h3><p>Tạo nhánh riêng cho tính năng mới và mở Lịch sử / Cỗ máy Thời gian để đối chiếu các phiên bản cũ.</p></div></div>
       </div>
 
       <div class="callout callout--rose">
-        <div class="callout__title">Quan Trọng: GitHub Bắt Buộc Dùng Personal Access Token (PAT)</div>
-        <p>GitHub đã tắt mật khẩu thường cho Git HTTPS. Hãy tạo Personal Access Token (Settings → Developer settings → Personal access tokens có quyền &#x27;repo&#x27;) rồi dán vào ô Mật khẩu.</p>
+        <div class="callout__title">Quan trọng: GitHub bắt buộc dùng Personal Access Token (PAT)</div>
+        <p>GitHub đã ngừng chấp nhận mật khẩu đăng nhập thông thường cho Git HTTPS. Hãy vào github.com → Settings → Developer settings → Personal access tokens → tạo token có quyền &#x27;repo&#x27; (đọc &amp; ghi Contents), sao chép chuỗi ghp_... hoặc github_pat_... rồi dán vào ô Mật khẩu/Token của SuperCode.</p>
       </div>
+
+      <h3 class="subhead">Lỗi Git Thường Gặp &amp; Cách Sửa Nhanh</h3>
+      <div class="table-wrap"><table><thead><tr><th>Thông báo lỗi</th><th>Nguyên nhân thường gặp</th><th>Cách khắc phục ngay</th></tr></thead><tbody><tr><td><strong>401 / 403 Lỗi Xác thực</strong></td><td>Nhập mật khẩu thường, token hết hạn hoặc thiếu quyền ghi &#x27;repo&#x27;.</td><td>Tạo PAT mới có quyền đọc/ghi &#x27;repo&#x27; rồi dán lại vào ô Token.</td></tr><tr><td><strong>Non-fast-forward / Push bị từ chối</strong></td><td>Nhánh từ xa có commit mới hơn chưa được kéo về điện thoại.</td><td>Chạm Pull trước để gộp cập nhật từ xa, sau đó chạm Push lại.</td></tr><tr><td><strong>Xung đột Gộp (&lt;&lt;&lt;&lt;&lt;&lt;&lt;)</strong></td><td>Cả máy và máy chủ đều sửa cùng dòng trong một tệp.</td><td>Mở tệp, giữ lại đoạn mã đúng, xóa các dòng &lt;&lt;&lt;&lt;&lt;&lt;&lt; / ======= / &gt;&gt;&gt;&gt;&gt;&gt;&gt; rồi Commit và Push.</td></tr><tr><td><strong>Detached HEAD / Không phải kho Git</strong></td><td>Checkout trực tiếp một commit cũ hoặc mở thư mục ngoài gốc .git.</td><td>Chạm Bộ chuyển kho phía trên để chọn đúng thư mục gốc hoặc chuyển về nhánh main.</td></tr></tbody></table></div>
     </section>
 
     <!-- CHAPTER 5: REMOTE FTP / SFTP / FTPS -->
     <section class="chapter" id="ftp-sftp">
       <div class="chapter__head">
         <div class="chapter__tag">05 · FTP / SFTP / FTPS</div>
-        <h2>5. Máy Chủ Từ Xa: FTP / SFTP / FTPS</h2>
-        <p class="chapter__lead">Kết nối trực tiếp tới VPS hoặc web hosting, sửa code và tự động tải lên mỗi khi Lưu.</p>
+        <h2>5. Máy Chủ Từ Xa: FTP / FTPS / SFTP (Sửa Mã Trực Tiếp Trên Cloud)</h2>
+        <p class="chapter__lead">Kết nối Android trực tiếp tới Linux VPS, máy chủ đám mây, hosting cPanel/Plesk hoặc NAS nội bộ: duyệt thư mục, chỉnh sửa ngay trên tab và tự động tải lên mỗi khi nhấn Lưu.</p>
       </div>
 
-      <div class="table-wrap"><table><thead><tr><th>Giao Thức</th><th>Cổng</th><th>Bảo Mật</th><th>Khi Nào Dùng</th></tr></thead><tbody><tr><td><strong>SFTP (Khuyên dùng)</strong></td><td>22</td><td>Mã hóa SSH toàn phần (Mật khẩu hoặc Private Key)</td><td>Linux VPS, AWS, DigitalOcean, Ubuntu</td></tr><tr><td><strong>FTPS</strong></td><td>21 / 990</td><td>FTP mã hóa TLS/SSL</td><td>Hosting chia sẻ cPanel / Plesk có TLS</td></tr><tr><td><strong>FTP</strong></td><td>21</td><td>Không mã hóa (chỉ LAN)</td><td>NAS gia đình hoặc máy chủ nội bộ cũ</td></tr></tbody></table></div>
+      <h3 class="subhead">Chọn Giao Thức Phù Hợp (Cổng &amp; Mã Hóa)</h3>
+      <div class="table-wrap"><table><thead><tr><th>Giao thức</th><th>Cổng mặc định</th><th>Bảo mật &amp; Xác thực</th><th>Phù hợp nhất</th></tr></thead><tbody><tr><td><strong>SFTP (Khuyên dùng)</strong></td><td>22</td><td>Mã hóa toàn bộ SSH-2 · Mật khẩu hoặc Khóa riêng SSH (Ed25519 / RSA)</td><td>Linux VPS, Ubuntu/Debian, AWS, DigitalOcean, Vultr, Cloud VPS</td></tr><tr><td><strong>FTPS (TLS Tường minh)</strong></td><td>21</td><td>Kết nối cổng 21 rồi nâng cấp mã hóa qua AUTH TLS</td><td>Web hosting hiện đại dùng cPanel, Plesk, DirectAdmin</td></tr><tr><td><strong>FTPS (TLS Ngầm định)</strong></td><td>990</td><td>Bắt tay mã hóa TLS ngay từ byte đầu tiên</td><td>Cổng FTP doanh nghiệp yêu cầu bắt buộc cổng 990</td></tr><tr><td><strong>FTP (Cổ điển)</strong></td><td>21</td><td>Không mã hóa (chỉ dùng trong mạng LAN tin cậy)</td><td>Ổ cứng USB router, NAS nội bộ hoặc thiết bị cũ</td></tr></tbody></table></div>
 
+      <h3 class="subhead">5 Bước Kết Nối &amp; Đồng Bộ Trực Tiếp</h3>
       <div class="steps">
-        <div class="step"><div class="step__num">01</div><div class="step__body"><h3>Thêm Máy Chủ</h3><p>Mở Trình quản lý file bên trái → biểu tượng Máy chủ từ xa → &#x27;+ Thêm máy chủ&#x27;.</p></div></div>
-        <div class="step"><div class="step__num">02</div><div class="step__body"><h3>Nhập Thông Tin</h3><p>Chọn SFTP (cổng 22) hoặc FTPS/FTP, điền Host/IP, tài khoản, mật khẩu (hoặc khóa SSH) và thư mục gốc.</p></div></div>
-        <div class="step"><div class="step__num">03</div><div class="step__body"><h3>Kết Nối &amp; Duyệt Thư Mục</h3><p>Lưu và chạm máy chủ để mở cây thư mục trực tuyến.</p></div></div>
-        <div class="step"><div class="step__num">04</div><div class="step__body"><h3>Sửa &amp; Tự Động Đồng Bộ</h3><p>Mở file bất kỳ và bấm Lưu — thay đổi được tải lên tức thì, hỗ trợ xem trước HTML/PHP trực tiếp!</p></div></div>
+        <div class="step"><div class="step__num">01</div><div class="step__body"><h3>Mở Bảng Máy Chủ Từ Xa</h3><p>Mở ngăn kéo tệp bên trái → chạm biểu tượng Đám mây / Máy chủ → &#x27;+ Thêm máy chủ&#x27;. Nút &#x27;?&#x27; ở góc dưới bên trái luôn mở nhanh hướng dẫn này.</p></div></div>
+        <div class="step"><div class="step__num">02</div><div class="step__body"><h3>Chọn Giao thức, Host &amp; Cổng</h3><p>Chọn SFTP (khuyên dùng), FTPS Tường minh, FTPS Ngầm định (990) hoặc FTP — cổng tự động điền sẵn. Nhập IP hoặc tên miền không kèm &#x27;http://&#x27; và Tên đăng nhập.</p></div></div>
+        <div class="step"><div class="step__num">03</div><div class="step__body"><h3>Mật khẩu hoặc Khóa Riêng SSH</h3><p>Nhập mật khẩu, hoặc chuyển sang &#x27;Khóa riêng SSH&#x27; để chọn tệp id_ed25519, id_rsa hoặc .pem ngay trên máy (kèm cụm mật khẩu nếu có).</p></div></div>
+        <div class="step"><div class="step__num">04</div><div class="step__body"><h3>Kiểm tra Kết nối &amp; Xác nhận Dấu vân tay</h3><p>Nhấn &#x27;Kiểm tra kết nối&#x27; để xem nhật ký chẩn đoán trực tiếp. Lần đầu dùng SFTP, hãy kiểm tra và tin cậy dấu vân tay SSH (TOFU) của máy chủ.</p></div></div>
+        <div class="step"><div class="step__num">05</div><div class="step__body"><h3>Sửa Mã &amp; Tự Động Tải Lên Khi Lưu</h3><p>Chạm vào máy chủ đã lưu để gắn cây thư mục từ xa. Mở mọi tệp .html, .php, .js, .py hay cấu hình — mỗi lần nhấn Lưu tệp sẽ tự động tải lên máy chủ ngay lập tức!</p></div></div>
       </div>
+
+      <div class="callout callout--sky">
+        <div class="callout__title">Lá Chắn Bảo Mật: Két AES-256-GCM &amp; Cảnh Báo Dấu Vân Tay TOFU</div>
+        <p>Mọi mật khẩu, cụm mật khẩu SSH và bản nháp được mã hóa cục bộ bằng Android Keystore AES-256-GCM và không bao giờ rời khỏi điện thoại. SFTP TOFU ghi nhớ dấu vân tay máy chủ và cảnh báo ngay nếu khóa thay đổi bất thường.</p>
+      </div>
+
+      <h3 class="subhead">Lỗi FTP / SFTP Thường Gặp &amp; Cách Khắc Phục</h3>
+      <div class="table-wrap"><table><thead><tr><th>Lỗi / Hiện tượng</th><th>Nguyên nhân có thể</th><th>Cách xử lý nhanh</th></tr></thead><tbody><tr><td><strong>Hết thời gian chờ (Timeout)</strong></td><td>Tường lửa máy chủ chặn cổng 22/21 hoặc nhập sai Host.</td><td>Mở TCP 22 (SFTP) hoặc 21/990 (FTPS) trên tường lửa cloud và xóa khoảng trắng/&#x27;http://&#x27; ở ô Host.</td></tr><tr><td><strong>Kết nối bị từ chối</strong></td><td>Dịch vụ SSH/FTP chưa chạy hoặc đang dùng cổng tùy chỉnh.</td><td>Kiểm tra sshd/vsftpd trên máy chủ và nhập đúng số cổng tùy chỉnh.</td></tr><tr><td><strong>Xác thực thất bại / Từ chối khóa</strong></td><td>Sai tài khoản/mật khẩu, dùng tệp PuTTY .ppk không hỗ trợ hoặc SSH bị hạn chế.</td><td>Kiểm tra tên người dùng (root/ubuntu), dùng khóa OpenSSH/PEM (không dùng .ppk) và xem /etc/ssh/sshd_config.</td></tr><tr><td><strong>Khóa máy chủ thay đổi (TOFU)</strong></td><td>VPS vừa cài lại hệ điều hành hoặc có nguy cơ chặn bắt kết nối.</td><td>Nếu bạn vừa cài lại VPS, đối chiếu dấu vân tay mới trên trang quản trị rồi cập nhật tin cậy; nếu không, hãy dừng kết nối.</td></tr></tbody></table></div>
     </section>
 
     <!-- CHAPTER 6: STORAGE SLIMMING MANAGER -->

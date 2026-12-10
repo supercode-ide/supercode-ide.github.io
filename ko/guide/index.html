@@ -689,40 +689,59 @@ details.faq p { margin-top: 10px; font-size: 0.90rem; color: var(--fg-2); line-h
     <section class="chapter" id="git-workflow">
       <div class="chapter__head">
         <div class="chapter__tag">04 · VISUAL GIT CLIENT</div>
-        <h2>4. 비주얼 Git 버전 관리</h2>
-        <p class="chapter__lead">복잡한 터미널 명령어 없이 GitHub·GitLab 저장소를 손쉽게 관리하세요.</p>
+        <h2>4. 비주얼 Git 버전 관리 (초보자~실무 완벽 가이드)</h2>
+        <p class="chapter__lead">터미널 명령어를 외우지 않아도 SuperCode의 &#x27;Git 전술 제어 패널&#x27;에서 GitHub, GitLab, Bitbucket 저장소를 시각적으로 관리하세요. 클론, 변경점 확인, 커밋, 풀/푸시, 브랜치 전환, 히스토리 조회까지 한 화면에서 끝납니다.</p>
       </div>
 
+      <h3 class="subhead">Git 전술 제어 패널 주요 기능 한눈에 보기</h3>
+      <div class="table-wrap"><table><thead><tr><th>패널 기능 / 버튼</th><th>주요 역할</th><th>언제 사용하나요?</th></tr></thead><tbody><tr><td><strong>상단 저장소 전환 캡슐</strong></td><td>현재 연결된 Git 저장소와 브랜치를 표시하며, 여러 로컬 저장소 간 즉시 전환하거나 새 저장소를 초기화합니다.</td><td>여러 프로젝트를 번갈아 작업하거나 기존 저장소를 열 때</td></tr><tr><td><strong>저장소 복제 (Git Clone)</strong></td><td>HTTPS 주소를 붙여넣으면 폴더명을 자동 추출하고, 실시간 JGit 진행 로그와 함께 스마트폰으로 복제합니다.</td><td>GitHub / GitLab 프로젝트를 처음 내려받을 때</td></tr><tr><td><strong>상태 및 Diff 미리보기</strong></td><td>수정(M), 추가(A), 삭제(D), 미추적(?) 파일 목록을 커밋 전에 정확히 확인합니다.</td><td>커밋 전 불필요한 파일이 포함되지 않았는지 점검할 때</td></tr><tr><td><strong>커밋 &amp; 작성자 정보</strong></td><td>Git 이름·이메일을 자동 저장하고 명확한 커밋 메시지로 안전한 로컬 체크포인트를 남깁니다.</td><td>작은 기능 구현이나 버그 수정을 마칠 때마다</td></tr><tr><td><strong>풀 / 푸시 동기화</strong></td><td>원격 최신 코드를 가져와 병합(Pull)하거나 로컬 커밋을 원격 저장소로 업로드(Push)합니다.</td><td>작업 시작 전 Pull, 커밋 완료 후 Push</td></tr><tr><td><strong>브랜치 &amp; 타임머신</strong></td><td>안전하게 브랜치를 생성·전환하고 커밋 히스토리를 시각적으로 확인하며 Detached HEAD도 안전하게 복구합니다.</td><td>main 브랜치를 보호하며 실험적 수정이나 이전 버전 확인 시</td></tr></tbody></table></div>
+
+      <h3 class="subhead">6단계로 끝내는 비주얼 Git 사용법</h3>
       <div class="steps">
-        <div class="step"><div class="step__num">01</div><div class="step__body"><h3>저장소 복제 (Clone)</h3><p>Git 메뉴 → &#x27;저장소 복제&#x27;에서 HTTPS 주소를 붙여넣고 로컬 폴더를 선택하세요.</p></div></div>
-        <div class="step"><div class="step__num">02</div><div class="step__body"><h3>변경 파일 확인 (Status)</h3><p>코드를 수정한 뒤 Git 패널에서 수정·추가·미추적 파일을 한눈에 확인합니다.</p></div></div>
-        <div class="step"><div class="step__num">03</div><div class="step__body"><h3>커밋 (Commit)</h3><p>변경 설명을 적고 커밋을 누르면 안전한 로컬 체크포인트가 저장됩니다.</p></div></div>
-        <div class="step"><div class="step__num">04</div><div class="step__body"><h3>풀 &amp; 푸시 (Pull / Push)</h3><p>작업 전 Pull로 최신 코드를 받고, 커밋 후 Push로 원격 저장소에 올립니다.</p></div></div>
-        <div class="step"><div class="step__num">05</div><div class="step__body"><h3>브랜치 &amp; 타임머신</h3><p>브랜치 전환과 과거 커밋 이력 조회를 시각적으로 처리할 수 있습니다.</p></div></div>
+        <div class="step"><div class="step__num">01</div><div class="step__body"><h3>Git 전술 패널 열기</h3><p>상단 메뉴나 왼쪽 서랍에서 Git 브랜치 아이콘을 누르세요. 사용 중 언제든 우측 상단 닫기 버튼 옆 &#x27;?&#x27; 아이콘을 누르면 이 가이드로 바로 이동합니다.</p></div></div>
+        <div class="step"><div class="step__num">02</div><div class="step__body"><h3>저장소 복제 또는 초기화</h3><p>기존 저장소는 &#x27;Git Clone&#x27;을 눌러 HTTPS URL(예: https://github.com/user/repo.git)을 붙여넣고 폴더를 선택합니다. 비공개 저장소는 개인 액세스 토큰(PAT)을 입력하세요. 새 프로젝트는 &#x27;Git 초기화&#x27;를 누릅니다.</p></div></div>
+        <div class="step"><div class="step__num">03</div><div class="step__body"><h3>코드 수정 및 상태 확인</h3><p>에디터에서 평소처럼 코드를 편집한 뒤 Git 패널을 열면 수정/미추적 파일 수와 원격 대비 커밋 차이를 한눈에 볼 수 있습니다.</p></div></div>
+        <div class="step"><div class="step__num">04</div><div class="step__body"><h3>작성자 설정 후 커밋</h3><p>처음 한 번 Git 이름과 이메일을 입력(자동 저장)하고, &#x27;점프 물리 버그 수정&#x27;처럼 명확한 메시지를 적어 커밋하세요.</p></div></div>
+        <div class="step"><div class="step__num">05</div><div class="step__body"><h3>먼저 Pull, 그다음 Push</h3><p>PC와 스마트폰을 오가거나 협업할 때는 먼저 Pull로 원격 변경을 병합한 뒤 Push로 GitHub/GitLab에 반영하세요.</p></div></div>
+        <div class="step"><div class="step__num">06</div><div class="step__body"><h3>브랜치와 커밋 타임머신</h3><p>새 기능은 별도 브랜치에서 개발하고, 커밋 히스토리/타임머신에서 언제든 이전 시점의 변경 내역을 확인하세요.</p></div></div>
       </div>
 
       <div class="callout callout--rose">
-        <div class="callout__title">중요: GitHub 푸시에는 PAT(개인 액세스 토큰) 사용 필수</div>
-        <p>GitHub는 Git HTTPS에서 일반 계정 비밀번호를 지원하지 않습니다. GitHub Settings → Developer settings → Personal access tokens에서 repo 권한 토큰을 발급해 비밀번호 칸에 붙여넣으세요.</p>
+        <div class="callout__title">필독: GitHub 비밀번호 로그인 종료 → 개인 액세스 토큰(PAT) 사용법</div>
+        <p>GitHub는 HTTPS Git 푸시/풀에서 일반 계정 비밀번호를 지원하지 않습니다. github.com → Settings → Developer settings → Personal access tokens에서 &#x27;repo&#x27;(Contents 읽기/쓰기) 권한으로 새 토큰을 발급받아 ghp_... 또는 github_pat_... 문자열을 SuperCode 토큰/비밀번호 칸에 붙여넣으세요. GitLab·Bitbucket 토큰도 동일합니다.</p>
       </div>
+
+      <h3 class="subhead">자주 만나는 Git 오류 10초 해결표</h3>
+      <div class="table-wrap"><table><thead><tr><th>오류 메시지</th><th>원인</th><th>즉시 해결 방법</th></tr></thead><tbody><tr><td><strong>401 / 403 인증 실패</strong></td><td>일반 계정 비밀번호 입력, 토큰 만료, 또는 repo 쓰기 권한 누락.</td><td>repo 읽기/쓰기 권한이 있는 새 PAT를 생성해 토큰 입력란에 다시 붙여넣으세요.</td></tr><tr><td><strong>Non-fast-forward / 푸시 거부</strong></td><td>원격 브랜치에 내 폰보다 더 최신 커밋이 올라와 있음.</td><td>먼저 &#x27;Pull&#x27;을 눌러 원격 변경을 병합한 다음 다시 &#x27;Push&#x27;를 실행하세요.</td></tr><tr><td><strong>병합 충돌 (&lt;&lt;&lt;&lt;&lt;&lt;&lt;)</strong></td><td>로컬과 원격이 같은 파일의 같은 줄을 동시에 수정함.</td><td>충돌 파일을 열어 원하는 코드만 남기고 &lt;&lt;&lt;&lt;&lt;&lt;&lt; / ======= / &gt;&gt;&gt;&gt;&gt;&gt;&gt; 표시를 지운 뒤 Commit &amp; Push 하세요.</td></tr><tr><td><strong>Detached HEAD / 저장소 아님</strong></td><td>과거 커밋을 직접 체크아웃했거나 .git 루트 바깥 폴더를 열었음.</td><td>상단 저장소 전환 캡슐에서 올바른 루트를 선택하거나 브랜치 메뉴에서 main으로 전환하세요.</td></tr></tbody></table></div>
     </section>
 
     <!-- CHAPTER 5: REMOTE FTP / SFTP / FTPS -->
     <section class="chapter" id="ftp-sftp">
       <div class="chapter__head">
         <div class="chapter__tag">05 · FTP / SFTP / FTPS</div>
-        <h2>5. 원격 서버 연결 (FTP / SFTP / FTPS)</h2>
-        <p class="chapter__lead">클라우드 VPS나 웹 호스팅에 바로 접속해 라이브 파일을 편집하고 저장 즉시 반영하세요.</p>
+        <h2>5. 원격 서버: FTP / FTPS / SFTP (모바일 실시간 클라우드 편집)</h2>
+        <p class="chapter__lead">안드로이드에서 Linux VPS, 클라우드 서버, cPanel/Plesk 웹호스팅, 사내 NAS에 직접 연결하세요. 원격 디렉터리를 탐색하고 탭에서 바로 수정해 저장할 때마다 안전하게 자동 업로드됩니다.</p>
       </div>
 
-      <div class="table-wrap"><table><thead><tr><th>프로토콜</th><th>기본 포트</th><th>보안</th><th>추천 환경</th></tr></thead><tbody><tr><td><strong>SFTP (권장)</strong></td><td>22</td><td>SSH 전체 암호화 (비밀번호/개인 키)</td><td>Linux VPS, AWS, GCP, 카페24/네이버 클라우드 서버</td></tr><tr><td><strong>FTPS</strong></td><td>21 / 990</td><td>TLS/SSL 암호화 FTP</td><td>암호화가 필요한 공유 웹호스팅 (cPanel/Plesk)</td></tr><tr><td><strong>FTP</strong></td><td>21</td><td>평문 (내부망/구형 전용)</td><td>로컬 NAS 또는 내부 테스트 장비</td></tr></tbody></table></div>
+      <h3 class="subhead">4가지 프로토콜 선택 가이드 (포트 &amp; 암호화)</h3>
+      <div class="table-wrap"><table><thead><tr><th>프로토콜</th><th>기본 포트</th><th>암호화 및 인증</th><th>추천 환경</th></tr></thead><tbody><tr><td><strong>SFTP (강력 추천)</strong></td><td>22</td><td>전체 SSH-2 암호화 · 비밀번호 또는 SSH 개인키(Ed25519 / RSA)</td><td>Linux VPS, Ubuntu/Debian, AWS, DigitalOcean, 카페24/클라우드 VPS</td></tr><tr><td><strong>FTPS (명시적 TLS)</strong></td><td>21</td><td>21번 포트 연결 후 AUTH TLS로 암호화 업그레이드</td><td>cPanel, Plesk 및 TLS를 지원하는 최신 웹호스팅</td></tr><tr><td><strong>FTPS (암시적 TLS)</strong></td><td>990</td><td>연결 첫 바이트부터 즉시 TLS 암호화 핸드셰이크 수행</td><td>990 포트 전용 엄격한 기업용 TLS FTP 게이트웨이</td></tr><tr><td><strong>FTP (일반)</strong></td><td>21</td><td>평문 전송 (신뢰할 수 있는 내부 LAN 전용)</td><td>가정용 공유기 USB, 로컬 NAS 또는 구형 내부망 장비</td></tr></tbody></table></div>
 
+      <h3 class="subhead">5단계 원격 서버 연결 및 실시간 저장 동기화</h3>
       <div class="steps">
-        <div class="step"><div class="step__num">01</div><div class="step__body"><h3>서버 프로필 추가</h3><p>왼쪽 파일 탐색기 상단의 원격 서버 아이콘 → &#x27;+ 서버 추가&#x27;를 누르세요.</p></div></div>
-        <div class="step"><div class="step__num">02</div><div class="step__body"><h3>접속 정보 입력</h3><p>SFTP(포트 22) 또는 FTPS/FTP를 고르고 호스트 IP, 사용자명, 비밀번호(또는 SSH 키), 시작 경로를 입력합니다.</p></div></div>
-        <div class="step"><div class="step__num">03</div><div class="step__body"><h3>연결 및 원격 폴더 탐색</h3><p>저장 후 서버를 누르면 원격 디렉터리가 로컬 파일 트리처럼 펼쳐집니다.</p></div></div>
-        <div class="step"><div class="step__num">04</div><div class="step__body"><h3>실시간 편집 및 자동 동기화</h3><p>원격 파일을 열어 수정하고 저장을 누르면 즉시 서버에 업로드되며, 원격 HTML/PHP는 실시간 미리보기도 가능합니다.</p></div></div>
+        <div class="step"><div class="step__num">01</div><div class="step__body"><h3>원격 서버 패널 열기</h3><p>왼쪽 파일 탐색기 서랍 → 상단 클라우드/원격 서버 아이콘 → 우측 하단 &#x27;+ 서버 추가&#x27;를 누르세요. 좌측 하단 &#x27;?&#x27; 버튼으로 언제든 이 설명서로 돌아올 수 있습니다.</p></div></div>
+        <div class="step"><div class="step__num">02</div><div class="step__body"><h3>프로토콜·호스트·포트 입력</h3><p>SFTP(추천), FTPS 명시적, FTPS 암시적(990), FTP 중 선택하면 기본 포트가 자동 입력됩니다. 호스트 칸에는 http:// 없이 IP나 도메인만 입력하고 사용자명을 적으세요.</p></div></div>
+        <div class="step"><div class="step__num">03</div><div class="step__body"><h3>비밀번호 또는 SSH 개인키 선택</h3><p>비밀번호 인증은 비밀번호를 입력하고, 키 인증 서버라면 &#x27;SSH 개인키&#x27;로 전환해 폰의 id_ed25519 / id_rsa / .pem 파일을 직접 선택하세요(암호문이 있으면 함께 입력).</p></div></div>
+        <div class="step"><div class="step__num">04</div><div class="step__body"><h3>연결 테스트 및 호스트 지문 승인</h3><p>&#x27;연결 테스트&#x27;를 눌러 실시간 진단 로그를 확인하세요. 첫 SFTP 접속 시 표시되는 서버 SSH 지문(TOFU)을 확인 후 신뢰하면 완료됩니다.</p></div></div>
+        <div class="step"><div class="step__num">05</div><div class="step__body"><h3>원격 탐색·편집 및 저장 즉시 업로드</h3><p>저장된 서버를 누르면 왼쪽 파일 트리에 원격 폴더가 마운트됩니다. .html, .php, .js, .py, 설정 파일을 열어 저장할 때마다 서버에 즉시 업로드되며 웹 미리보기도 지원합니다.</p></div></div>
       </div>
+
+      <div class="callout callout--sky">
+        <div class="callout__title">보안 방패: 하드웨어 AES-256-GCM 암호화 &amp; TOFU 호스트 지문 감시</div>
+        <p>서버 비밀번호, SSH 개인키 암호문, 임시 초안은 모두 Android Keystore AES-256-GCM으로 기기 내부에 암호화 저장되며 외부로 전송되지 않습니다. SFTP는 TOFU로 서버 지문을 기억해 예기치 않은 키 변경 시 즉시 차단 경고합니다.</p>
+      </div>
+
+      <h3 class="subhead">자주 발생하는 FTP / SFTP 오류 빠른 해결표</h3>
+      <div class="table-wrap"><table><thead><tr><th>오류 증상</th><th>주요 원인</th><th>즉시 해결 방법</th></tr></thead><tbody><tr><td><strong>연결 시간 초과 (Timeout)</strong></td><td>서버 방화벽/클라우드 보안 그룹에서 22/21 포트가 차단되었거나 IP 오타.</td><td>클라우드 방화벽에서 TCP 22(SFTP) 또는 21/990(FTPS)을 열고 호스트 칸의 공백·http://를 제거하세요.</td></tr><tr><td><strong>연결 거부 (Refused)</strong></td><td>SSH/FTP 서비스가 중지되었거나 비표준 사용자 지정 포트를 사용 중.</td><td>서버에서 sshd/vsftpd 실행 여부를 확인하고 실제 사용 중인 포트 번호를 입력하세요.</td></tr><tr><td><strong>인증 실패 / 키 거부</strong></td><td>계정·비밀번호 오류, 미지원 PuTTY .ppk 파일, 또는 SSH 인증 설정 비활성화.</td><td>사용자명(root/ubuntu 등)을 확인하고 OpenSSH/PEM 키를 사용하며 /etc/ssh/sshd_config 설정을 점검하세요.</td></tr><tr><td><strong>호스트 키 변경 경고 (TOFU)</strong></td><td>VPS OS 재설치로 SSH 키가 재생성되었거나 중간자 공격 위험.</td><td>직접 OS를 재설치했다면 클라우드 콘솔에서 새 지문을 확인 후 신뢰를 갱신하고, 아니라면 접속을 중단하세요.</td></tr></tbody></table></div>
     </section>
 
     <!-- CHAPTER 6: STORAGE SLIMMING MANAGER -->

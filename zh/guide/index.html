@@ -689,40 +689,59 @@ details.faq p { margin-top: 10px; font-size: 0.90rem; color: var(--fg-2); line-h
     <section class="chapter" id="git-workflow">
       <div class="chapter__head">
         <div class="chapter__tag">04 · VISUAL GIT CLIENT</div>
-        <h2>四、内置可视化 Git 版本控制教程</h2>
-        <p class="chapter__lead">无需死记硬背命令行，在手机上像专业工程师一样轻松克隆、提交、推送 GitHub / GitLab / Gitee 代码仓库。</p>
+        <h2>4. 可视化 Git 版本控制（小白到高手全攻略）</h2>
+        <p class="chapter__lead">无需死记硬背命令行，在 SuperCode「Git 战术指挥面板」即可可视化管理 GitHub、Gitee（码云）、GitLab、Bitbucket 与自建仓库：一键克隆、查看文件差异、提交代码、拉取推送、切换分支与历史回溯。</p>
       </div>
 
+      <h3 class="subhead">Git 战术指挥面板功能速查表</h3>
+      <div class="table-wrap"><table><thead><tr><th>面板功能 / 按钮</th><th>核心作用</th><th>什么时候用</th></tr></thead><tbody><tr><td><strong>顶部仓库切换胶囊</strong></td><td>显示当前挂载仓库与分支；点击可在多个本地 Git 仓库间秒切，或将当前项目文件夹初始化为新仓库。</td><td>手头有多个项目，或刚打开已有本地仓库目录时</td></tr><tr><td><strong>克隆仓库 (Git Clone)</strong></td><td>粘贴 HTTPS 仓库地址自动提取目录名、自选保存路径，并实时滚动显示 JGit 传输进度终端。</td><td>首次从 GitHub / Gitee / GitLab 下载代码到手机时</td></tr><tr><td><strong>状态与差异预览 (Status)</strong></td><td>清晰列出已修改 (M)、新增 (A)、删除 (D) 和未跟踪 (?) 文件清单，支持提交前核对改动。</td><td>准备提交代码前，防止把临时测试文件误提交</td></tr><tr><td><strong>提交快照 (Commit)</strong></td><td>保存作者姓名/邮箱与本次修改说明，将当前代码固化为一个可随时回退的本地版本节点。</td><td>每写完一个小功能或修完一个 Bug 时</td></tr><tr><td><strong>拉取 / 推送 (Pull / Push)</strong></td><td>Pull 将远端队友或电脑端的新代码同步到手机；Push 将手机上已提交的代码发布到远端仓库。</td><td>开工前先 Pull，提交完成后点 Push</td></tr><tr><td><strong>分支切换与时光机</strong></td><td>安全新建或切换开发分支、可视化查看历史提交记录，并内置 Detached HEAD（游离指针）自愈护栏。</td><td>尝试大改方案不想弄坏 main 分支，或回看旧版本时</td></tr></tbody></table></div>
+
+      <h3 class="subhead">保姆级操作步骤（6 步轻松玩转 Git）</h3>
       <div class="steps">
-        <div class="step"><div class="step__num">01</div><div class="step__body"><h3>克隆远程仓库 (Clone)</h3><p>打开右上角菜单或工具栏「Git」→ 点「克隆仓库」→ 粘贴仓库 HTTPS 地址（如 https://github.com/用户名/仓库名.git），选好本地存放文件夹即可拉取整套工程。</p></div></div>
-        <div class="step"><div class="step__num">02</div><div class="step__body"><h3>随时查看改动状态 (Status)</h3><p>在编辑器正常改代码保存后，打开 Git 面板即可一目了然看到哪些文件被「修改」「新增」或「未跟踪」。</p></div></div>
-        <div class="step"><div class="step__num">03</div><div class="step__body"><h3>写好说明并提交 (Commit)</h3><p>输入简短清晰的提交说明（如「修复首页按钮样式」），点击「提交」即可在本地留下永久版本存档，再也不怕改坏代码。</p></div></div>
-        <div class="step"><div class="step__num">04</div><div class="step__body"><h3>拉取与推送同步 (Pull &amp; Push)</h3><p>开工前先点「拉取 (Pull)」同步别人最新改动；写完提交后点「推送 (Push)」即可上传到 GitHub / Gitee 云端仓库。</p></div></div>
-        <div class="step"><div class="step__num">05</div><div class="step__body"><h3>分支管理与时光机回溯</h3><p>支持一键新建/切换分支，也能在提交历史（时光机）里查看每一次修改记录。</p></div></div>
+        <div class="step"><div class="step__num">01</div><div class="step__body"><h3>打开 Git 战术指挥面板</h3><p>点击顶部菜单或左侧工具栏中的 Git 分支图标即可呼出面板。操作中随时点面板右上角关闭箭头左侧的「?」图标，即可一键直达本教程。</p></div></div>
+        <div class="step"><div class="step__num">02</div><div class="step__body"><h3>克隆或初始化仓库</h3><p>下载远端项目请点「克隆仓库」，粘贴以 .git 结尾的 HTTPS 地址（如 https://github.com/用户名/仓库名.git），选好本地目录；若是私有仓库填入个人访问令牌（PAT）即可开始克隆。本地新项目则点「初始化 Git 仓库」。</p></div></div>
+        <div class="step"><div class="step__num">03</div><div class="step__body"><h3>正常写代码并查看状态</h3><p>像平时一样在编辑器里新建或修改代码。回到 Git 面板即可一目了然看到已修改、未跟踪文件数量以及落后/领先远端的提交数。</p></div></div>
+        <div class="step"><div class="step__num">04</div><div class="step__body"><h3>填写作者身份并提交 (Commit)</h3><p>首次提交填写你的 Git 姓名与邮箱（会自动记住），输入简洁清晰的提交说明（如「修复角色跳跃判定」），点击「提交」即可生成本地快照。</p></div></div>
+        <div class="step"><div class="step__num">05</div><div class="step__body"><h3>先拉取 (Pull) 再推送 (Push)</h3><p>多人协作或在电脑与手机交替开发时，推送前建议先点「拉取 (Pull)」合并远端更新，再点「推送 (Push)」把本地提交同步到 GitHub / Gitee / GitLab。</p></div></div>
+        <div class="step"><div class="step__num">06</div><div class="step__body"><h3>分支管理与历史时光机</h3><p>需要开发实验功能时点「分支管理」新建独立分支；点「提交历史 / 时光机」可随时回溯查看每一次提交的时间、作者与改动详情。</p></div></div>
       </div>
 
       <div class="callout callout--rose">
-        <div class="callout__title">新手避坑必读：GitHub 推送必须填 Token，不能填登录密码！</div>
-        <p>GitHub 已全面禁用账号密码用于 Git HTTPS 推送。推送私有仓库时，请先在 GitHub 网页版进入 Settings → Developer settings → Personal access tokens 生成勾选了 repo 权限的 Token（ghp_ 开头），把这串 Token 粘贴到「密码」栏即可 100% 推成功！</p>
+        <div class="callout__title">必看防坑：GitHub 早已禁用登录密码，必须使用个人访问令牌 (PAT)</div>
+        <p>GitHub 不再允许在 Git HTTPS 推送/拉取时直接输入账号登录密码！正确做法：浏览器登录 github.com → Settings（设置）→ 底部 Developer settings → Personal access tokens → 选择 Tokens (classic) 或 Fine-grained tokens → 生成新令牌并勾选 repo（读写仓库权限）→ 立刻复制 ghp_... 或 github_pat_... 开头的完整字符串，粘贴进 SuperCode 的令牌/密码框即可。Gitee（码云）私人令牌与 GitLab Access Token 同样直接填入该框。</p>
       </div>
+
+      <h3 class="subhead">Git 常见报错 10 秒急救指南</h3>
+      <div class="table-wrap"><table><thead><tr><th>报错提示</th><th>常见原因</th><th>立刻解决方法</th></tr></thead><tbody><tr><td><strong>401 / 403 认证失败</strong></td><td>填了 GitHub 账号登录密码、令牌已过期，或生成令牌时漏勾了 repo 写入权限。</td><td>去 GitHub 重新生成勾选 repo 读写权限的 PAT 令牌，完整复制粘贴到密码/令牌栏保存即可。</td></tr><tr><td><strong>Non-fast-forward / 推送被拒</strong></td><td>远端仓库（如你在电脑上或网页端）有更新的提交，手机本地还没同步下来。</td><td>先点一次「拉取 (Pull)」把远端最新代码合并到手机，确认无冲突后再点「推送 (Push)」。</td></tr><tr><td><strong>合并冲突 (&lt;&lt;&lt;&lt;&lt;&lt;&lt; 标记)</strong></td><td>手机和远端同时修改了同一个文件的同一行代码。</td><td>打开带冲突标记的文件，保留你要的最终代码，删干净 &lt;&lt;&lt;&lt;&lt;&lt;&lt; / ======= / &gt;&gt;&gt;&gt;&gt;&gt;&gt; 三行分隔符，保存后重新 Commit 并 Push。</td></tr><tr><td><strong>游离指针 / 非 Git 仓库</strong></td><td>误切换到某个历史快照，或当前打开目录不在含 .git 的项目根目录。</td><td>点击面板顶部「仓库切换胶囊」重新选择正确仓库，或在分支管理中切回 main / master 分支。</td></tr></tbody></table></div>
     </section>
 
     <!-- CHAPTER 5: REMOTE FTP / SFTP / FTPS -->
     <section class="chapter" id="ftp-sftp">
       <div class="chapter__head">
         <div class="chapter__tag">05 · FTP / SFTP / FTPS</div>
-        <h2>五、远程服务器 FTP / SFTP / FTPS 连接指南</h2>
-        <p class="chapter__lead">手机秒变随身运维与建站神器：直连云服务器或虚拟主机，像打开本地文件夹一样浏览、修改并实时保存线上网站代码。</p>
+        <h2>5. 远程服务器：FTP / FTPS / SFTP（手机直连云服务器教程）</h2>
+        <p class="chapter__lead">用手机直接连接你的 Linux VPS、阿里云/腾讯云服务器、虚拟主机（cPanel/宝塔/Plesk）或局域网 NAS：在左侧文件树浏览远端目录，标签页直接改代码，点保存自动实时上传，凭据全程硬件级加密保护。</p>
       </div>
 
-      <div class="table-wrap"><table><thead><tr><th>连接协议</th><th>默认端口</th><th>安全加密方式</th><th>推荐适用场景</th></tr></thead><tbody><tr><td><strong>SFTP（强烈推荐）</strong></td><td>22</td><td>全程 SSH 强加密（支持密码或私钥）</td><td>阿里云 / 腾讯云 / AWS / Ubuntu / Debian 等各类 Linux 云服务器</td></tr><tr><td><strong>FTPS</strong></td><td>21 / 990</td><td>基于 TLS/SSL 加密的 FTP</td><td>要求强制加密的传统共享虚拟主机（cPanel / Plesk / 宝塔）</td></tr><tr><td><strong>FTP（传统）</strong></td><td>21</td><td>明文传输（仅限内网/旧设备）</td><td>家庭路由器共享盘、局域网 NAS 或老式测试主机</td></tr></tbody></table></div>
+      <h3 class="subhead">4 种连接协议怎么选？（端口与安全对照表）</h3>
+      <div class="table-wrap"><table><thead><tr><th>协议类型</th><th>默认端口</th><th>加密与认证方式</th><th>最适用场景</th></tr></thead><tbody><tr><td><strong>SFTP（强烈推荐）</strong></td><td>22</td><td>全程 SSH-2 加密 · 支持密码或 SSH 私钥 (Ed25519 / RSA)</td><td>Linux VPS、Ubuntu/Debian、阿里云、腾讯云、AWS、DigitalOcean</td></tr><tr><td><strong>FTPS 显式 TLS</strong></td><td>21</td><td>连入 21 端口后通过 AUTH TLS 协商升级加密通道</td><td>宝塔面板、cPanel、Plesk 与主流带 SSL 的网站虚拟主机</td></tr><tr><td><strong>FTPS 隐式 TLS</strong></td><td>990</td><td>建立连接首字节即强制 TLS 加密握手</td><td>要求严格 990 端口隐式加密的企业级或老牌 FTP 网关</td></tr><tr><td><strong>FTP 传统明文</strong></td><td>21</td><td>明文传输（仅建议在自家局域网内使用）</td><td>家用路由器挂载硬盘、局域网 NAS 或老旧内网设备</td></tr></tbody></table></div>
 
+      <h3 class="subhead">保姆级操作步骤（5 步连上云服务器在线改代码）</h3>
       <div class="steps">
-        <div class="step"><div class="step__num">01</div><div class="step__body"><h3>打开远程服务器管理</h3><p>拉开左侧文件树抽屉 → 点击顶部的「远程服务器 / 云朵」图标 → 点击「+ 添加服务器」。</p></div></div>
-        <div class="step"><div class="step__num">02</div><div class="step__body"><h3>按协议填写连接信息</h3><p>协议优先选 SFTP（端口 22），或按空间商说明选 FTPS / FTP（端口 21）。依次填入服务器 IP 或域名、用户名、密码（SFTP 也支持导入 SSH 私钥），以及可选的初始目录（如 /var/www/html）。</p></div></div>
-        <div class="step"><div class="step__num">03</div><div class="step__body"><h3>保存并一键连接</h3><p>点击保存后轻点服务器卡片，远程目录树就会像本地文件夹一样丝滑展开，支持新建文件、重命名与目录浏览。</p></div></div>
-        <div class="step"><div class="step__num">04</div><div class="step__body"><h3>在线改代码，点保存自动同步</h3><p>点击任意远程 HTML、PHP、CSS、JS、Python 或配置文件即可在 SuperCode 中高亮编辑。每次点「保存」，修改会立刻安全回传到服务器，远程网页甚至还能直接点运行实时预览！</p></div></div>
+        <div class="step"><div class="step__num">01</div><div class="step__body"><h3>打开远程服务器面板</h3><p>滑出左侧文件树抽屉 → 点击顶部「云端 / 远程服务器」图标 → 点击右下角「+ 新增服务器」。面板左下角配有专属「?」图标，随时一键回到本教程。</p></div></div>
+        <div class="step"><div class="step__num">02</div><div class="step__body"><h3>选择协议并填主机与端口</h3><p>选择 SFTP（推荐）、FTPS 显式、FTPS 隐式 (990) 或 FTP，端口会自动联动填入（22 / 21 / 990）。主机/IP 栏只填纯 IP 或域名（如 123.45.67.89 或 sftp.example.com，切勿加 http://），再填登录用户名。</p></div></div>
+        <div class="step"><div class="step__num">03</div><div class="step__body"><h3>选择密码或 SSH 私钥认证</h3><p>密码登录直接输入密码；若服务器禁用密码仅允许密钥，可切换「SSH 私钥」认证，直接从手机本地选取 id_ed25519、id_rsa 或 .pem 私钥文件（若有私钥口令一并填入）。</p></div></div>
+        <div class="step"><div class="step__num">04</div><div class="step__body"><h3>实时握手测试与指纹信任</h3><p>点击「测试连接」，内置 L0 实时诊断终端会逐行打印握手过程。首次连接 SFTP 时，核对并信任服务器 SSH 主机指纹（TOFU 机制）即可。</p></div></div>
+        <div class="step"><div class="step__num">05</div><div class="step__body"><h3>在线改代码、保存即同步</h3><p>点击已保存的服务器卡片，左侧文件树会立刻挂载远程目录。点击任意 .html、.php、.js、.py、.conf 或 nginx 配置文件即可编辑，每次点击「保存」都会自动安全回传服务器，远程网页还支持在线预览！</p></div></div>
       </div>
+
+      <div class="callout callout--sky">
+        <div class="callout__title">军工级安全护盾：AES-256-GCM 硬件加密 + TOFU 主机指纹防劫持</div>
+        <p>您在 SuperCode 中保存的所有服务器密码、SSH 私钥口令及未提交表单草稿，均通过安卓底层 Keystore AES-256-GCM 硬件级加密存储于本机，绝不上传任何第三方服务器。SFTP 首次连接会自动记录服务器主机指纹，若日后服务器指纹发生异常变化会立刻弹窗拦截，防范中间人攻击。</p>
+      </div>
+
+      <h3 class="subhead">FTP / SFTP 常见连接失败急救指南</h3>
+      <div class="table-wrap"><table><thead><tr><th>报错现象</th><th>常见原因</th><th>立刻解决方法</th></tr></thead><tbody><tr><td><strong>连接超时 (Timeout)</strong></td><td>云服务器安全组/防火墙未放行 22/21 端口，或 IP 填错/多了空格。</td><td>前往云厂商控制台安全组放行 TCP 22（SFTP）或 21/990（FTPS），检查主机栏不含空格或 http:// 前缀。</td></tr><tr><td><strong>连接被拒绝 (Refused)</strong></td><td>目标端口未开启服务，或你的 VPS 修改了默认 SSH 端口（如改为 2222）。</td><td>确认服务器 sshd / vsftpd 正在运行，并在端口栏改为服务器实际监听的自定义端口号。</td></tr><tr><td><strong>认证失败 / 私钥被拒</strong></td><td>用户名/密码错误、选了不兼容的 PuTTY .ppk 格式，或服务器关闭了密码登录。</td><td>核对用户名（常见 root / ubuntu），SSH 私钥请使用 OpenSSH 或 PEM 格式，并在 /etc/ssh/sshd_config 确认允许对应认证方式。</td></tr><tr><td><strong>主机指纹变更警告 (TOFU)</strong></td><td>重装过云服务器系统导致 SSH 密钥刷新，或网络存在劫持风险。</td><td>若刚重装过系统，在云控制台核对新指纹无误后点「信任新指纹」；否则请立即中止连接并排查网络。</td></tr></tbody></table></div>
     </section>
 
     <!-- CHAPTER 6: STORAGE SLIMMING MANAGER -->

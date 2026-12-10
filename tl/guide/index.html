@@ -689,40 +689,59 @@ details.faq p { margin-top: 10px; font-size: 0.90rem; color: var(--fg-2); line-h
     <section class="chapter" id="git-workflow">
       <div class="chapter__head">
         <div class="chapter__tag">04 · VISUAL GIT CLIENT</div>
-        <h2>4. Visual Git Version Control</h2>
-        <p class="chapter__lead">Pamahalaan ang GitHub, GitLab at Bitbucket repos nang hindi nagkakabisa ng terminal commands.</p>
+        <h2>4. Visual Git Version Control (Kumpletong Gabay)</h2>
+        <p class="chapter__lead">Pamahalaan ang mga GitHub, GitLab, Gitee, o Bitbucket repo direkta mula sa Git Tactical Panel ng SuperCode nang hindi kinakabisado ang mga terminal command: clone, diff, commit, pull, push, branch, at history.</p>
       </div>
 
+      <h3 class="subhead">Mga Pangunahing Bahagi ng Git Tactical Panel</h3>
+      <div class="table-wrap"><table><thead><tr><th>Kontrol / Card</th><th>Ano ang Ginagawa</th><th>Kailan Gagamitin</th></tr></thead><tbody><tr><td><strong>Repo Switcher (Itaas)</strong></td><td>Nagpapakita ng aktibong repo at branch; i-tap para lumipat ng lokal na repo o mag-init ng Git.</td><td>Kapag maraming proyekto o nagbukas ng na-clone na folder</td></tr><tr><td><strong>Git Clone</strong></td><td>I-paste ang HTTPS .git URL; awtomatikong lalabas ang pangalan ng folder at live na JGit progress.</td><td>Kapag nagda-download ng proyekto mula sa GitHub o GitLab</td></tr><tr><td><strong>Status &amp; Diff Preview</strong></td><td>Ipinapakita ang Modified (M), Added (A), Deleted (D), at Untracked (?) bago mag-commit.</td><td>Bago mag-commit para masiguro ang mga pagbabago</td></tr><tr><td><strong>Commit &amp; Author Info</strong></td><td>Awtomatikong sine-save ang Git Name/Email at gumagawa ng ligtas na lokal na checkpoint.</td><td>Pagkatapos ng bawat maliit na feature o bug fix</td></tr><tr><td><strong>Pull / Push Sync</strong></td><td>Kinukuha at pinagsasama ang remote updates (Pull) o ina-upload ang mga commit mo (Push).</td><td>Mag-Pull bago magsimula; mag-Push pagkatapos mag-Commit</td></tr><tr><td><strong>Branches &amp; Time Machine</strong></td><td>Gumawa/lumipat ng branch nang hindi nasisira ang main, tingnan ang history, at ayusin ang Detached HEAD.</td><td>Kapag sumusubok ng malaking pagbabago o titingin ng lumang bersyon</td></tr></tbody></table></div>
+
+      <h3 class="subhead">Visual Git Workflow sa 6 na Hakbang</h3>
       <div class="steps">
-        <div class="step"><div class="step__num">01</div><div class="step__body"><h3>I-clone ang Repository</h3><p>Git menu → &#x27;Clone Repository&#x27;, i-paste ang HTTPS URL at pumili ng folder.</p></div></div>
-        <div class="step"><div class="step__num">02</div><div class="step__body"><h3>Tingnan ang Status</h3><p>Malinaw na makikita ang binago, bago at untracked files sa Git panel.</p></div></div>
-        <div class="step"><div class="step__num">03</div><div class="step__body"><h3>Gumawa ng Commit</h3><p>Maglagay ng malinaw na mensahe at mag-save ng local checkpoint.</p></div></div>
-        <div class="step"><div class="step__num">04</div><div class="step__body"><h3>Pull &amp; Push</h3><p>Mag-Pull bago magsimula at mag-Push pagkatapos mag-commit.</p></div></div>
-        <div class="step"><div class="step__num">05</div><div class="step__body"><h3>Branches &amp; Time Machine</h3><p>Lumipat ng branch at tingnan ang commit history nang visual.</p></div></div>
+        <div class="step"><div class="step__num">01</div><div class="step__body"><h3>Buksan ang Git Tactical Panel</h3><p>I-tap ang Git icon sa top menu o kaliwang drawer. Ang &#x27;?&#x27; button sa tabi ng close button ay laging magdadala sa iyo pabalik sa gabay na ito.</p></div></div>
+        <div class="step"><div class="step__num">02</div><div class="step__body"><h3>Mag-Clone o Mag-Initialize ng Repo</h3><p>I-tap ang &#x27;Git Clone&#x27;, i-paste ang HTTPS URL (hal. https://github.com/user/repo.git), pumili ng folder, at ilagay ang PAT kung pribado. Para sa bagong proyekto, i-tap ang &#x27;Init Git&#x27;.</p></div></div>
+        <div class="step"><div class="step__num">03</div><div class="step__body"><h3>Mag-Edit ng Code at Tingnan ang Status</h3><p>Mag-edit ng files gaya ng dati; ipapakita agad sa Git panel ang bilang ng nabagong file at pagkakaiba sa remote.</p></div></div>
+        <div class="step"><div class="step__num">04</div><div class="step__body"><h3>Ilagay ang Author at Mag-Commit</h3><p>Ilagay ang Git Name at Email (awtomatikong mase-save), magsulat ng malinaw na mensahe, at i-tap ang Commit.</p></div></div>
+        <div class="step"><div class="step__num">05</div><div class="step__body"><h3>Mag-Pull Muna, Bago Mag-Push</h3><p>Sa shared repo o gamit sa PC at phone, mag-Pull muna para maisama ang remote updates bago mag-Push.</p></div></div>
+        <div class="step"><div class="step__num">06</div><div class="step__body"><h3>Branches at Commit History</h3><p>Gumawa ng hiwalay na branch para sa bagong feature at gamitin ang Time Machine para tingnan ang mga nakaraang commit.</p></div></div>
       </div>
 
       <div class="callout callout--rose">
-        <div class="callout__title">Mahalaga: Kailangan ng GitHub ng Personal Access Token (PAT)</div>
-        <p>Hindi na tinatanggap ang normal na password sa GitHub Git HTTPS. Gumawa ng Personal Access Token (Settings → Developer settings → Personal access tokens na may &#x27;repo&#x27;) at i-paste sa Password.</p>
+        <div class="callout__title">Mahalaga: Personal Access Token (PAT) ang Kailangan ng GitHub, Hindi Password</div>
+        <p>Itinigil na ng GitHub ang normal na account password para sa HTTPS Git. Pumunta sa github.com → Settings → Developer settings → Personal access tokens → gumawa ng token na may &#x27;repo&#x27; (Read &amp; Write Contents) permission, kopyahin ang ghp_... o github_pat_..., at i-paste sa Password/Token field ng SuperCode.</p>
       </div>
+
+      <h3 class="subhead">Karaniwang Git Error at 10-Segundong Solusyon</h3>
+      <div class="table-wrap"><table><thead><tr><th>Error Message</th><th>Karaniwang Dahilan</th><th>Mabilisang Solusyon</th></tr></thead><tbody><tr><td><strong>401 / 403 Auth Failed</strong></td><td>Normal na password ang nilagay, expired na token, o kulang ng &#x27;repo&#x27; permission.</td><td>Gumawa ng bagong PAT na may &#x27;repo&#x27; write permission at i-paste sa Token field.</td></tr><tr><td><strong>Non-fast-forward / Push Rejected</strong></td><td>May mas bagong commit sa remote na wala pa sa phone mo.</td><td>Mag-Pull muna para maisama ang updates, pagkatapos ay mag-Push ulit.</td></tr><tr><td><strong>Merge Conflict (&lt;&lt;&lt;&lt;&lt;&lt;&lt;)</strong></td><td>Parehong linya ang binago sa lokal at sa remote.</td><td>Buksan ang file, itira ang tamang code, burahin ang &lt;&lt;&lt;&lt;&lt;&lt;&lt; / ======= / &gt;&gt;&gt;&gt;&gt;&gt;&gt;, saka mag-Commit at Push.</td></tr><tr><td><strong>Detached HEAD / Hindi Git Repo</strong></td><td>Direktang binuksan ang lumang commit o nasa labas ng .git folder.</td><td>Piliin ang tamang root sa Repo Switcher sa itaas o bumalik sa main branch.</td></tr></tbody></table></div>
     </section>
 
     <!-- CHAPTER 5: REMOTE FTP / SFTP / FTPS -->
     <section class="chapter" id="ftp-sftp">
       <div class="chapter__head">
         <div class="chapter__tag">05 · FTP / SFTP / FTPS</div>
-        <h2>5. Remote Servers: FTP / SFTP / FTPS</h2>
-        <p class="chapter__lead">Kumonekta sa VPS o web hosting, mag-edit nang live at awtomatikong mag-upload sa Save.</p>
+        <h2>5. Remote Servers: FTP / FTPS / SFTP (Live Cloud Editing)</h2>
+        <p class="chapter__lead">Kumonekta mula sa Android direkta sa Linux VPS, cloud server, cPanel/Plesk web hosting, o lokal na NAS: mag-browse ng folder, mag-edit sa native tabs, at awtomatikong mag-upload sa bawat Save.</p>
       </div>
 
-      <div class="table-wrap"><table><thead><tr><th>Protocol</th><th>Port</th><th>Seguridad</th><th>Kailan Gagamitin</th></tr></thead><tbody><tr><td><strong>SFTP (Inirerekomenda)</strong></td><td>22</td><td>Buong SSH encryption (Password o Private Key)</td><td>Linux VPS, AWS, DigitalOcean, Ubuntu</td></tr><tr><td><strong>FTPS</strong></td><td>21 / 990</td><td>TLS/SSL encrypted FTP</td><td>Shared hosting cPanel / Plesk na may TLS</td></tr><tr><td><strong>FTP</strong></td><td>21</td><td>Plaintext (LAN lang)</td><td>Home NAS o lumang internal server</td></tr></tbody></table></div>
+      <h3 class="subhead">Piliin ang Tamang Protocol (Port at Encryption)</h3>
+      <div class="table-wrap"><table><thead><tr><th>Protocol</th><th>Default Port</th><th>Seguridad at Login</th><th>Pinakamainam Para sa</th></tr></thead><tbody><tr><td><strong>SFTP (Inirerekomenda)</strong></td><td>22</td><td>Buong SSH-2 encryption · Password o SSH Private Key (Ed25519 / RSA)</td><td>Linux VPS, Ubuntu/Debian, AWS, DigitalOcean, cloud servers</td></tr><tr><td><strong>FTPS (Explicit TLS)</strong></td><td>21</td><td>Koneksyon sa port 21 na nag-u-upgrade sa TLS gamit ang AUTH TLS</td><td>Makabagong cPanel, Plesk, at DirectAdmin web hosting</td></tr><tr><td><strong>FTPS (Implicit TLS)</strong></td><td>990</td><td>Agarang TLS encryption mula sa unang byte</td><td>Mahigpit na enterprise FTP gateway sa port 990</td></tr><tr><td><strong>FTP (Klasiko)</strong></td><td>21</td><td>Walang encryption (para sa ligtas na lokal na LAN lang)</td><td>Router USB storage o lokal na LAN NAS</td></tr></tbody></table></div>
 
+      <h3 class="subhead">Koneksyon at Live Sync sa 5 Hakbang</h3>
       <div class="steps">
-        <div class="step"><div class="step__num">01</div><div class="step__body"><h3>Magdagdag ng Server</h3><p>Buksan ang kaliwang File Explorer → Remote Server icon → &#x27;+ Add Server&#x27;.</p></div></div>
-        <div class="step"><div class="step__num">02</div><div class="step__body"><h3>Ilagay ang Detalye</h3><p>Piliin ang SFTP (port 22) o FTPS/FTP, ilagay ang Host/IP, user, password (o SSH key) at root folder.</p></div></div>
-        <div class="step"><div class="step__num">03</div><div class="step__body"><h3>Kumonekta at Mag-browse</h3><p>I-save at i-tap ang server para makita ang remote folder tree.</p></div></div>
-        <div class="step"><div class="step__num">04</div><div class="step__body"><h3>Mag-edit at Auto-Sync</h3><p>Buksan ang remote file at pindutin ang Save — agad itong ia-upload at may live preview ang HTML/PHP!</p></div></div>
+        <div class="step"><div class="step__num">01</div><div class="step__body"><h3>Buksan ang Remote Server Panel</h3><p>Buksan ang kaliwang File Explorer → Cloud/Server icon → &#x27;+ Add Server&#x27;. Ang &#x27;?&#x27; button sa ibabang kaliwa ay laging magbubukas ng gabay na ito.</p></div></div>
+        <div class="step"><div class="step__num">02</div><div class="step__body"><h3>Piliin ang Protocol, Host at Port</h3><p>Piliin ang SFTP (inirerekomenda), FTPS Explicit, FTPS Implicit (990), o FTP — awtomatikong pupunan ang port. Ilagay ang IP o domain nang walang &#x27;http://&#x27; at Username.</p></div></div>
+        <div class="step"><div class="step__num">03</div><div class="step__body"><h3>Password o SSH Private Key</h3><p>Ilagay ang password o lumipat sa &#x27;SSH Private Key&#x27; upang piliin ang lokal na id_ed25519, id_rsa, o .pem file (kasama ang passphrase kung mayroon).</p></div></div>
+        <div class="step"><div class="step__num">04</div><div class="step__body"><h3>Subukan ang Koneksyon at Aprubahan ang Fingerprint</h3><p>I-tap ang &#x27;Test Connection&#x27; para makita ang live diagnostic log. Sa unang SFTP login, suriin at pagkatiwalaan ang SSH fingerprint ng server (TOFU).</p></div></div>
+        <div class="step"><div class="step__num">05</div><div class="step__body"><h3>Mag-Edit at Auto-Upload Kapag Nag-Save</h3><p>I-tap ang naka-save na server para buksan ang remote folder tree. Bawat Save sa .html, .php, .js, .py, o config ay agad na ina-upload sa server!</p></div></div>
       </div>
+
+      <div class="callout callout--sky">
+        <div class="callout__title">Security Shield: AES-256-GCM Vault at TOFU Host Guard</div>
+        <p>Lahat ng password, SSH passphrase, at draft ay naka-encrypt nang lokal gamit ang Android Keystore AES-256-GCM at hindi kailanman umaalis sa phone mo. Tanda ng SFTP TOFU ang fingerprint ng server at agad kang babalaan kung biglang magbago ang key.</p>
+      </div>
+
+      <h3 class="subhead">Karaniwang FTP / SFTP Error at Mabilisang Solusyon</h3>
+      <div class="table-wrap"><table><thead><tr><th>Error / Sintomas</th><th>Posibleng Dahilan</th><th>Paano Ayusin</th></tr></thead><tbody><tr><td><strong>Connection Timed Out</strong></td><td>Hinarang ng firewall ang port 22/21 o may mali sa Host.</td><td>Buksan ang TCP 22 (SFTP) o 21/990 (FTPS) sa cloud firewall at alisin ang space o &#x27;http://&#x27; sa Host.</td></tr><tr><td><strong>Connection Refused</strong></td><td>Naka-stop ang SSH/FTP service o may custom port.</td><td>Tiyaking tumatakbo ang sshd/vsftpd at ilagay ang eksaktong custom port.</td></tr><tr><td><strong>Auth Failed / Key Rejected</strong></td><td>Maling credentials, hindi suportadong PuTTY .ppk, o naka-off ang SSH auth.</td><td>Suriin ang username (root/ubuntu), gumamit ng OpenSSH/PEM (huwag .ppk), at tingnan ang /etc/ssh/sshd_config.</td></tr><tr><td><strong>Host Key Changed (TOFU)</strong></td><td>Na-reinstall ang OS ng VPS o posibleng network interception.</td><td>Kung kaka-reinstall mo lang ng VPS, i-verify ang bagong fingerprint sa cloud console at i-update; kung hindi, ihinto agad.</td></tr></tbody></table></div>
     </section>
 
     <!-- CHAPTER 6: STORAGE SLIMMING MANAGER -->

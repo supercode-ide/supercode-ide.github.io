@@ -689,40 +689,59 @@ details.faq p { margin-top: 10px; font-size: 0.90rem; color: var(--fg-2); line-h
     <section class="chapter" id="git-workflow">
       <div class="chapter__head">
         <div class="chapter__tag">04 · VISUAL GIT CLIENT</div>
-        <h2>4. Візуальний Git-Клієнт</h2>
-        <p class="chapter__lead">Керуйте репозиторіями GitHub, GitLab та Bitbucket без заучування команд.</p>
+        <h2>4. Візуальний контроль версій Git (Повний посібник)</h2>
+        <p class="chapter__lead">Керуйте репозиторіями GitHub, GitLab, Gitee та Bitbucket у Тактичній панелі Git в SuperCode без запам&#x27;ятовування команд: клонування, diff, commit, pull, push, гілки та візуальна історія.</p>
       </div>
 
+      <h3 class="subhead">Основні елементи Тактичної панелі Git</h3>
+      <div class="table-wrap"><table><thead><tr><th>Елемент / Картка</th><th>Призначення</th><th>Коли використовувати</th></tr></thead><tbody><tr><td><strong>Перемикач репо (Зверху)</strong></td><td>Показує активний репозиторій і гілку; миттєве перемикання між локальними репо або ініціалізація Git.</td><td>При роботі з кількома проєктами або клонованою текою</td></tr><tr><td><strong>Клонувати (Git Clone)</strong></td><td>Вставте HTTPS .git URL — назва теки визначиться автоматично з живим прогресом JGit.</td><td>Для завантаження проєкту з GitHub чи GitLab</td></tr><tr><td><strong>Статус і перегляд Diff</strong></td><td>Показує Змінені (M), Додані (A), Видалені (D) та Невідстежувані (?) файли перед комітом.</td><td>Перед комітом для перевірки змін</td></tr><tr><td><strong>Коміт та автор</strong></td><td>Автоматично зберігає ім&#x27;я/email Git і створює надійний локальний знімок.</td><td>Після кожної готової функції чи виправлення</td></tr><tr><td><strong>Синхронізація Pull / Push</strong></td><td>Завантажує та об&#x27;єднує зміни з сервера (Pull) або публікує ваші коміти (Push).</td><td>Pull перед початком роботи; Push після коміту</td></tr><tr><td><strong>Гілки та Машина часу</strong></td><td>Створюйте/перемикайте гілки без ризику для main, дивіться історію та виходьте з Detached HEAD.</td><td>Для експериментів чи перегляду попередніх версій</td></tr></tbody></table></div>
+
+      <h3 class="subhead">Візуальний процес Git за 6 кроків</h3>
       <div class="steps">
-        <div class="step"><div class="step__num">01</div><div class="step__body"><h3>Клонувати репозиторій</h3><p>Меню Git → &#x27;Клонувати&#x27;, вставте HTTPS-посилання та оберіть локальну теку.</p></div></div>
-        <div class="step"><div class="step__num">02</div><div class="step__body"><h3>Перевірити Статус</h3><p>Переглядайте змінені, додані та невідстежувані файли в панелі Git.</p></div></div>
-        <div class="step"><div class="step__num">03</div><div class="step__body"><h3>Зробити Коміт</h3><p>Введіть зрозумілий опис і збережіть локальну точку відновлення.</p></div></div>
-        <div class="step"><div class="step__num">04</div><div class="step__body"><h3>Pull і Push</h3><p>Робіть Pull перед роботою та Push після коміту для публікації.</p></div></div>
-        <div class="step"><div class="step__num">05</div><div class="step__body"><h3>Гілки та Time Machine</h3><p>Перемикайте гілки та переглядайте історію комітів візуально.</p></div></div>
+        <div class="step"><div class="step__num">01</div><div class="step__body"><h3>Відкрийте Тактичну панель Git</h3><p>Натисніть іконку гілки Git у верхньому меню чи боковій панелі. Кнопка &#x27;?&#x27; біля кнопки закриття завжди відкриє цей посібник.</p></div></div>
+        <div class="step"><div class="step__num">02</div><div class="step__body"><h3>Клонуйте або ініціалізуйте репо</h3><p>Натисніть «Git Clone», вставте HTTPS URL (напр. https://github.com/user/repo.git), виберіть теку та введіть PAT для приватного репо. Для нового проєкту — «Ініціалізувати Git».</p></div></div>
+        <div class="step"><div class="step__num">03</div><div class="step__body"><h3>Редагуйте код і перевіряйте статус</h3><p>Редагуйте файли як зазвичай; панель Git одразу покаже лічильники змінених файлів і різницю з сервером.</p></div></div>
+        <div class="step"><div class="step__num">04</div><div class="step__body"><h3>Вкажіть автора та зробіть Commit</h3><p>Введіть ім&#x27;я та email Git (зберігаються автоматично), додайте зрозуміле повідомлення і натисніть Commit.</p></div></div>
+        <div class="step"><div class="step__num">05</div><div class="step__body"><h3>Спочатку Pull, потім Push</h3><p>У спільних репозиторіях спочатку натисніть Pull для злиття оновлень, а потім Push.</p></div></div>
+        <div class="step"><div class="step__num">06</div><div class="step__body"><h3>Гілки та Історія комітів</h3><p>Створюйте окрему гілку для нових функцій та переглядайте історію в Машині часу.</p></div></div>
       </div>
 
       <div class="callout callout--rose">
-        <div class="callout__title">Важливо: для GitHub потрібен Personal Access Token (PAT)</div>
-        <p>Звичайний пароль GitHub не працює для Git HTTPS. Створіть Personal Access Token (Settings → Developer settings → Personal access tokens із правом &#x27;repo&#x27;) і вставте у поле Пароль.</p>
+        <div class="callout__title">Важливо: GitHub вимагає Personal Access Token (PAT) замість пароля</div>
+        <p>GitHub вимкнув звичайні паролі облікового запису для Git через HTTPS. Відкрийте github.com → Settings → Developer settings → Personal access tokens → створіть токен із правом &#x27;repo&#x27; (читання і запис Contents), скопіюйте ghp_... або github_pat_... і вставте у поле Пароль/Токен у SuperCode.</p>
       </div>
+
+      <h3 class="subhead">Поширені помилки Git та швидкі рішення</h3>
+      <div class="table-wrap"><table><thead><tr><th>Помилка</th><th>Типова причина</th><th>Швидке вирішення</th></tr></thead><tbody><tr><td><strong>401 / 403 Помилка авторизації</strong></td><td>Введено звичайний пароль, токен прострочений або бракує права &#x27;repo&#x27;.</td><td>Згенеруйте новий PAT із правом запису &#x27;repo&#x27; та вставте в поле Токен.</td></tr><tr><td><strong>Non-fast-forward / Push відхилено</strong></td><td>На сервері є новіші коміти, яких немає на телефоні.</td><td>Спочатку виконайте Pull для злиття оновлень, а потім знову Push.</td></tr><tr><td><strong>Конфлікт злиття (&lt;&lt;&lt;&lt;&lt;&lt;&lt;)</strong></td><td>Ті самі рядки змінено локально й на сервері.</td><td>Відкрийте файл, залиште потрібний код, видаліть &lt;&lt;&lt;&lt;&lt;&lt;&lt; / ======= / &gt;&gt;&gt;&gt;&gt;&gt;&gt;, виконайте Commit і Push.</td></tr><tr><td><strong>Detached HEAD / Не Git-репо</strong></td><td>Відкрито старий коміт напряму або теку поза коренем .git.</td><td>Виберіть правильний корінь у верхньому перемикачі або поверніться на гілку main.</td></tr></tbody></table></div>
     </section>
 
     <!-- CHAPTER 5: REMOTE FTP / SFTP / FTPS -->
     <section class="chapter" id="ftp-sftp">
       <div class="chapter__head">
         <div class="chapter__tag">05 · FTP / SFTP / FTPS</div>
-        <h2>5. Віддалені Сервери: FTP / SFTP / FTPS</h2>
-        <p class="chapter__lead">Підключайтесь до VPS чи хостингу, редагуйте файли наживо та синхронізуйте при збереженні.</p>
+        <h2>5. Віддалені сервери: FTP / FTPS / SFTP (Живе редагування)</h2>
+        <p class="chapter__lead">Підключайтеся з Android безпосередньо до Linux VPS, хмарного сервера, хостингу cPanel/Plesk чи локального NAS: переглядайте теки, редагуйте у вкладках і завантажуйте автоматично при збереженні.</p>
       </div>
 
-      <div class="table-wrap"><table><thead><tr><th>Протокол</th><th>Порт</th><th>Безпека</th><th>Коли використовувати</th></tr></thead><tbody><tr><td><strong>SFTP (Рекомендовано)</strong></td><td>22</td><td>Повне SSH-шифрування (Пароль або ключ)</td><td>Linux VPS, AWS, DigitalOcean, Ubuntu</td></tr><tr><td><strong>FTPS</strong></td><td>21 / 990</td><td>FTP із шифруванням TLS/SSL</td><td>Спільний хостинг cPanel / Plesk із TLS</td></tr><tr><td><strong>FTP</strong></td><td>21</td><td>Без шифрування (лише LAN)</td><td>Домашній NAS або локальні сервери</td></tr></tbody></table></div>
+      <h3 class="subhead">Вибір протоколу (Порти та шифрування)</h3>
+      <div class="table-wrap"><table><thead><tr><th>Протокол</th><th>Порт</th><th>Безпека та вхід</th><th>Найкраще для</th></tr></thead><tbody><tr><td><strong>SFTP (Рекомендовано)</strong></td><td>22</td><td>Повне шифрування SSH-2 · Пароль або приватний SSH-ключ (Ed25519 / RSA)</td><td>Linux VPS, Ubuntu/Debian, AWS, DigitalOcean, Hetzner</td></tr><tr><td><strong>FTPS (Явний TLS)</strong></td><td>21</td><td>Підключення на порт 21 із переходом на TLS через AUTH TLS</td><td>Сучасний вебхостинг із cPanel, Plesk, DirectAdmin</td></tr><tr><td><strong>FTPS (Неявний TLS)</strong></td><td>990</td><td>Миттєве TLS-шифрування з першого байта</td><td>Корпоративні FTP-шлюзи зі строгим портом 990</td></tr><tr><td><strong>FTP (Класичний)</strong></td><td>21</td><td>Без шифрування (лише довірена локальна мережа)</td><td>USB-диск роутера або домашній NAS</td></tr></tbody></table></div>
 
+      <h3 class="subhead">Підключення та жива синхронізація за 5 кроків</h3>
       <div class="steps">
-        <div class="step"><div class="step__num">01</div><div class="step__body"><h3>Додайте сервер</h3><p>Відкрийте лівий Провідник → іконка Віддалений сервер → &#x27;+ Додати сервер&#x27;.</p></div></div>
-        <div class="step"><div class="step__num">02</div><div class="step__body"><h3>Введіть дані</h3><p>Оберіть SFTP (порт 22) або FTPS/FTP, вкажіть Host/IP, логін, пароль (або SSH-ключ) і теку.</p></div></div>
-        <div class="step"><div class="step__num">03</div><div class="step__body"><h3>Підключіться</h3><p>Збережіть і натисніть сервер, щоб відкрити дерево віддалених тек.</p></div></div>
-        <div class="step"><div class="step__num">04</div><div class="step__body"><h3>Редагуйте й зберігайте</h3><p>Відкрийте віддалений файл і збережіть — зміни миттєво завантажаться, а HTML/PHP можна дивитися наживо!</p></div></div>
+        <div class="step"><div class="step__num">01</div><div class="step__body"><h3>Відкрийте панель віддалених серверів</h3><p>Відкрийте лівий провідник файлів → іконка Хмари/Сервера → «+ Додати сервер». Кнопка &#x27;?&#x27; унизу ліворуч завжди поверне до цієї довідки.</p></div></div>
+        <div class="step"><div class="step__num">02</div><div class="step__body"><h3>Виберіть протокол, хост і порт</h3><p>Виберіть SFTP (рекомендовано), FTPS Явний, FTPS Неявний (990) або FTP — порт заповниться сам. Введіть IP/домен без &#x27;http://&#x27; та логін.</p></div></div>
+        <div class="step"><div class="step__num">03</div><div class="step__body"><h3>Пароль або приватний SSH-ключ</h3><p>Введіть пароль або перемкніться на «Приватний ключ SSH», щоб вибрати файл id_ed25519, id_rsa чи .pem на телефоні (з парольною фразою за потреби).</p></div></div>
+        <div class="step"><div class="step__num">04</div><div class="step__body"><h3>Перевірте з&#x27;єднання та відбиток</h3><p>Натисніть «Тест з&#x27;єднання» для живого журналу діагностики. При першому вході SFTP перевірте та схваліть SSH-відбиток (TOFU).</p></div></div>
+        <div class="step"><div class="step__num">05</div><div class="step__body"><h3>Редагуйте з автозавантаженням при збереженні</h3><p>Натисніть збережений сервер для монтування дерева каталогів. Кожне збереження .html, .php, .js, .py чи конфіга миттєво відправляється на сервер!</p></div></div>
       </div>
+
+      <div class="callout callout--sky">
+        <div class="callout__title">Захист: Сховище AES-256-GCM та контроль відбитка TOFU</div>
+        <p>Усі паролі, парольні фрази SSH і чернетки шифруються локально через Android Keystore AES-256-GCM і ніколи не залишають пристрій. SFTP TOFU запам&#x27;ятовує відбиток хоста й миттєво попереджає про несподівану зміну ключа.</p>
+      </div>
+
+      <h3 class="subhead">Поширені помилки FTP / SFTP та рішення</h3>
+      <div class="table-wrap"><table><thead><tr><th>Помилка / Симптом</th><th>Ймовірна причина</th><th>Як виправити</th></tr></thead><tbody><tr><td><strong>Час очікування вичерпано</strong></td><td>Фаєрвол сервера блокує порт 22/21 або помилка в полі Хост.</td><td>Відкрийте TCP 22 (SFTP) або 21/990 (FTPS) у фаєрволі та приберіть пробіли/&#x27;http://&#x27; з поля Хост.</td></tr><tr><td><strong>З&#x27;єднання відхилено</strong></td><td>Служба SSH/FTP зупинена або використовує нестандартний порт.</td><td>Перевірте роботу sshd/vsftpd на сервері та вкажіть точний користувацький порт.</td></tr><tr><td><strong>Помилка входу / Ключ відхилено</strong></td><td>Невірні дані, непідтримуваний PuTTY .ppk або обмеження SSH.</td><td>Перевірте логін (root/ubuntu), використовуйте OpenSSH/PEM (не .ppk) та перевірте /etc/ssh/sshd_config.</td></tr><tr><td><strong>Ключ хоста змінився (TOFU)</strong></td><td>Перевстановлено ОС VPS або ризик перехоплення мережі.</td><td>Після власної перевстановки VPS звірте новий відбиток у хмарній консолі та оновіть довіру; інакше скасуйте підключення.</td></tr></tbody></table></div>
     </section>
 
     <!-- CHAPTER 6: STORAGE SLIMMING MANAGER -->

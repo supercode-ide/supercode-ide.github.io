@@ -689,40 +689,59 @@ details.faq p { margin-top: 10px; font-size: 0.90rem; color: var(--fg-2); line-h
     <section class="chapter" id="git-workflow">
       <div class="chapter__head">
         <div class="chapter__tag">04 · VISUAL GIT CLIENT</div>
-        <h2>4. ניהול גרסאות Git חזותי</h2>
-        <p class="chapter__lead">נהלו מאגרי GitHub, GitLab ו-Bitbucket בלי לשנן פקודות טרמינל.</p>
+        <h2>4. ניהול גרסאות Git חזותי (מדריך מלא למתחילים ולמקצוענים)</h2>
+        <p class="chapter__lead">נהל מאגרי GitHub, GitLab, Gitee ו-Bitbucket ישירות מפאנל הפיקוד של Git ב-SuperCode בלי לשנן פקודות מסוף: שכפול, Diff, Commit, Pull, Push, ענפים והיסטוריה חזותית.</p>
       </div>
 
+      <h3 class="subhead">רכיבי המפתח בפאנל הפיקוד של Git</h3>
+      <div class="table-wrap"><table><thead><tr><th>בקר / כרטיס</th><th>מה הוא עושה</th><th>מתי להשתמש</th></tr></thead><tbody><tr><td><strong>בורר מאגר (למעלה)</strong></td><td>מציג מאגר וענף פעילים; מאפשר מעבר מהיר בין מאגרים מקומיים או אתחול Git.</td><td>בעבודה על מספר פרויקטים או פתיחת תיקייה משוכפלת</td></tr><tr><td><strong>שכפול מאגר (Git Clone)</strong></td><td>הדבק כתובת HTTPS .git — שם התיקייה ממולא אוטומטית עם התקדמות JGit חיה.</td><td>להורדת פרויקט מ-GitHub או GitLab</td></tr><tr><td><strong>סטטוס ותצוגת Diff</strong></td><td>מציג קבצים ששונו (M), נוספו (A), נמחקו (D) ולא מנוטרים (?) לפני Commit.</td><td>ממש לפני Commit כדי לוודא שכל השינויים מדויקים</td></tr><tr><td><strong>Commit ופרטי מחבר</strong></td><td>שומר אוטומטית את שם ואימייל ה-Git ויוצר נקודת שחזור מקומית בטוחה.</td><td>לאחר כל תכונה קטנה או תיקון באג</td></tr><tr><td><strong>סנכרון Pull / Push</strong></td><td>מושך וממזג עדכונים מרוחקים (Pull) או מעלה את ה-Commits לשרת (Push).</td><td>Pull לפני תחילת עבודה; Push אחרי Commit</td></tr><tr><td><strong>ענפים ומכונת זמן</strong></td><td>צור/החלף ענפים בלי לפגוע ב-main, סקור היסטוריה וצא בבטחה מ-Detached HEAD.</td><td>בניסויים גדולים או בדיקת גרסאות קודמות</td></tr></tbody></table></div>
+
+      <h3 class="subhead">תהליך עבודה חזותי ב-Git ב-6 שלבים</h3>
       <div class="steps">
-        <div class="step"><div class="step__num">01</div><div class="step__body"><h3>שכפול מאגר (Clone)</h3><p>תפריט Git → &#x27;שכפול מאגר&#x27;, הדביקו כתובת HTTPS ובחרו תיקייה מקומית.</p></div></div>
-        <div class="step"><div class="step__num">02</div><div class="step__body"><h3>בדיקת סטטוס (Status)</h3><p>ראו בבירור קבצים ששונו, נוספו או לא במעקב.</p></div></div>
-        <div class="step"><div class="step__num">03</div><div class="step__body"><h3>ביצוע Commit</h3><p>כתבו הודעה ברורה ושמרו נקודת שחזור מקומית.</p></div></div>
-        <div class="step"><div class="step__num">04</div><div class="step__body"><h3>Pull ו-Push</h3><p>בצעו Pull לפני העבודה ו-Push אחרי commit להעלאה לשרת.</p></div></div>
-        <div class="step"><div class="step__num">05</div><div class="step__body"><h3>ענפים ו-Time Machine</h3><p>החליפו ענפים וסקרו את היסטוריית הקומיטים חזותית.</p></div></div>
+        <div class="step"><div class="step__num">01</div><div class="step__body"><h3>פתח את פאנל הפיקוד של Git</h3><p>הקש על סמל Git בתפריט העליון או במגירה הצדדית. כפתור &#x27;?&#x27; ליד כפתור הסגירה מחזיר אותך למדריך זה בכל עת.</p></div></div>
+        <div class="step"><div class="step__num">02</div><div class="step__body"><h3>שכפל או אתחל מאגר</h3><p>הקש &#x27;Git Clone&#x27;, הדבק HTTPS URL (למשל https://github.com/user/repo.git), בחר תיקייה והזן PAT למאגר פרטי. לפרויקט חדש הקש &#x27;אתחול Git&#x27;.</p></div></div>
+        <div class="step"><div class="step__num">03</div><div class="step__body"><h3>ערוך קוד ובדוק סטטוס</h3><p>ערוך קבצים כרגיל; פאנל Git מציג בזמן אמת קבצים ששונו והפרש מול השרת.</p></div></div>
+        <div class="step"><div class="step__num">04</div><div class="step__body"><h3>הגדר מחבר ובצע Commit</h3><p>הזן שם ואימייל Git (נשמרים אוטומטית), כתוב הודעה ברורה והקש Commit.</p></div></div>
+        <div class="step"><div class="step__num">05</div><div class="step__body"><h3>קודם Pull, ואז Push</h3><p>במאגרים משותפים או בין מחשב לטלפון, בצע קודם Pull למיזוג עדכונים ואז Push.</p></div></div>
+        <div class="step"><div class="step__num">06</div><div class="step__body"><h3>ענפים והיסטוריית Commits</h3><p>פתח ענף ייעודי לתכונות חדשות והשווה גרסאות עבר במכונת הזמן.</p></div></div>
       </div>
 
       <div class="callout callout--rose">
-        <div class="callout__title">חשוב: GitHub דורש Personal Access Token (PAT)</div>
-        <p>סיסמת חשבון רגילה אינה עובדת ב-Git HTTPS ב-GitHub. צרו Personal Access Token (Settings → Developer settings → Personal access tokens עם &#x27;repo&#x27;) והדביקו בשדה הסיסמה.</p>
+        <div class="callout__title">חשוב: GitHub דורש Personal Access Token (PAT) במקום סיסמה</div>
+        <p>GitHub ביטל סיסמאות רגילות לפעולות Git ב-HTTPS. היכנס אל github.com ← Settings ← Developer settings ← Personal access tokens ← צור אסימון עם הרשאת &#x27;repo&#x27; (קריאה וכתיבה ב-Contents), העתק את מחרוזת ghp_... או github_pat_... והדבק בשדה הסיסמה/אסימון ב-SuperCode.</p>
       </div>
+
+      <h3 class="subhead">שגיאות Git נפוצות ופתרונות ב-10 שניות</h3>
+      <div class="table-wrap"><table><thead><tr><th>הודעת שגיאה</th><th>סיבה נפוצה</th><th>פתרון מיידי</th></tr></thead><tbody><tr><td><strong>401 / 403 האימות נכשל</strong></td><td>שימוש בסיסמה רגילה, אסימון שפג תוקפו או חוסר הרשאת &#x27;repo&#x27;.</td><td>צור PAT חדש עם הרשאת כתיבה &#x27;repo&#x27; והדבק בשדה האסימון.</td></tr><tr><td><strong>Non-fast-forward / Push נדחה</strong></td><td>בענף המרוחק קיימים Commits חדשים שעדיין אינם בטלפון.</td><td>בצע קודם Pull למיזוג עדכונים ולאחר מכן נסה שוב Push.</td></tr><tr><td><strong>התנגשות מיזוג (&lt;&lt;&lt;&lt;&lt;&lt;&lt;)</strong></td><td>אותן שורות נערכו גם מקומית וגם מרחוק.</td><td>פתח את הקובץ, שמור את הקוד הנכון, מחק &lt;&lt;&lt;&lt;&lt;&lt;&lt; / ======= / &gt;&gt;&gt;&gt;&gt;&gt;&gt;, ואז Commit ו-Push.</td></tr><tr><td><strong>Detached HEAD / לא מאגר Git</strong></td><td>פתיחת Commit ישן ישירות או תיקייה מחוץ לשורש .git.</td><td>בחר את השורש הנכון בבורר המאגר למעלה או חזור לענף main.</td></tr></tbody></table></div>
     </section>
 
     <!-- CHAPTER 5: REMOTE FTP / SFTP / FTPS -->
     <section class="chapter" id="ftp-sftp">
       <div class="chapter__head">
         <div class="chapter__tag">05 · FTP / SFTP / FTPS</div>
-        <h2>5. שרתים מרוחקים: FTP / SFTP / FTPS</h2>
-        <p class="chapter__lead">התחברו ל-VPS או אחסון אתרים, ערכו קבצים בחי וסנכרנו אוטומטית בשמירה.</p>
+        <h2>5. שרתים מרוחקים: FTP / FTPS / SFTP (עריכת ענן חיה)</h2>
+        <p class="chapter__lead">התחבר מאנדרואיד ישירות ל-Linux VPS, שרת ענן, אחסון cPanel/Plesk או NAS מקומי: דפדף בתיקיות, ערוך בלשוניות וטען אוטומטית בכל שמירה.</p>
       </div>
 
-      <div class="table-wrap"><table><thead><tr><th>פרוטוקול</th><th>פורט</th><th>אבטחה</th><th>מתי להשתמש</th></tr></thead><tbody><tr><td><strong>SFTP (מומלץ)</strong></td><td>22</td><td>הצפנת SSH מלאה (סיסמה או מפתח פרטי)</td><td>שרתי Linux VPS, AWS, DigitalOcean</td></tr><tr><td><strong>FTPS</strong></td><td>21 / 990</td><td>FTP מוצפן TLS/SSL</td><td>אחסון שיתופי cPanel / Plesk עם TLS</td></tr><tr><td><strong>FTP</strong></td><td>21</td><td>לא מוצפן (רשת מקומית בלבד)</td><td>NAS ביתי או שרתים פנימיים ישנים</td></tr></tbody></table></div>
+      <h3 class="subhead">בחר את הפרוטוקול הנכון (פורט והצפנה)</h3>
+      <div class="table-wrap"><table><thead><tr><th>פרוטוקול</th><th>פורט ברירת מחדל</th><th>אבטחה והתחברות</th><th>המתאים ביותר ל-</th></tr></thead><tbody><tr><td><strong>SFTP (מומלץ)</strong></td><td>22</td><td>הצפנת SSH-2 מלאה · סיסמה או מפתח פרטי SSH (Ed25519 / RSA)</td><td>Linux VPS, Ubuntu/Debian, AWS, DigitalOcean, שרתי ענן</td></tr><tr><td><strong>FTPS (TLS מפורש)</strong></td><td>21</td><td>מתחבר לפורט 21 ומשדרג להצפנה דרך AUTH TLS</td><td>אחסון אתרים מודרני עם cPanel, Plesk, DirectAdmin</td></tr><tr><td><strong>FTPS (TLS מרומז)</strong></td><td>990</td><td>הצפנת TLS מיידית מהבית הראשון</td><td>שערי FTP ארגוניים קפדניים בפורט 990</td></tr><tr><td><strong>FTP (קלאסי)</strong></td><td>21</td><td>טקסט גלוי ללא הצפנה (לרשת מקומית מהימנה בלבד)</td><td>כונן USB בנתב ביתי או NAS מקומי</td></tr></tbody></table></div>
 
+      <h3 class="subhead">התחברות וסנכרון חי ב-5 שלבים</h3>
       <div class="steps">
-        <div class="step"><div class="step__num">01</div><div class="step__body"><h3>הוסיפו שרת</h3><p>פתחו סייר קבצים בצד → אייקון שרת מרוחק → &#x27;+ הוסף שרת&#x27;.</p></div></div>
-        <div class="step"><div class="step__num">02</div><div class="step__body"><h3>מלאו פרטים</h3><p>בחרו SFTP (פורט 22) או FTPS/FTP, הזינו Host/IP, משתמש, סיסמה (או מפתח SSH) ונתיב.</p></div></div>
-        <div class="step"><div class="step__num">03</div><div class="step__body"><h3>התחברו ודפדפו</h3><p>שמרו והקישו על השרת כדי לפתוח את עץ התיקיות המרוחק.</p></div></div>
-        <div class="step"><div class="step__num">04</div><div class="step__body"><h3>ערכו וסנכרנו</h3><p>פתחו כל קובץ ולחצו שמירה — השינוי עולה מיד, עם תצוגה חיה ל-HTML/PHP!</p></div></div>
+        <div class="step"><div class="step__num">01</div><div class="step__body"><h3>פתח את פאנל השרתים המרוחקים</h3><p>פתח את סייר הקבצים ← סמל הענן/שרת ← &#x27;+ הוסף שרת&#x27;. כפתור &#x27;?&#x27; בפינה התחתונה מחזיר אותך למדריך זה בכל עת.</p></div></div>
+        <div class="step"><div class="step__num">02</div><div class="step__body"><h3>בחר פרוטוקול, מארח ופורט</h3><p>בחר SFTP (מומלץ), FTPS מפורש, FTPS מרומז (990) או FTP — הפורט מתמלא אוטומטית. הזן IP או דומיין ללא &#x27;http://&#x27; ושם משתמש.</p></div></div>
+        <div class="step"><div class="step__num">03</div><div class="step__body"><h3>סיסמה או מפתח פרטי SSH</h3><p>הזן סיסמה או עבור ל&#x27;מפתח פרטי SSH&#x27; לבחירת קובץ id_ed25519, id_rsa או .pem מהמכשיר (כולל סיסמת מפתח אם יש).</p></div></div>
+        <div class="step"><div class="step__num">04</div><div class="step__body"><h3>בדוק חיבור ואשר טביעת אצבע</h3><p>הקש &#x27;בדוק חיבור&#x27; ליומן אבחון חי. בחיבור SFTP ראשון בדוק ואשר את טביעת האצבע של השרת (TOFU).</p></div></div>
+        <div class="step"><div class="step__num">05</div><div class="step__body"><h3>ערוך והעלה אוטומטית בשמירה</h3><p>הקש על השרת השמור לטעינת עץ התיקיות. כל שמירה של .html, .php, .js, .py או קובץ הגדרות מועלית מיד לשרת עם תצוגה מקדימה חיה!</p></div></div>
       </div>
+
+      <div class="callout callout--sky">
+        <div class="callout__title">מגן אבטחה: כספת AES-256-GCM והגנת TOFU</div>
+        <p>כל הסיסמאות, ביטויי SSH והטיוטות מוצפנים מקומית באמצעות Android Keystore AES-256-GCM ואינם עוזבים את הטלפון. ב-SFTP, מנגנון TOFU זוכר את טביעת האצבע ומתריע מיד על שינוי מפתח חריג.</p>
+      </div>
+
+      <h3 class="subhead">שגיאות FTP / SFTP נפוצות ופתרונות מהירים</h3>
+      <div class="table-wrap"><table><thead><tr><th>שגיאה / תופעה</th><th>סיבה סבירה</th><th>פתרון מיידי</th></tr></thead><tbody><tr><td><strong>פסק זמן לחיבור (Timeout)</strong></td><td>חומת האש חוסמת פורט 22/21 או שגיאת הקלדה במארח.</td><td>פתח TCP 22 (SFTP) או 21/990 (FTPS) בחומת האש והסר רווחים/&#x27;http://&#x27; משדה המארח.</td></tr><tr><td><strong>החיבור נדחה</strong></td><td>שירות SSH/FTP כבוי או מאזין לפורט מותאם אישית.</td><td>ודא ש-sshd/vsftpd פועל והזן את מספר הפורט המדויק.</td></tr><tr><td><strong>אימות נכשל / מפתח נדחה</strong></td><td>פרטים שגויים, קובץ PuTTY .ppk לא נתמך או הגבלת SSH.</td><td>בדוק שם משתמש (root/ubuntu), השתמש במפתח OpenSSH/PEM (לא .ppk) ובדוק /etc/ssh/sshd_config.</td></tr><tr><td><strong>מפתח המארח השתנה (TOFU)</strong></td><td>מערכת ה-VPS הותקנה מחדש או חשש ליירוט רשת.</td><td>אם התקנת מחדש את ה-VPS, אמת את טביעת האצבע החדשה בקונסולת הענן ועדכן אמון; אחרת עצור.</td></tr></tbody></table></div>
     </section>
 
     <!-- CHAPTER 6: STORAGE SLIMMING MANAGER -->

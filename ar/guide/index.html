@@ -689,40 +689,59 @@ details.faq p { margin-top: 10px; font-size: 0.90rem; color: var(--fg-2); line-h
     <section class="chapter" id="git-workflow">
       <div class="chapter__head">
         <div class="chapter__tag">04 · VISUAL GIT CLIENT</div>
-        <h2>4. التحكم بالإصدارات Git المرئي</h2>
-        <p class="chapter__lead">أدر مستودعات GitHub و GitLab و Bitbucket دون حفظ أوامر الطرفية.</p>
+        <h2>4. التحكم في الإصدارات Git المرئي (دليل شامل من الصفر للاحتراف)</h2>
+        <p class="chapter__lead">أدر مستودعات GitHub وGitLab وGitee وBitbucket بسهولة من لوحة قيادة Git في SuperCode دون حفظ أوامر الطرفية: استنساخ، مقارنة الفروقات، Commit، Pull/Push، الفروع، والسجل المرئي.</p>
       </div>
 
+      <h3 class="subhead">أهم عناصر لوحة قيادة Git في SuperCode</h3>
+      <div class="table-wrap"><table><thead><tr><th>الأداة / البطاقة</th><th>الوظيفة</th><th>متى تستخدمها</th></tr></thead><tbody><tr><td><strong>مبدّل المستودع (الأعلى)</strong></td><td>يعرض المستودع والفرع النشطين؛ انقر للتبديل بين عدة مستودعات محلية أو تهيئة Git جديد.</td><td>عند العمل على عدة مشاريع أو فتح مجلد مستنسخ</td></tr><tr><td><strong>استنساخ مستودع (Git Clone)</strong></td><td>الصق رابط HTTPS .git ليتم استخراج اسم المجلد تلقائيًا مع متابعة تقدم JGit مباشرة.</td><td>عند تنزيل مشروع من GitHub أو GitLab</td></tr><tr><td><strong>الحالة ومعاينة الفروقات</strong></td><td>يعرض الملفات المعدّلة (M) والمضافة (A) والمحذوفة (D) وغير المتعقبة (?) قبل الحفظ.</td><td>مباشرة قبل Commit للتأكد من دقة تعديلاتك</td></tr><tr><td><strong>Commit وهوية المؤلف</strong></td><td>يحفظ اسمك وبريدك في Git وينشئ لقطة محلية آمنة مع رسالة واضحة.</td><td>بعد إكمال كل ميزة صغيرة أو إصلاح خطأ</td></tr><tr><td><strong>مزامنة Pull / Push</strong></td><td>جلب ودمج التحديثات البعيدة (Pull) أو رفع لقطاتك للخادم البعيد (Push).</td><td>Pull قبل البدء بالكتابة؛ Push بعد Commit</td></tr><tr><td><strong>الفروع وآلة الزمن</strong></td><td>أنشئ الفروع أو بدّل بينها دون كسر main واستعرض سجل التعديلات وتجاوز Detached HEAD بأمان.</td><td>لتجربة تغييرات كبيرة أو مراجعة إصدارات سابقة</td></tr></tbody></table></div>
+
+      <h3 class="subhead">سير عمل Git المرئي في 6 خطوات</h3>
       <div class="steps">
-        <div class="step"><div class="step__num">01</div><div class="step__body"><h3>استنساخ مستودع (Clone)</h3><p>قائمة Git → &#x27;استنساخ مستودع&#x27;، الصق رابط HTTPS واختر مجلداً محلياً.</p></div></div>
-        <div class="step"><div class="step__num">02</div><div class="step__body"><h3>مراجعة التعديلات (Status)</h3><p>شاهد الملفات المعدّلة والمضافة وغير المتتبّعة بوضوح في لوحة Git.</p></div></div>
-        <div class="step"><div class="step__num">03</div><div class="step__body"><h3>حفظ لقطة (Commit)</h3><p>اكتب وصفاً واضحاً للتعديل واضغط Commit.</p></div></div>
-        <div class="step"><div class="step__num">04</div><div class="step__body"><h3>السحب والدفع (Pull &amp; Push)</h3><p>استخدم Pull قبل البدء و Push بعد Commit لرفع التغييرات للسحابة.</p></div></div>
-        <div class="step"><div class="step__num">05</div><div class="step__body"><h3>الفروع وآلة الزمن</h3><p>بدّل بين الفروع وتصفّح سجل التعديلات بصرياً.</p></div></div>
+        <div class="step"><div class="step__num">01</div><div class="step__body"><h3>افتح لوحة قيادة Git</h3><p>اضغط أيقونة فرع Git من القائمة العلوية أو الدرج الجانبي. زر &#x27;?&#x27; بجانب زر الإغلاق يفتح هذا الدليل في أي وقت.</p></div></div>
+        <div class="step"><div class="step__num">02</div><div class="step__body"><h3>استنسخ أو هيّئ مستودعًا</h3><p>اضغط &#x27;Git Clone&#x27; والصق رابط HTTPS (مثل https://github.com/user/repo.git) واختر المجلد، وأدخل رمز PAT للمستودع الخاص. لمشروع جديد اضغط &#x27;تهيئة Git&#x27;.</p></div></div>
+        <div class="step"><div class="step__num">03</div><div class="step__body"><h3>عدّل الكود وراجع الحالة</h3><p>عدّل ملفاتك كالمعتاد في المحرر؛ ستعرض لوحة Git فورًا عدد الملفات المعدّلة وفارق اللقطات عن الخادم.</p></div></div>
+        <div class="step"><div class="step__num">04</div><div class="step__body"><h3>اضبط المؤلف ونفّذ Commit</h3><p>أدخل اسمك وبريدك الإلكتروني في Git (يُحفظان تلقائيًا)، واكتب رسالة واضحة ثم اضغط Commit.</p></div></div>
+        <div class="step"><div class="step__num">05</div><div class="step__body"><h3>نفّذ Pull أولاً ثم Push</h3><p>في المستودعات المشتركة أو عند العمل بين الحاسوب والهاتف، اضغط Pull لدمج الجديد ثم Push لرفع تعديلاتك.</p></div></div>
+        <div class="step"><div class="step__num">06</div><div class="step__body"><h3>الفروع وسجل آلة الزمن</h3><p>أنشئ فرعًا جديدًا للتجارب، واستعرض سجل Commit لمقارنة التعديلات السابقة بوضوح.</p></div></div>
       </div>
 
       <div class="callout callout--rose">
-        <div class="callout__title">مهم: يتطلب GitHub رمز وصول شخصي (PAT)</div>
-        <p>أوقف GitHub كلمة المرور العادية لعمليات Git HTTPS. أنشئ Personal Access Token (من Settings → Developer settings → Personal access tokens بصلاحية repo) والصقه في خانة كلمة المرور.</p>
+        <div class="callout__title">مهم جدًا: GitHub يتطلب رمز وصول شخصي (PAT) بدل كلمة المرور</div>
+        <p>أوقف GitHub استخدام كلمات مرور الحساب العادية لعمليات Git عبر HTTPS. افتح github.com ← Settings ← Developer settings ← Personal access tokens ← أنشئ رمزًا بصلاحية &#x27;repo&#x27; (قراءة وكتابة Contents)، وانسخ النص الذي يبدأ بـ ghp_ أو github_pat_ والصقه في حقل كلمة المرور/الرمز داخل SuperCode.</p>
       </div>
+
+      <h3 class="subhead">أخطاء Git الشائعة وحلولها السريعة</h3>
+      <div class="table-wrap"><table><thead><tr><th>رسالة الخطأ</th><th>السبب الشائع</th><th>الحل الفوري</th></tr></thead><tbody><tr><td><strong>401 / 403 فشل المصادقة</strong></td><td>استخدام كلمة مرور عادية أو انتهاء الرمز أو نقص صلاحية &#x27;repo&#x27;.</td><td>أنشئ رمز PAT جديد بصلاحية كتابة &#x27;repo&#x27; والصقه في حقل الرمز.</td></tr><tr><td><strong>Non-fast-forward / رُفض Push</strong></td><td>يوجد على الخادم البعيد تعديلات أحدث غير موجودة على هاتفك.</td><td>اضغط Pull أولاً لدمج تحديثات الخادم ثم أعد المحاولة بـ Push.</td></tr><tr><td><strong>تعارض دمج (&lt;&lt;&lt;&lt;&lt;&lt;&lt;)</strong></td><td>تعديل نفس السطور محليًا وعلى الخادم معًا.</td><td>افتح الملف، أبقِ الكود المطلوب، احذف سطور &lt;&lt;&lt;&lt;&lt;&lt;&lt; / ======= / &gt;&gt;&gt;&gt;&gt;&gt;&gt; ثم Commit وPush.</td></tr><tr><td><strong>Detached HEAD / ليس مستودع Git</strong></td><td>فتح لقطة قديمة مباشرة أو مجلد خارج جذر .git.</td><td>اختر الجذر الصحيح من مبدّل المستودع بالأعلى أو عد إلى فرع main.</td></tr></tbody></table></div>
     </section>
 
     <!-- CHAPTER 5: REMOTE FTP / SFTP / FTPS -->
     <section class="chapter" id="ftp-sftp">
       <div class="chapter__head">
         <div class="chapter__tag">05 · FTP / SFTP / FTPS</div>
-        <h2>5. الخوادم البعيدة: FTP / SFTP / FTPS</h2>
-        <p class="chapter__lead">اتصل بخادم VPS أو الاستضافة، عدّل الملفات مباشرة وارفع التغييرات تلقائياً عند الحفظ.</p>
+        <h2>5. الخوادم البعيدة: FTP / FTPS / SFTP (التحرير السحابي المباشر)</h2>
+        <p class="chapter__lead">اتصل مباشرة من أندرويد بخادم Linux VPS أو الاستضافة cPanel/Plesk أو وحدة NAS المحلية: تصفح المجلدات وعدّل الملفات في تبويبات أصلية مع رفع تلقائي فوري عند كل حفظ.</p>
       </div>
 
-      <div class="table-wrap"><table><thead><tr><th>البروتوكول</th><th>المنفذ</th><th>الأمان</th><th>متى تستخدمه</th></tr></thead><tbody><tr><td><strong>SFTP (موصى به)</strong></td><td>22</td><td>تشفير SSH كامل (كلمة مرور أو مفتاح خاص)</td><td>خوادم Linux VPS و AWS و DigitalOcean</td></tr><tr><td><strong>FTPS</strong></td><td>21 / 990</td><td>FTP مشفر بـ TLS/SSL</td><td>استضافات cPanel / Plesk المشتركة</td></tr><tr><td><strong>FTP</strong></td><td>21</td><td>غير مشفر (للشبكة المحلية فقط)</td><td>أجهزة NAS المنزلية أو الخوادم الداخلية</td></tr></tbody></table></div>
+      <h3 class="subhead">اختر البروتوكول المناسب (المنفذ والتشفير)</h3>
+      <div class="table-wrap"><table><thead><tr><th>البروتوكول</th><th>المنفذ الافتراضي</th><th>الأمان وتسجيل الدخول</th><th>الأفضل لـ</th></tr></thead><tbody><tr><td><strong>SFTP (موصى به)</strong></td><td>22</td><td>تشفير SSH-2 كامل · كلمة مرور أو مفتاح SSH خاص (Ed25519 / RSA)</td><td>خوادم Linux VPS وUbuntu وAWS وDigitalOcean والسحابة</td></tr><tr><td><strong>FTPS (TLS صريح)</strong></td><td>21</td><td>يبدأ على المنفذ 21 ويرتقي للتشفير عبر AUTH TLS</td><td>استضافات المواقع الحديثة cPanel وPlesk وDirectAdmin</td></tr><tr><td><strong>FTPS (TLS ضمني)</strong></td><td>990</td><td>تشفير TLS إجباري منذ البايت الأول</td><td>بوابات FTP المؤسسية الصارمة على المنفذ 990</td></tr><tr><td><strong>FTP (تقليدي)</strong></td><td>21</td><td>نص غير مشفر (للشبكة المحلية الآمنة فقط)</td><td>تخزين USB بالموجه المنزلي أو NAS داخلي</td></tr></tbody></table></div>
 
+      <h3 class="subhead">5 خطوات للاتصال والمزامنة الفورية</h3>
       <div class="steps">
-        <div class="step"><div class="step__num">01</div><div class="step__body"><h3>أضف ملف تعريف خادم</h3><p>افتح مستكشف الملفات → أيقونة الخادم البعيد → &#x27;+ إضافة خادم&#x27;.</p></div></div>
-        <div class="step"><div class="step__num">02</div><div class="step__body"><h3>أدخل بيانات الاتصال</h3><p>اختر SFTP (منفذ 22) أو FTPS/FTP وأدخل Host/IP واسم المستخدم وكلمة المرور (أو مفتاح SSH) والمسار.</p></div></div>
-        <div class="step"><div class="step__num">03</div><div class="step__body"><h3>اتصل وتصفّح</h3><p>احفظ ثم اضغط على الخادم لتصفح شجرة المجلدات البعيدة.</p></div></div>
-        <div class="step"><div class="step__num">04</div><div class="step__body"><h3>عدّل وزامن تلقائياً</h3><p>افتح أي ملف واضغط حفظ ليرتفع فوراً، مع معاينة حية لملفات HTML/PHP!</p></div></div>
+        <div class="step"><div class="step__num">01</div><div class="step__body"><h3>افتح لوحة الخوادم البعيدة</h3><p>افتح مستكشف الملفات الجانبي ← اضغط أيقونة السحابة/الخادم البعيد ← &#x27;+ إضافة خادم&#x27;. زر &#x27;?&#x27; في أسفل اللوحة يفتح هذا الدليل في أي وقت.</p></div></div>
+        <div class="step"><div class="step__num">02</div><div class="step__body"><h3>اختر البروتوكول والمضيف والمنفذ</h3><p>اختر SFTP (موصى به) أو FTPS صريح أو FTPS ضمني (990) أو FTP؛ يُملأ المنفذ تلقائيًا. أدخل عنوان IP أو النطاق دون &#x27;http://&#x27; مع اسم المستخدم.</p></div></div>
+        <div class="step"><div class="step__num">03</div><div class="step__body"><h3>اضبط كلمة المرور أو مفتاح SSH الخاص</h3><p>أدخل كلمة المرور، أو بدّل إلى &#x27;مفتاح SSH الخاص&#x27; لاختيار ملف id_ed25519 أو id_rsa أو .pem من هاتفك مع عبارة المرور إن وجدت.</p></div></div>
+        <div class="step"><div class="step__num">04</div><div class="step__body"><h3>اختبر الاتصال واعتمد البصمة</h3><p>اضغط &#x27;اختبار الاتصال&#x27; لمتابعة سجل التشخيص المباشر. عند أول اتصال SFTP تحقق من بصمة الخادم (TOFU) واعتمدها.</p></div></div>
+        <div class="step"><div class="step__num">05</div><div class="step__body"><h3>عدّل وارفع تلقائيًا عند الحفظ</h3><p>اضغط الخادم المحفوظ لتحميل شجرة المجلدات البعيدة. افتح أي ملف .html أو .php أو .js أو .py — كل نقرة حفظ ترفع التعديل فورًا مع معاينة مباشرة لصفحات الويب!</p></div></div>
       </div>
+
+      <div class="callout callout--sky">
+        <div class="callout__title">درع الأمان: خزنة AES-256-GCM وحماية بصمة TOFU</div>
+        <p>يتم تشفير جميع كلمات المرور ومفاتيح SSH والمسودات محليًا عبر Android Keystore AES-256-GCM ولا تغادر هاتفك أبدًا. كما يراقب TOFU بصمة خادم SFTP ويحذرك فورًا عند أي تغيير مريب.</p>
+      </div>
+
+      <h3 class="subhead">أخطاء FTP / SFTP الشائعة وحلولها السريعة</h3>
+      <div class="table-wrap"><table><thead><tr><th>الخطأ / العرض</th><th>السبب المحتمل</th><th>كيفية الإصلاح فورًا</th></tr></thead><tbody><tr><td><strong>انتهت مهلة الاتصال</strong></td><td>جدار الحماية يمنع المنفذ 22/21 أو يوجد خطأ في عنوان المضيف.</td><td>افتح المنفذ TCP 22 (SFTP) أو 21/990 (FTPS) وأزل المسافات و&#x27;http://&#x27; من حقل المضيف.</td></tr><tr><td><strong>تم رفض الاتصال</strong></td><td>خدمة SSH/FTP متوقفة أو تعمل على منفذ مخصص.</td><td>تأكد من عمل sshd/vsftpd وأدخل رقم المنفذ المخصص الصحيح.</td></tr><tr><td><strong>فشل المصادقة / رفض المفتاح</strong></td><td>بيانات خاطئة أو ملف PuTTY .ppk غير مدعوم أو تعطيل SSH.</td><td>تحقق من اسم المستخدم واستخدم مفاتيح OpenSSH/PEM وراجع /etc/ssh/sshd_config.</td></tr><tr><td><strong>تغيّر مفتاح المضيف (TOFU)</strong></td><td>إعادة تثبيت نظام الخادم أو احتمال اعتراض الشبكة.</td><td>إذا أعدت تثبيت الخادم بنفسك فتحقق من البصمة الجديدة من لوحة التحكم وحدّث الثقة، وإلا أوقف الاتصال.</td></tr></tbody></table></div>
     </section>
 
     <!-- CHAPTER 6: STORAGE SLIMMING MANAGER -->

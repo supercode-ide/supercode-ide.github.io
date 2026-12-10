@@ -689,40 +689,59 @@ details.faq p { margin-top: 10px; font-size: 0.90rem; color: var(--fg-2); line-h
     <section class="chapter" id="git-workflow">
       <div class="chapter__head">
         <div class="chapter__tag">04 · VISUAL GIT CLIENT</div>
-        <h2>4. Visuele Git-Versiebeheer</h2>
-        <p class="chapter__lead">Beheer GitHub-, GitLab- en Bitbucket-repositories zonder terminalcommando&#x27;s uit je hoofd te leren.</p>
+        <h2>4. Visueel Git-Versiebeheer (Complete Stap-voor-Stap Gids)</h2>
+        <p class="chapter__lead">Beheer GitHub-, GitLab-, Gitee- of Bitbucket-repo&#x27;s rechtstreeks vanuit het SuperCode Git-commando­paneel zonder terminalcommando&#x27;s: klonen, diffs bekijken, committen, pullen, pushen en branches wisselen.</p>
       </div>
 
+      <h3 class="subhead">Overzicht van het Git-commandopaneel</h3>
+      <div class="table-wrap"><table><thead><tr><th>Onderdeel / Kaart</th><th>Wat het doet</th><th>Wanneer gebruiken</th></tr></thead><tbody><tr><td><strong>Repo-wisselaar (Boven)</strong></td><td>Toont actieve repo en branch; tik om tussen lokale repo&#x27;s te wisselen of Git te initialiseren.</td><td>Bij meerdere projecten of een bestaande gekloonde map</td></tr><tr><td><strong>Repo klonen (Git Clone)</strong></td><td>Plak een HTTPS .git-URL; mapnaam wordt automatisch ingevuld met live JGit-voortgang.</td><td>Om een project van GitHub of GitLab op te halen</td></tr><tr><td><strong>Status &amp; Diff-voorbeeld</strong></td><td>Toont Gewijzigde (M), Nieuwe (A), Verwijderde (D) en Niet-gevolgde (?) bestanden.</td><td>Vlak voor een commit om je wijzigingen te controleren</td></tr><tr><td><strong>Commit &amp; Auteur</strong></td><td>Bewaart je Git-naam/e-mail en legt een veilig lokaal herstelpunt vast.</td><td>Na elke kleine functie of bugfix</td></tr><tr><td><strong>Pull / Push synchroniseren</strong></td><td>Haalt externe updates binnen (Pull) of publiceert je commits (Push).</td><td>Pull voordat je begint; Push na je commit</td></tr><tr><td><strong>Branches &amp; Tijdmachine</strong></td><td>Maak/wissel branches zonder main te breken, bekijk historie en herstel Detached HEAD.</td><td>Bij grote refactors of controle van eerdere versies</td></tr></tbody></table></div>
+
+      <h3 class="subhead">Visuele Git-workflow in 6 stappen</h3>
       <div class="steps">
-        <div class="step"><div class="step__num">01</div><div class="step__body"><h3>Repository klonen</h3><p>Git-menu → &#x27;Repository klonen&#x27;, plak de HTTPS-URL en kies een lokale map.</p></div></div>
-        <div class="step"><div class="step__num">02</div><div class="step__body"><h3>Status bekijken</h3><p>Zie gewijzigde, nieuwe en niet-gevolgde bestanden overzichtelijk in het Git-paneel.</p></div></div>
-        <div class="step"><div class="step__num">03</div><div class="step__body"><h3>Commit maken</h3><p>Schrijf een helder bericht en maak een lokaal herstelpunt.</p></div></div>
-        <div class="step"><div class="step__num">04</div><div class="step__body"><h3>Pull &amp; Push</h3><p>Gebruik Pull vóór het coderen en Push na je commit om te publiceren.</p></div></div>
-        <div class="step"><div class="step__num">05</div><div class="step__body"><h3>Branches &amp; Time Machine</h3><p>Wissel van branch en bekijk je commithistorie visueel.</p></div></div>
+        <div class="step"><div class="step__num">01</div><div class="step__body"><h3>Open het Git-commandopaneel</h3><p>Tik op het Git-icoon in het bovenmenu of zijpaneel. Met de &#x27;?&#x27;-knop naast sluiten keer je altijd terug naar deze gids.</p></div></div>
+        <div class="step"><div class="step__num">02</div><div class="step__body"><h3>Kloon of initialiseer een repo</h3><p>Tik op &#x27;Git Clone&#x27;, plak de HTTPS-URL (bijv. https://github.com/user/repo.git), kies de map en vul bij privérepo&#x27;s je PAT in. Voor een nieuw project kies &#x27;Git initialiseren&#x27;.</p></div></div>
+        <div class="step"><div class="step__num">03</div><div class="step__body"><h3>Bewerk code en bekijk status</h3><p>Werk normaal in de editor; het Git-paneel toont direct alle gewijzigde bestanden en commit-verschillen.</p></div></div>
+        <div class="step"><div class="step__num">04</div><div class="step__body"><h3>Stel auteur in en commit</h3><p>Vul je Git-naam en e-mail in (wordt onthouden), schrijf een heldere commitmelding en tik op Commit.</p></div></div>
+        <div class="step"><div class="step__num">05</div><div class="step__body"><h3>Eerst Pull, dan Push</h3><p>Tik bij gedeelde repo&#x27;s eerst op Pull om externe wijzigingen te mergen, en daarna op Push.</p></div></div>
+        <div class="step"><div class="step__num">06</div><div class="step__body"><h3>Branches &amp; Geschiedenis</h3><p>Gebruik aparte branches voor experimenten en de Tijdmachine om eerdere commits te vergelijken.</p></div></div>
       </div>
 
       <div class="callout callout--rose">
         <div class="callout__title">Belangrijk: GitHub vereist een Personal Access Token (PAT)</div>
-        <p>Gewone GitHub-wachtwoorden werken niet meer voor Git HTTPS. Maak een Personal Access Token (Settings → Developer settings → Personal access tokens met &#x27;repo&#x27;) en plak die bij Wachtwoord.</p>
+        <p>GitHub staat geen gewone wachtwoorden meer toe voor Git via HTTPS. Ga naar github.com → Settings → Developer settings → Personal access tokens → maak een token met &#x27;repo&#x27;-rechten (Contents lezen/schrijven), kopieer ghp_... of github_pat_... en plak dit in het Wachtwoord/Token-veld van SuperCode.</p>
       </div>
+
+      <h3 class="subhead">Veelvoorkomende Git-fouten &amp; Snelle Oplossingen</h3>
+      <div class="table-wrap"><table><thead><tr><th>Foutmelding</th><th>Oorzaak</th><th>Directe Oplossing</th></tr></thead><tbody><tr><td><strong>401 / 403 Authenticatie Mislukt</strong></td><td>Gewoon wachtwoord gebruikt, token verlopen of &#x27;repo&#x27;-recht ontbreekt.</td><td>Maak een nieuwe PAT met &#x27;repo&#x27;-schrijfrechten en plak die in het Token-veld.</td></tr><tr><td><strong>Non-fast-forward / Push Geweigerd</strong></td><td>De externe branch heeft nieuwere commits dan je telefoon.</td><td>Tik eerst op Pull om samen te voegen en probeer daarna opnieuw Push.</td></tr><tr><td><strong>Merge-conflict (&lt;&lt;&lt;&lt;&lt;&lt;&lt;)</strong></td><td>Dezelfde regels zijn zowel lokaal als extern aangepast.</td><td>Open het bestand, behoud de gewenste code, verwijder &lt;&lt;&lt;&lt;&lt;&lt;&lt; / ======= / &gt;&gt;&gt;&gt;&gt;&gt;&gt;, dan Commit en Push.</td></tr><tr><td><strong>Detached HEAD / Geen Git-repo</strong></td><td>Oude commit direct uitgecheckt of map buiten .git-root.</td><td>Kies de juiste root via de Repo-wisselaar bovenin of schakel terug naar main.</td></tr></tbody></table></div>
     </section>
 
     <!-- CHAPTER 5: REMOTE FTP / SFTP / FTPS -->
     <section class="chapter" id="ftp-sftp">
       <div class="chapter__head">
         <div class="chapter__tag">05 · FTP / SFTP / FTPS</div>
-        <h2>5. Externe Servers: FTP / SFTP / FTPS</h2>
-        <p class="chapter__lead">Verbind met je VPS of webhost, bewerk bestanden en upload automatisch bij Opslaan.</p>
+        <h2>5. Externe Servers: FTP / FTPS / SFTP (Live Cloud-bewerking)</h2>
+        <p class="chapter__lead">Verbind Android rechtstreeks met je Linux VPS, cloudserver, cPanel/Plesk-webhosting of lokale NAS: blader door mappen, bewerk in tabbladen en upload automatisch bij elke keer Opslaan.</p>
       </div>
 
-      <div class="table-wrap"><table><thead><tr><th>Protocol</th><th>Poort</th><th>Beveiliging</th><th>Gebruik</th></tr></thead><tbody><tr><td><strong>SFTP (Aanbevolen)</strong></td><td>22</td><td>Volledige SSH-versleuteling (Wachtwoord of privésleutel)</td><td>Linux VPS, AWS, DigitalOcean, Ubuntu</td></tr><tr><td><strong>FTPS</strong></td><td>21 / 990</td><td>TLS/SSL-versleutelde FTP</td><td>Gedeelde hosting (cPanel / Plesk) met TLS</td></tr><tr><td><strong>FTP</strong></td><td>21</td><td>Onversleuteld (alleen LAN)</td><td>Thuis-NAS of oude interne servers</td></tr></tbody></table></div>
+      <h3 class="subhead">Kies het juiste protocol (Poort &amp; Versleuteling)</h3>
+      <div class="table-wrap"><table><thead><tr><th>Protocol</th><th>Poort</th><th>Beveiliging &amp; Login</th><th>Beste voor</th></tr></thead><tbody><tr><td><strong>SFTP (Aanbevolen)</strong></td><td>22</td><td>Volledige SSH-2-versleuteling · Wachtwoord of SSH-privésleutel (Ed25519 / RSA)</td><td>Linux VPS, Ubuntu/Debian, AWS, DigitalOcean, TransIP VPS</td></tr><tr><td><strong>FTPS (Expliet TLS)</strong></td><td>21</td><td>Verbindt op poort 21 en schakelt over op TLS via AUTH TLS</td><td>Moderne gedeelde webhosting (cPanel, Plesk, DirectAdmin)</td></tr><tr><td><strong>FTPS (Impliciet TLS)</strong></td><td>990</td><td>Directe TLS-versleuteling vanaf de eerste byte</td><td>Strikte zakelijke FTP-gateways op poort 990</td></tr><tr><td><strong>FTP (Klassiek)</strong></td><td>21</td><td>Onversleuteld (alleen vertrouwd lokaal netwerk)</td><td>Router-USB-opslag of lokale LAN-NAS</td></tr></tbody></table></div>
 
+      <h3 class="subhead">Verbinden &amp; Live Synchroniseren in 5 stappen</h3>
       <div class="steps">
-        <div class="step"><div class="step__num">01</div><div class="step__body"><h3>Server toevoegen</h3><p>Open linker Verkenner → icoon Externe Server → &#x27;+ Server toevoegen&#x27;.</p></div></div>
-        <div class="step"><div class="step__num">02</div><div class="step__body"><h3>Gegevens invoeren</h3><p>Kies SFTP (poort 22) of FTPS/FTP, vul Host/IP, gebruiker, wachtwoord (of SSH-sleutel) en startmap in.</p></div></div>
-        <div class="step"><div class="step__num">03</div><div class="step__body"><h3>Verbinden &amp; bladeren</h3><p>Sla op en tik op de server om de externe mappenstructuur te openen.</p></div></div>
-        <div class="step"><div class="step__num">04</div><div class="step__body"><h3>Bewerken &amp; auto-sync</h3><p>Open een extern bestand en sla op — wijzigingen worden direct geüpload, met live voorbeeld voor HTML/PHP!</p></div></div>
+        <div class="step"><div class="step__num">01</div><div class="step__body"><h3>Open het Externe Servers-paneel</h3><p>Open de bestandsverkenner links → tik op het Cloud/Server-icoon → &#x27;+ Server toevoegen&#x27;. De &#x27;?&#x27;-knop linksonder opent altijd deze gids.</p></div></div>
+        <div class="step"><div class="step__num">02</div><div class="step__body"><h3>Kies Protocol, Host &amp; Poort</h3><p>Selecteer SFTP (aanbevolen), FTPS Expliciet, FTPS Impliciet (990) of FTP — de poort vult zich automatisch in. Vul IP/domein in zonder &#x27;http://&#x27; en je gebruikersnaam.</p></div></div>
+        <div class="step"><div class="step__num">03</div><div class="step__body"><h3>Wachtwoord of SSH-privésleutel</h3><p>Vul je wachtwoord in of kies &#x27;SSH-privésleutel&#x27; om je lokale id_ed25519, id_rsa of .pem-bestand (en eventuele wachtwoordzin) te selecteren.</p></div></div>
+        <div class="step"><div class="step__num">04</div><div class="step__body"><h3>Test Verbinding &amp; Keur Vingerafdruk Goed</h3><p>Tik op &#x27;Verbinding testen&#x27; voor het live logboek. Controleer en vertrouw bij de eerste SFTP-login de SSH-vingerafdruk (TOFU).</p></div></div>
+        <div class="step"><div class="step__num">05</div><div class="step__body"><h3>Bewerk &amp; Upload Automatisch bij Opslaan</h3><p>Tik op je opgeslagen server om de mappenboom te laden. Elke opslag van .html, .php, .js, .py of config wordt direct geüpload met live webvoorbeeld!</p></div></div>
       </div>
+
+      <div class="callout callout--sky">
+        <div class="callout__title">Beveiligingsschild: AES-256-GCM Kluis &amp; TOFU-Vingerafdrukcontrole</div>
+        <p>Wachtwoorden, SSH-wachtwoordzinnen en concepten worden lokaal versleuteld via Android Keystore AES-256-GCM en verlaten nooit je toestel. SFTP TOFU bewaart de servervingerafdruk en waarschuwt direct bij onverwachte sleutelwijzigingen.</p>
+      </div>
+
+      <h3 class="subhead">Veelvoorkomende FTP / SFTP-fouten &amp; Oplossingen</h3>
+      <div class="table-wrap"><table><thead><tr><th>Fout / Symptoom</th><th>Waarschijnlijke oorzaak</th><th>Direct oplossen</th></tr></thead><tbody><tr><td><strong>Verbinding Time-out</strong></td><td>Serverfirewall blokkeert poort 22/21 of typfout in Host.</td><td>Open TCP 22 (SFTP) of 21/990 (FTPS) in je cloudfirewall en verwijder spaties/&#x27;http://&#x27; uit Host.</td></tr><tr><td><strong>Verbinding Geweigerd</strong></td><td>SSH/FTP-service staat uit of draait op aangepaste poort.</td><td>Controleer sshd/vsftpd op de server en vul het juiste aangepaste poortnummer in.</td></tr><tr><td><strong>Login Mislukt / Sleutel Geweigerd</strong></td><td>Verkeerde gegevens, PuTTY .ppk-bestand of SSH beperkt.</td><td>Controleer gebruikersnaam (root/ubuntu), gebruik OpenSSH/PEM (geen .ppk) en bekijk /etc/ssh/sshd_config.</td></tr><tr><td><strong>Host-sleutel Gewijzigd (TOFU)</strong></td><td>VPS OS opnieuw geïnstalleerd of mogelijk netwerkonderschepping.</td><td>Na eigen herinstallatie nieuwe vingerafdruk in cloudconsole verifiëren en bijwerken; anders direct stoppen.</td></tr></tbody></table></div>
     </section>
 
     <!-- CHAPTER 6: STORAGE SLIMMING MANAGER -->

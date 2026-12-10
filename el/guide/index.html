@@ -689,40 +689,59 @@ details.faq p { margin-top: 10px; font-size: 0.90rem; color: var(--fg-2); line-h
     <section class="chapter" id="git-workflow">
       <div class="chapter__head">
         <div class="chapter__tag">04 · VISUAL GIT CLIENT</div>
-        <h2>4. Οπτικός Έλεγχος Εκδόσεων Git</h2>
-        <p class="chapter__lead">Διαχειριστείτε αποθετήρια GitHub, GitLab και Bitbucket χωρίς να αποστηθίζετε εντολές.</p>
+        <h2>4. Οπτικός Έλεγχος Εκδόσεων Git (Πλήρης Οδηγός)</h2>
+        <p class="chapter__lead">Διαχειριστείτε αποθετήρια GitHub, GitLab, Gitee ή Bitbucket από τον Πίνακα Εντολών Git του SuperCode χωρίς απομνημόνευση εντολών: clone, diff, commit, pull, push, κλάδοι και οπτικό ιστορικό.</p>
       </div>
 
+      <h3 class="subhead">Κύριες λειτουργίες του Πίνακα Git</h3>
+      <div class="table-wrap"><table><thead><tr><th>Στοιχείο / Κάρτα</th><th>Τι κάνει</th><th>Πότε χρησιμοποιείται</th></tr></thead><tbody><tr><td><strong>Επιλογέας Repo (Επάνω)</strong></td><td>Δείχνει το ενεργό repo και κλάδο· αλλάξτε γρήγορα μεταξύ τοπικών repo ή αρχικοποιήστε Git.</td><td>Όταν δουλεύετε σε πολλά έργα ή κλωνοποιημένο φάκελο</td></tr><tr><td><strong>Κλωνοποίηση (Git Clone)</strong></td><td>Επικολλήστε HTTPS .git URL· το όνομα φακέλου συμπληρώνεται αυτόματα με ζωντανή πρόοδο JGit.</td><td>Για λήψη έργου από GitHub ή GitLab</td></tr><tr><td><strong>Κατάσταση &amp; Προεπισκόπηση Diff</strong></td><td>Εμφανίζει Τροποποιημένα (M), Νέα (A), Διαγραμμένα (D) και Μη παρακολουθούμενα (?) αρχεία.</td><td>Ακριβώς πριν το commit για έλεγχο αλλαγών</td></tr><tr><td><strong>Commit &amp; Συγγραφέας</strong></td><td>Αποθηκεύει Όνομα/Email Git και δημιουργεί ασφαλές τοπικό στιγμιότυπο.</td><td>Μετά από κάθε ολοκληρωμένη λειτουργία ή διόρθωση</td></tr><tr><td><strong>Συγχρονισμός Pull / Push</strong></td><td>Κατεβάζει &amp; συγχωνεύει απομακρυσμένες ενημερώσεις (Pull) ή ανεβάζει commits (Push).</td><td>Pull πριν αρχίσετε· Push μετά το commit</td></tr><tr><td><strong>Κλάδοι &amp; Μηχανή Χρόνου</strong></td><td>Δημιουργήστε/αλλάξτε κλάδους χωρίς κίνδυνο για τη main, δείτε ιστορικό και βγείτε από Detached HEAD.</td><td>Για μεγάλες δοκιμές ή έλεγχο παλαιότερων εκδόσεων</td></tr></tbody></table></div>
+
+      <h3 class="subhead">Οπτική ροή Git σε 6 βήματα</h3>
       <div class="steps">
-        <div class="step"><div class="step__num">01</div><div class="step__body"><h3>Κλωνοποίηση αποθετηρίου</h3><p>Μενού Git → &#x27;Κλωνοποίηση&#x27;, επικολλήστε HTTPS URL και επιλέξτε τοπικό φάκελο.</p></div></div>
-        <div class="step"><div class="step__num">02</div><div class="step__body"><h3>Έλεγχος Κατάστασης (Status)</h3><p>Δείτε καθαρά τροποποιημένα, νέα και μη παρακολουθούμενα αρχεία.</p></div></div>
-        <div class="step"><div class="step__num">03</div><div class="step__body"><h3>Δημιουργία Commit</h3><p>Γράψτε σαφές μήνυμα και αποθηκεύστε τοπικό στιγμιότυπο.</p></div></div>
-        <div class="step"><div class="step__num">04</div><div class="step__body"><h3>Pull &amp; Push</h3><p>Κάντε Pull πριν ξεκινήσετε και Push μετά το commit.</p></div></div>
-        <div class="step"><div class="step__num">05</div><div class="step__body"><h3>Branches &amp; Time Machine</h3><p>Αλλάξτε κλάδους και περιηγηθείτε οπτικά στο ιστορικό.</p></div></div>
+        <div class="step"><div class="step__num">01</div><div class="step__body"><h3>Ανοίξτε τον Πίνακα Git</h3><p>Πατήστε το εικονίδιο Git στο επάνω μενού ή αριστερό συρτάρι. Το κουμπί &#x27;?&#x27; δίπλα στο κλείσιμο σας φέρνει πάντα σε αυτόν τον οδηγό.</p></div></div>
+        <div class="step"><div class="step__num">02</div><div class="step__body"><h3>Κλωνοποιήστε ή αρχικοποιήστε repo</h3><p>Πατήστε &#x27;Git Clone&#x27;, επικολλήστε HTTPS URL (π.χ. https://github.com/user/repo.git), επιλέξτε φάκελο και εισάγετε PAT αν είναι ιδιωτικό. Για νέο έργο πατήστε &#x27;Αρχικοποίηση Git&#x27;.</p></div></div>
+        <div class="step"><div class="step__num">03</div><div class="step__body"><h3>Επεξεργαστείτε κώδικα &amp; δείτε κατάσταση</h3><p>Τροποποιήστε αρχεία κανονικά· ο πίνακας Git δείχνει ζωντανά τις αλλαγές και τη διαφορά με τον διακομιστή.</p></div></div>
+        <div class="step"><div class="step__num">04</div><div class="step__body"><h3>Ορίστε συγγραφέα &amp; κάντε Commit</h3><p>Εισάγετε Όνομα και Email Git (αποθηκεύονται αυτόματα), γράψτε καθαρό μήνυμα και πατήστε Commit.</p></div></div>
+        <div class="step"><div class="step__num">05</div><div class="step__body"><h3>Πρώτα Pull, μετά Push</h3><p>Σε κοινόχρηστα repos, πατήστε πρώτα Pull για συγχώνευση ενημερώσεων και μετά Push.</p></div></div>
+        <div class="step"><div class="step__num">06</div><div class="step__body"><h3>Κλάδοι &amp; Ιστορικό</h3><p>Δημιουργήστε ξεχωριστό κλάδο για νέες λειτουργίες και συγκρίνετε παλαιότερα commits στο Ιστορικό.</p></div></div>
       </div>
 
       <div class="callout callout--rose">
-        <div class="callout__title">Σημαντικό: Το GitHub απαιτεί Personal Access Token (PAT)</div>
-        <p>Ο κανονικός κωδικός GitHub δεν ισχύει για Git HTTPS. Δημιουργήστε Personal Access Token (Settings → Developer settings → Personal access tokens με &#x27;repo&#x27;) και επικολλήστε το στον Κωδικό.</p>
+        <div class="callout__title">Σημαντικό: Το GitHub απαιτεί Personal Access Token (PAT) αντί κωδικού</div>
+        <p>Το GitHub απενεργοποίησε τους απλούς κωδικούς για HTTPS Git. Πηγαίνετε στο github.com → Settings → Developer settings → Personal access tokens → δημιουργήστε token με δικαίωμα &#x27;repo&#x27; (ανάγνωση/εγγραφή Contents), αντιγράψτε το ghp_... ή github_pat_... και επικολλήστε το στο πεδίο Κωδικός/Token του SuperCode.</p>
       </div>
+
+      <h3 class="subhead">Συχνά σφάλματα Git &amp; Άμεσες Λύσεις</h3>
+      <div class="table-wrap"><table><thead><tr><th>Μήνυμα σφάλματος</th><th>Συχνή αιτία</th><th>Άμεση λύση</th></tr></thead><tbody><tr><td><strong>401 / 403 Αποτυχία Ταυτοποίησης</strong></td><td>Χρήση απλού κωδικού, ληγμένο token ή έλλειψη δικαιώματος &#x27;repo&#x27;.</td><td>Δημιουργήστε νέο PAT με δικαίωμα εγγραφής &#x27;repo&#x27; και επικολλήστε το στο πεδίο Token.</td></tr><tr><td><strong>Non-fast-forward / Απόρριψη Push</strong></td><td>Ο απομακρυσμένος κλάδος έχει νεότερα commits από το κινητό σας.</td><td>Κάντε πρώτα Pull για συγχώνευση ενημερώσεων και ξαναδοκιμάστε Push.</td></tr><tr><td><strong>Σύγκρουση Συγχώνευσης (&lt;&lt;&lt;&lt;&lt;&lt;&lt;)</strong></td><td>Οι ίδιες γραμμές άλλαξαν τοπικά και απομακρυσμένα.</td><td>Ανοίξτε το αρχείο, κρατήστε τον σωστό κώδικα, διαγράψτε &lt;&lt;&lt;&lt;&lt;&lt;&lt; / ======= / &gt;&gt;&gt;&gt;&gt;&gt;&gt;, μετά Commit και Push.</td></tr><tr><td><strong>Detached HEAD / Όχι Git Repo</strong></td><td>Άμεσο checkout παλιού commit ή φάκελος εκτός ρίζας .git.</td><td>Επιλέξτε τη σωστή ρίζα από τον επάνω Επιλογέα Repo ή επιστρέψτε στον κλάδο main.</td></tr></tbody></table></div>
     </section>
 
     <!-- CHAPTER 5: REMOTE FTP / SFTP / FTPS -->
     <section class="chapter" id="ftp-sftp">
       <div class="chapter__head">
         <div class="chapter__tag">05 · FTP / SFTP / FTPS</div>
-        <h2>5. Απομακρυσμένοι Διακομιστές: FTP / SFTP / FTPS</h2>
-        <p class="chapter__lead">Συνδεθείτε σε VPS ή web hosting, επεξεργαστείτε ζωντανά και συγχρονίστε με κάθε αποθήκευση.</p>
+        <h2>5. Απομακρυσμένοι Διακομιστές: FTP / FTPS / SFTP (Ζωντανή Επεξεργασία)</h2>
+        <p class="chapter__lead">Συνδεθείτε από Android απευθείας σε Linux VPS, cloud server, φιλοξενία cPanel/Plesk ή τοπικό NAS: περιηγηθείτε σε φακέλους, επεξεργαστείτε σε καρτέλες και ανεβάστε αυτόματα σε κάθε Αποθήκευση.</p>
       </div>
 
-      <div class="table-wrap"><table><thead><tr><th>Πρωτόκολλο</th><th>Θύρα</th><th>Ασφάλεια</th><th>Πότε να χρησιμοποιηθεί</th></tr></thead><tbody><tr><td><strong>SFTP (Συνιστάται)</strong></td><td>22</td><td>Πλήρης κρυπτογράφηση SSH (Κωδικός ή ιδιωτικό κλειδί)</td><td>Linux VPS, AWS, DigitalOcean, Ubuntu</td></tr><tr><td><strong>FTPS</strong></td><td>21 / 990</td><td>FTP με κρυπτογράφηση TLS/SSL</td><td>Κοινόχρηστο hosting cPanel / Plesk με TLS</td></tr><tr><td><strong>FTP</strong></td><td>21</td><td>Χωρίς κρυπτογράφηση (μόνο LAN)</td><td>Οικιακό NAS ή παλιοί τοπικοί servers</td></tr></tbody></table></div>
+      <h3 class="subhead">Επιλέξτε το σωστό πρωτόκολλο (Θύρα &amp; Κρυπτογράφηση)</h3>
+      <div class="table-wrap"><table><thead><tr><th>Πρωτόκολλο</th><th>Προεπ. Θύρα</th><th>Ασφάλεια &amp; Σύνδεση</th><th>Ιδανικό για</th></tr></thead><tbody><tr><td><strong>SFTP (Προτείνεται)</strong></td><td>22</td><td>Πλήρης κρυπτογράφηση SSH-2 · Κωδικός ή Ιδιωτικό κλειδί SSH (Ed25519 / RSA)</td><td>Linux VPS, Ubuntu/Debian, AWS, DigitalOcean, cloud servers</td></tr><tr><td><strong>FTPS (Ρητό TLS)</strong></td><td>21</td><td>Σύνδεση στη θύρα 21 και αναβάθμιση σε TLS μέσω AUTH TLS</td><td>Σύγχρονα πακέτα web hosting cPanel, Plesk, DirectAdmin</td></tr><tr><td><strong>FTPS (Σιωπηρό TLS)</strong></td><td>990</td><td>Άμεση κρυπτογράφηση TLS από το πρώτο byte</td><td>Αυστηρές εταιρικές πύλες FTP στη θύρα 990</td></tr><tr><td><strong>FTP (Κλασικό)</strong></td><td>21</td><td>Μη κρυπτογραφημένο (μόνο ασφαλές τοπικό LAN)</td><td>USB δίσκος router ή τοπικό NAS</td></tr></tbody></table></div>
 
+      <h3 class="subhead">Σύνδεση &amp; Ζωντανός Συγχρονισμός σε 5 βήματα</h3>
       <div class="steps">
-        <div class="step"><div class="step__num">01</div><div class="step__body"><h3>Προσθήκη διακομιστή</h3><p>Ανοίξτε τον αριστερό Εξερευνητή → εικονίδιο Απομακρυσμένος Server → &#x27;+ Προσθήκη&#x27;.</p></div></div>
-        <div class="step"><div class="step__num">02</div><div class="step__body"><h3>Εισαγωγή στοιχείων</h3><p>Επιλέξτε SFTP (θύρα 22) ή FTPS/FTP, βάλτε Host/IP, χρήστη, κωδικό (ή κλειδί SSH) και φάκελο.</p></div></div>
-        <div class="step"><div class="step__num">03</div><div class="step__body"><h3>Σύνδεση &amp; περιήγηση</h3><p>Αποθηκεύστε και πατήστε τον server για να δείτε το απομακρυσμένο δέντρο.</p></div></div>
-        <div class="step"><div class="step__num">04</div><div class="step__body"><h3>Επεξεργασία &amp; αυτόματος συγχρονισμός</h3><p>Ανοίξτε αρχείο και πατήστε Αποθήκευση — ανεβαίνει αμέσως, με ζωντανή προεπισκόπηση HTML/PHP!</p></div></div>
+        <div class="step"><div class="step__num">01</div><div class="step__body"><h3>Ανοίξτε τον Πίνακα Απομακρυσμένων Διακομιστών</h3><p>Ανοίξτε τον αριστερό εξερευνητή αρχείων → εικονίδιο Cloud/Server → &#x27;+ Προσθήκη διακομιστή&#x27;. Το κουμπί &#x27;?&#x27; κάτω αριστερά σας φέρνει πάντα εδώ.</p></div></div>
+        <div class="step"><div class="step__num">02</div><div class="step__body"><h3>Επιλέξτε Πρωτόκολλο, Host &amp; Θύρα</h3><p>Επιλέξτε SFTP (προτείνεται), FTPS Ρητό, FTPS Σιωπηρό (990) ή FTP — η θύρα συμπληρώνεται αυτόματα. Γράψτε IP/domain χωρίς &#x27;http://&#x27; και Όνομα χρήστη.</p></div></div>
+        <div class="step"><div class="step__num">03</div><div class="step__body"><h3>Κωδικός ή Ιδιωτικό Κλειδί SSH</h3><p>Εισάγετε κωδικό ή επιλέξτε &#x27;Ιδιωτικό Κλειδί SSH&#x27; για να διαλέξετε το τοπικό id_ed25519, id_rsa ή .pem (με φράση πρόσβασης αν υπάρχει).</p></div></div>
+        <div class="step"><div class="step__num">04</div><div class="step__body"><h3>Δοκιμή &amp; Έγκριση Αποτυπώματος</h3><p>Πατήστε &#x27;Δοκιμή σύνδεσης&#x27; για ζωντανό διαγνωστικό αρχείο. Στην πρώτη σύνδεση SFTP ελέγξτε και εμπιστευτείτε το SSH αποτύπωμα (TOFU).</p></div></div>
+        <div class="step"><div class="step__num">05</div><div class="step__body"><h3>Επεξεργασία &amp; Αυτόματη Αποστολή στην Αποθήκευση</h3><p>Πατήστε τον αποθηκευμένο διακομιστή για προβολή των φακέλων. Κάθε αποθήκευση αρχείων .html, .php, .js, .py ή config ανεβαίνει αμέσως στον διακομιστή!</p></div></div>
       </div>
+
+      <div class="callout callout--sky">
+        <div class="callout__title">Ασπίδα Ασφαλείας: Θησαυροφυλάκιο AES-256-GCM &amp; Προστασία TOFU</div>
+        <p>Όλοι οι κωδικοί, οι φράσεις SSH και τα πρόχειρα κρυπτογραφούνται τοπικά μέσω Android Keystore AES-256-GCM και δεν φεύγουν ποτέ από τη συσκευή. Το SFTP TOFU θυμάται το αποτύπωμα και ειδοποιεί άμεσα σε απρόσμενη αλλαγή κλειδιού.</p>
+      </div>
+
+      <h3 class="subhead">Συχνά σφάλματα FTP / SFTP &amp; Λύσεις</h3>
+      <div class="table-wrap"><table><thead><tr><th>Σφάλμα / Σύμπτωμα</th><th>Πιθανή αιτία</th><th>Άμεση λύση</th></tr></thead><tbody><tr><td><strong>Λήξη Χρόνου (Timeout)</strong></td><td>Το τείχος προστασίας μπλοκάρει τη θύρα 22/21 ή λάθος στο Host.</td><td>Ανοίξτε TCP 22 (SFTP) ή 21/990 (FTPS) στο firewall και αφαιρέστε κενά/&#x27;http://&#x27; από το Host.</td></tr><tr><td><strong>Απόρριψη Σύνδεσης</strong></td><td>Η υπηρεσία SSH/FTP είναι κλειστή ή χρησιμοποιεί προσαρμοσμένη θύρα.</td><td>Ελέγξτε ότι τρέχει sshd/vsftpd και εισάγετε τη σωστή προσαρμοσμένη θύρα.</td></tr><tr><td><strong>Αποτυχία Εισόδου / Απόρριψη Κλειδιού</strong></td><td>Λάθος στοιχεία, μη υποστηριζόμενο PuTTY .ppk ή περιορισμός SSH.</td><td>Ελέγξτε χρήστη (root/ubuntu), χρησιμοποιήστε OpenSSH/PEM (όχι .ppk) και δείτε /etc/ssh/sshd_config.</td></tr><tr><td><strong>Αλλαγή Κλειδιού Host (TOFU)</strong></td><td>Επανεγκατάσταση OS του VPS ή πιθανή υποκλοπή δικτύου.</td><td>Αν επανεγκαταστήσατε το VPS, επιβεβαιώστε το νέο αποτύπωμα στην κονσόλα cloud και ενημερώστε· αλλιώς διακόψτε.</td></tr></tbody></table></div>
     </section>
 
     <!-- CHAPTER 6: STORAGE SLIMMING MANAGER -->

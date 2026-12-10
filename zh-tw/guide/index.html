@@ -689,40 +689,59 @@ details.faq p { margin-top: 10px; font-size: 0.90rem; color: var(--fg-2); line-h
     <section class="chapter" id="git-workflow">
       <div class="chapter__head">
         <div class="chapter__tag">04 · VISUAL GIT CLIENT</div>
-        <h2>四、視覺化 Git 版本控制指南</h2>
-        <p class="chapter__lead">免背繁瑣指令，在手機上流暢操作 GitHub、GitLab 與 Bitbucket 專案。</p>
+        <h2>4. 視覺化 Git 版本控制（新手到進階完整攻略）</h2>
+        <p class="chapter__lead">不必死背終端指令，在 SuperCode「Git 戰術指揮面板」即可直覺管理 GitHub、GitLab、Bitbucket 或自架儲存庫：一鍵複製、預覽差異、提交快照、拉取推送、切換分支與歷史回溯。</p>
       </div>
 
+      <h3 class="subhead">Git 戰術指揮面板功能速查表</h3>
+      <div class="table-wrap"><table><thead><tr><th>面板功能 / 按鈕</th><th>核心用途</th><th>建議使用時機</th></tr></thead><tbody><tr><td><strong>頂部儲存庫切換膠囊</strong></td><td>顯示目前掛載的儲存庫路徑與分支；點擊可在多個本機 Git 儲存庫間秒切，或初始化新儲存庫。</td><td>同時維護多個專案，或開啟既有的本機儲存庫時</td></tr><tr><td><strong>複製儲存庫 (Git Clone)</strong></td><td>貼上 HTTPS 網址自動擷取資料夾名稱、自選存放路徑，並即時顯示 JGit 傳輸進度。</td><td>首次從 GitHub / GitLab / Bitbucket 下載專案到手機時</td></tr><tr><td><strong>狀態與差異預覽 (Status)</strong></td><td>清楚標示修改 (M)、新增 (A)、刪除 (D) 與未追蹤 (?) 檔案，提交前逐檔核對。</td><td>準備提交前，避免誤把測試檔案送進遠端</td></tr><tr><td><strong>提交快照 (Commit)</strong></td><td>自動保存作者姓名與電子郵件，搭配簡潔提交訊息建立可隨時回復的本機版本點。</td><td>每完成一個獨立功能或修復一項錯誤時</td></tr><tr><td><strong>拉取 / 推送 (Pull / Push)</strong></td><td>Pull 同步遠端最新變更到手機；Push 將本機已提交的紀錄發佈到遠端儲存庫。</td><td>開始開發前先 Pull，提交完成後按 Push</td></tr><tr><td><strong>分支切換與時光機</strong></td><td>安全建立或切換開發分支、視覺化瀏覽提交歷史，並內建 Detached HEAD 自癒護欄。</td><td>測試大幅重構不想破壞 main 分支，或回查舊版程式碼時</td></tr></tbody></table></div>
+
+      <h3 class="subhead">新手必學 6 步驟操作流程</h3>
       <div class="steps">
-        <div class="step"><div class="step__num">01</div><div class="step__body"><h3>複製遠端專案 (Clone)</h3><p>開啟 Git 選單 → 點「複製儲存庫」→ 貼上 HTTPS 網址並選擇本機目錄即可下載。</p></div></div>
-        <div class="step"><div class="step__num">02</div><div class="step__body"><h3>檢視變更狀態 (Status)</h3><p>修改並存檔後，於 Git 面板一目了然檢視已修改、新增與未追蹤檔案。</p></div></div>
-        <div class="step"><div class="step__num">03</div><div class="step__body"><h3>撰寫訊息並提交 (Commit)</h3><p>輸入清楚的提交備註並按下 Commit，保存永久本機版本節點。</p></div></div>
-        <div class="step"><div class="step__num">04</div><div class="step__body"><h3>拉取與推送 (Pull / Push)</h3><p>開始開發前先 Pull 取得遠端更新，提交後按 Push 即可同步上雲。</p></div></div>
-        <div class="step"><div class="step__num">05</div><div class="step__body"><h3>分支切換與歷史回溯</h3><p>隨時建立/切換分支，並透過時光機檢視歷次提交紀錄。</p></div></div>
+        <div class="step"><div class="step__num">01</div><div class="step__body"><h3>開啟 Git 戰術指揮面板</h3><p>點擊頂部選單或左側工具列的 Git 分支圖示開啟面板。隨時點擊面板右上角收合鍵旁的「?」按鈕即可直接跳回本說明。</p></div></div>
+        <div class="step"><div class="step__num">02</div><div class="step__body"><h3>複製或初始化儲存庫</h3><p>下載既有專案請點「複製儲存庫」，貼上 HTTPS 網址（如 https://github.com/user/repo.git），選定存放資料夾；若為私人專案填入個人存取權杖 (PAT) 即可。新專案則點「初始化 Git 儲存庫」。</p></div></div>
+        <div class="step"><div class="step__num">03</div><div class="step__body"><h3>編輯程式碼並檢視狀態</h3><p>照常在編輯器修改檔案。回到 Git 面板即可即時查看變更檔案數與領先／落後遠端的提交數量。</p></div></div>
+        <div class="step"><div class="step__num">04</div><div class="step__body"><h3>設定作者資訊並提交 (Commit)</h3><p>輸入你的 Git 姓名與 Email（後續會自動記憶），寫下明確訊息如「修正角色跳躍物理」，點擊「提交」保存快照。</p></div></div>
+        <div class="step"><div class="step__num">05</div><div class="step__body"><h3>先拉取 (Pull) 再推送 (Push)</h3><p>多人協作或跨電腦／手機開發時，先點「拉取」合併遠端更新，再點「推送」上傳到 GitHub 或 GitLab。</p></div></div>
+        <div class="step"><div class="step__num">06</div><div class="step__body"><h3>分支管理與歷史時光機</h3><p>點「分支管理」建立新功能分支保護 main；點「歷史紀錄」隨時對照過去每次提交的變更內容。</p></div></div>
       </div>
 
       <div class="callout callout--rose">
-        <div class="callout__title">重要：GitHub 推送請使用 Personal Access Token</div>
-        <p>GitHub 已停用帳號密碼進行 Git HTTPS 認證。推送私有專案時，請至 GitHub Settings → Developer settings → Personal access tokens 建立具備 repo 權限的 Token 並貼於密碼欄。</p>
+        <div class="callout__title">重要提醒：GitHub 已停用帳號密碼，請改用個人存取權杖 (PAT)</div>
+        <p>GitHub 在 HTTPS Git 推拉操作中已停用一般登入密碼。請登入 github.com → Settings → Developer settings → Personal access tokens → 產生具有 repo（Contents 讀寫）權限的新權杖，複製 ghp_... 或 github_pat_... 字串貼入 SuperCode 權杖／密碼欄位即可；GitLab 與 Bitbucket 的存取權杖亦同。</p>
       </div>
+
+      <h3 class="subhead">Git 常見錯誤 10 秒排解表</h3>
+      <div class="table-wrap"><table><thead><tr><th>錯誤訊息</th><th>可能原因</th><th>快速解法</th></tr></thead><tbody><tr><td><strong>401 / 403 驗證失敗</strong></td><td>輸入了一般登入密碼、權杖過期，或權杖缺少 repo 寫入權限。</td><td>重新產生勾選 repo 讀寫權限的 PAT 權杖並貼入密碼／權杖欄。</td></tr><tr><td><strong>Non-fast-forward / 推送遭拒</strong></td><td>遠端分支有較新的提交尚未同步至手機。</td><td>先按「拉取 (Pull)」合併遠端更新，確認無衝突後再重新「推送 (Push)」。</td></tr><tr><td><strong>合併衝突 (&lt;&lt;&lt;&lt;&lt;&lt;&lt;)</strong></td><td>本機與遠端同時改動了同一檔案的相同行數。</td><td>開啟衝突檔案保留正確程式碼，刪除 &lt;&lt;&lt;&lt;&lt;&lt;&lt; / ======= / &gt;&gt;&gt;&gt;&gt;&gt;&gt; 標記後重新 Commit 並 Push。</td></tr><tr><td><strong>Detached HEAD / 非 Git 儲存庫</strong></td><td>直接檢出舊提交，或開啟的目錄不在含 .git 的根資料夾。</td><td>點頂部儲存庫切換膠囊選擇正確根目錄，或在分支管理切回 main 分支。</td></tr></tbody></table></div>
     </section>
 
     <!-- CHAPTER 5: REMOTE FTP / SFTP / FTPS -->
     <section class="chapter" id="ftp-sftp">
       <div class="chapter__head">
         <div class="chapter__tag">05 · FTP / SFTP / FTPS</div>
-        <h2>五、遠端伺服器 FTP / SFTP / FTPS 連線教學</h2>
-        <p class="chapter__lead">直連你的 VPS 或網站主機，像編輯本機檔案一樣修改線上程式碼並即時同步。</p>
+        <h2>5. 遠端伺服器：FTP / FTPS / SFTP（手機直連雲端主機教學）</h2>
+        <p class="chapter__lead">直接從 Android 連線你的 Linux VPS、雲端主機、cPanel/Plesk 網站空間或區域網路 NAS：在檔案總管瀏覽遠端目錄、原生分頁即時編輯，按下儲存自動加密上傳。</p>
       </div>
 
-      <div class="table-wrap"><table><thead><tr><th>通訊協定</th><th>預設連接埠</th><th>加密安全性</th><th>適用情境</th></tr></thead><tbody><tr><td><strong>SFTP（強烈推薦）</strong></td><td>22</td><td>全程 SSH 加密（支援密碼與私鑰）</td><td>Linux VPS、AWS、GCP、DigitalOcean 等雲端主機</td></tr><tr><td><strong>FTPS</strong></td><td>21 / 990</td><td>TLS/SSL 加密 FTP</td><td>要求加密連線的 cPanel / Plesk 共享虛擬主機</td></tr><tr><td><strong>FTP</strong></td><td>21</td><td>明文傳輸（僅建議區網使用）</td><td>區網 NAS 或舊型內部測試伺服器</td></tr></tbody></table></div>
+      <h3 class="subhead">4 種傳輸協定怎麼選？（連接埠與加密對照表）</h3>
+      <div class="table-wrap"><table><thead><tr><th>協定類型</th><th>預設連接埠</th><th>加密與驗證方式</th><th>最佳適用對象</th></tr></thead><tbody><tr><td><strong>SFTP（強烈推薦）</strong></td><td>22</td><td>全程 SSH-2 加密 · 支援密碼或 SSH 私鑰 (Ed25519 / RSA)</td><td>Linux VPS、Ubuntu/Debian、AWS、DigitalOcean、GCP、雲端主機</td></tr><tr><td><strong>FTPS 明確式 TLS</strong></td><td>21</td><td>自 21 埠建立連線並透過 AUTH TLS 升級加密通道</td><td>cPanel、Plesk 與支援 TLS 的現代網站虛擬主機</td></tr><tr><td><strong>FTPS 隱含式 TLS</strong></td><td>990</td><td>連線第一個位元組即強制啟動 TLS 加密交握</td><td>指定 990 埠隱含加密的企業或傳統 FTP 閘道</td></tr><tr><td><strong>FTP 傳統明文</strong></td><td>21</td><td>未加密明文傳輸（僅限可信區域網路使用）</td><td>家用路由器 USB 碟、區域網路 NAS 或舊型內網設備</td></tr></tbody></table></div>
 
+      <h3 class="subhead">5 步驟完成連線與即時儲存同步</h3>
       <div class="steps">
-        <div class="step"><div class="step__num">01</div><div class="step__body"><h3>新增伺服器設定檔</h3><p>開啟左側檔案樹抽屜 → 點擊遠端伺服器圖示 → 點「+ 新增伺服器」。</p></div></div>
-        <div class="step"><div class="step__num">02</div><div class="step__body"><h3>填寫連線參數</h3><p>優先選 SFTP（連接埠 22），填入主機 IP/網域、帳號、密碼（或 SSH 私鑰）與遠端根目錄。</p></div></div>
-        <div class="step"><div class="step__num">03</div><div class="step__body"><h3>連線瀏覽遠端目錄</h3><p>儲存後點擊伺服器卡片，立即在檔案樹瀏覽、新建或管理遠端檔案。</p></div></div>
-        <div class="step"><div class="step__num">04</div><div class="step__body"><h3>即時編輯與自動同步</h3><p>點擊遠端檔案即可開啟編輯，每次存檔都會自動安全回傳至伺服器，遠端網頁並支援即時預覽。</p></div></div>
+        <div class="step"><div class="step__num">01</div><div class="step__body"><h3>開啟遠端伺服器面板</h3><p>開啟左側檔案樹抽屜 → 點擊「雲端／遠端伺服器」圖示 → 點右下角「+ 新增伺服器」。左下角設有「?」圖示可隨時跳回本指南。</p></div></div>
+        <div class="step"><div class="step__num">02</div><div class="step__body"><h3>選擇協定並輸入主機與連接埠</h3><p>點選 SFTP（推薦）、FTPS 明確式、FTPS 隱含式 (990) 或 FTP，預設埠會自動連動。主機欄僅填 IP 或網域（切勿加 http://）並輸入使用者名稱。</p></div></div>
+        <div class="step"><div class="step__num">03</div><div class="step__body"><h3>設定密碼或 SSH 私鑰</h3><p>密碼驗證請輸入主機密碼；若改用金鑰登入，切換「SSH 私鑰」直接瀏覽選取手機中的 id_ed25519、id_rsa 或 .pem 檔案，有密碼短語一併填入。</p></div></div>
+        <div class="step"><div class="step__num">04</div><div class="step__body"><h3>即時交握測試與指紋核對</h3><p>按下「測試連線」檢視即時診斷終端日誌；首次連線 SFTP 時確認並信任伺服器的 SSH 主機指紋 (TOFU)。</p></div></div>
+        <div class="step"><div class="step__num">05</div><div class="step__body"><h3>瀏覽、編輯並於儲存時自動上傳</h3><p>點擊已儲存的伺服器即可掛載遠端目錄樹，開啟任意 .html、.php、.js、.py 或設定檔編輯，每次按下「儲存」立刻回傳主機，遠端網頁還可即時預覽！</p></div></div>
       </div>
+
+      <div class="callout callout--sky">
+        <div class="callout__title">安全防護盾：硬體級 AES-256-GCM 加密與 TOFU 主機指紋警示</div>
+        <p>所有伺服器密碼、SSH 私鑰口令與草稿皆以 Android Keystore AES-256-GCM 加密儲存在本機，絕不外傳。SFTP 內建 TOFU（首次信任）指紋紀錄，若日後主機金鑰異常變動將立即攔截警示。</p>
+      </div>
+
+      <h3 class="subhead">FTP / SFTP 常見連線錯誤排解表</h3>
+      <div class="table-wrap"><table><thead><tr><th>錯誤現象</th><th>常見原因</th><th>快速解法</th></tr></thead><tbody><tr><td><strong>連線逾時 (Timeout)</strong></td><td>主機防火牆或雲端安全群組未開放 22/21 埠，或主機位址輸入有誤。</td><td>於防火牆開放 TCP 22 (SFTP) 或 21/990 (FTPS)，確認主機欄沒有空白或 http:// 前綴。</td></tr><tr><td><strong>連線遭拒 (Refused)</strong></td><td>伺服器未啟動 SSH/FTP 服務，或使用非預設自訂連接埠。</td><td>確認主機 sshd/vsftpd 正常運作，並填寫主機商提供的正確自訂連接埠。</td></tr><tr><td><strong>驗證失敗 / 私鑰被拒</strong></td><td>帳號密碼有誤、誤用 PuTTY .ppk 格式，或主機關閉該登入方式。</td><td>核對帳號（如 root / ubuntu），改用 OpenSSH/PEM 私鑰，並檢查 /etc/ssh/sshd_config 設定。</td></tr><tr><td><strong>主機指紋變更警告 (TOFU)</strong></td><td>主機重灌系統導致 SSH 金鑰更換，或連線遭攔截。</td><td>若剛重灌 VPS，於雲端主控台確認新指紋後點擊更新信任；否則請立即停止並檢查網路。</td></tr></tbody></table></div>
     </section>
 
     <!-- CHAPTER 6: STORAGE SLIMMING MANAGER -->

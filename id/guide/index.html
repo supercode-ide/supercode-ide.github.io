@@ -689,40 +689,59 @@ details.faq p { margin-top: 10px; font-size: 0.90rem; color: var(--fg-2); line-h
     <section class="chapter" id="git-workflow">
       <div class="chapter__head">
         <div class="chapter__tag">04 · VISUAL GIT CLIENT</div>
-        <h2>4. Kontrol Versi Git Visual</h2>
-        <p class="chapter__lead">Kelola repositori GitHub, GitLab, dan Bitbucket tanpa menghafal perintah terminal.</p>
+        <h2>4. Kontrol Versi Git Visual (Panduan Lengkap Pemula hingga Pro)</h2>
+        <p class="chapter__lead">Kelola repositori GitHub, GitLab, Gitee, atau Bitbucket langsung dari Panel Taktis Git SuperCode tanpa menghafal perintah terminal: clone, diff, commit, pull, push, branch, dan riwayat visual.</p>
       </div>
 
+      <h3 class="subhead">Fungsi Utama Panel Taktis Git SuperCode</h3>
+      <div class="table-wrap"><table><thead><tr><th>Kontrol / Kartu</th><th>Fungsi</th><th>Kapan Digunakan</th></tr></thead><tbody><tr><td><strong>Pengalih Repo (Atas)</strong></td><td>Menampilkan repo &amp; branch aktif; ketuk untuk berpindah antar repo lokal atau inisialisasi Git.</td><td>Saat mengerjakan beberapa proyek atau membuka folder clone</td></tr><tr><td><strong>Kloning Repo (Git Clone)</strong></td><td>Tempel URL HTTPS .git, nama folder terisi otomatis dengan progres JGit real-time.</td><td>Saat mengunduh proyek dari GitHub, GitLab, atau Bitbucket</td></tr><tr><td><strong>Status &amp; Pratinjau Diff</strong></td><td>Menampilkan file Diubah (M), Ditambah (A), Dihapus (D), dan Belum dilacak (?) sebelum commit.</td><td>Tepat sebelum commit agar perubahan tidak salah kirim</td></tr><tr><td><strong>Commit &amp; Identitas Penulis</strong></td><td>Menyimpan Nama/Email Git otomatis dan membuat titik simpan lokal yang aman.</td><td>Setiap kali selesai fitur kecil atau perbaikan bug</td></tr><tr><td><strong>Sinkronisasi Pull / Push</strong></td><td>Mengambil &amp; menggabungkan pembaruan remote (Pull) atau mengunggah commit Anda (Push).</td><td>Pull sebelum mulai coding; Push setelah commit selesai</td></tr><tr><td><strong>Branch &amp; Mesin Waktu</strong></td><td>Buat/pindah branch tanpa merusak main, tinjau riwayat commit, dan pulihkan Detached HEAD.</td><td>Saat mencoba refaktor besar atau mengecek versi lama</td></tr></tbody></table></div>
+
+      <h3 class="subhead">Alur Kerja Git Visual dalam 6 Langkah</h3>
       <div class="steps">
-        <div class="step"><div class="step__num">01</div><div class="step__body"><h3>Clone Repositori</h3><p>Menu Git → &#x27;Clone Repositori&#x27;, tempel URL HTTPS lalu pilih folder lokal.</p></div></div>
-        <div class="step"><div class="step__num">02</div><div class="step__body"><h3>Cek Status Perubahan</h3><p>Lihat file yang diubah, ditambah, atau belum dilacak dengan jelas di panel Git.</p></div></div>
-        <div class="step"><div class="step__num">03</div><div class="step__body"><h3>Buat Commit</h3><p>Tulis pesan commit yang jelas lalu ketuk Commit untuk menyimpan checkpoint.</p></div></div>
-        <div class="step"><div class="step__num">04</div><div class="step__body"><h3>Pull &amp; Push</h3><p>Gunakan Pull sebelum mulai bekerja dan Push setelah commit untuk unggah ke server.</p></div></div>
-        <div class="step"><div class="step__num">05</div><div class="step__body"><h3>Branch &amp; Time Machine</h3><p>Pindah branch dan jelajahi riwayat commit secara visual.</p></div></div>
+        <div class="step"><div class="step__num">01</div><div class="step__body"><h3>Buka Panel Taktis Git</h3><p>Ketuk ikon cabang Git di menu atas atau panel kiri. Ketuk tombol &#x27;?&#x27; di sebelah tombol tutup kapan saja untuk kembali ke panduan ini.</p></div></div>
+        <div class="step"><div class="step__num">02</div><div class="step__body"><h3>Clone atau Inisialisasi Repo</h3><p>Ketuk &#x27;Git Clone&#x27;, tempel URL HTTPS (mis. https://github.com/user/repo.git), pilih folder tujuan, dan masukkan PAT jika privat. Untuk proyek baru, ketuk &#x27;Inisialisasi Git&#x27;.</p></div></div>
+        <div class="step"><div class="step__num">03</div><div class="step__body"><h3>Edit Kode &amp; Periksa Status</h3><p>Ubah file seperti biasa di editor. Panel Git langsung menampilkan jumlah file berubah dan selisih commit dengan remote.</p></div></div>
+        <div class="step"><div class="step__num">04</div><div class="step__body"><h3>Atur Penulis &amp; Lakukan Commit</h3><p>Isi Nama &amp; Email Git (tersimpan otomatis), tulis pesan singkat yang jelas, lalu ketuk Commit.</p></div></div>
+        <div class="step"><div class="step__num">05</div><div class="step__body"><h3>Pull Dulu, Baru Push</h3><p>Pada repo bersama atau dipakai di PC &amp; HP, ketuk Pull terlebih dahulu agar pembaruan remote tergabung rapi, lalu ketuk Push.</p></div></div>
+        <div class="step"><div class="step__num">06</div><div class="step__body"><h3>Branch &amp; Riwayat Visual</h3><p>Buat branch terpisah untuk fitur baru dan gunakan Riwayat / Mesin Waktu untuk melihat perubahan sebelumnya.</p></div></div>
       </div>
 
       <div class="callout callout--rose">
-        <div class="callout__title">Penting: GitHub Wajib Pakai Personal Access Token (PAT)</div>
-        <p>GitHub tidak menerima kata sandi akun biasa untuk Git HTTPS. Buat Personal Access Token (Settings → Developer settings → Personal access tokens dengan izin &#x27;repo&#x27;) lalu tempel di kolom Kata Sandi.</p>
+        <div class="callout__title">Wajib Tahu: GitHub Memerlukan Personal Access Token (PAT), Bukan Sandi</div>
+        <p>GitHub tidak lagi menerima kata sandi akun biasa untuk Git HTTPS. Buka github.com → Settings → Developer settings → Personal access tokens → buat token dengan izin &#x27;repo&#x27; (Contents Read &amp; Write), salin string ghp_... atau github_pat_..., lalu tempel ke kolom Kata Sandi/Token di SuperCode.</p>
       </div>
+
+      <h3 class="subhead">Error Git Umum &amp; Solusi 10 Detik</h3>
+      <div class="table-wrap"><table><thead><tr><th>Pesan Error</th><th>Penyebab Umum</th><th>Cara Mengatasi Segera</th></tr></thead><tbody><tr><td><strong>401 / 403 Autentikasi Gagal</strong></td><td>Memakai sandi biasa GitHub, token kedaluwarsa, atau belum centang izin &#x27;repo&#x27;.</td><td>Buat PAT baru dengan izin tulis &#x27;repo&#x27; lalu tempel ulang di kolom Token.</td></tr><tr><td><strong>Non-fast-forward / Push Ditolak</strong></td><td>Branch remote memiliki commit lebih baru yang belum ada di HP Anda.</td><td>Ketuk Pull terlebih dahulu untuk menggabungkan update remote, lalu Push lagi.</td></tr><tr><td><strong>Konflik Merge (&lt;&lt;&lt;&lt;&lt;&lt;&lt;)</strong></td><td>Baris yang sama diubah di lokal maupun di remote.</td><td>Buka file terkait, pertahankan kode yang benar, hapus penanda &lt;&lt;&lt;&lt;&lt;&lt;&lt; / ======= / &gt;&gt;&gt;&gt;&gt;&gt;&gt;, lalu Commit dan Push.</td></tr><tr><td><strong>Detached HEAD / Bukan Repo Git</strong></td><td>Checkout commit lama langsung atau folder di luar root .git.</td><td>Ketuk Pengalih Repo di atas untuk memilih folder root yang benar atau kembali ke branch main.</td></tr></tbody></table></div>
     </section>
 
     <!-- CHAPTER 5: REMOTE FTP / SFTP / FTPS -->
     <section class="chapter" id="ftp-sftp">
       <div class="chapter__head">
         <div class="chapter__tag">05 · FTP / SFTP / FTPS</div>
-        <h2>5. Server Jarak Jauh: FTP / SFTP / FTPS</h2>
-        <p class="chapter__lead">Hubungkan ke VPS atau hosting web, edit file secara langsung, dan otomatis unggah saat Simpan.</p>
+        <h2>5. Server Jarak Jauh: FTP / FTPS / SFTP (Edit Cloud Langsung)</h2>
+        <p class="chapter__lead">Hubungkan Android langsung ke VPS Linux, server cloud, hosting cPanel/Plesk, atau NAS lokal: jelajahi folder remote, edit di tab asli, dan unggah otomatis setiap kali Simpan.</p>
       </div>
 
-      <div class="table-wrap"><table><thead><tr><th>Protokol</th><th>Port</th><th>Keamanan</th><th>Cocok Untuk</th></tr></thead><tbody><tr><td><strong>SFTP (Disarankan)</strong></td><td>22</td><td>Enkripsi SSH penuh (Sandi atau Private Key)</td><td>Linux VPS, AWS, DigitalOcean, Ubuntu</td></tr><tr><td><strong>FTPS</strong></td><td>21 / 990</td><td>FTP terenkripsi TLS/SSL</td><td>Hosting cPanel / Plesk dengan TLS</td></tr><tr><td><strong>FTP</strong></td><td>21</td><td>Teks biasa (LAN saja)</td><td>NAS rumah atau server internal lama</td></tr></tbody></table></div>
+      <h3 class="subhead">Pilih Protokol yang Tepat (Port &amp; Enkripsi)</h3>
+      <div class="table-wrap"><table><thead><tr><th>Protokol</th><th>Port Default</th><th>Keamanan &amp; Login</th><th>Cocok Untuk</th></tr></thead><tbody><tr><td><strong>SFTP (Disarankan)</strong></td><td>22</td><td>Enkripsi penuh SSH-2 · Sandi atau Kunci Privat SSH (Ed25519 / RSA)</td><td>VPS Linux, Ubuntu/Debian, AWS, DigitalOcean, Biznet/IDCloudHost VPS</td></tr><tr><td><strong>FTPS (Explicit TLS)</strong></td><td>21</td><td>Terhubung di port 21 lalu naik ke TLS via AUTH TLS</td><td>Web hosting cPanel, Plesk, DirectAdmin modern</td></tr><tr><td><strong>FTPS (Implicit TLS)</strong></td><td>990</td><td>Handshake TLS langsung sejak byte pertama</td><td>Gateway FTP perusahaan ketat yang mewajibkan port 990</td></tr><tr><td><strong>FTP (Klasik)</strong></td><td>21</td><td>Teks biasa tanpa enkripsi (khusus LAN tepercaya)</td><td>USB router rumah, NAS lokal, atau perangkat internal lama</td></tr></tbody></table></div>
 
+      <h3 class="subhead">5 Langkah Koneksi &amp; Sinkronisasi Langsung</h3>
       <div class="steps">
-        <div class="step"><div class="step__num">01</div><div class="step__body"><h3>Tambah Profil Server</h3><p>Buka File Explorer kiri → ikon Server Jarak Jauh → &#x27;+ Tambah Server&#x27;.</p></div></div>
-        <div class="step"><div class="step__num">02</div><div class="step__body"><h3>Isi Detail Koneksi</h3><p>Pilih SFTP (port 22) atau FTPS/FTP, masukkan Host/IP, user, sandi (atau kunci SSH) dan folder awal.</p></div></div>
-        <div class="step"><div class="step__num">03</div><div class="step__body"><h3>Hubungkan &amp; Jelajahi</h3><p>Simpan lalu ketuk server untuk membuka pohon folder jarak jauh.</p></div></div>
-        <div class="step"><div class="step__num">04</div><div class="step__body"><h3>Edit &amp; Sinkron Otomatis</h3><p>Buka file apa saja lalu ketuk Simpan — perubahan langsung terunggah dan HTML/PHP bisa dipratinjau live!</p></div></div>
+        <div class="step"><div class="step__num">01</div><div class="step__body"><h3>Buka Panel Server Jarak Jauh</h3><p>Buka laci File Explorer kiri → ketuk ikon Cloud / Server Jarak Jauh → &#x27;+ Tambah Server&#x27;. Tombol &#x27;?&#x27; di kiri bawah selalu membuka panduan ini.</p></div></div>
+        <div class="step"><div class="step__num">02</div><div class="step__body"><h3>Pilih Protokol, Host &amp; Port</h3><p>Pilih SFTP (disarankan), FTPS Explicit, FTPS Implicit (990), atau FTP — port terisi otomatis. Masukkan IP atau domain tanpa &#x27;http://&#x27; serta Username.</p></div></div>
+        <div class="step"><div class="step__num">03</div><div class="step__body"><h3>Atur Sandi atau Kunci Privat SSH</h3><p>Masukkan kata sandi, atau pilih &#x27;Kunci Privat SSH&#x27; untuk memilih file id_ed25519, id_rsa, atau .pem dari HP Anda (plus passphrase bila ada).</p></div></div>
+        <div class="step"><div class="step__num">04</div><div class="step__body"><h3>Uji Koneksi &amp; Setujui Sidik Jari Host</h3><p>Ketuk &#x27;Uji Koneksi&#x27; untuk melihat log diagnostik langsung. Pada koneksi SFTP pertama, verifikasi dan percayai sidik jari SSH (TOFU) server.</p></div></div>
+        <div class="step"><div class="step__num">05</div><div class="step__body"><h3>Edit &amp; Unggah Otomatis Saat Simpan</h3><p>Ketuk server tersimpan untuk memuat pohon direktori remote. Buka file .html, .php, .js, .py, atau konfigurasi — setiap kali Simpan langsung terunggah dan bisa pratinjau web langsung!</p></div></div>
       </div>
+
+      <div class="callout callout--sky">
+        <div class="callout__title">Perisai Keamanan: Brankas AES-256-GCM &amp; Penjaga Sidik Jari TOFU</div>
+        <p>Semua kata sandi, passphrase SSH, dan draf dienkripsi lokal lewat Android Keystore AES-256-GCM dan tidak pernah keluar dari perangkat. Di SFTP, TOFU mengingat sidik jari server dan memberi peringatan instan jika kunci berubah mendadak.</p>
+      </div>
+
+      <h3 class="subhead">Error FTP / SFTP Umum &amp; Solusi Cepat</h3>
+      <div class="table-wrap"><table><thead><tr><th>Error / Gejala</th><th>Kemungkinan Penyebab</th><th>Cara Memperbaiki</th></tr></thead><tbody><tr><td><strong>Koneksi Habis Waktu (Timeout)</strong></td><td>Firewall server memblokir port 22/21 atau salah ketik Host.</td><td>Buka TCP 22 (SFTP) atau 21/990 (FTPS) di firewall cloud dan hapus spasi atau &#x27;http://&#x27; di kolom Host.</td></tr><tr><td><strong>Koneksi Ditolak (Refused)</strong></td><td>Layanan SSH/FTP mati atau memakai port kustom.</td><td>Pastikan sshd/vsftpd berjalan di server dan masukkan nomor port kustom yang benar.</td></tr><tr><td><strong>Autentikasi Gagal / Kunci Ditolak</strong></td><td>User/sandi salah, file PuTTY .ppk tidak didukung, atau login SSH dibatasi.</td><td>Cek username (root/ubuntu), pakai kunci OpenSSH/PEM (bukan .ppk), dan cek /etc/ssh/sshd_config.</td></tr><tr><td><strong>Kunci Host Berubah (TOFU)</strong></td><td>OS VPS baru diinstal ulang atau ada risiko intersepsi jaringan.</td><td>Jika baru install ulang VPS, cocokkan sidik jari baru di konsol cloud lalu perbarui kepercayaan; jika tidak, batalkan koneksi.</td></tr></tbody></table></div>
     </section>
 
     <!-- CHAPTER 6: STORAGE SLIMMING MANAGER -->

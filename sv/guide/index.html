@@ -689,40 +689,59 @@ details.faq p { margin-top: 10px; font-size: 0.90rem; color: var(--fg-2); line-h
     <section class="chapter" id="git-workflow">
       <div class="chapter__head">
         <div class="chapter__tag">04 · VISUAL GIT CLIENT</div>
-        <h2>4. Visuell Git-Versionshantering</h2>
-        <p class="chapter__lead">Hantera GitHub-, GitLab- och Bitbucket-repos utan att memorera terminalkommandon.</p>
+        <h2>4. Visuell Git-versionshantering (Komplett Guide)</h2>
+        <p class="chapter__lead">Hantera GitHub-, GitLab-, Gitee- och Bitbucket-repos direkt i SuperCodes Git-kommandopanel utan att memorera terminalkommandon: klona, granska diffar, committa, pulla, pusha och byt gren.</p>
       </div>
 
+      <h3 class="subhead">Översikt av Git-kommandopanelen</h3>
+      <div class="table-wrap"><table><thead><tr><th>Kontroll / Kort</th><th>Funktion</th><th>När den används</th></tr></thead><tbody><tr><td><strong>Repo-växlare (Överst)</strong></td><td>Visar aktivt repo &amp; gren; tryck för att växla mellan lokala repos eller initiera Git.</td><td>När du växlar mellan projekt eller öppnar en klonad mapp</td></tr><tr><td><strong>Klona Repo (Git Clone)</strong></td><td>Klistra in HTTPS .git-URL; mappnamnet fylls i automatiskt med live JGit-förlopp.</td><td>För att hämta ett projekt från GitHub eller GitLab</td></tr><tr><td><strong>Status &amp; Diff-förhandsvisning</strong></td><td>Listar Ändrade (M), Tillagda (A), Borttagna (D) och Ospårade (?) filer före commit.</td><td>Precis före commit för att kontrollera ändringar</td></tr><tr><td><strong>Commit &amp; Författare</strong></td><td>Sparar Git-namn/e-post automatiskt och skapar en säker lokal ögonblicksbild.</td><td>Efter varje klar funktion eller buggfix</td></tr><tr><td><strong>Pull / Push-synk</strong></td><td>Hämtar och slår ihop fjärrupdateringar (Pull) eller laddar upp dina commits (Push).</td><td>Pull före arbete; Push efter commit</td></tr><tr><td><strong>Grenar &amp; Tidsmaskin</strong></td><td>Skapa/byt grenar utan att skada main, granska historik och lämna Detached HEAD säkert.</td><td>Vid större ombyggnader eller granskning av äldre versioner</td></tr></tbody></table></div>
+
+      <h3 class="subhead">Visuellt Git-arbetsflöde i 6 steg</h3>
       <div class="steps">
-        <div class="step"><div class="step__num">01</div><div class="step__body"><h3>Klona repo</h3><p>Git-menyn → &#x27;Klona repo&#x27;, klistra in HTTPS-länk och välj lokal mapp.</p></div></div>
-        <div class="step"><div class="step__num">02</div><div class="step__body"><h3>Granska Status</h3><p>Se ändrade, nya och ospårade filer tydligt i Git-panelen.</p></div></div>
-        <div class="step"><div class="step__num">03</div><div class="step__body"><h3>Gör en Commit</h3><p>Skriv ett tydligt meddelande och spara en lokal version.</p></div></div>
-        <div class="step"><div class="step__num">04</div><div class="step__body"><h3>Pull &amp; Push</h3><p>Kör Pull innan du kodar och Push efter commit för att publicera.</p></div></div>
-        <div class="step"><div class="step__num">05</div><div class="step__body"><h3>Grenar &amp; Time Machine</h3><p>Byt gren och utforska commithistoriken visuellt.</p></div></div>
+        <div class="step"><div class="step__num">01</div><div class="step__body"><h3>Öppna Git-kommandopanelen</h3><p>Tryck på Git-ikonen i toppmenyn eller sidopanelen. &#x27;?&#x27;-knappen bredvid stängknappen öppnar alltid denna guide.</p></div></div>
+        <div class="step"><div class="step__num">02</div><div class="step__body"><h3>Klona eller initiera ett repo</h3><p>Tryck på &#x27;Git Clone&#x27;, klistra in HTTPS-URL (t.ex. https://github.com/user/repo.git), välj mapp och ange PAT vid privat repo. För nytt projekt välj &#x27;Initiera Git&#x27;.</p></div></div>
+        <div class="step"><div class="step__num">03</div><div class="step__body"><h3>Redigera kod &amp; se status</h3><p>Redigera filer som vanligt; Git-panelen visar ändrade filer och commit-skillnad i realtid.</p></div></div>
+        <div class="step"><div class="step__num">04</div><div class="step__body"><h3>Ange författare &amp; gör Commit</h3><p>Fyll i Git-namn och e-post (sparas automatiskt), skriv ett tydligt meddelande och tryck på Commit.</p></div></div>
+        <div class="step"><div class="step__num">05</div><div class="step__body"><h3>Först Pull, sedan Push</h3><p>I delade repos: tryck på Pull först för att slå ihop fjärrupdateringar, och därefter Push.</p></div></div>
+        <div class="step"><div class="step__num">06</div><div class="step__body"><h3>Grenar &amp; Historik</h3><p>Skapa en separat gren för nya funktioner och jämför tidigare commits i Tidsmaskinen.</p></div></div>
       </div>
 
       <div class="callout callout--rose">
-        <div class="callout__title">Viktigt: GitHub kräver Personal Access Token (PAT)</div>
-        <p>Vanligt GitHub-lösenord fungerar inte för Git HTTPS. Skapa en Personal Access Token (Settings → Developer settings → Personal access tokens med &#x27;repo&#x27;) och klistra in som lösenord.</p>
+        <div class="callout__title">Viktigt: GitHub kräver Personal Access Token (PAT) istället för lösenord</div>
+        <p>GitHub har stängt av vanliga kontolösenord för HTTPS Git. Öppna github.com → Settings → Developer settings → Personal access tokens → skapa en token med &#x27;repo&#x27;-behörighet (läs/skriv Contents), kopiera ghp_... eller github_pat_... och klistra in i Lösenord/Token-fältet i SuperCode.</p>
       </div>
+
+      <h3 class="subhead">Vanliga Git-fel &amp; Snabba Lösningar</h3>
+      <div class="table-wrap"><table><thead><tr><th>Felmeddelande</th><th>Vanlig orsak</th><th>Snabb lösning</th></tr></thead><tbody><tr><td><strong>401 / 403 Autentisering misslyckades</strong></td><td>Vanligt lösenord använt, utgången token eller saknar &#x27;repo&#x27;-rättighet.</td><td>Skapa en ny PAT med &#x27;repo&#x27;-skrivbehörighet och klistra in i Token-fältet.</td></tr><tr><td><strong>Non-fast-forward / Push nekad</strong></td><td>Fjärrgrenen har nyare commits som saknas på mobilen.</td><td>Kör Pull först för att slå ihop ändringar och tryck sedan Push igen.</td></tr><tr><td><strong>Sammanslagningskonflikt (&lt;&lt;&lt;&lt;&lt;&lt;&lt;)</strong></td><td>Samma rader har ändrats både lokalt och på servern.</td><td>Öppna filen, behåll rätt kod, ta bort &lt;&lt;&lt;&lt;&lt;&lt;&lt; / ======= / &gt;&gt;&gt;&gt;&gt;&gt;&gt;, sedan Commit och Push.</td></tr><tr><td><strong>Detached HEAD / Inget Git-repo</strong></td><td>Gammal commit direkt utcheckad eller mapp utanför .git-roten.</td><td>Välj rätt rot i Repo-växlaren överst eller byt tillbaka till grenen main.</td></tr></tbody></table></div>
     </section>
 
     <!-- CHAPTER 5: REMOTE FTP / SFTP / FTPS -->
     <section class="chapter" id="ftp-sftp">
       <div class="chapter__head">
         <div class="chapter__tag">05 · FTP / SFTP / FTPS</div>
-        <h2>5. Fjärrservrar: FTP / SFTP / FTPS</h2>
-        <p class="chapter__lead">Anslut till din VPS eller webbhotell, redigera filer direkt och synka när du sparar.</p>
+        <h2>5. Fjärrservrar: FTP / FTPS / SFTP (Direkt Molnredigering)</h2>
+        <p class="chapter__lead">Anslut Android direkt till din Linux VPS, molnserver, cPanel/Plesk-webbhotell eller lokala NAS: bläddra i mappar, redigera i flikar och ladda upp automatiskt vid varje Spara.</p>
       </div>
 
-      <div class="table-wrap"><table><thead><tr><th>Protokoll</th><th>Port</th><th>Säkerhet</th><th>Rekommenderat för</th></tr></thead><tbody><tr><td><strong>SFTP (Rekommenderas)</strong></td><td>22</td><td>Full SSH-kryptering (Lösenord eller privat nyckel)</td><td>Linux VPS, AWS, DigitalOcean, Ubuntu</td></tr><tr><td><strong>FTPS</strong></td><td>21 / 990</td><td>TLS/SSL-krypterad FTP</td><td>Webbhotell med cPanel / Plesk och TLS</td></tr><tr><td><strong>FTP</strong></td><td>21</td><td>Okrypterad (endast LAN)</td><td>Lokal NAS eller äldre interna servrar</td></tr></tbody></table></div>
+      <h3 class="subhead">Välj rätt protokoll (Port &amp; Kryptering)</h3>
+      <div class="table-wrap"><table><thead><tr><th>Protokoll</th><th>Standardport</th><th>Säkerhet &amp; Inloggning</th><th>Bäst för</th></tr></thead><tbody><tr><td><strong>SFTP (Rekommenderas)</strong></td><td>22</td><td>Full SSH-2-kryptering · Lösenord eller SSH-privatnyckel (Ed25519 / RSA)</td><td>Linux VPS, Ubuntu/Debian, AWS, DigitalOcean, molnservrar</td></tr><tr><td><strong>FTPS (Explicit TLS)</strong></td><td>21</td><td>Ansluter på port 21 och uppgraderar via AUTH TLS</td><td>Moderna webbhotell med cPanel, Plesk eller DirectAdmin</td></tr><tr><td><strong>FTPS (Implicit TLS)</strong></td><td>990</td><td>Omedelbar TLS-kryptering från första byten</td><td>Strikta företags-FTP-servrar på port 990</td></tr><tr><td><strong>FTP (Klassisk)</strong></td><td>21</td><td>Okrypterad klartext (endast betrott lokalt nätverk)</td><td>Router-USB eller lokal LAN-NAS</td></tr></tbody></table></div>
 
+      <h3 class="subhead">Anslut &amp; Synka Live i 5 steg</h3>
       <div class="steps">
-        <div class="step"><div class="step__num">01</div><div class="step__body"><h3>Lägg till server</h3><p>Öppna vänstra Utforskaren → ikonen Fjärrserver → &#x27;+ Lägg till server&#x27;.</p></div></div>
-        <div class="step"><div class="step__num">02</div><div class="step__body"><h3>Fyll i uppgifter</h3><p>Välj SFTP (port 22) eller FTPS/FTP, ange Host/IP, användare, lösenord (eller SSH-nyckel) och startmapp.</p></div></div>
-        <div class="step"><div class="step__num">03</div><div class="step__body"><h3>Anslut &amp; bläddra</h3><p>Spara och tryck på servern för att öppna fjärrfilträdet.</p></div></div>
-        <div class="step"><div class="step__num">04</div><div class="step__body"><h3>Redigera &amp; autosynka</h3><p>Öppna en fjärrfil och spara — ändringen laddas upp direkt och HTML/PHP kan förhandsvisas live!</p></div></div>
+        <div class="step"><div class="step__num">01</div><div class="step__body"><h3>Öppna Fjärrserverpanelen</h3><p>Öppna filutforskaren till vänster → Moln/Server-ikonen → &#x27;+ Lägg till server&#x27;. &#x27;?&#x27;-knappen längst ned till vänster leder alltid hit.</p></div></div>
+        <div class="step"><div class="step__num">02</div><div class="step__body"><h3>Välj Protokoll, Värd &amp; Port</h3><p>Välj SFTP (rekommenderas), FTPS Explicit, FTPS Implicit (990) eller FTP — porten fylls i automatiskt. Ange IP/domän utan &#x27;http://&#x27; samt användarnamn.</p></div></div>
+        <div class="step"><div class="step__num">03</div><div class="step__body"><h3>Lösenord eller SSH-privatnyckel</h3><p>Ange lösenord eller byt till &#x27;SSH-privatnyckel&#x27; och välj lokal id_ed25519-, id_rsa- eller .pem-fil (med eventuell lösenfras).</p></div></div>
+        <div class="step"><div class="step__num">04</div><div class="step__body"><h3>Testa &amp; Godkänn Fingeravtryck</h3><p>Tryck på &#x27;Testa anslutning&#x27; för realtidslogg. Vid första SFTP-anslutningen verifierar och godkänner du serverns SSH-fingeravtryck (TOFU).</p></div></div>
+        <div class="step"><div class="step__num">05</div><div class="step__body"><h3>Redigera &amp; Autoladda Upp vid Spara</h3><p>Tryck på din server för att montera mappstrukturen. Öppna .html, .php, .js, .py eller konfigurationsfiler — varje Spara laddas upp direkt med live-förhandsvisning!</p></div></div>
       </div>
+
+      <div class="callout callout--sky">
+        <div class="callout__title">Säkerhetssköld: AES-256-GCM-valv &amp; TOFU-skydd</div>
+        <p>Alla lösenord, SSH-lösenfraser och utkast krypteras lokalt med Android Keystore AES-256-GCM och lämnar aldrig mobilen. SFTP TOFU sparar värdfingeravtrycket och varnar direkt vid oväntat nyckelbyte.</p>
+      </div>
+
+      <h3 class="subhead">Vanliga FTP / SFTP-fel &amp; Snabba Lösningar</h3>
+      <div class="table-wrap"><table><thead><tr><th>Fel / Symptom</th><th>Trolig orsak</th><th>Så löser du det</th></tr></thead><tbody><tr><td><strong>Anslutning Tidsgräns (Timeout)</strong></td><td>Brandvägg blockerar port 22/21 eller stavfel i Värd.</td><td>Öppna TCP 22 (SFTP) eller 21/990 (FTPS) i brandväggen och ta bort mellanslag/&#x27;http://&#x27; i Värd.</td></tr><tr><td><strong>Anslutning Nekad</strong></td><td>SSH/FTP-tjänsten är stoppad eller kör på anpassad port.</td><td>Kontrollera sshd/vsftpd på servern och ange rätt anpassat portnummer.</td></tr><tr><td><strong>Inloggning Misslyckades / Nyckel Nekad</strong></td><td>Fel uppgifter, PuTTY .ppk-fil stöds ej eller SSH spärrat.</td><td>Kontrollera användarnamn (root/ubuntu), använd OpenSSH/PEM (ej .ppk) och kontrollera /etc/ssh/sshd_config.</td></tr><tr><td><strong>Värdnyckel Ändrad (TOFU)</strong></td><td>VPS OS ominstallerat eller möjlig nätverksavlyssning.</td><td>Om du nyss ominstallerat VPS, bekräfta nytt fingeravtryck i molnkonsolen och uppdatera; avbryt annars.</td></tr></tbody></table></div>
     </section>
 
     <!-- CHAPTER 6: STORAGE SLIMMING MANAGER -->

@@ -689,40 +689,59 @@ details.faq p { margin-top: 10px; font-size: 0.90rem; color: var(--fg-2); line-h
     <section class="chapter" id="git-workflow">
       <div class="chapter__head">
         <div class="chapter__tag">04 · VISUAL GIT CLIENT</div>
-        <h2>4. Görsel Git Sürüm Kontrolü</h2>
-        <p class="chapter__lead">Terminal komutlarını ezberlemeden GitHub, GitLab ve Bitbucket depolarını yönetin.</p>
+        <h2>4. Görsel Git Sürüm Kontrolü (Başlangıçtan İleri Düzeye Rehber)</h2>
+        <p class="chapter__lead">Terminal komutlarını ezberlemeden SuperCode Git Taktik Paneli ile GitHub, GitLab, Gitee veya Bitbucket depolarını yönetin: klonlama, diff inceleme, commit, pull/push, dal değişimi ve görsel geçmiş.</p>
       </div>
 
+      <h3 class="subhead">Git Taktik Paneli Temel Kontrolleri</h3>
+      <div class="table-wrap"><table><thead><tr><th>Kontrol / Kart</th><th>Ne İşe Yarar</th><th>Ne Zaman Kullanılır</th></tr></thead><tbody><tr><td><strong>Üst Depo Seçici</strong></td><td>Aktif depo ve dalı gösterir; yerel depolar arasında hızla geçin veya mevcut klasörde Git başlatın.</td><td>Birden çok projede çalışırken veya klonlu klasör açarken</td></tr><tr><td><strong>Depo Klonla (Git Clone)</strong></td><td>HTTPS .git adresini yapıştırın; klasör adı otomatik dolar ve JGit ilerlemesi canlı akar.</td><td>GitHub, GitLab veya Bitbucket projesini indirirken</td></tr><tr><td><strong>Durum &amp; Diff Önizleme</strong></td><td>Commit öncesi Değiştirilen (M), Eklenen (A), Silinen (D) ve İzlenmeyen (?) dosyaları gösterir.</td><td>Commit atmadan hemen önce değişiklikleri kontrol etmek için</td></tr><tr><td><strong>Commit &amp; Yazar Bilgisi</strong></td><td>Git Ad/E-posta bilgilerinizi kaydeder ve net bir mesajla yerel anlık görüntü oluşturur.</td><td>Her küçük özellik veya hata düzeltmesinden sonra</td></tr><tr><td><strong>Pull / Push Eşitleme</strong></td><td>Uzak güncellemeleri çekip birleştirir (Pull) veya yerel commit&#x27;leri sunucuya gönderir (Push).</td><td>Çalışmaya başlamadan Pull, commit sonrası Push</td></tr><tr><td><strong>Dallar &amp; Zaman Makinesi</strong></td><td>main dalını bozmadan yeni dal açın, geçmişi görsel inceleyin ve Detached HEAD&#x27;den güvenle çıkın.</td><td>Büyük değişiklikler denerken veya eski sürümleri incelerken</td></tr></tbody></table></div>
+
+      <h3 class="subhead">6 Adımda Görsel Git İş Akışı</h3>
       <div class="steps">
-        <div class="step"><div class="step__num">01</div><div class="step__body"><h3>Depoyu Klonlayın</h3><p>Git menüsü → &#x27;Depo Klonla&#x27;, HTTPS bağlantısını yapıştırıp yerel klasör seçin.</p></div></div>
-        <div class="step"><div class="step__num">02</div><div class="step__body"><h3>Değişiklikleri Görün (Status)</h3><p>Değiştirilen, eklenen ve izlenmeyen dosyaları Git panelinde net görün.</p></div></div>
-        <div class="step"><div class="step__num">03</div><div class="step__body"><h3>Commit Oluşturun</h3><p>Açık bir mesaj yazıp Commit&#x27;e dokunun ve yerel anlık görüntü kaydedin.</p></div></div>
-        <div class="step"><div class="step__num">04</div><div class="step__body"><h3>Pull ve Push</h3><p>Başlamadan önce Pull, commit sonrası Push yaparak uzak depoyu güncelleyin.</p></div></div>
-        <div class="step"><div class="step__num">05</div><div class="step__body"><h3>Dallar ve Time Machine</h3><p>Dallar arası geçin ve commit geçmişini görsel olarak inceleyin.</p></div></div>
+        <div class="step"><div class="step__num">01</div><div class="step__body"><h3>Git Taktik Panelini Açın</h3><p>Üst menüden veya sol çekmeceden Git dalı simgesine dokunun. Sağ üstteki kapatma düğmesinin yanındaki &#x27;?&#x27; simgesi sizi her zaman bu rehbere getirir.</p></div></div>
+        <div class="step"><div class="step__num">02</div><div class="step__body"><h3>Depo Klonlayın veya Başlatın</h3><p>&#x27;Git Clone&#x27; ile HTTPS URL&#x27;yi (örn. https://github.com/user/repo.git) yapıştırın, klasörü seçin ve özel depoysa PAT girin. Yeni proje için &#x27;Git Başlat&#x27; seçin.</p></div></div>
+        <div class="step"><div class="step__num">03</div><div class="step__body"><h3>Kodu Düzenleyin &amp; Durumu Görün</h3><p>Dosyaları düzenleyicide değiştirin. Git paneli değiştirilen dosyaları ve uzak farkları anlık gösterir.</p></div></div>
+        <div class="step"><div class="step__num">04</div><div class="step__body"><h3>Yazar Bilgisi Girip Commit Atın</h3><p>Git Adı ve E-posta girin (otomatik saklanır), açıklayıcı bir mesaj yazıp Commit&#x27;e dokunun.</p></div></div>
+        <div class="step"><div class="step__num">05</div><div class="step__body"><h3>Önce Pull, Sonra Push</h3><p>Ortak veya PC+telefon kullanılan depolarda önce Pull ile uzak güncellemeleri alın, ardından Push yapın.</p></div></div>
+        <div class="step"><div class="step__num">06</div><div class="step__body"><h3>Dallar &amp; Geçmiş Zaman Makinesi</h3><p>Yeni özellikler için ayrı dal açın ve Commit Geçmişi ile önceki sürümleri kolayca karşılaştırın.</p></div></div>
       </div>
 
       <div class="callout callout--rose">
-        <div class="callout__title">Önemli: GitHub için Personal Access Token (PAT) Gerekir</div>
-        <p>GitHub, Git HTTPS için normal şifreyi kabul etmez. Settings → Developer settings → Personal access tokens&#x27;dan &#x27;repo&#x27; izinli bir Token oluşturup Şifre alanına yapıştırın.</p>
+        <div class="callout__title">Önemli: GitHub Şifre Yerine Personal Access Token (PAT) İster</div>
+        <p>GitHub, HTTPS Git işlemleri için normal hesap şifrelerini devre dışı bıraktı. github.com → Settings → Developer settings → Personal access tokens yolundan &#x27;repo&#x27; (Contents Okuma/Yazma) izinli bir belirteç üretin; ghp_... veya github_pat_... kodunu SuperCode&#x27;daki Parola/Token alanına yapıştırın.</p>
       </div>
+
+      <h3 class="subhead">Yaygın Git Hataları ve 10 Saniyede Çözümleri</h3>
+      <div class="table-wrap"><table><thead><tr><th>Hata Mesajı</th><th>Olası Neden</th><th>Hızlı Çözüm</th></tr></thead><tbody><tr><td><strong>401 / 403 Kimlik Doğrulama Hatası</strong></td><td>Normal şifre kullanıldı, token süresi doldu veya &#x27;repo&#x27; yazma izni eksik.</td><td>&#x27;repo&#x27; okuma/yazma izinli yeni bir PAT oluşturup Token alanına yapıştırın.</td></tr><tr><td><strong>Non-fast-forward / Push Reddedildi</strong></td><td>Uzak dalda telefonunuzda olmayan daha yeni commit&#x27;ler var.</td><td>Önce Pull yaparak uzak güncellemeleri birleştirin, sonra tekrar Push yapın.</td></tr><tr><td><strong>Birleştirme Çakışması (&lt;&lt;&lt;&lt;&lt;&lt;&lt;)</strong></td><td>Aynı satırlar hem yerelde hem uzakta değiştirilmiş.</td><td>Dosyayı açın, doğru kodu bırakın, &lt;&lt;&lt;&lt;&lt;&lt;&lt; / ======= / &gt;&gt;&gt;&gt;&gt;&gt;&gt; satırlarını silip Commit + Push yapın.</td></tr><tr><td><strong>Detached HEAD / Git Deposu Değil</strong></td><td>Eski bir commit doğrudan açıldı veya .git kökü dışındasınız.</td><td>Üstteki Depo Seçici&#x27;den doğru kök klasörü seçin veya main dalına dönün.</td></tr></tbody></table></div>
     </section>
 
     <!-- CHAPTER 5: REMOTE FTP / SFTP / FTPS -->
     <section class="chapter" id="ftp-sftp">
       <div class="chapter__head">
         <div class="chapter__tag">05 · FTP / SFTP / FTPS</div>
-        <h2>5. Uzak Sunucular: FTP / SFTP / FTPS</h2>
-        <p class="chapter__lead">VPS veya web hosting hesabınıza bağlanın, canlı düzenleyin ve Kaydet&#x27;te anında yükleyin.</p>
+        <h2>5. Uzak Sunucular: FTP / FTPS / SFTP (Canlı Bulut Düzenleme)</h2>
+        <p class="chapter__lead">Android üzerinden doğrudan Linux VPS, bulut sunucu, cPanel/Plesk hosting veya yerel NAS&#x27;a bağlanın: klasörleri gezin, yerel sekmelerde kod yazın ve her Kaydet&#x27;te otomatik yükleyin.</p>
       </div>
 
-      <div class="table-wrap"><table><thead><tr><th>Protokol</th><th>Port</th><th>Güvenlik</th><th>Ne Zaman Kullanılır</th></tr></thead><tbody><tr><td><strong>SFTP (Önerilen)</strong></td><td>22</td><td>Tam SSH şifrelemesi (Şifre veya özel anahtar)</td><td>Linux VPS, AWS, DigitalOcean, Ubuntu</td></tr><tr><td><strong>FTPS</strong></td><td>21 / 990</td><td>TLS/SSL şifreli FTP</td><td>TLS kullanan cPanel / Plesk paylaşımlı hosting</td></tr><tr><td><strong>FTP</strong></td><td>21</td><td>Şifresiz (sadece yerel ağ)</td><td>Ev NAS&#x27;ı veya eski dahili sunucular</td></tr></tbody></table></div>
+      <h3 class="subhead">Doğru Protokolü Seçin (Port ve Şifreleme)</h3>
+      <div class="table-wrap"><table><thead><tr><th>Protokol</th><th>Varsayılan Port</th><th>Güvenlik ve Kimlik</th><th>En Uygun Kullanım</th></tr></thead><tbody><tr><td><strong>SFTP (Önerilen)</strong></td><td>22</td><td>Tam SSH-2 şifreleme · Parola veya SSH Özel Anahtarı (Ed25519 / RSA)</td><td>Linux VPS, Ubuntu/Debian, AWS, DigitalOcean, bulut sunucular</td></tr><tr><td><strong>FTPS (Açık TLS)</strong></td><td>21</td><td>21. portta başlar ve AUTH TLS ile şifrelemeye geçer</td><td>Modern cPanel, Plesk ve DirectAdmin web hosting hesapları</td></tr><tr><td><strong>FTPS (Örtük TLS)</strong></td><td>990</td><td>İlk bayttan itibaren zorunlu TLS el sıkışması</td><td>990 portunu şart koşan kurumsal TLS FTP geçitleri</td></tr><tr><td><strong>FTP (Klasik)</strong></td><td>21</td><td>Şifresiz düz metin (yalnızca güvenli yerel ağlar)</td><td>Ev router USB diskleri veya yerel LAN NAS cihazları</td></tr></tbody></table></div>
 
+      <h3 class="subhead">5 Adımda Sunucu Kurulumu ve Canlı Eşitleme</h3>
       <div class="steps">
-        <div class="step"><div class="step__num">01</div><div class="step__body"><h3>Sunucu Profili Ekleyin</h3><p>Sol Dosya Gezgini&#x27;nde Uzak Sunucu simgesi → &#x27;+ Sunucu Ekle&#x27;ye dokunun.</p></div></div>
-        <div class="step"><div class="step__num">02</div><div class="step__body"><h3>Bilgileri Girin</h3><p>SFTP (port 22) veya FTPS/FTP seçip Host/IP, kullanıcı adı, şifre (veya SSH anahtarı) ve kök klasörü yazın.</p></div></div>
-        <div class="step"><div class="step__num">03</div><div class="step__body"><h3>Bağlanın ve Gezinin</h3><p>Kaydedip sunucuya dokunun — uzak klasör ağacı anında açılır.</p></div></div>
-        <div class="step"><div class="step__num">04</div><div class="step__body"><h3>Düzenle &amp; Otomatik Eşitle</h3><p>Herhangi bir uzak dosyayı açıp Kaydet&#x27;e basın: değişiklik anında gider ve HTML/PHP canlı önizlenir!</p></div></div>
+        <div class="step"><div class="step__num">01</div><div class="step__body"><h3>Uzak Sunucu Panelini Açın</h3><p>Sol Dosya Gezgini&#x27;ni açın → Bulut / Uzak Sunucu simgesine dokunun → &#x27;+ Sunucu Ekle&#x27;. Sol alttaki &#x27;?&#x27; düğmesi sizi her zaman bu rehbere getirir.</p></div></div>
+        <div class="step"><div class="step__num">02</div><div class="step__body"><h3>Protokol, Sunucu ve Port Girin</h3><p>SFTP (önerilen), FTPS Açık, FTPS Örtük (990) veya FTP seçin — port otomatik dolar. Host alanına &#x27;http://&#x27; olmadan IP/alan adı ve Kullanıcı Adı yazın.</p></div></div>
+        <div class="step"><div class="step__num">03</div><div class="step__body"><h3>Parola veya SSH Özel Anahtarı</h3><p>Parolanızı girin veya &#x27;SSH Özel Anahtarı&#x27;na geçip cihazınızdaki id_ed25519, id_rsa ya da .pem dosyasını (varsa parolasıyla) seçin.</p></div></div>
+        <div class="step"><div class="step__num">04</div><div class="step__body"><h3>Bağlantıyı Test Edin &amp; Parmak İzini Onaylayın</h3><p>Canlı el sıkışma günlüğü için &#x27;Bağlantıyı Test Et&#x27;e dokunun. İlk SFTP bağlantısında sunucunun SSH parmak izini (TOFU) doğrulayıp onaylayın.</p></div></div>
+        <div class="step"><div class="step__num">05</div><div class="step__body"><h3>Düzenleyin &amp; Kaydedince Otomatik Yükleyin</h3><p>Kayıtlı sunucuya dokunup uzak dizin ağacını bağlayın. .html, .php, .js, .py veya ayar dosyalarını düzenleyin; her Kaydet&#x27;te sunucuya anında yüklenir ve canlı web önizlemesi çalışır.</p></div></div>
       </div>
+
+      <div class="callout callout--sky">
+        <div class="callout__title">Güvenlik Kalkanı: Donanım AES-256-GCM Kasası ve TOFU Koruması</div>
+        <p>Tüm parolalar, SSH anahtar parolaları ve taslaklar Android Keystore AES-256-GCM ile cihazınızda şifrelenir ve asla dışarı gönderilmez. SFTP TOFU, sunucu parmak izini kaydeder ve beklenmedik değişiklikte anında uyarır.</p>
+      </div>
+
+      <h3 class="subhead">Yaygın FTP / SFTP Hataları ve Hızlı Çözümler</h3>
+      <div class="table-wrap"><table><thead><tr><th>Hata / Belirti</th><th>Muhtemel Neden</th><th>Hızlı Çözüm</th></tr></thead><tbody><tr><td><strong>Bağlantı Zaman Aşımı</strong></td><td>Sunucu güvenlik duvarı 22/21 portunu engelliyor veya Host hatalı.</td><td>Bulut güvenlik duvarında TCP 22 (SFTP) veya 21/990 (FTPS) açın; Host alanındaki boşlukları/&#x27;http://&#x27; önekini silin.</td></tr><tr><td><strong>Bağlantı Reddedildi</strong></td><td>SSH/FTP servisi kapalı veya özel bir port kullanılıyor.</td><td>Sunucuda sshd/vsftpd servisinin çalıştığını doğrulayın ve doğru özel portu girin.</td></tr><tr><td><strong>Kimlik Hatası / Anahtar Reddi</strong></td><td>Yanlış kullanıcı/parola, desteklenmeyen PuTTY .ppk veya kapalı SSH izni.</td><td>Kullanıcı adını (root/ubuntu) doğrulayın, .ppk yerine OpenSSH/PEM anahtarı kullanın ve /etc/ssh/sshd_config dosyasını kontrol edin.</td></tr><tr><td><strong>Sunucu Anahtarı Değişti (TOFU)</strong></td><td>VPS işletim sistemi yeniden kuruldu veya ağ müdahalesi riski var.</td><td>VPS&#x27;yi yeni kurduysanız bulut panelinden yeni parmak izini doğrulayıp güveni güncelleyin; aksi hâlde bağlantıyı kesin.</td></tr></tbody></table></div>
     </section>
 
     <!-- CHAPTER 6: STORAGE SLIMMING MANAGER -->

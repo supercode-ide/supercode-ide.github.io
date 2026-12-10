@@ -689,40 +689,59 @@ details.faq p { margin-top: 10px; font-size: 0.90rem; color: var(--fg-2); line-h
     <section class="chapter" id="git-workflow">
       <div class="chapter__head">
         <div class="chapter__tag">04 · VISUAL GIT CLIENT</div>
-        <h2>4. Visuell Git-Versjonskontroll</h2>
-        <p class="chapter__lead">Håndter GitHub-, GitLab- og Bitbucket-repos uten å pugge terminalkommandoer.</p>
+        <h2>4. Visuell Git-versjonskontroll (Komplett Guide)</h2>
+        <p class="chapter__lead">Administrer GitHub-, GitLab-, Gitee- og Bitbucket-repositorier direkte i SuperCodes Git-kommandopanel uten å huske terminalkommandoer: klon, se diff, commit, pull, push og bytt gren.</p>
       </div>
 
+      <h3 class="subhead">Oversikt over Git-kommandopanelet</h3>
+      <div class="table-wrap"><table><thead><tr><th>Kontroll / Kort</th><th>Hva den gjør</th><th>Når du bruker den</th></tr></thead><tbody><tr><td><strong>Repo-velger (Øverst)</strong></td><td>Viser aktivt repo og gren; trykk for å bytte mellom lokale repos eller initialisere Git.</td><td>Når du jobber på flere prosjekter eller en klonet mappe</td></tr><tr><td><strong>Klon Repo (Git Clone)</strong></td><td>Lim inn HTTPS .git-URL; mappenavn fylles ut automatisk med live JGit-fremdrift.</td><td>For å laste ned et prosjekt fra GitHub eller GitLab</td></tr><tr><td><strong>Status &amp; Diff-forhåndsvisning</strong></td><td>Viser Endrede (M), Nye (A), Slettede (D) og Usporede (?) filer før commit.</td><td>Rett før commit for å verifisere endringer</td></tr><tr><td><strong>Commit &amp; Forfatter</strong></td><td>Lagrer Git-navn/e-post automatisk og oppretter et trygt lokalt lagringspunkt.</td><td>Etter hver fullført funksjon eller feilretting</td></tr><tr><td><strong>Pull / Push-synk</strong></td><td>Henter og fletter eksterne oppdateringer (Pull) eller laster opp commits (Push).</td><td>Pull før du begynner; Push etter commit</td></tr><tr><td><strong>Grener &amp; Tidsmaskin</strong></td><td>Opprett/bytt grener uten å ødelegge main, se historikk og gå ut av Detached HEAD.</td><td>Ved større endringer eller kontroll av eldre versjoner</td></tr></tbody></table></div>
+
+      <h3 class="subhead">Visuell Git-arbeidsflyt i 6 steg</h3>
       <div class="steps">
-        <div class="step"><div class="step__num">01</div><div class="step__body"><h3>Klon repo</h3><p>Git-meny → &#x27;Klon repo&#x27;, lim inn HTTPS-URL og velg lokal mappe.</p></div></div>
-        <div class="step"><div class="step__num">02</div><div class="step__body"><h3>Sjekk Status</h3><p>Se endrede, nye og usporede filer oversiktlig i Git-panelet.</p></div></div>
-        <div class="step"><div class="step__num">03</div><div class="step__body"><h3>Lag Commit</h3><p>Skriv en tydelig melding og lagre et lokalt sjekkpunkt.</p></div></div>
-        <div class="step"><div class="step__num">04</div><div class="step__body"><h3>Pull &amp; Push</h3><p>Bruk Pull før du starter og Push etter commit for å publisere.</p></div></div>
-        <div class="step"><div class="step__num">05</div><div class="step__body"><h3>Grener &amp; Time Machine</h3><p>Bytt gren og utforsk commithistorikken visuelt.</p></div></div>
+        <div class="step"><div class="step__num">01</div><div class="step__body"><h3>Åpne Git-kommandopanelet</h3><p>Trykk på Git-ikonet i toppmenyen eller sidepanelet. &#x27;?&#x27;-knappen ved siden av lukk-knappen tar deg alltid tilbake hit.</p></div></div>
+        <div class="step"><div class="step__num">02</div><div class="step__body"><h3>Klon eller initialiser repo</h3><p>Trykk &#x27;Git Clone&#x27;, lim inn HTTPS-URL (f.eks. https://github.com/user/repo.git), velg mappe og oppgi PAT for privat repo. For nytt prosjekt velg &#x27;Initialiser Git&#x27;.</p></div></div>
+        <div class="step"><div class="step__num">03</div><div class="step__body"><h3>Rediger kode &amp; sjekk status</h3><p>Rediger filer som vanlig; Git-panelet viser endrede filer og commit-forskjell i sanntid.</p></div></div>
+        <div class="step"><div class="step__num">04</div><div class="step__body"><h3>Sett forfatter &amp; gjør Commit</h3><p>Skriv Git-navn og e-post (huskes automatisk), legg til en tydelig melding og trykk Commit.</p></div></div>
+        <div class="step"><div class="step__num">05</div><div class="step__body"><h3>Først Pull, deretter Push</h3><p>På delte repos: trykk Pull først for å flette eksterne endringer, og deretter Push.</p></div></div>
+        <div class="step"><div class="step__num">06</div><div class="step__body"><h3>Grener &amp; Historikk</h3><p>Lag egen gren for eksperimenter og bruk Tidsmaskinen for å se tidligere commits.</p></div></div>
       </div>
 
       <div class="callout callout--rose">
-        <div class="callout__title">Viktig: GitHub krever Personal Access Token (PAT)</div>
-        <p>Vanlig GitHub-passord virker ikke for Git HTTPS. Opprett et Personal Access Token (Settings → Developer settings → Personal access tokens med &#x27;repo&#x27;) og lim inn som passord.</p>
+        <div class="callout__title">Viktig: GitHub krever Personal Access Token (PAT) i stedet for passord</div>
+        <p>GitHub godtar ikke lenger vanlige kontopassord for HTTPS Git. Gå til github.com → Settings → Developer settings → Personal access tokens → lag en token med &#x27;repo&#x27;-tilgang (les/skriv Contents), kopier ghp_... eller github_pat_... og lim inn i Passord/Token-feltet i SuperCode.</p>
       </div>
+
+      <h3 class="subhead">Vanlige Git-feil &amp; Raske Løsninger</h3>
+      <div class="table-wrap"><table><thead><tr><th>Feilmelding</th><th>Vanlig årsak</th><th>Rask løsning</th></tr></thead><tbody><tr><td><strong>401 / 403 Autentisering feilet</strong></td><td>Vanlig passord brukt, utløpt token eller mangler &#x27;repo&#x27;-tilgang.</td><td>Opprett ny PAT med &#x27;repo&#x27;-skrivetilgang og lim inn i Token-feltet.</td></tr><tr><td><strong>Non-fast-forward / Push avvist</strong></td><td>Ekstern gren har nyere commits enn mobilen din.</td><td>Kjør Pull først for å flette oppdateringer, og prøv Push igjen.</td></tr><tr><td><strong>Flettekonflikt (&lt;&lt;&lt;&lt;&lt;&lt;&lt;)</strong></td><td>Samme linjer er endret både lokalt og eksternt.</td><td>Åpne filen, behold riktig kode, fjern &lt;&lt;&lt;&lt;&lt;&lt;&lt; / ======= / &gt;&gt;&gt;&gt;&gt;&gt;&gt;, deretter Commit og Push.</td></tr><tr><td><strong>Detached HEAD / Ikke Git-repo</strong></td><td>Gammel commit sjekket ut direkte eller mappe utenfor .git-rot.</td><td>Velg riktig rot i Repo-velgeren øverst eller bytt tilbake til grenen main.</td></tr></tbody></table></div>
     </section>
 
     <!-- CHAPTER 5: REMOTE FTP / SFTP / FTPS -->
     <section class="chapter" id="ftp-sftp">
       <div class="chapter__head">
         <div class="chapter__tag">05 · FTP / SFTP / FTPS</div>
-        <h2>5. Eksterne Servere: FTP / SFTP / FTPS</h2>
-        <p class="chapter__lead">Koble til VPS eller webhotell, rediger filer direkte og synk når du lagrer.</p>
+        <h2>5. Eksterne Servere: FTP / FTPS / SFTP (Direkte Skyredigering)</h2>
+        <p class="chapter__lead">Koble Android direkte til Linux VPS, skyserver, cPanel/Plesk-webhotell eller lokal NAS: bla i mapper, rediger i faner og last opp automatisk ved hver Lagre.</p>
       </div>
 
-      <div class="table-wrap"><table><thead><tr><th>Protokoll</th><th>Port</th><th>Sikkerhet</th><th>Anbefalt for</th></tr></thead><tbody><tr><td><strong>SFTP (Anbefalt)</strong></td><td>22</td><td>Full SSH-kryptering (Passord eller privat nøkkel)</td><td>Linux VPS, AWS, DigitalOcean, Ubuntu</td></tr><tr><td><strong>FTPS</strong></td><td>21 / 990</td><td>TLS/SSL-kryptert FTP</td><td>Webhotell med cPanel / Plesk og TLS</td></tr><tr><td><strong>FTP</strong></td><td>21</td><td>Ukryptert (kun LAN)</td><td>Lokal NAS eller eldre interne servere</td></tr></tbody></table></div>
+      <h3 class="subhead">Velg riktig protokoll (Port &amp; Kryptering)</h3>
+      <div class="table-wrap"><table><thead><tr><th>Protokoll</th><th>Standardport</th><th>Sikkerhet &amp; Innlogging</th><th>Best for</th></tr></thead><tbody><tr><td><strong>SFTP (Anbefalt)</strong></td><td>22</td><td>Full SSH-2-kryptering · Passord eller SSH-privatnøkkel (Ed25519 / RSA)</td><td>Linux VPS, Ubuntu/Debian, AWS, DigitalOcean, skyservere</td></tr><tr><td><strong>FTPS (Eksplisitt TLS)</strong></td><td>21</td><td>Kobler til port 21 og oppgraderer via AUTH TLS</td><td>Moderne webhotell med cPanel, Plesk eller DirectAdmin</td></tr><tr><td><strong>FTPS (Implisitt TLS)</strong></td><td>990</td><td>Umiddelbar TLS-kryptering fra første byte</td><td>Strenge bedrifts-FTP-gatewayer på port 990</td></tr><tr><td><strong>FTP (Klassisk)</strong></td><td>21</td><td>Ukryptert klartekst (kun trygt lokalnett)</td><td>Ruter-USB eller lokal LAN-NAS</td></tr></tbody></table></div>
 
+      <h3 class="subhead">Koble til &amp; Synk Live i 5 steg</h3>
       <div class="steps">
-        <div class="step"><div class="step__num">01</div><div class="step__body"><h3>Legg til server</h3><p>Åpne venstre Filutforsker → ikonet Ekstern Server → &#x27;+ Legg til server&#x27;.</p></div></div>
-        <div class="step"><div class="step__num">02</div><div class="step__body"><h3>Fyll inn detaljer</h3><p>Velg SFTP (port 22) eller FTPS/FTP, skriv inn Host/IP, bruker, passord (eller SSH-nøkkel) og rotmappe.</p></div></div>
-        <div class="step"><div class="step__num">03</div><div class="step__body"><h3>Koble til &amp; bla</h3><p>Lagre og trykk på serveren for å vise eksterne mapper.</p></div></div>
-        <div class="step"><div class="step__num">04</div><div class="step__body"><h3>Rediger &amp; autosynk</h3><p>Åpne en ekstern fil og lagre — endringer lastes opp umiddelbart med live Web-forhåndsvisning!</p></div></div>
+        <div class="step"><div class="step__num">01</div><div class="step__body"><h3>Åpne Eksterne Servere-panelet</h3><p>Åpne filutforskeren til venstre → Sky/Server-ikonet → &#x27;+ Legg til server&#x27;. &#x27;?&#x27;-knappen nede til venstre åpner alltid denne guiden.</p></div></div>
+        <div class="step"><div class="step__num">02</div><div class="step__body"><h3>Velg Protokoll, Vert &amp; Port</h3><p>Velg SFTP (anbefalt), FTPS Eksplisitt, FTPS Implisitt (990) eller FTP — port fylles ut selv. Skriv IP/domene uten &#x27;http://&#x27; og brukernavn.</p></div></div>
+        <div class="step"><div class="step__num">03</div><div class="step__body"><h3>Passord eller SSH-privatnøkkel</h3><p>Skriv inn passord eller bytt til &#x27;SSH-privatnøkkel&#x27; for å velge lokal id_ed25519-, id_rsa- eller .pem-fil (med eventuell passfrase).</p></div></div>
+        <div class="step"><div class="step__num">04</div><div class="step__body"><h3>Test &amp; Godkjenn Fingeravtrykk</h3><p>Trykk &#x27;Test tilkobling&#x27; for sanntidslogg. Ved første SFTP-pålogging bekrefter og godkjenner du serverens SSH-fingeravtrykk (TOFU).</p></div></div>
+        <div class="step"><div class="step__num">05</div><div class="step__body"><h3>Rediger &amp; Last Opp Automatisk ved Lagre</h3><p>Trykk på serveren for å montere mappetreet. Hver gang du lagrer .html, .php, .js, .py eller config lastes filen rett opp med live forhåndsvisning!</p></div></div>
       </div>
+
+      <div class="callout callout--sky">
+        <div class="callout__title">Sikkerhetsskjold: AES-256-GCM-hvelv &amp; TOFU-vakt</div>
+        <p>Alle passord, SSH-passfraser og utkast krypteres lokalt med Android Keystore AES-256-GCM og forlater aldri enheten. SFTP TOFU husker vertens fingeravtrykk og varsler straks ved uventet nøkkelendring.</p>
+      </div>
+
+      <h3 class="subhead">Vanlige FTP / SFTP-feil &amp; Raske Løsninger</h3>
+      <div class="table-wrap"><table><thead><tr><th>Feil / Symptom</th><th>Sannsynlig årsak</th><th>Slik fikser du det</th></tr></thead><tbody><tr><td><strong>Tilkobling Tidsavbrudd</strong></td><td>Brannmur blokkerer port 22/21 eller skrivefeil i Vert.</td><td>Åpne TCP 22 (SFTP) eller 21/990 (FTPS) i brannmuren og fjern mellomrom/&#x27;http://&#x27; fra Vert.</td></tr><tr><td><strong>Tilkobling Avvist</strong></td><td>SSH/FTP-tjenesten er stoppet eller bruker egendefinert port.</td><td>Kontroller at sshd/vsftpd kjører og oppgi riktig egendefinert port.</td></tr><tr><td><strong>Innlogging Feilet / Nøkkel Avvist</strong></td><td>Feil brukernavn/passord, PuTTY .ppk støttes ikke eller SSH sperret.</td><td>Sjekk brukernavn (root/ubuntu), bruk OpenSSH/PEM (ikke .ppk) og kontroller /etc/ssh/sshd_config.</td></tr><tr><td><strong>Vertsnøkkel Endret (TOFU)</strong></td><td>VPS OS reinstallert eller mulig avlytting i nettverket.</td><td>Etter egen reinstallasjon av VPS: bekreft nytt fingeravtrykk i skykonsollen og oppdater; avbryt ellers.</td></tr></tbody></table></div>
     </section>
 
     <!-- CHAPTER 6: STORAGE SLIMMING MANAGER -->

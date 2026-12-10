@@ -689,40 +689,59 @@ details.faq p { margin-top: 10px; font-size: 0.90rem; color: var(--fg-2); line-h
     <section class="chapter" id="git-workflow">
       <div class="chapter__head">
         <div class="chapter__tag">04 · VISUAL GIT CLIENT</div>
-        <h2>৪. ভিজ্যুয়াল Git ভার্সন কন্ট্রোল</h2>
-        <p class="chapter__lead">কমান্ড মুখস্থ না করেই GitHub, GitLab ও Bitbucket রিপোজিটরি পরিচালনা করুন।</p>
+        <h2>৪. ভিজ্যুয়াল Git ভার্সন কন্ট্রোল (সম্পূর্ণ গাইড)</h2>
+        <p class="chapter__lead">টার্মিনাল কমান্ড মুখস্থ না করেই SuperCode-এর Git ট্যাকটিক্যাল প্যানেল থেকে GitHub, GitLab, Gitee বা Bitbucket রিপোজিটরি পরিচালনা করুন: ক্লোন, Diff, Commit, Pull, Push, ব্রাঞ্চ ও হিস্ট্রি সব একসাথে।</p>
       </div>
 
+      <h3 class="subhead">Git ট্যাকটিক্যাল প্যানেলের মূল বাটনসমূহ</h3>
+      <div class="table-wrap"><table><thead><tr><th>কন্ট্রোল / কার্ড</th><th>কী কাজ করে</th><th>কখন ব্যবহার করবেন</th></tr></thead><tbody><tr><td><strong>টপ রিপো সুইচার</strong></td><td>সক্রিয় রিপো ও ব্রাঞ্চ দেখায়; একাধিক লোকাল রিপোর মধ্যে সুইচ বা নতুন Git শুরু করুন।</td><td>একাধিক প্রজেক্টে কাজ বা ক্লোন করা ফোল্ডার খোলার সময়</td></tr><tr><td><strong>রিপো ক্লোন (Git Clone)</strong></td><td>HTTPS .git URL পেস্ট করলেই ফোল্ডারের নাম স্বয়ংক্রিয়ভাবে বসে ও লাইভ JGit অগ্রগতি দেখায়।</td><td>GitHub বা GitLab থেকে প্রজেক্ট ডাউনলোড করতে</td></tr><tr><td><strong>স্ট্যাটাস ও Diff প্রিভিউ</strong></td><td>কমিটের আগে Modified (M), Added (A), Deleted (D) এবং Untracked (?) ফাইল দেখায়।</td><td>কমিট করার ঠিক আগে পরিবর্তন যাচাই করতে</td></tr><tr><td><strong>Commit ও লেখক তথ্য</strong></td><td>Git নাম/ইমেইল সংরক্ষণ করে এবং স্পষ্ট বার্তাসহ নিরাপদ লোকাল স্ন্যাপশট তৈরি করে।</td><td>প্রতিটি ছোট ফিচার বা বাগ ফিক্সের পরে</td></tr><tr><td><strong>Pull / Push সিঙ্ক</strong></td><td>রিমোট আপডেট এনে মার্জ করে (Pull) অথবা আপনার কমিট সার্ভারে আপলোড করে (Push)।</td><td>কাজ শুরুর আগে Pull; কমিটের পর Push</td></tr><tr><td><strong>ব্রাঞ্চ ও টাইম মেশিন</strong></td><td>main না ভেঙে নতুন ব্রাঞ্চ তৈরি/পরিবর্তন করুন, হিস্ট্রি দেখুন এবং Detached HEAD থেকে বের হন।</td><td>বড় পরিবর্তন পরীক্ষা বা পুরোনো ভার্সন দেখতে</td></tr></tbody></table></div>
+
+      <h3 class="subhead">৬ ধাপে ভিজ্যুয়াল Git ব্যবহারবিধি</h3>
       <div class="steps">
-        <div class="step"><div class="step__num">01</div><div class="step__body"><h3>রিপোজিটরি ক্লোন করুন</h3><p>Git মেনু → &#x27;Clone Repository&#x27;-তে HTTPS লিংক পেস্ট করে ফোল্ডার বেছে নিন।</p></div></div>
-        <div class="step"><div class="step__num">02</div><div class="step__body"><h3>Status দেখুন</h3><p>পরিবর্তিত, নতুন ও আনট্র্যাকড ফাইলগুলো Git প্যানেলে পরিষ্কার দেখুন।</p></div></div>
-        <div class="step"><div class="step__num">03</div><div class="step__body"><h3>Commit করুন</h3><p>সংক্ষিপ্ত বার্তা লিখে Commit ট্যাপ করে লোকাল চেকপয়েন্ট সেভ করুন।</p></div></div>
-        <div class="step"><div class="step__num">04</div><div class="step__body"><h3>Pull ও Push</h3><p>কাজের আগে Pull এবং Commit-এর পরে Push করে রিমোটে সিঙ্ক করুন।</p></div></div>
-        <div class="step"><div class="step__num">05</div><div class="step__body"><h3>ব্রাঞ্চ ও Time Machine</h3><p>সহজে ব্রাঞ্চ বদলান এবং ভিজ্যুয়াল ইতিহাস দেখুন।</p></div></div>
+        <div class="step"><div class="step__num">01</div><div class="step__body"><h3>Git ট্যাকটিক্যাল প্যানেল খুলুন</h3><p>উপরের মেনু বা বাম ড্রয়ারে Git আইকনে ট্যাপ করুন। উপরের ডানদিকে ক্লোজ বাটনের পাশের &#x27;?&#x27; আইকনে ট্যাপ করে যেকোনো সময় এই গাইডে ফিরতে পারবেন।</p></div></div>
+        <div class="step"><div class="step__num">02</div><div class="step__body"><h3>রিপোজিটরি ক্লোন বা শুরু করুন</h3><p>&#x27;Git Clone&#x27; ট্যাপ করে HTTPS URL (যেমন https://github.com/user/repo.git) পেস্ট করুন, ফোল্ডার বেছে নিন এবং প্রাইভেট হলে PAT দিন। নতুন প্রজেক্টের জন্য &#x27;Init Git&#x27; ট্যাপ করুন।</p></div></div>
+        <div class="step"><div class="step__num">03</div><div class="step__body"><h3>কোড এডিট ও স্ট্যাটাস দেখুন</h3><p>এডিটরে স্বাভাবিক নিয়মে কোড বদলান; Git প্যানেল তাৎক্ষণিক পরিবর্তিত ফাইল ও রিমোট পার্থক্য দেখায়।</p></div></div>
+        <div class="step"><div class="step__num">04</div><div class="step__body"><h3>লেখক তথ্য দিয়ে Commit করুন</h3><p>আপনার Git নাম ও ইমেইল দিন (স্বয়ংক্রিয়ভাবে সেভ হয়), পরিষ্কার বার্তা লিখে Commit ট্যাপ করুন।</p></div></div>
+        <div class="step"><div class="step__num">05</div><div class="step__body"><h3>আগে Pull, তারপর Push</h3><p>শেয়ার্ড বা PC+মোবাইল রিপোতে প্রথমে Pull করে রিমোট আপডেট মার্জ করুন, তারপর Push করুন।</p></div></div>
+        <div class="step"><div class="step__num">06</div><div class="step__body"><h3>ব্রাঞ্চ ও কমিট হিস্ট্রি</h3><p>নতুন পরীক্ষার জন্য আলাদা ব্রাঞ্চ তৈরি করুন এবং টাইম মেশিন থেকে পুরোনো কমিট তুলনা করুন।</p></div></div>
       </div>
 
       <div class="callout callout--rose">
-        <div class="callout__title">গুরুত্বপূর্ণ: GitHub Push-এ Personal Access Token (PAT) দরকার</div>
-        <p>সাধারণ পাসওয়ার্ডে GitHub Git HTTPS কাজ করে না। GitHub Settings → Developer settings → Personal access tokens থেকে &#x27;repo&#x27; অনুমতিসহ Token বানিয়ে পাসওয়ার্ডের ঘরে দিন।</p>
+        <div class="callout__title">জরুরি: GitHub সাধারণ পাসওয়ার্ডের বদলে Personal Access Token (PAT) চায়</div>
+        <p>HTTPS Git-এর জন্য GitHub সাধারণ পাসওয়ার্ড বন্ধ করেছে। github.com → Settings → Developer settings → Personal access tokens-এ গিয়ে &#x27;repo&#x27; (Contents Read &amp; Write) অনুমতিসহ টোকেন তৈরি করুন এবং ghp_... বা github_pat_... কোডটি SuperCode-এর Password/Token ঘরে পেস্ট করুন।</p>
       </div>
+
+      <h3 class="subhead">সাধারণ Git ত্রুটি ও ১০ সেকেন্ডে সমাধান</h3>
+      <div class="table-wrap"><table><thead><tr><th>ত্রুটি বার্তা</th><th>সাধারণ কারণ</th><th>তাৎক্ষণিক সমাধান</th></tr></thead><tbody><tr><td><strong>401 / 403 প্রমাণীকরণ ব্যর্থ</strong></td><td>সাধারণ পাসওয়ার্ড ব্যবহার, মেয়াদোত্তীর্ণ টোকেন বা &#x27;repo&#x27; অনুমতি না থাকা।</td><td>&#x27;repo&#x27; রাইট অনুমতিসহ নতুন PAT তৈরি করে Token ঘরে পেস্ট করুন।</td></tr><tr><td><strong>Non-fast-forward / Push প্রত্যাখ্যাত</strong></td><td>রিমোট ব্রাঞ্চে আপনার ফোনের চেয়ে নতুন কমিট রয়েছে।</td><td>প্রথমে Pull করে আপডেট মার্জ করুন, এরপর আবার Push দিন।</td></tr><tr><td><strong>মার্জ কনফ্লিক্ট (&lt;&lt;&lt;&lt;&lt;&lt;&lt;)</strong></td><td>একই লাইন লোকাল ও রিমোট উভয় জায়গায় বদলানো হয়েছে।</td><td>ফাইল খুলুন, সঠিক কোড রাখুন, &lt;&lt;&lt;&lt;&lt;&lt;&lt; / ======= / &gt;&gt;&gt;&gt;&gt;&gt;&gt; মুছে Commit ও Push করুন।</td></tr><tr><td><strong>Detached HEAD / Git রিপো নয়</strong></td><td>পুরোনো কমিট সরাসরি খোলা বা .git রুটের বাইরের ফোল্ডার।</td><td>উপরের রিপো সুইচার থেকে সঠিক রুট বেছে নিন অথবা main ব্রাঞ্চে ফিরে যান।</td></tr></tbody></table></div>
     </section>
 
     <!-- CHAPTER 5: REMOTE FTP / SFTP / FTPS -->
     <section class="chapter" id="ftp-sftp">
       <div class="chapter__head">
         <div class="chapter__tag">05 · FTP / SFTP / FTPS</div>
-        <h2>৫. রিমোট সার্ভার: FTP / SFTP / FTPS</h2>
-        <p class="chapter__lead">VPS বা ওয়েব হোস্টিংয়ে যুক্ত হোন, লাইভ এডিট করুন এবং Save-এ অটো-আপলোড করুন।</p>
+        <h2>৫. রিমোট সার্ভার: FTP / FTPS / SFTP (লাইভ ক্লাউড এডিটিং)</h2>
+        <p class="chapter__lead">অ্যান্ড্রয়েড থেকে সরাসরি Linux VPS, ক্লাউড সার্ভার, cPanel/Plesk হোস্টিং বা লোকাল NAS-এ যুক্ত হোন: ফোল্ডার ব্রাউজ করুন, ট্যাবে কোড এডিট করুন এবং প্রতিটি Save-এ অটো-আপলোড পান।</p>
       </div>
 
-      <div class="table-wrap"><table><thead><tr><th>প্রোটোকল</th><th>পোর্ট</th><th>নিরাপত্তা</th><th>কখন ব্যবহার করবেন</th></tr></thead><tbody><tr><td><strong>SFTP (সেরা)</strong></td><td>22</td><td>পূর্ণ SSH এনক্রিপশন (পাসওয়ার্ড বা প্রাইভেট কী)</td><td>Linux VPS, AWS, DigitalOcean, Ubuntu</td></tr><tr><td><strong>FTPS</strong></td><td>21 / 990</td><td>TLS/SSL এনক্রিপ্টেড FTP</td><td>cPanel / Plesk শেয়ার্ড হোস্টিং</td></tr><tr><td><strong>FTP</strong></td><td>21</td><td>এনক্রিপশনহীন (শুধু LAN)</td><td>লোকাল NAS বা পুরনো অভ্যন্তরীণ সার্ভার</td></tr></tbody></table></div>
+      <h3 class="subhead">সঠিক প্রোটোকল বেছে নিন (পোর্ট ও এনক্রিপশন)</h3>
+      <div class="table-wrap"><table><thead><tr><th>প্রোটোকল</th><th>ডিফল্ট পোর্ট</th><th>নিরাপত্তা ও লগইন</th><th>সবচেয়ে উপযুক্ত</th></tr></thead><tbody><tr><td><strong>SFTP (প্রস্তাবিত)</strong></td><td>22</td><td>সম্পূর্ণ SSH-2 এনক্রিপশন · পাসওয়ার্ড বা SSH প্রাইভেট কী (Ed25519 / RSA)</td><td>Linux VPS, Ubuntu/Debian, AWS, DigitalOcean, ক্লাউড সার্ভার</td></tr><tr><td><strong>FTPS (Explicit TLS)</strong></td><td>21</td><td>পোর্ট ২১-এ যুক্ত হয়ে AUTH TLS দিয়ে এনক্রিপ্ট হয়</td><td>আধুনিক cPanel, Plesk ও DirectAdmin ওয়েব হোস্টিং</td></tr><tr><td><strong>FTPS (Implicit TLS)</strong></td><td>990</td><td>প্রথম বাইট থেকেই বাধ্যতামূলক TLS হ্যান্ডশেক</td><td>কঠোর পোর্ট ৯৯০ এন্টারপ্রাইজ FTP গেটওয়ে</td></tr><tr><td><strong>FTP (ক্লাসিক)</strong></td><td>21</td><td>এনক্রিপশনবিহীন (শুধুমাত্র বিশ্বস্ত লোকাল LAN-এর জন্য)</td><td>রাউটার USB স্টোরেজ বা লোকাল NAS</td></tr></tbody></table></div>
 
+      <h3 class="subhead">৫ ধাপে সংযোগ ও লাইভ সিঙ্ক</h3>
       <div class="steps">
-        <div class="step"><div class="step__num">01</div><div class="step__body"><h3>সার্ভার যোগ করুন</h3><p>বাম File Explorer → রিমোট সার্ভার আইকন → &#x27;+ Add Server&#x27; ট্যাপ করুন।</p></div></div>
-        <div class="step"><div class="step__num">02</div><div class="step__body"><h3>তথ্য পূরণ করুন</h3><p>SFTP (পোর্ট 22) বা FTPS/FTP বেছে Host/IP, ইউজার, পাসওয়ার্ড (বা SSH কী) ও রুট ফোল্ডার দিন।</p></div></div>
-        <div class="step"><div class="step__num">03</div><div class="step__body"><h3>সংযুক্ত হয়ে ব্রাউজ করুন</h3><p>Save করে সার্ভারে ট্যাপ করলেই রিমোট ফোল্ডার ট্রি খুলবে।</p></div></div>
-        <div class="step"><div class="step__num">04</div><div class="step__body"><h3>এডিট ও অটো-সিঙ্ক</h3><p>যেকোনো ফাইল খুলে Save দিন — পরিবর্তন সাথে সাথে আপলোড হবে, HTML/PHP লাইভ প্রিভিউ হবে!</p></div></div>
+        <div class="step"><div class="step__num">01</div><div class="step__body"><h3>রিমোট সার্ভার প্যানেল খুলুন</h3><p>বাম ফাইল এক্সপ্লোরার খুলুন → ক্লাউড/সার্ভার আইকন → &#x27;+ সার্ভার যোগ করুন&#x27;। নিচের বাম দিকের &#x27;?&#x27; বাটন যেকোনো সময় এই গাইড খুলে দেয়।</p></div></div>
+        <div class="step"><div class="step__num">02</div><div class="step__body"><h3>প্রোটোকল, হোস্ট ও পোর্ট দিন</h3><p>SFTP (প্রস্তাবিত), FTPS Explicit, FTPS Implicit (990) বা FTP বেছে নিন — পোর্ট নিজেই পূরণ হবে। &#x27;http://&#x27; ছাড়া IP/ডোমেইন এবং ইউজারনেম লিখুন।</p></div></div>
+        <div class="step"><div class="step__num">03</div><div class="step__body"><h3>পাসওয়ার্ড বা SSH প্রাইভেট কী</h3><p>পাসওয়ার্ড দিন অথবা &#x27;SSH প্রাইভেট কী&#x27;-তে গিয়ে ফোনের id_ed25519, id_rsa বা .pem ফাইল বেছে নিন (পাসফ্রেজ থাকলে তাও দিন)।</p></div></div>
+        <div class="step"><div class="step__num">04</div><div class="step__body"><h3>সংযোগ পরীক্ষা ও ফিঙ্গারপ্রিন্ট অনুমোদন</h3><p>লাইভ ডায়াগনস্টিক লগ দেখতে &#x27;Test Connection&#x27; ট্যাপ করুন। প্রথম SFTP সংযোগে সার্ভারের SSH ফিঙ্গারপ্রিন্ট (TOFU) যাচাই করে বিশ্বাস করুন।</p></div></div>
+        <div class="step"><div class="step__num">05</div><div class="step__body"><h3>এডিট ও সেভ করলেই অটো-আপলোড</h3><p>সংরক্ষিত সার্ভারে ট্যাপ করে ডিরেক্টরি ট্রি মাউন্ট করুন। যেকোনো .html, .php, .js, .py বা কনফিগ ফাইল সেভ করলেই তাৎক্ষণিক সার্ভারে আপলোড হয়ে যায়!</p></div></div>
       </div>
+
+      <div class="callout callout--sky">
+        <div class="callout__title">সুরক্ষা বর্ম: হার্ডওয়্যার AES-256-GCM ভল্ট ও TOFU ফিঙ্গারপ্রিন্ট গার্ড</div>
+        <p>সমস্ত পাসওয়ার্ড, SSH পাসফ্রেজ ও ড্রাফট Android Keystore AES-256-GCM দিয়ে ফোনেই এনক্রিপ্ট থাকে এবং কখনো বাইরে যায় না। SFTP TOFU সার্ভারের ফিঙ্গারপ্রিন্ট মনে রাখে ও অপ্রত্যাশিত কী বদলালে তাৎক্ষণিক সতর্ক করে।</p>
+      </div>
+
+      <h3 class="subhead">সাধারণ FTP / SFTP ত্রুটি ও দ্রুত সমাধান</h3>
+      <div class="table-wrap"><table><thead><tr><th>ত্রুটি / লক্ষণ</th><th>সম্ভাব্য কারণ</th><th>তাৎক্ষণিক সমাধান</th></tr></thead><tbody><tr><td><strong>সংযোগ টাইমআউট</strong></td><td>ফায়ারওয়াল পোর্ট ২২/২১ ব্লক করছে বা Host-এ ভুল।</td><td>ক্লাউড ফায়ারওয়ালে TCP 22 (SFTP) বা 21/990 (FTPS) খুলুন এবং Host থেকে স্পেস/&#x27;http://&#x27; মুছুন।</td></tr><tr><td><strong>সংযোগ প্রত্যাখ্যাত</strong></td><td>SSH/FTP সার্ভিস বন্ধ আছে বা কাস্টম পোর্ট চলছে।</td><td>সার্ভারে sshd/vsftpd চালু আছে কিনা দেখুন এবং সঠিক কাস্টম পোর্ট দিন।</td></tr><tr><td><strong>লগইন ব্যর্থ / কী প্রত্যাখ্যাত</strong></td><td>ভুল তথ্য, অসমর্থিত PuTTY .ppk বা SSH সীমাবদ্ধ।</td><td>ইউজারনেম (root/ubuntu) যাচাই করুন, OpenSSH/PEM কী (.ppk নয়) ব্যবহার করুন এবং /etc/ssh/sshd_config দেখুন।</td></tr><tr><td><strong>হোস্ট কী পরিবর্তিত (TOFU)</strong></td><td>VPS OS পুনঃইনস্টল হয়েছে বা নেটওয়ার্ক ঝুঁকি।</td><td>নিজে VPS পুনঃইনস্টল করে থাকলে ক্লাউড কনসোলে নতুন ফিঙ্গারপ্রিন্ট মিলিয়ে আপডেট করুন; নাহলে সংযোগ বন্ধ করুন।</td></tr></tbody></table></div>
     </section>
 
     <!-- CHAPTER 6: STORAGE SLIMMING MANAGER -->

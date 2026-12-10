@@ -689,40 +689,59 @@ details.faq p { margin-top: 10px; font-size: 0.90rem; color: var(--fg-2); line-h
     <section class="chapter" id="git-workflow">
       <div class="chapter__head">
         <div class="chapter__tag">04 · VISUAL GIT CLIENT</div>
-        <h2>4. Client Git Visuel Intégré</h2>
-        <p class="chapter__lead">Gérez vos dépôts GitHub, GitLab ou Bitbucket sans mémoriser de commandes terminal.</p>
+        <h2>4. Contrôle de Version Git Visuel (Guide Complet Débutant à Pro)</h2>
+        <p class="chapter__lead">Gérez vos dépôts GitHub, GitLab, Gitee ou Bitbucket depuis le Panneau Tactique Git de SuperCode sans mémoriser de commandes : clone, diff, commit, pull, push, branches et historique visuel.</p>
       </div>
 
+      <h3 class="subhead">Fonctions clés du Panneau Tactique Git</h3>
+      <div class="table-wrap"><table><thead><tr><th>Contrôle / Carte</th><th>Rôle</th><th>Quand l&#x27;utiliser</th></tr></thead><tbody><tr><td><strong>Sélecteur de Dépôt (Haut)</strong></td><td>Affiche le dépôt et la branche actifs ; touchez pour basculer entre dépôts locaux ou initialiser Git.</td><td>Pour jongler entre plusieurs projets ou ouvrir un dépôt existant</td></tr><tr><td><strong>Cloner (Git Clone)</strong></td><td>Collez une URL HTTPS .git : dossier détecté automatiquement et suivi JGit en direct.</td><td>Pour récupérer un projet depuis GitHub, GitLab ou Bitbucket</td></tr><tr><td><strong>Statut &amp; Aperçu Diff</strong></td><td>Affiche les fichiers Modifiés (M), Ajoutés (A), Supprimés (D) et Non suivis (?) avant validation.</td><td>Juste avant un commit pour vérifier vos modifications</td></tr><tr><td><strong>Commit &amp; Identité d&#x27;Auteur</strong></td><td>Enregistre votre nom/e-mail Git et crée un instantané local sûr avec un message clair.</td><td>Après chaque petite fonctionnalité ou correction</td></tr><tr><td><strong>Synchroniser Pull / Push</strong></td><td>Récupère et fusionne les mises à jour distantes (Pull) ou publie vos commits (Push).</td><td>Pull avant de coder ; Push après votre commit</td></tr><tr><td><strong>Branches &amp; Historique</strong></td><td>Créez/changez de branche sans casser main, explorez l&#x27;historique et sortez d&#x27;un Detached HEAD.</td><td>Pour tester une refonte ou consulter une ancienne version</td></tr></tbody></table></div>
+
+      <h3 class="subhead">Flux Git Visuel en 6 Étapes</h3>
       <div class="steps">
-        <div class="step"><div class="step__num">01</div><div class="step__body"><h3>Cloner un dépôt</h3><p>Menu Git → « Cloner un dépôt », collez l&#x27;URL HTTPS et choisissez le dossier local.</p></div></div>
-        <div class="step"><div class="step__num">02</div><div class="step__body"><h3>Vérifier les modifications</h3><p>Ouvrez Git pour voir clairement les fichiers modifiés, ajoutés ou non suivis.</p></div></div>
-        <div class="step"><div class="step__num">03</div><div class="step__body"><h3>Créer un Commit</h3><p>Saisissez un message clair et touchez Commit pour sauvegarder un instantané local.</p></div></div>
-        <div class="step"><div class="step__num">04</div><div class="step__body"><h3>Pull &amp; Push</h3><p>Faites Pull avant de coder et Push après commit pour publier sur le dépôt distant.</p></div></div>
-        <div class="step"><div class="step__num">05</div><div class="step__body"><h3>Branches &amp; Historique</h3><p>Basculez entre branches et explorez vos commits via Time Machine.</p></div></div>
+        <div class="step"><div class="step__num">01</div><div class="step__body"><h3>Ouvrir le Panneau Tactique Git</h3><p>Touchez l&#x27;icône de branche Git dans le menu supérieur ou le tiroir gauche. Le bouton &#x27;?&#x27; à côté du bouton de fermeture ouvre ce guide à tout moment.</p></div></div>
+        <div class="step"><div class="step__num">02</div><div class="step__body"><h3>Cloner ou Initialiser un Dépôt</h3><p>Touchez &#x27;Cloner&#x27;, collez l&#x27;URL HTTPS (ex. https://github.com/user/repo.git), choisissez le dossier et saisissez votre jeton (PAT) si le dépôt est privé. Pour un nouveau projet local, touchez &#x27;Initialiser Git&#x27;.</p></div></div>
+        <div class="step"><div class="step__num">03</div><div class="step__body"><h3>Modifier et Vérifier le Statut</h3><p>Modifiez vos fichiers normalement. Le panneau Git indique en direct les fichiers modifiés, non suivis et les commits en avance/retard.</p></div></div>
+        <div class="step"><div class="step__num">04</div><div class="step__body"><h3>Définir l&#x27;Auteur et Faire un Commit</h3><p>Indiquez votre nom et e-mail Git (mémorisés automatiquement), rédigez un message clair et touchez Commit.</p></div></div>
+        <div class="step"><div class="step__num">05</div><div class="step__body"><h3>Pull d&#x27;abord, puis Push</h3><p>Avant de pousser sur un dépôt partagé, touchez Pull pour intégrer les changements distants, puis Push pour publier vos commits.</p></div></div>
+        <div class="step"><div class="step__num">06</div><div class="step__body"><h3>Branches &amp; Machine à Remonter le Temps</h3><p>Créez une branche dédiée pour vos essais et consultez l&#x27;historique visuel pour comparer vos versions.</p></div></div>
       </div>
 
       <div class="callout callout--rose">
-        <div class="callout__title">Important : GitHub exige un Personal Access Token (PAT)</div>
-        <p>GitHub n&#x27;accepte plus les mots de passe classiques en Git HTTPS. Créez un Personal Access Token (Settings → Developer settings → Personal access tokens, portée &#x27;repo&#x27;) et collez-le dans Mot de passe.</p>
+        <div class="callout__title">Important : GitHub impose un Personal Access Token (PAT)</div>
+        <p>GitHub n&#x27;accepte plus les mots de passe de compte classiques pour Git en HTTPS. Allez sur github.com → Settings → Developer settings → Personal access tokens → créez un jeton avec la portée &#x27;repo&#x27; (Contents lecture/écriture), copiez la chaîne ghp_... ou github_pat_... et collez-la dans le champ Mot de passe/Jeton de SuperCode.</p>
       </div>
+
+      <h3 class="subhead">Erreurs Git Fréquentes &amp; Correctifs Rapides</h3>
+      <div class="table-wrap"><table><thead><tr><th>Erreur</th><th>Cause Fréquente</th><th>Solution Immédiate</th></tr></thead><tbody><tr><td><strong>401 / 403 Échec d&#x27;Authentification</strong></td><td>Mot de passe classique utilisé, jeton expiré ou portée &#x27;repo&#x27; manquante.</td><td>Générez un nouveau PAT avec droits &#x27;repo&#x27; en lecture/écriture et collez-le dans le champ Jeton.</td></tr><tr><td><strong>Non-fast-forward / Push Rejeté</strong></td><td>La branche distante contient des commits plus récents absents de votre téléphone.</td><td>Faites d&#x27;abord un Pull pour fusionner les changements distants, puis relancez Push.</td></tr><tr><td><strong>Conflit de Fusion (&lt;&lt;&lt;&lt;&lt;&lt;&lt;)</strong></td><td>Les mêmes lignes ont été modifiées localement et sur le serveur.</td><td>Ouvrez le fichier, gardez le bon code, supprimez les marqueurs &lt;&lt;&lt;&lt;&lt;&lt;&lt; / ======= / &gt;&gt;&gt;&gt;&gt;&gt;&gt;, puis Commit et Push.</td></tr><tr><td><strong>Detached HEAD / Hors Dépôt Git</strong></td><td>Checkout sur un ancien commit ou dossier hors racine .git.</td><td>Utilisez le sélecteur de dépôt en haut pour choisir la racine ou revenez sur la branche main.</td></tr></tbody></table></div>
     </section>
 
     <!-- CHAPTER 5: REMOTE FTP / SFTP / FTPS -->
     <section class="chapter" id="ftp-sftp">
       <div class="chapter__head">
         <div class="chapter__tag">05 · FTP / SFTP / FTPS</div>
-        <h2>5. Serveurs Distants : FTP / SFTP / FTPS</h2>
-        <p class="chapter__lead">Connectez votre VPS ou hébergement Web, parcourez vos dossiers et synchronisez chaque sauvegarde en temps réel.</p>
+        <h2>5. Serveurs Distants : FTP / FTPS / SFTP (Édition Cloud en Direct)</h2>
+        <p class="chapter__lead">Connectez Android directement à votre VPS Linux, serveur cloud, hébergement cPanel/Plesk ou NAS local : parcourez les dossiers, éditez par onglets et téléversez automatiquement à chaque enregistrement.</p>
       </div>
 
-      <div class="table-wrap"><table><thead><tr><th>Protocole</th><th>Port</th><th>Sécurité</th><th>Usage recommandé</th></tr></thead><tbody><tr><td><strong>SFTP (Recommandé)</strong></td><td>22</td><td>Chiffrement SSH complet (Mot de passe ou clé privée)</td><td>VPS Linux, AWS, OVH, DigitalOcean, Ubuntu</td></tr><tr><td><strong>FTPS</strong></td><td>21 / 990</td><td>FTP chiffré TLS/SSL</td><td>Hébergements mutualisés cPanel / Plesk avec TLS</td></tr><tr><td><strong>FTP</strong></td><td>21</td><td>En clair (réseau local uniquement)</td><td>NAS local ou anciens serveurs internes</td></tr></tbody></table></div>
+      <h3 class="subhead">Quel Protocole Choisir ? (Ports &amp; Chiffrement)</h3>
+      <div class="table-wrap"><table><thead><tr><th>Protocole</th><th>Port</th><th>Sécurité &amp; Authentification</th><th>Usage Idéal</th></tr></thead><tbody><tr><td><strong>SFTP (Recommandé)</strong></td><td>22</td><td>Chiffrement SSH-2 complet · Mot de passe ou Clé Privée SSH (Ed25519 / RSA)</td><td>VPS Linux, Ubuntu/Debian, AWS, DigitalOcean, OVHcloud, Scaleway</td></tr><tr><td><strong>FTPS (TLS Explicite)</strong></td><td>21</td><td>Connexion sur le port 21 puis passage en TLS via AUTH TLS</td><td>Hébergements mutualisés modernes (cPanel, Plesk, DirectAdmin)</td></tr><tr><td><strong>FTPS (TLS Implicite)</strong></td><td>990</td><td>Chiffrement TLS immédiat dès le premier octet</td><td>Passerelles FTP d&#x27;entreprise strictes sur le port 990</td></tr><tr><td><strong>FTP (Classique)</strong></td><td>21</td><td>Non chiffré (réseau local de confiance uniquement)</td><td>Disque USB de box/routeur, NAS local ou matériel interne ancien</td></tr></tbody></table></div>
 
+      <h3 class="subhead">Connexion &amp; Synchronisation en Direct en 5 Étapes</h3>
       <div class="steps">
-        <div class="step"><div class="step__num">01</div><div class="step__body"><h3>Ajouter un serveur</h3><p>Ouvrez l&#x27;Explorateur à gauche → icône Serveur Distant → « + Ajouter un serveur ».</p></div></div>
-        <div class="step"><div class="step__num">02</div><div class="step__body"><h3>Saisir les identifiants</h3><p>Choisissez SFTP (port 22) ou FTPS/FTP, indiquez Hôte/IP, utilisateur, mot de passe (ou clé SSH) et dossier racine.</p></div></div>
-        <div class="step"><div class="step__num">03</div><div class="step__body"><h3>Se connecter</h3><p>Enregistrez puis touchez le serveur pour parcourir l&#x27;arborescence distante.</p></div></div>
-        <div class="step"><div class="step__num">04</div><div class="step__body"><h3>Éditer et synchroniser</h3><p>Ouvrez un fichier distant et enregistrez : il est renvoyé instantanément, avec aperçu Web en direct pour HTML/PHP.</p></div></div>
+        <div class="step"><div class="step__num">01</div><div class="step__body"><h3>Ouvrir le Panneau Serveurs Distants</h3><p>Ouvrez l&#x27;explorateur à gauche → touchez l&#x27;icône Cloud / Serveur Distant → &#x27;+ Ajouter un serveur&#x27;. Le bouton &#x27;?&#x27; en bas à gauche renvoie à tout moment vers ce guide.</p></div></div>
+        <div class="step"><div class="step__num">02</div><div class="step__body"><h3>Choisir Protocole, Hôte et Port</h3><p>Sélectionnez SFTP (recommandé), FTPS Explicite, FTPS Implicite (990) ou FTP : le port s&#x27;ajuste automatiquement. Saisissez l&#x27;IP ou le domaine sans &#x27;http://&#x27; et votre nom d&#x27;utilisateur.</p></div></div>
+        <div class="step"><div class="step__num">03</div><div class="step__body"><h3>Mot de Passe ou Clé Privée SSH</h3><p>Entrez votre mot de passe ou basculez sur &#x27;Clé Privée SSH&#x27; pour sélectionner votre fichier local id_ed25519, id_rsa ou .pem (et sa phrase secrète si protégée).</p></div></div>
+        <div class="step"><div class="step__num">04</div><div class="step__body"><h3>Tester &amp; Valider l&#x27;Empreinte Hôte</h3><p>Touchez &#x27;Tester la connexion&#x27; pour suivre le journal de diagnostic en direct. À la première connexion SFTP, vérifiez et approuvez l&#x27;empreinte SSH (TOFU).</p></div></div>
+        <div class="step"><div class="step__num">05</div><div class="step__body"><h3>Éditer &amp; Téléverser Automatiquement</h3><p>Touchez le serveur enregistré pour monter son arborescence. Ouvrez tout fichier .html, .php, .js, .py ou conf : chaque enregistrement est immédiatement synchronisé, avec aperçu web en direct !</p></div></div>
       </div>
+
+      <div class="callout callout--sky">
+        <div class="callout__title">Bouclier de Sécurité : Coffre AES-256-GCM &amp; Garde TOFU</div>
+        <p>Vos mots de passe, phrases secrètes SSH et brouillons sont chiffrés localement par Android Keystore AES-256-GCM et ne quittent jamais votre appareil. En SFTP, TOFU mémorise l&#x27;empreinte du serveur et vous alerte immédiatement en cas de changement suspect.</p>
+      </div>
+
+      <h3 class="subhead">Erreurs FTP / SFTP Courantes &amp; Solutions</h3>
+      <div class="table-wrap"><table><thead><tr><th>Erreur / Symptôme</th><th>Cause Probable</th><th>Correctif Immédiat</th></tr></thead><tbody><tr><td><strong>Délai Dépassé (Timeout)</strong></td><td>Pare-feu serveur bloquant le port 22/21 ou erreur dans l&#x27;hôte.</td><td>Autorisez TCP 22 (SFTP) ou 21/990 (FTPS) dans votre pare-feu cloud et retirez &#x27;http://&#x27; ou les espaces.</td></tr><tr><td><strong>Connexion Refusée</strong></td><td>Service SSH/FTP arrêté ou port personnalisé différent.</td><td>Vérifiez que sshd/vsftpd tourne et indiquez le numéro de port exact de votre hébergeur.</td></tr><tr><td><strong>Échec d&#x27;Auth / Clé Refusée</strong></td><td>Identifiants incorrects, fichier PuTTY .ppk non pris en charge ou SSH restreint.</td><td>Vérifiez l&#x27;utilisateur (root/ubuntu), utilisez une clé OpenSSH/PEM (pas .ppk) et contrôlez /etc/ssh/sshd_config.</td></tr><tr><td><strong>Clé d&#x27;Hôte Modifiée (TOFU)</strong></td><td>Réinstallation du système VPS ou risque d&#x27;interception réseau.</td><td>Si vous venez de réinstaller votre VPS, vérifiez la nouvelle empreinte sur votre console cloud avant d&#x27;approuver ; sinon coupez la connexion.</td></tr></tbody></table></div>
     </section>
 
     <!-- CHAPTER 6: STORAGE SLIMMING MANAGER -->
