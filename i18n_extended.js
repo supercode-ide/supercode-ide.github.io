@@ -5,7 +5,7 @@
   var COMMON_UI = (window.__SUPERCODE_I18N_DICT__ && window.__SUPERCODE_I18N_DICT__.COMMON_UI) || {};
   var SC_GAL_I18N = (window.__SUPERCODE_I18N_DICT__ && window.__SUPERCODE_I18N_DICT__.SC_GAL_I18N) || {};
   var LANG_BADGES = {"en":"EN","zh":"\u7b80\u4e2d","zh-tw":"\u7e41\u4e2d","es":"ES","pt":"PT","ja":"\u65e5\u672c\u8a9e","ko":"\ud55c\uad6d\uc5b4","de":"DE","fr":"FR","ru":"RU","hi":"HI","id":"ID","it":"IT","vi":"VI","th":"\u0e44\u0e17\u0e22","tr":"TR","ar":"AR","pl":"PL","nl":"NL","sv":"SV","nb":"NB","da":"DA","fi":"FI","cs":"CS","uk":"UK","ro":"RO","hu":"HU","el":"EL","he":"HE","ms":"MS","tl":"FIL","bn":"BN"};
-  var PLAY_HL_MAP = {"en":"en-US","zh":"zh-CN","zh-tw":"zh-TW","es":"es-419","pt":"pt-BR","ja":"ja-JP","ko":"ko-KR","de":"de-DE","fr":"fr-FR","ru":"ru-RU","hi":"hi-IN","id":"id","it":"it-IT","vi":"vi","th":"th","tr":"tr-TR","ar":"ar","pl":"pl-PL","nl":"nl-NL","sv":"sv-SE","nb":"no-NO","da":"da-DK","fi":"fi-FI","cs":"cs-CZ","uk":"uk","ro":"ro","hu":"hu-HU","el":"el-GR","he":"iw-IL","ms":"ms","tl":"fil","bn":"bn-BD"};
+  var PLAY_HL_MAP = {"en":"en","zh":"zh_CN","zh-tw":"zh_TW","es":"es_419","pt":"pt_BR","ja":"ja","ko":"ko","de":"de","fr":"fr","ru":"ru","hi":"hi","id":"id","it":"it","vi":"vi","th":"th","tr":"tr","ar":"ar","pl":"pl","nl":"nl","sv":"sv","nb":"no","da":"da","fi":"fi","cs":"cs","uk":"uk","ro":"ro","hu":"hu","el":"el","he":"he","ms":"ms","tl":"fil","bn":"bn"};
   var RTL_LANGS = { ar: true, he: true };
   var SUPPORTED_LANGS = ["en", "zh", "zh-tw", "es", "pt", "ja", "ko", "de", "fr", "ru", "hi", "id", "it", "vi", "th", "tr", "ar", "pl", "nl", "sv", "nb", "da", "fi", "cs", "uk", "ro", "hu", "el", "he", "ms", "tl", "bn"];
   var PAGE_KEY_MAP = {"index.html":"index","code-editor.html":"code_editor","large-file-editor.html":"large_file","python-ide.html":"python_ide","c-compiler.html":"c_compiler","cpp-ide.html":"cpp_ide","java-ide.html":"java_ide","javascript-ide.html":"js_ide","lua-ide.html":"lua_ide","shell-ide.html":"shell_ide","web-ide.html":"web_ide","sql-ide.html":"sql_ide","git-client.html":"git_client","sftp-client.html":"sftp_client","python-pip-manager.html":"py_pip_manager","python-offline-libraries.html":"py_libraries","python-data-science.html":"py_data_science","python-machine-learning.html":"py_machine_learning","python-web-scraping-automation.html":"py_automation","python-projects-workspace.html":"py_workspace","learn-python-android.html":"py_learn","c-pointers-memory-coursework.html":"c_pointers_lab","c-multifile-header-projects.html":"c_multifile","c-scanf-file-io-console.html":"c_scanf_io","c-posix-systems-programming.html":"c_posix_sys","c-algorithms-data-structures-android.html":"c_dsa_lab","cpp-competitive-programming-stl.html":"cpp_comp_stl","cpp-oop-smart-pointers-modern.html":"cpp_modern_20","cpp-multifile-hpp-builder.html":"cpp_multifile","learn-cpp-offline-android.html":"cpp_learn","cpp-debugging-cmake-git-workflow.html":"cpp_debug_git","java-17-records-oop-android.html":"jv_records_17","java-multiclass-packages-ide.html":"jv_multiclass","java-jdbc-sqlite-file-io.html":"jv_jdbc_sqlite","learn-java-dsa-android.html":"jv_learn_apcs","java-25-project-templates-android.html":"jv_templates_25","javascript-node-core-modules-offline.html":"js_node_core","javascript-es2024-async-console.html":"js_es2024_async","javascript-web-crypto-security.html":"js_crypto_sec","learn-javascript-dsa-android.html":"js_learn_dsa","javascript-json-regex-formatter-android.html":"js_json_regex","php-server-pdo-sqlite-android.html":"web_php_pdo","html-css-js-responsive-preview.html":"web_html_preview","mobile-web-devtools-wasm-studio.html":"web_devtools_wasm","fullstack-web-sftp-deploy-android.html":"web_sftp_deploy","web-canvas-media-export-pwa-android.html":"web_media_pwa","sqlite-db-viewer-editor-android.html":"sql_db_viewer","sql-window-functions-fts5-json.html":"sql_analytics","mysql-postgresql-syntax-android.html":"sql_mysql_compat","sql-python-php-java-lua-integration.html":"sql_polyglot_db","sql-crypto-regex-udf-scripts-android.html":"sql_udf_scripts","lua-game-scripting-metatables-oop.html":"lua_game_oop","lua-builtin-modules-cjson-sqlite.html":"lua_ext_mods","lua-54-bitwise-close-multifile.html":"lua_54_modern","learn-lua-offline-android.html":"lua_learn","lua-android-crypto-regex-http-automation.html":"lua_automation","run-sh-shell-scripts-android-noroot.html":"sh_noroot_runner","shell-awk-sed-grep-log-pipelines.html":"sh_awk_sed_grep","kotlin-coding-app-compiler-android.html":"sh_kotlin_ide","linux-devops-shell-sftp-git-android.html":"sh_devops_sftp","kotlin-coroutines-collections-dsa-android.html":"sh_kotlin_dsa"};
@@ -22,21 +22,59 @@
     if (!raw || typeof raw !== 'string') { return ''; }
     var lower = raw.toLowerCase().trim().replace(/_/g, '-');
     if (SUPPORTED_LANGS.indexOf(lower) !== -1) { return lower; }
-    if (lower.indexOf('zh-tw') === 0 || lower.indexOf('zh-hk') === 0 || lower.indexOf('zh-mo') === 0 || lower.indexOf('zh-hant') === 0) { return 'zh-tw'; }
-    if (lower.indexOf('zh') === 0) { return 'zh'; }
-    if (lower.indexOf('iw') === 0 || lower.indexOf('he') === 0) { return 'he'; }
-    if (lower.indexOf('no') === 0 || lower.indexOf('nb') === 0 || lower.indexOf('nn') === 0) { return 'nb'; }
-    if (lower.indexOf('fil') === 0 || lower.indexOf('tl') === 0) { return 'tl'; }
-    if (lower.indexOf('in') === 0 || lower.indexOf('id') === 0) { return 'id'; }
     var prefix = lower.split('-')[0];
+    if (prefix === 'zh') {
+      if (lower.indexOf('zh-tw') === 0 || lower.indexOf('zh-hk') === 0 || lower.indexOf('zh-mo') === 0 || lower.indexOf('zh-hant') === 0) { return 'zh-tw'; }
+      return 'zh';
+    }
+    if (prefix === 'iw' || prefix === 'he') { return 'he'; }
+    if (prefix === 'no' || prefix === 'nb' || prefix === 'nn') { return 'nb'; }
+    if (prefix === 'fil' || prefix === 'tl') { return 'tl'; }
+    if (prefix === 'in' || prefix === 'id') { return 'id'; }
     return SUPPORTED_LANGS.indexOf(prefix) !== -1 ? prefix : '';
+  }
+
+  function getSiteContext() {
+    var body = document.body;
+    var rootAttr = body ? body.getAttribute('data-site-root') : null;
+    var secAttr = body ? body.getAttribute('data-section') : null;
+    if (rootAttr !== null) {
+      return { siteRoot: rootAttr, section: secAttr || '' };
+    }
+    // Infer siteRoot from the script tag loading i18n_extended.js (works on domain root, subpath /ASO/web-supercode/, and file://)
+    var siteRoot = window.__SUPERCODE_STATIC_LANG__ ? '../' : '';
+    var scripts = document.getElementsByTagName('script');
+    for (var i = 0; i < scripts.length; i++) {
+      var s = scripts[i].getAttribute('src') || '';
+      var idx = s.indexOf('i18n_extended.js');
+      if (idx !== -1) {
+        siteRoot = s.slice(0, idx);
+        break;
+      }
+    }
+    var path = window.location.pathname || '/';
+    var section = '';
+    if (/\/guide(?:\/(?:index\.html)?)?$/i.test(path)) {
+      section = 'guide/';
+    } else if (/\/articles\/(?:[^\/]*)$/i.test(path)) {
+      section = 'articles/';
+    }
+    return { siteRoot: siteRoot, section: section };
   }
 
   function getCurrentPageInfo() {
     var bodyPage = document.body ? document.body.getAttribute('data-page') : '';
+    var ctx = getSiteContext();
     var path = window.location.pathname || '/';
     var segs = path.split('/').filter(Boolean);
     var last = segs.length ? segs[segs.length - 1] : 'index.html';
+    if (ctx.section === 'guide/' || last === 'guide') {
+      return { filename: 'index.html', pageKey: 'guide', section: 'guide/', siteRoot: ctx.siteRoot };
+    }
+    if (ctx.section === 'articles/') {
+      var artFile = (last === 'articles' || SUPPORTED_LANGS.indexOf(last) !== -1) ? 'index.html' : (last.indexOf('.html') === -1 ? last + '.html' : last);
+      return { filename: artFile, pageKey: bodyPage || 'articles', section: 'articles/', siteRoot: ctx.siteRoot };
+    }
     if (SUPPORTED_LANGS.indexOf(last) !== -1) {
       last = 'index.html';
     } else if (last.indexOf('.html') === -1) {
@@ -44,7 +82,9 @@
     }
     return {
       filename: last,
-      pageKey: bodyPage || PAGE_KEY_MAP[last] || 'index'
+      pageKey: bodyPage || PAGE_KEY_MAP[last] || 'index',
+      section: '',
+      siteRoot: ctx.siteRoot
     };
   }
 
@@ -152,8 +192,8 @@
     if (pendingDictLoads) { pendingDictLoads.push(cb); return; }
     pendingDictLoads = [cb];
     var s = document.createElement('script');
-    var pfx = window.__SUPERCODE_STATIC_LANG__ ? '../assets/' : 'assets/';
-    s.src = pfx + 'i18n-dict.js?v=15528';
+    var pfx = getSiteContext().siteRoot + 'assets/';
+    s.src = pfx + 'i18n-dict.js?v=15533';
     s.async = true;
     s.onload = s.onerror = function () {
       if (window.__SUPERCODE_I18N_DICT__) {
@@ -178,7 +218,7 @@
     }
     pendingLoads[lang] = [callback];
     var s = document.createElement('script');
-    var prefix = window.__SUPERCODE_STATIC_LANG__ ? '../i18n/' : 'i18n/';
+    var prefix = getSiteContext().siteRoot + 'i18n/';
     s.src = prefix + lang + '.js';
     s.async = true;
     s.onload = function () {
@@ -256,18 +296,20 @@
   }
 
   function buildStaticTargetPath(info, validLang) {
-    var inSubdir = Boolean(window.__SUPERCODE_STATIC_LANG__);
-    var cleanTargetFile = (info.filename === 'index.html') ? '' : info.filename;
+    var isFileProto = (window.location.protocol === 'file:');
+    var cleanTargetFile = (info.filename === 'index.html') ? (isFileProto ? 'index.html' : '') : info.filename;
     var hashPart = window.location.hash || '';
-    if (validLang === 'en') {
-      return (inSubdir ? ('../' + cleanTargetFile) : (cleanTargetFile || './')) + hashPart;
-    }
-    return (inSubdir ? ('../' + validLang + '/' + cleanTargetFile) : (validLang + '/' + cleanTargetFile)) + hashPart;
+    var rootPfx = (info.siteRoot !== undefined) ? info.siteRoot : (window.__SUPERCODE_STATIC_LANG__ ? '../' : '');
+    var sec = info.section || '';
+    var langDir = (validLang === 'en') ? '' : (validLang + '/');
+    var target = rootPfx + langDir + sec + cleanTargetFile;
+    if (!target) { target = isFileProto ? 'index.html' : './'; }
+    return target + hashPart;
   }
 
   function navigateToStaticLang(info, validLang, useReplace) {
-    var inSubdir = Boolean(window.__SUPERCODE_STATIC_LANG__);
-    if (validLang !== 'en' && inSubdir && window.__SUPERCODE_STATIC_LANG__ === validLang && !window.location.search) {
+    var currentStatic = normalizeLangCode(window.__SUPERCODE_STATIC_LANG__) || 'en';
+    if (currentStatic === validLang && !window.location.search) {
       return false;
     }
     var targetUrl = buildStaticTargetPath(info, validLang);
@@ -283,14 +325,15 @@
   // - Reads navigator.languages in real time; falls back to 'en' if unsupported.
   // - If user manually picks a language in the modal, remembers it alongside current OS language.
   // - If user later switches their device OS language (or on 'languagechange'), automatically re-syncs!
-  // - On English root pages (no __SUPERCODE_STATIC_LANG__), redirects seamlessly to /<sysLang>/... when sysLang !== 'en'.
-  // - On localized /<lang>/ pages, respects explicit direct URLs UNLESS user switched OS language after prior visit.
+  // - On English root pages (no __SUPERCODE_STATIC_LANG__), redirects seamlessly to <lang>/... when sysLang !== 'en'.
+  // - On localized <lang>/ pages, respects explicit direct URLs UNLESS user switched OS language after prior visit.
   function syncWithDeviceSystemLanguage(fromEvent) {
     if (window.location.protocol.indexOf('http') !== 0) { return false; }
     var params = new URLSearchParams(window.location.search);
     if (params.has('lang')) { return false; }
     var info = getCurrentPageInfo();
-    if (!PAGE_KEY_MAP[info.filename]) { return false; }
+    var isMultilingualPage = Boolean(PAGE_KEY_MAP[info.filename] || info.section === 'guide/' || info.section === 'articles/');
+    if (!isMultilingualPage) { return false; }
     var currentStatic = normalizeLangCode(window.__SUPERCODE_STATIC_LANG__) || 'en';
     var sysLang = detectDeviceSystemLang();
     var savedManual = '';
@@ -342,14 +385,15 @@
       } catch (e) {}
     }
 
-    // Only navigate when explicitly requested (manual click or explicit legacy ?lang=xx query param)
-    if (window.location.protocol.indexOf('http') === 0 && (isManual || hasLangQuery)) {
+    // Navigate directly to static localized HTML on manual selection (both HTTP/HTTPS and local file://!)
+    if (isManual || (window.location.protocol.indexOf('http') === 0 && hasLangQuery)) {
       if (currentStatic !== validLang || window.location.search) {
         if (navigateToStaticLang(info, validLang, !isManual)) { return; }
       }
     }
 
-    if (!isManual && currentStatic === validLang && !window.location.search) {
+    // Never overwrite pre-rendered static localized HTML on its own locale page
+    if (currentStatic === validLang && !window.location.search) {
       syncInternalLinks(validLang);
       return;
     }
@@ -363,43 +407,94 @@
   }
 
   function bindAndroidTutorialDeepLinks(validLang) {
-    var hl = PLAY_HL_MAP[validLang] || 'en-US';
-    var playFallback = 'https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor&hl=' + hl + '&referrer=utm_source%3Dofficial_web%26utm_medium%3Dtutorial_deeplink';
-    var intentUrl = 'intent://supercodeide.app/tutorial?ref=official_web#Intent;scheme=https;package=com.phoenixglobal.supercodeeditor;S.browser_fallback_url=' + encodeURIComponent(playFallback) + ';end';
-    var ua = (window.navigator && window.navigator.userAgent) ? window.navigator.userAgent : '';
-    var isAndroid = /Android/i.test(ua);
+    // Keep clean relative tutorial/?lang=... links everywhere so local file://, subpath 127.0.0.1,
+    // and live HTTPS all open our 32-language tutorial/ launchpad cleanly without breaking WebView schemes.
     var tutLinks = document.querySelectorAll('[data-supercode-tutorial]');
+    var rootPfx = getSiteContext().siteRoot;
+    var relTarget = rootPfx + 'tutorial/?lang=' + encodeURIComponent(validLang || 'en') + '&ref=official_web';
     for (var i = 0; i < tutLinks.length; i++) {
-      if (isAndroid) {
-        tutLinks[i].setAttribute('href', intentUrl);
-        tutLinks[i].removeAttribute('target');
-      } else {
-        tutLinks[i].setAttribute('href', playFallback);
-        tutLinks[i].setAttribute('target', '_blank');
-        tutLinks[i].setAttribute('rel', 'noopener');
-      }
+      tutLinks[i].setAttribute('href', relTarget);
+      tutLinks[i].removeAttribute('target');
     }
   }
 
+  function initLocalFileProtocolLinkResolver() {
+    // Strictly active ONLY on local file:// protocol (0 overhead & 0 changes on live HTTP/HTTPS SEO!).
+    // Resolves clean directory URLs (./, ../, guide/, guide/#stage-3d, articles/, ../tutorial/?lang=zh)
+    // to .../index.html so double-clicking HTML files on desktop lets every link work seamlessly.
+    if (window.location.protocol !== 'file:') { return; }
+    document.addEventListener('click', function (e) {
+      if (e.defaultPrevented || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) { return; }
+      var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+      if (!a) { return; }
+      var raw = a.getAttribute('href') || '';
+      if (!raw || raw.charAt(0) === '#' || /^(?:https?:|mailto:|tel:|intent:|javascript:|data:)/i.test(raw)) { return; }
+      var hashIdx = raw.indexOf('#');
+      var hash = hashIdx !== -1 ? raw.slice(hashIdx) : '';
+      var beforeHash = hashIdx !== -1 ? raw.slice(0, hashIdx) : raw;
+      var qIdx = beforeHash.indexOf('?');
+      var query = qIdx !== -1 ? beforeHash.slice(qIdx) : '';
+      var pathPart = qIdx !== -1 ? beforeHash.slice(0, qIdx) : beforeHash;
+      if (!pathPart) { return; }
+      if (pathPart === '.' || pathPart === './') {
+        e.preventDefault();
+        window.location.href = 'index.html' + query + hash;
+      } else if (pathPart === '..' || pathPart.charAt(pathPart.length - 1) === '/') {
+        e.preventDefault();
+        var sep = pathPart.charAt(pathPart.length - 1) === '/' ? '' : '/';
+        window.location.href = pathPart + sep + 'index.html' + query + hash;
+      }
+    });
+  }
+
   function hydrateLivePlayStats() {
-    if (!window.fetch || window.location.protocol.indexOf('http') !== 0) { return; }
-    var statsUrl = window.__SUPERCODE_STATIC_LANG__ ? '../play-stats.json' : 'play-stats.json';
-    window.fetch(statsUrl, { cache: 'no-cache' }).then(function (r) {
-      return r.ok ? r.json() : null;
-    }).then(function (data) {
-      if (!data) { return; }
-      if (data.ratingDisplay) {
-        var rNodes = document.querySelectorAll('[data-play-rating]');
-        for (var i = 0; i < rNodes.length; i++) { rNodes[i].textContent = data.ratingDisplay; }
+    // Wave-18: Dynamic star ratings removed permanently for Play Store regional accuracy; static specs stay pure.
+  }
+
+  function initHeaderDropdowns() {
+    var groups = document.querySelectorAll('.nav-group');
+    if (!groups.length) { return; }
+    for (var i = 0; i < groups.length; i++) {
+      (function (grp) {
+        var btn = grp.querySelector('.nav-btn');
+        if (!btn) { return; }
+        btn.addEventListener('click', function (e) {
+          e.preventDefault();
+          e.stopPropagation();
+          var next = !grp.classList.contains('is-open');
+          for (var j = 0; j < groups.length; j++) {
+            groups[j].classList.remove('is-open');
+            var b = groups[j].querySelector('.nav-btn');
+            if (b) { b.setAttribute('aria-expanded', 'false'); }
+          }
+          if (next) {
+            grp.classList.add('is-open');
+            btn.setAttribute('aria-expanded', 'true');
+          }
+        });
+      })(groups[i]);
+    }
+    document.addEventListener('click', function (e) {
+      if (e.target && e.target.closest && e.target.closest('.nav-group')) { return; }
+      for (var j = 0; j < groups.length; j++) {
+        groups[j].classList.remove('is-open');
+        var b = groups[j].querySelector('.nav-btn');
+        if (b) { b.setAttribute('aria-expanded', 'false'); }
       }
-      if (data.baseSizeMb) {
-        var sNodes = document.querySelectorAll('[data-play-size]');
-        for (var j = 0; j < sNodes.length; j++) { sNodes[j].textContent = data.baseSizeMb; }
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape') {
+        for (var j = 0; j < groups.length; j++) {
+          groups[j].classList.remove('is-open');
+          var b = groups[j].querySelector('.nav-btn');
+          if (b) { b.setAttribute('aria-expanded', 'false'); }
+        }
       }
-    }).catch(function () {});
+    });
   }
 
   function injectSeo20Booster() {
+    if (getSiteContext().section) { return; }
     if (HTMLScriptElement.supports && HTMLScriptElement.supports('speculationrules')) {
       var specScript = document.createElement('script');
       specScript.type = 'speculationrules';
@@ -483,16 +578,60 @@
   function bootRouter() {
     syncDaylightTheme();
     window.setInterval(syncDaylightTheme, 60000);
-    // Real-time system language auto-sync (English fallback, zero floating popup, zero UA sniffing)
+    // Real-time system language auto-sync (32 languages, English fallback, zero floating popup, zero UA sniffing)
     if (syncWithDeviceSystemLanguage(false)) { return; }
     window.addEventListener('languagechange', function () {
       syncWithDeviceSystemLanguage(true);
     });
+    document.addEventListener('visibilitychange', function () {
+      if (document.visibilityState === 'visible') { syncWithDeviceSystemLanguage(false); }
+    });
+    window.addEventListener('pageshow', function (e) {
+      if (e && e.persisted) { syncWithDeviceSystemLanguage(false); }
+    });
     var initialLang = detectInitialLanguage();
     injectSeo20Booster();
     bindAndroidTutorialDeepLinks(initialLang);
+    initLocalFileProtocolLinkResolver();
     hydrateLivePlayStats();
+    initHeaderDropdowns();
     initSitemapAccordion();
+    // Ensure topbar #menuBtn -> #siteDrawer works on pages without inline drawer script (e.g. guide/).
+    // IMPORTANT: Run in a post-DOMContentLoaded macrotask so inline DOMContentLoaded scripts on standard
+    // pages finish setting window.__supercodeSyncMobileBar FIRST — preventing double-toggle race bugs!
+    function bindFallbackDrawerToggle() {
+      var menuBtn = document.getElementById('menuBtn');
+      var drawer = document.getElementById('siteDrawer');
+      if (!menuBtn || !drawer || menuBtn.getAttribute('data-sc-drawer-bound') === '1') { return; }
+      if (window.__supercodeSyncMobileBar) { return; } // already bound by page inline script
+      menuBtn.setAttribute('data-sc-drawer-bound', '1');
+      function setOpen(open) {
+        menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+        if (open) { drawer.removeAttribute('hidden'); } else { drawer.setAttribute('hidden', ''); }
+      }
+      menuBtn.addEventListener('click', function (e) {
+        e.stopPropagation();
+        setOpen(menuBtn.getAttribute('aria-expanded') !== 'true');
+      });
+      drawer.addEventListener('click', function (e) {
+        if (e.target && e.target.closest && e.target.closest('a')) { setOpen(false); }
+      });
+      document.addEventListener('click', function (e) {
+        if (!drawer.hasAttribute('hidden') && !drawer.contains(e.target) && e.target !== menuBtn && !menuBtn.contains(e.target)) {
+          setOpen(false);
+        }
+      });
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape') { setOpen(false); }
+      });
+    }
+    if (document.readyState === 'complete') {
+      window.setTimeout(bindFallbackDrawerToggle, 0);
+    } else {
+      document.addEventListener('DOMContentLoaded', function () {
+        window.setTimeout(bindFallbackDrawerToggle, 0);
+      });
+    }
     var modal = document.getElementById('langModal');
     window.openLangModal = function () {
       if (modal) { modal.classList.add('show'); }

@@ -163,11 +163,11 @@
 }
   </script>
 
-  <link rel="preload" as="style" href="../../assets/site.css?v=15529">
-  <link rel="stylesheet" href="../../assets/site.css?v=15529">
-  <link rel="stylesheet" href="../../assets/articles.css?v=15528">
+  <link rel="preload" as="style" href="../../assets/site.css?v=15533">
+  <link rel="stylesheet" href="../../assets/site.css?v=15533">
+  <link rel="stylesheet" href="../../assets/articles.css?v=15533">
 </head>
-<body data-page="article_detail" data-art-lang="zh-tw" data-root-prefix="../../">
+<body data-page="article_detail" data-art-lang="zh-tw" data-root-prefix="../../" data-site-root="../../" data-section="articles/">
 <div class="art-progress" aria-hidden="true"><div class="art-progress__bar" id="artProgressBar"></div></div>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
   <symbol id="sc-logo" viewBox="20 14 68 72">
@@ -231,17 +231,39 @@
     </a>
 
     <nav class="nav" aria-label="Primary Workspaces">
-      <a href="../code-editor.html">程式碼編輯器</a>
-      <a href="../large-file-editor.html">GB 大檔案</a>
-      <a href="../python-ide.html">Python IDE</a>
-      <a href="../c-compiler.html">C 语言编译</a>
-      <a href="../cpp-ide.html">C++20 IDE</a>
-      <a href="../java-ide.html">Java 17</a>
-      <a href="../javascript-ide.html">JavaScript</a>
-      <a href="../web-ide.html">Web &amp; PHP</a>
-      <a href="../sql-ide.html">SQL 資料庫</a>
-      <a href="../git-client.html">視覺化 Git</a>
-      <a href="./" class="is-current">工程专题</a>
+      <div class="nav-group">
+        <button type="button" class="nav-btn" aria-expanded="false"><span>離線編譯器</span><span class="nav-chev" aria-hidden="true">&#9662;</span></button>
+        <div class="nav-mega">
+          <div class="nav-mega__col">
+            <span class="nav-mega__head">編譯與系統語言</span>
+            <a href="../python-ide.html">Python IDE<small>Python 3.12 · PIP · APK</small></a>
+            <a href="../c-compiler.html">C17 編譯器<small>GNU C17 · .c/.h</small></a>
+            <a href="../cpp-ide.html">C++20 IDE<small>STL · 3D · APK</small></a>
+            <a href="../java-ide.html">Java 17 IDE<small>ART · ~45 KB APK</small></a>
+            <a href="../shell-ide.html">Shell 與 Kotlin<small>Kotlin 2.2 · .sh</small></a>
+          </div>
+          <div class="nav-mega__col">
+            <span class="nav-mega__head">全端 Web · 腳本 · 資料庫</span>
+            <a href="../web-ide.html">Web 與 PHP<small>PHP 8.2 · HTML5 APK</small></a>
+            <a href="../javascript-ide.html">JavaScript<small>ES2024 · Node Core</small></a>
+            <a href="../sql-ide.html">SQL 工作室<small>SQLite 3.54 · .db</small></a>
+            <a href="../lua-ide.html">Lua 5.4<small>Lua 5.4.7 Native</small></a>
+          </div>
+        </div>
+      </div>
+      <a href="../guide/#ai-copilot">私有 AI</a>
+      <a href="../guide/#export-apk">打包 APK</a>
+      <a href="../guide/#stage-3d" class="hide-at-1024">120幀 3D</a>
+      <div class="nav-group">
+        <button type="button" class="nav-btn" aria-expanded="false"><span>工程工具</span><span class="nav-chev" aria-hidden="true">&#9662;</span></button>
+        <div class="nav-drop">
+          <a href="../code-editor.html">程式碼編輯器</a>
+          <a href="../large-file-editor.html">GB 級大檔案</a>
+          <a href="../git-client.html">視覺化 Git</a>
+          <a href="../sftp-client.html">SFTP 與 FTPS</a>
+          <a href="../guide/#stage-3d" class="only-at-1024">120幀 3D</a>
+        </div>
+      </div>
       <a href="../guide/" class="nav-guide-link">使用說明</a>
     </nav>
 
@@ -253,9 +275,9 @@
         <span id="langTriggerText">繁中</span>
         <span class="lang-chevron" aria-hidden="true">&#9662;</span>
       </button>
-      <a href="https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor&hl=zh-TW&listing=code-editor-pro&referrer=utm_source%3Dsupercode_web%26utm_medium%3Dzh-tw%26utm_campaign%3Dengineering_articles" target="_blank" rel="noopener" class="btn btn--gold btn--sm topbar__play">
+      <a href="https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor&amp;hl=zh_TW&amp;referrer=utm_source%3Dsupercodeide.app%26utm_medium%3Dweb_zhtw%26utm_campaign%3Darticles_android-offline-python-312-whl-guide%26utm_content%3Dnav_cta" target="_blank" rel="noopener" class="btn btn--gold btn--sm topbar__play">
         <svg class="gp-prism" aria-hidden="true"><use href="#gp-prism"/></svg>
-        <span>Google Play</span>
+        <span class="topbar__play-full">Google Play</span><span class="topbar__play-short">下載</span>
       </a>
       <button type="button" class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="siteDrawer" aria-label="全站导航">
         <svg class="i-menu" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M4 8.5h16M4 15.5h16"/></svg>
@@ -547,9 +569,9 @@ conn.close()</code></pre>
           </div>
 
           <div class="art-side-card">
-            <div class="art-side-card__title">SUPERCODE IDE · <span data-play-rating>4.9</span> &#9733;</div>
-            <p style="font-size:0.83rem;color:var(--fg-3);line-height:1.58;margin-bottom:14px">45 MB 轻量原生安裝包，即刻体验 GB 级磁碟分頁、飛航模式離線 Python 3.12 + .whl、C/C++20、Java 17、SQL、Git 与 SFTP。</p>
-            <a href="https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor&hl=zh-TW&listing=code-editor-pro&referrer=utm_source%3Dsupercode_web%26utm_medium%3Dzh-tw%26utm_campaign%3Dengineering_articles" target="_blank" rel="noopener" class="btn btn--gold btn--sm" style="width:100%">
+            <div class="art-side-card__title">SUPERCODE IDE · v1.55.18 &#9733;</div>
+            <p style="font-size:0.83rem;color:var(--fg-3);line-height:1.58;margin-bottom:14px">50 MB 轻量原生安裝包，即刻体验 GB 级磁碟分頁、飛航模式離線 Python 3.12 + .whl、C/C++20、Java 17、SQL、Git 与 SFTP。</p>
+            <a href="https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor&amp;hl=zh_TW&amp;referrer=utm_source%3Dsupercodeide.app%26utm_medium%3Dweb_zhtw%26utm_campaign%3Darticles_android-offline-python-312-whl-guide%26utm_content%3Dhero_cta" target="_blank" rel="noopener" class="btn btn--gold btn--sm" style="width:100%">
               <svg class="gp-prism" aria-hidden="true"><use href="#gp-prism"/></svg>
               <span>Google Play 获取</span>
             </a>
@@ -600,6 +622,16 @@ conn.close()</code></pre>
       </div>
     </div>
     <div class="drawer-cols">
+      <!-- SC_DRAWER_FLAGSHIP_START -->
+      <div class="drawer-group">
+        <div class="drawer-group__title"><span>私有 AI · 離線 APK · 3D 舞台</span></div>
+        <div class="drawer-group__list">
+        <div class="drawer-node"><div class="drawer-node__row"><a class="menu-drawer__link" href="../guide/#ai-copilot"><span class="drawer-link__title">私有 AI</span><svg class="drawer-link__arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a></div></div>
+        <div class="drawer-node"><div class="drawer-node__row"><a class="menu-drawer__link" href="../guide/#export-apk"><span class="drawer-link__title">打包 APK</span><svg class="drawer-link__arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a></div></div>
+        <div class="drawer-node"><div class="drawer-node__row"><a class="menu-drawer__link" href="../guide/#stage-3d"><span class="drawer-link__title">120幀 3D</span><svg class="drawer-link__arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a></div></div>
+        </div>
+      </div>
+      <!-- SC_DRAWER_FLAGSHIP_END -->
       <div class="drawer-group">
         <div class="drawer-group__title"><span>核心编辑器与工程专题</span></div>
         <div class="drawer-group__list">
@@ -612,28 +644,6 @@ conn.close()</code></pre>
           <div class="drawer-node"><div class="drawer-node__row"><a class="menu-drawer__link" href="../code-editor.html"><span class="drawer-link__title">程式碼編輯器</span><svg class="drawer-link__arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a></div></div>
           <div class="drawer-node"><div class="drawer-node__row"><a class="menu-drawer__link" href="../large-file-editor.html"><span class="drawer-link__title">GB 大檔案</span><svg class="drawer-link__arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a></div></div>
           <div class="drawer-node"><div class="drawer-node__row"><a class="menu-drawer__link is-current" href="./"><span class="drawer-link__title">工程深度專題</span><svg class="drawer-link__arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a></div></div>
-        <div class="drawer-node" data-hub="featured-topics">
-          <div class="drawer-node__row">
-            <a class="menu-drawer__link" href="../../build-apk-on-phone-offline.html"><span class="drawer-link__title">核心專題與深度指南</span><span class="drawer-hub-count" aria-hidden="true">12</span></a>
-            <button type="button" class="drawer-expand-btn" aria-expanded="false" aria-controls="sub-featured-topics" aria-label="Toggle Featured Topics">
-              <svg class="drawer-plus-svg" viewBox="0 0 16 16" aria-hidden="true"><path class="plus-h" d="M3.5 8h9" stroke="currentColor" stroke-width="1.65" stroke-linecap="round"/><path class="plus-v" d="M8 3.5v9" stroke="currentColor" stroke-width="1.65" stroke-linecap="round"/></svg>
-            </button>
-          </div>
-          <div class="drawer-sub" id="sub-featured-topics" hidden>
-            <a class="drawer-sub__link" href="../../build-apk-on-phone-offline.html"><span class="drawer-sub__code">T-01</span><span class="drawer-sub__title">Build Android APK on Phone Offline (5 Engines)</span></a>
-            <a class="drawer-sub__link" href="../../code-on-chromebook-without-linux.html"><span class="drawer-sub__code">T-02</span><span class="drawer-sub__title">Code on School Chromebook Without Linux</span></a>
-            <a class="drawer-sub__link" href="../../ai-code-editor-android-byok.html"><span class="drawer-sub__code">T-03</span><span class="drawer-sub__title">Private BYOK AI Code Editor &amp; Generator</span></a>
-            <a class="drawer-sub__link" href="../../vscodroid-vs-supercode-android.html"><span class="drawer-sub__code">T-04</span><span class="drawer-sub__title">VSCodroid vs SuperCode (50MB vs 1GB)</span></a>
-            <a class="drawer-sub__link" href="../../dcoder-alternative-android.html"><span class="drawer-sub__code">T-05</span><span class="drawer-sub__title">Offline Dcoder Alternative (No Login Wall)</span></a>
-            <a class="drawer-sub__link" href="../../pydroid-3-alternative-android.html"><span class="drawer-sub__code">T-06</span><span class="drawer-sub__title">Pydroid 3 Alternative (Python 3.12 + Git + APK)</span></a>
-            <a class="drawer-sub__link" href="../../acode-alternative-offline-compiler.html"><span class="drawer-sub__code">T-07</span><span class="drawer-sub__title">Acode Alternative with Offline Compilers</span></a>
-            <a class="drawer-sub__link" href="../../samsung-dex-tablet-ide.html"><span class="drawer-sub__code">T-08</span><span class="drawer-sub__title">Samsung DeX &amp; Android Tablet Dual-Pane IDE</span></a>
-            <a class="drawer-sub__link" href="../../local-php-server-sqlite-android.html"><span class="drawer-sub__code">T-09</span><span class="drawer-sub__title">Localhost PHP 8.2 + PDO SQLite Web Studio</span></a>
-            <a class="drawer-sub__link" href="../../sqlite-viewer-sql-editor-android.html"><span class="drawer-sub__code">T-10</span><span class="drawer-sub__title">Offline SQLite .db Viewer &amp; SQL Editor</span></a>
-            <a class="drawer-sub__link" href="../../large-file-editor.html"><span class="drawer-sub__code">T-11</span><span class="drawer-sub__title">Open 1GB+ Log &amp; CSV Files Without Crashing</span></a>
-            <a class="drawer-sub__link" href="../../cpp-ide.html"><span class="drawer-sub__code">T-12</span><span class="drawer-sub__title">Offline C17 &amp; C++20 Compiler (STL &amp; Headers)</span></a>
-          </div>
-        </div>
         </div>
       </div>
       <div class="drawer-group">
@@ -666,14 +676,14 @@ conn.close()</code></pre>
     <div class="footer-cta" id="footerCta">
       <div>
         <h2 class="h2">在你的Android 设备上亲自離線验证这些底层引擎。</h2>
-        <p>45 MB 轻量原生安裝包，即刻体验 GB 级磁碟分頁、飛航模式離線 Python 3.12 + .whl、C/C++20、Java 17、SQL、Git 与 SFTP。</p>
+        <p>50 MB 轻量原生安裝包，即刻体验 GB 级磁碟分頁、飛航模式離線 Python 3.12 + .whl、C/C++20、Java 17、SQL、Git 与 SFTP。</p>
       </div>
       <div class="footer-cta__btns">
-        <a href="https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor&hl=zh-TW&listing=code-editor-pro&referrer=utm_source%3Dsupercode_web%26utm_medium%3Dzh-tw%26utm_campaign%3Dengineering_articles" target="_blank" rel="noopener" class="btn btn--gold">
+        <a href="https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor&amp;hl=zh_TW&amp;referrer=utm_source%3Dsupercodeide.app%26utm_medium%3Dweb_zhtw%26utm_campaign%3Darticles_android-offline-python-312-whl-guide%26utm_content%3Dbottom_cta" target="_blank" rel="noopener" class="btn btn--gold">
           <svg class="gp-prism" aria-hidden="true"><use href="#gp-prism"/></svg>
           <span>Google Play 获取</span>
         </a>
-        <a href="https://supercodeide.app/tutorial/?lang=zh-tw&amp;ref=official_web" data-supercode-tutorial="true" class="btn btn--ghost">
+        <a href="../../tutorial/?lang=zh-tw&amp;ref=official_web" data-supercode-tutorial="true" class="btn btn--ghost">
           <span>新手引導</span>
           <svg class="icon-ne" aria-hidden="true"><use href="#i-ne"/></svg>
         </a>
@@ -688,16 +698,12 @@ conn.close()</code></pre>
           <span class="brand__tag">IDE</span>
         </a>
         <p>为全球 Android 工程师、高校学子与教育者匠心打造的原生移动程式碼編輯器与全栈離線开发工作室。</p>
-        <div class="footer-rating"><span data-play-rating>4.9</span> &#9733;&#9733;&#9733;&#9733;&#9733; &middot; Google Play</div>
+        <div class="footer-rating">v1.55.18 · 50 MB 原生離線 · Android 8.0+ 與 ChromeOS</div>
         <div style="margin-top:14px;display:flex;flex-wrap:wrap;gap:14px;font-size:0.8125rem;color:var(--fg-2)">
-          <a href="https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor&hl=zh-TW&listing=code-editor-pro&referrer=utm_source%3Dsupercode_web%26utm_medium%3Dzh-tw%26utm_campaign%3Dengineering_articles" target="_blank" rel="noopener">Google Play &#8599;</a>
-          <a href="https://supercodeide.app/tutorial/?lang=zh-tw&amp;ref=official_web" data-supercode-tutorial="true">新手引導 &#8599;</a>
+          <a href="../../tutorial/?lang=zh-tw&amp;ref=official_web" data-supercode-tutorial="true">新手引導 &#8599;</a>
           <a href="../guide/">使用說明 &#8599;</a>
           <a href="mailto:support@supercodeide.app" data-contact-email="true">support@supercodeide.app</a>
           <button type="button" onclick="openLangModal()" style="color:var(--fg-2);font-size:0.8125rem">選擇語言</button>
-        </div>
-        <div class="footer-ph-badge">
-          <a href="https://www.producthunt.com/products/supercode-ide?embed=true&amp;utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-supercode-ide" target="_blank" rel="noopener noreferrer" aria-label="SuperCode IDE on Product Hunt"><img src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1345144&amp;theme=dark" alt="SuperCode IDE — Offline 10-language IDE &amp; 1GB code editor for Android | Product Hunt" width="220" height="48" loading="lazy" decoding="async"></a>
         </div>
       </div>
 
@@ -746,20 +752,6 @@ conn.close()</code></pre>
   </div>
 </footer>
 
-<aside class="mobile-bottom-bar" id="mobileBottomBar" aria-label="Quick App Actions">
-  <div class="dock-app-icon" aria-hidden="true"><svg><use href="#sc-logo"/></svg></div>
-  <div class="bottom-bar-info">
-    <div class="bottom-bar-title">SuperCode</div>
-    <div class="bottom-bar-sub"><span data-play-rating>4.9</span> &#9733;&#9733;&#9733;&#9733;&#9733;</div>
-  </div>
-  <div class="bottom-bar-actions">
-    <a href="https://supercodeide.app/tutorial/?lang=zh-tw&amp;ref=official_web" data-supercode-tutorial="true" class="btn-guide-mini">新手引導</a>
-    <a href="https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor&hl=zh-TW&listing=code-editor-pro&referrer=utm_source%3Dsupercode_web%26utm_medium%3Dzh-tw%26utm_campaign%3Dengineering_articles" target="_blank" rel="noopener" class="btn-play-mini">
-      <svg class="gp-prism" style="width:12px;height:12px" aria-hidden="true"><use href="#gp-prism"/></svg>
-      <span>获取</span>
-    </a>
-  </div>
-</aside>
 
 <div class="modal-overlay" id="langModal" role="dialog" aria-modal="true" aria-labelledby="langModalTitle">
   <div class="lang-modal">
@@ -806,6 +798,6 @@ conn.close()</code></pre>
   </div>
 </div>
 
-<script defer src="../../assets/articles.js?v=15528"></script>
+<script defer src="../../assets/articles.js?v=15533"></script>
 </body>
 </html>

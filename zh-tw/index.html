@@ -8,8 +8,8 @@
   <meta name="supported-color-schemes" content="dark">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 
-  <title>SuperCode IDE 官網 — Android 離線程式碼編輯器與全端 IDE</title>
-  <meta name="description" content="Android 原生離線程式碼編輯器與全端 IDE，完整支援手機、平板、Chromebook 與 Android XR。支援 GB 級大檔、離線 Python、C/C++20、Java 17、JS、Lua、HTML、PHP、SQL、Git 與 SFTP。">
+  <title>Android 離線程式碼編輯器與編譯器：Python/打包APK/AI</title>
+  <meta name="description" content="50MB 原生離線行動 IDE，支援 Python 3.12、C/C++20、Java 17、Kotlin 與 PHP 離線編譯，內建 5 引擎手機簽名打包 APK、120FPS 3D 舞台、1GB 大檔秒開與私有 BYOK/Ollama AI 助手。">
   <meta name="author" content="Phoenix Global Studios">
   <meta name="google-play-app" content="app-id=com.phoenixglobal.supercodeeditor">
 
@@ -52,8 +52,8 @@
 
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="SuperCode IDE">
-  <meta property="og:title" content="SuperCode IDE 官網 — Android 離線程式碼編輯器與全端 IDE">
-  <meta property="og:description" content="Android 原生離線程式碼編輯器與全端 IDE，完整支援手機、平板、Chromebook 與 Android XR。支援 GB 級大檔、離線 Python、C/C++20、Java 17、JS、Lua、HTML、PHP、SQL、Git 與 SFTP。">
+  <meta property="og:title" content="Android 離線程式碼編輯器與編譯器：Python/打包APK/AI">
+  <meta property="og:description" content="50MB 原生離線行動 IDE，支援 Python 3.12、C/C++20、Java 17、Kotlin 與 PHP 離線編譯，內建 5 引擎手機簽名打包 APK、120FPS 3D 舞台、1GB 大檔秒開與私有 BYOK/Ollama AI 助手。">
   <meta property="og:url" content="https://supercodeide.app/zh-tw/">
   <meta property="og:locale" content="zh_TW">
   <meta property="og:image" content="https://supercodeide.app/assets/media/og-hero-zh-tw.png">
@@ -64,8 +64,8 @@
   <meta property="og:image:alt" content="程式碼編輯器：SuperCode IDE — 離線行動 IDE">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="https://supercodeide.app/assets/media/og-hero-zh-tw.png">
-  <meta name="twitter:title" content="SuperCode IDE 官網 — Android 離線程式碼編輯器與全端 IDE">
-  <meta name="twitter:description" content="Android 原生離線程式碼編輯器與全端 IDE，完整支援手機、平板、Chromebook 與 Android XR。支援 GB 級大檔、離線 Python、C/C++20、Java 17、JS、Lua、HTML、PHP、SQL、Git 與 SFTP。">
+  <meta name="twitter:title" content="Android 離線程式碼編輯器與編譯器：Python/打包APK/AI">
+  <meta name="twitter:description" content="50MB 原生離線行動 IDE，支援 Python 3.12、C/C++20、Java 17、Kotlin 與 PHP 離線編譯，內建 5 引擎手機簽名打包 APK、120FPS 3D 舞台、1GB 大檔秒開與私有 BYOK/Ollama AI 助手。">
 
   <link rel="icon" href="../favicon.ico" sizes="any">
   <link rel="shortcut icon" href="../favicon.ico" type="image/x-icon">
@@ -82,202 +82,31 @@
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": [
-        "SoftwareApplication",
-        "MobileApplication"
-      ],
-      "@id": "https://supercodeide.app/#supercode-app",
-      "name": "SuperCode IDE",
-      "alternateName": [
-        "Code Editor: SuperCode IDE",
-        "SuperCode Offline Mobile IDE",
-        "Android Python C C++ Java SQL PHP IDE"
-      ],
-      "operatingSystem": "Android 8.0+, ChromeOS (Chromebook), Android Desktop, Android XR",
-      "applicationCategory": "DeveloperApplication",
-      "applicationSubCategory": "Offline Mobile IDE & Multi-Language Code Editor",
-      "inLanguage": "zh-Hant",
-      "fileSize": "50MB",
-      "softwareVersion": "1.55.18",
-      "installUrl": "https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor&hl=zh-TW&listing=code-editor-pro",
-      "downloadUrl": "https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor&hl=zh-TW&listing=code-editor-pro",
+      "@type": "Organization",
+      "@id": "https://supercodeide.app/#organization",
+      "name": "Phoenix Global Studios",
+      "url": "https://supercodeide.app/",
+      "logo": {
+        "@type": "ImageObject",
+        "@id": "https://supercodeide.app/#logo",
+        "url": "https://supercodeide.app/icon-512.png",
+        "width": 512,
+        "height": 512,
+        "caption": "SuperCode IDE"
+      },
+      "email": "support@supercodeide.app",
       "sameAs": [
         "https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor",
-        "https://www.producthunt.com/products/supercode-ide",
-        "https://www.youtube.com/watch?v=oGt1NW4SQKQ",
+        "https://github.com/supercode-ide",
         "https://github.com/supercode-ide/supercode-ide.github.io",
-        "https://xdaforums.com/t/app-8-0-supercode-ide-offline-python-3-12-c-c-20-java-17-php-8-2-sqlite-ide-1gb-file-editor-visual-git.4811603/",
-        "https://dev.to/supercodeide",
-        "https://www.appbrain.com/app/com.phoenixglobal.supercodeeditor"
-      ],
-      "potentialAction": [
-        {
-          "@type": "InstallAction",
-          "target": {
-            "@type": "EntryPoint",
-            "urlTemplate": "https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor&hl=zh-TW&listing=code-editor-pro",
-            "actionPlatform": [
-              "http://schema.org/AndroidPlatform",
-              "http://schema.org/MobileWebPlatform"
-            ]
-          }
-        },
-        {
-          "@type": "ViewAction",
-          "name": "使用指南",
-          "target": [
-            "https://supercodeide.app/tutorial/?lang=zh-tw",
-            "android-app://com.phoenixglobal.supercodeeditor/https/supercodeide.app/tutorial"
-          ]
-        }
-      ],
-      "identifier": "com.phoenixglobal.supercodeeditor",
-      "url": "https://supercodeide.app/zh-tw/",
-      "screenshot": [
-        "https://supercodeide.app/assets/gallery/zh-tw/01_python_ide.webp",
-        "https://supercodeide.app/assets/gallery/zh-tw/04_file_manager_tree.webp",
-        "https://supercodeide.app/assets/gallery/zh-tw/02_cpp20_compiler.webp",
-        "https://supercodeide.app/assets/gallery/zh-tw/06_java17_ide.webp",
-        "https://supercodeide.app/assets/gallery/zh-tw/09_tablet_python_split.webp",
-        "https://supercodeide.app/assets/gallery/zh-tw/14_tablet_file_manager.webp",
-        "https://supercodeide.app/assets/gallery/zh-tw/11_chromebook_ide.webp",
-        "https://supercodeide.app/assets/gallery/zh-tw/13_android_xr_studio.webp"
-      ],
-      "author": {
-        "@id": "https://supercodeide.app/#organization"
-      },
-      "offers": {
-        "@type": "Offer",
-        "price": "0",
-        "priceCurrency": "USD",
-        "availability": "https://schema.org/InStock"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "bestRating": "5",
-        "worstRating": "1",
-        "ratingCount": "71"
-      },
-      "featureList": [
-        "AST-aware smart code completion & dual-mode syntax highlighting across 70+ file types",
-        "GB-scale large file streaming pagination, global regex stream replace & 34 character encodings",
-        "Offline C17, C++20, Python 3.11/3.12 + PIP, Java 17 + JDBC, JavaScript ES2024, Lua 5.4 & Linux Shell",
-        "Full-stack live Web studio with HTML5, CSS3, JS, WebAssembly (.wasm), offline PHP + PDO SQLite & DevTools",
-        "Offline SQL IDE with 9 output modes, .db/.sqlite binary inspector, CSV/JSON import & Cloud MySQL 8.0",
-        "Visual Git client with Commit Time Machine unified diffs & side-by-side merge conflict resolver",
-        "SFTP, FTPS (TLS 1.3) & FTP remote server workspace with SSH key vault & 3-phase atomic save",
-        "Adaptive 3-pane workstation for Android Tablets, Chromebooks (ChromeOS), Android Desktop & Android XR with hardware keyboard shortcuts & LCD-calibrated themes",
-        "Offline Python local web backend server (http.server / Flask / Bottle on 127.0.0.1) with 1-tap WebRunActivity DevTools preview",
-        "100% 離線 C/C++ 獨立 Android APK 匯出（約 220 KB，v1+v2 雙簽，-Os/-O2，自訂圖示與 Skia 2D 畫布）",
-        "100% 離線 Java 原生 ART 獨立 Android APK 匯出（ECJ + D8，約 45 KB 零 JRE，支援原生 Activity GUI 與主控台）",
-        "100% 離線 HTML5/CSS3/JS 獨立 Android APK 匯出（約 35 KB 系統 WebView，離線資源包與 WebGL2，v1+v2 雙簽）",
-        "120 FPS 原生 3D 舞台（OpenGL ES 3 / WebGL2）、71 個可執行範例（5 套 3D）、200 套離線專案範本與全域程式碼內容搜尋"
-      ],
-      "image": "https://supercodeide.app/assets/media/og-hero-zh-tw.png",
-      "dateModified": "2026-12-10",
-      "video": {
-        "@type": "VideoObject",
-        "name": "Code Editor: SuperCode IDE — Official Android Offline IDE Demo",
-        "description": "Official walkthrough of SuperCode IDE on Android, Tablet, and Chromebook: offline Python 3.11, C++20, Java 17, PHP 8.2, SQLite 3.54, Visual Git & SFTP.",
-        "thumbnailUrl": "https://i.ytimg.com/vi/oGt1NW4SQKQ/maxresdefault.jpg",
-        "uploadDate": "2026-11-30T00:00:00Z",
-        "contentUrl": "https://www.youtube.com/watch?v=oGt1NW4SQKQ",
-        "embedUrl": "https://www.youtube.com/embed/oGt1NW4SQKQ"
-      }
-    },
-    {
-      "@type": "BreadcrumbList",
-      "@id": "https://supercodeide.app/zh-tw/#breadcrumb",
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "SuperCode IDE",
-          "item": "https://supercodeide.app/zh-tw/"
-        }
+        "https://www.producthunt.com/products/supercode-ide",
+        "https://www.youtube.com/@weixiewu6928",
+        "https://dev.to/supercodeide"
       ]
     },
     {
-      "@type": "HowTo",
-      "name": "從工具列到分割終端機的精準觸控手感",
-      "description": "每個手勢、按鍵與面板皆會針對手機、摺疊機與橫向平板自動調適。",
-      "totalTime": "PT2M",
-      "step": [
-        {
-          "@type": "HowToStep",
-          "position": 1,
-          "name": "自適應工具列、右側邊緣滑動與 5 個快捷槽",
-          "text": "於程式碼、純文字、選取、搜尋與巨型檔案模式間自動切換，平板橫向自動垂直停靠，並搭配 120Hz 右側邊緣滑動選單。",
-          "url": "https://supercodeide.app/zh-tw/#step1"
-        },
-        {
-          "@type": "HowToStep",
-          "position": 2,
-          "name": "大檔瞬間分頁與串流正規取代",
-          "text": "以 120Hz 流暢開啟巨型伺服器 Log 與資料庫傾印檔，跨磁碟分頁執行全域串流正規取代，並透過虛擬剪貼簿複製高達 15 MB 內容。",
-          "url": "https://supercodeide.app/zh-tw/#step2"
-        },
-        {
-          "@type": "HowToStep",
-          "position": 3,
-          "name": "生產級版本控制與原子遠端同步",
-          "text": "從本機離線編譯無縫銜接視覺化 Git 衝突解決與 3 階段原子 SFTP/FTPS 伺服器部署。",
-          "url": "https://supercodeide.app/zh-tw/#step3"
-        }
-      ],
-      "inLanguage": "zh-Hant"
-    },
-    {
-      "@type": "FAQPage",
-      "@id": "https://supercodeide.app/#faq",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "SuperCode IDE 可在 Android 上離線執行哪些程式語言？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "SuperCode 可在 Android 本機離線執行 Python（3.11 與科學運算 3.12）、C（GNU C17）、C++（GNU C++20）、Java 17、JavaScript（ES2024）、SQL、PHP、HTML5/CSS3/WebAssembly、Lua 5.4 與 Linux Shell 腳本，並可選用雲端支援執行 Kotlin、MySQL 8.0 及大型伺服器框架。"
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "SuperCode 開啟 GB 級 Log 檔與 SQL 傾印檔時不會卡頓嗎？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "沒錯。超過 30 MB 的檔案會自動啟用 GB 級串流分頁器，將數百 MB 乃至 GB 級大檔切分為 1000 萬字元磁碟分頁，支援瞬間跳頁、34 種字元集偵測與全域串流正規表達式取代。"
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "C 與 C++、或 SQL 與 Web/PHP 是各自獨立的專用環境嗎？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "是的。C17 與 C++20 各有專屬標準庫、標頭檔與範本；SQL 擁有獨立的 9 模式主控台與 .db 二進位檢視器；Web 工作室則運行真實本機 HTTP + PHP + PDO SQLite + WebAssembly 預覽伺服器並內建 DevTools。"
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "SuperCode 是否內建 Git 用戶端與 SFTP/FTPS 遠端編輯器？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "是的。內建獨立視覺化 Git 用戶端（支援 PAT 複製儲存庫、分支管理、提交時光機統一差異檢視與合併衝突解決器），以及採用 AES-256 加密與 3 階段原子遠端存檔的 SFTP、FTPS（TLS 1.3）及 FTP 工作區。"
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "SuperCode 是否支援 Android 平板、Chromebook (ChromeOS) 與 Android XR？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "完整支援。手機端專注單手效率，在 Android 平板、Chromebook (ChromeOS)、Android 桌面模式與 Android XR 上自動展開為三欄工作站：固定側邊檔案樹、55%/45% 分割主控台、實體鍵盤快捷鍵（Ctrl+S/F/Z、F5）、滑鼠滾輪操作及桌面 LCD 校準高對比深色主題。"
-          }
-        }
-      ],
-      "inLanguage": "zh-Hant"
-    },
-    {
       "@type": "WebSite",
-      "@id": "https://supercodeide.app/zh-tw/#website",
+      "@id": "https://supercodeide.app/#website",
       "name": "SuperCode IDE",
       "alternateName": [
         "Code Editor: SuperCode IDE",
@@ -290,34 +119,42 @@
       }
     },
     {
-      "@type": "Organization",
-      "@id": "https://supercodeide.app/#organization",
-      "name": "Phoenix Global Studios",
-      "url": "https://supercodeide.app/",
-      "logo": {
-        "@type": "ImageObject",
-        "@id": "https://supercodeide.app/#logo",
-        "url": "https://supercodeide.app/icon-512.png",
-        "contentUrl": "https://supercodeide.app/icon-512.png",
-        "width": 512,
-        "height": 512,
-        "caption": "SuperCode IDE"
+      "@type": "MobileApplication",
+      "@id": "https://supercodeide.app/#supercode-app",
+      "name": "Code Editor: SuperCode IDE",
+      "alternateName": "SuperCode IDE",
+      "applicationCategory": "DeveloperApplication",
+      "operatingSystem": "Android 8.0+, Samsung DeX, ChromeOS (Chromebook), Android XR",
+      "softwareVersion": "1.55.18",
+      "fileSize": "50MB",
+      "inLanguage": "zh-Hant",
+      "url": "https://supercodeide.app/zh-tw/",
+      "installUrl": "https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor",
+      "image": "https://supercodeide.app/assets/media/og-hero-zh-tw.png",
+      "dateModified": "2026-12-11",
+      "publisher": {
+        "@id": "https://supercodeide.app/#organization"
       },
-      "sameAs": [
-        "https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor",
-        "https://github.com/supercode-ide",
-        "https://github.com/supercode-ide/supercode-ide.github.io",
-        "https://www.producthunt.com/products/supercode-ide",
-        "https://www.youtube.com/@weixiewu6928",
-        "https://dev.to/supercodeide"
+      "offers": {
+        "@type": "Offer",
+        "price": 0,
+        "priceCurrency": "USD"
+      },
+      "featureList": [
+        "10+ offline compilers & runtimes: Python 3.11/3.12 (+ 6 bundled offline PIP packages), GNU C17, C++20, Java 17, Kotlin 2.2, ES2024 JS, PHP 8.2, Lua 5.4, SQLite 3.54, Linux Shell",
+        "5-engine offline v1+v2 signed standalone APK packaging (Python, Kotlin 2.2, C++20, Java 17, HTML5)",
+        "5-language, 9-demo 120 FPS native 3D rendering stage (OpenGL ES 3, Skia 2D, WebGL2)",
+        "Private BYOK AI coding assistant (6 LLM providers) + local offline Ollama integration with AES-256 KeyStore vault",
+        "1GB+ disk-backed large file pager (10MB chunks, zero OOM, stream Regex replace, 34 character encodings)",
+        "Built-in Visual Git client & AES-256 SFTP/FTPS workspace with 3-phase atomic remote save"
       ]
     }
   ]
 }
   </script>
 
-  <link rel="preload" as="style" href="../assets/site.css?v=15529">
-  <link rel="stylesheet" href="../assets/site.css?v=15529">
+  <link rel="preload" as="style" href="../assets/site.css?v=15533">
+  <link rel="stylesheet" href="../assets/site.css?v=15533">
 </head>
 <body data-page="index">
 
@@ -418,17 +255,39 @@
     </a>
 
     <nav class="nav" aria-label="Primary Workspaces">
-      <a href="code-editor.html" data-i18n="nav_code_editor">程式碼編輯器</a>
-      <a href="large-file-editor.html" data-i18n="nav_large_file">GB 級大檔案</a>
-      <a href="python-ide.html" data-i18n="nav_python_ide">Python IDE</a>
-      <a href="c-compiler.html" data-i18n="nav_c_compiler">C17 編譯器</a>
-      <a href="cpp-ide.html" data-i18n="nav_cpp_ide">C++20 IDE</a>
-      <a href="java-ide.html" data-i18n="nav_java_ide">Java 17 IDE</a>
-      <a href="javascript-ide.html" data-i18n="nav_js_ide">JavaScript</a>
-      <a href="web-ide.html" data-i18n="nav_web_ide">Web 與 PHP</a>
-      <a href="sql-ide.html" data-i18n="nav_sql_ide">SQL 工作室</a>
-      <a href="git-client.html" data-i18n="nav_git_client">視覺化 Git</a>
-      <a href="sftp-client.html" data-i18n="nav_sftp_client">SFTP 與 FTPS</a>
+      <div class="nav-group">
+        <button type="button" class="nav-btn" aria-expanded="false"><span>離線編譯器</span><span class="nav-chev" aria-hidden="true">&#9662;</span></button>
+        <div class="nav-mega">
+          <div class="nav-mega__col">
+            <span class="nav-mega__head">編譯與系統語言</span>
+            <a href="python-ide.html">Python IDE<small>Python 3.12 · PIP · APK</small></a>
+            <a href="c-compiler.html">C17 編譯器<small>GNU C17 · .c/.h</small></a>
+            <a href="cpp-ide.html">C++20 IDE<small>STL · 3D · APK</small></a>
+            <a href="java-ide.html">Java 17 IDE<small>ART · ~45 KB APK</small></a>
+            <a href="shell-ide.html">Shell 與 Kotlin<small>Kotlin 2.2 · .sh</small></a>
+          </div>
+          <div class="nav-mega__col">
+            <span class="nav-mega__head">全端 Web · 腳本 · 資料庫</span>
+            <a href="web-ide.html">Web 與 PHP<small>PHP 8.2 · HTML5 APK</small></a>
+            <a href="javascript-ide.html">JavaScript<small>ES2024 · Node Core</small></a>
+            <a href="sql-ide.html">SQL 工作室<small>SQLite 3.54 · .db</small></a>
+            <a href="lua-ide.html">Lua 5.4<small>Lua 5.4.7 Native</small></a>
+          </div>
+        </div>
+      </div>
+      <a href="guide/#ai-copilot">私有 AI</a>
+      <a href="guide/#export-apk">打包 APK</a>
+      <a href="guide/#stage-3d" class="hide-at-1024">120幀 3D</a>
+      <div class="nav-group">
+        <button type="button" class="nav-btn" aria-expanded="false"><span>工程工具</span><span class="nav-chev" aria-hidden="true">&#9662;</span></button>
+        <div class="nav-drop">
+          <a href="code-editor.html">程式碼編輯器</a>
+          <a href="large-file-editor.html">GB 級大檔案</a>
+          <a href="git-client.html">視覺化 Git</a>
+          <a href="sftp-client.html">SFTP 與 FTPS</a>
+          <a href="guide/#stage-3d" class="only-at-1024">120幀 3D</a>
+        </div>
+      </div>
       <a href="guide/" class="nav-guide-link">使用說明</a>
     </nav>
 
@@ -440,9 +299,9 @@
         <span id="langTriggerText">繁中</span>
         <span class="lang-chevron" aria-hidden="true">&#9662;</span>
       </button>
-      <a href="https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor&amp;hl=zh-TW&amp;listing=code-editor-pro&amp;referrer=utm_source%3Dsupercode_web%26utm_medium%3Dzh-tw%26utm_campaign%3Dcode-editor-pro%26utm_content%3Dindex" target="_blank" rel="noopener" class="btn btn--gold btn--sm topbar__play">
+      <a href="https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor&amp;hl=zh_TW&amp;referrer=utm_source%3Dsupercodeide.app%26utm_medium%3Dweb_zhtw%26utm_campaign%3Dindex%26utm_content%3Dnav_cta" target="_blank" rel="noopener" class="btn btn--gold btn--sm topbar__play">
         <svg class="gp-prism" aria-hidden="true"><use href="#gp-prism"/></svg>
-        <span data-i18n="nav_cta">Google Play</span>
+        <span class="topbar__play-full">Google Play</span><span class="topbar__play-short">下載</span>
       </a>
       <button type="button" class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="siteDrawer" aria-label="完整網站地圖">
         <svg class="i-menu" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M4 8.5h16M4 15.5h16"/></svg>
@@ -459,8 +318,8 @@
       <div class="hero__grid">
         <div class="hero__copy">
           <div class="trust-pill">
-            <span class="trust-pill__score"><span data-play-rating>4.9</span> &#9733;</span>
-            <span data-i18n="hero_tag">Google Play 官方 · 離線優先 + 雲端 · 50 MB</span>
+            <span class="trust-pill__score">v1.55.18</span>
+            <span data-i18n="hero_tag">50 MB 原生 · 100% 離線 · 免登入直開</span>
           </div>
 
           <h1 class="hero-h1 hero-h1--home" data-i18n="hero_h1"><span class="hero-h1__brand text-gradient">SuperCode IDE</span> <span class="hero-h1__sub">Android 原生離線程式碼編輯器與全端 IDE</span></h1>
@@ -578,7 +437,7 @@
           <h2 class="sc-gp-title" data-i18n="gal_title">應用程式預覽與螢幕擷圖</h2>
           <p class="sc-gp-short" data-i18n="gal_short_desc">離線程式碼編輯器與手機寫程式 IDE：Python、C/C++、Java、JS、HTML、SQL、PHP 編譯器，Git/SFTP</p>
         </div>
-        <a class="sc-gp-store-bar" href="https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor&amp;hl=zh-TW&amp;listing=code-editor-pro&amp;referrer=utm_source%3Dsupercode_web%26utm_medium%3Dzh-tw%26utm_campaign%3Dcode-editor-pro%26utm_content%3Dindex" target="_blank" rel="noopener" aria-label="Code Editor: SuperCode IDE — Phoenix Global Studios">
+        <a class="sc-gp-store-bar" href="https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor&amp;hl=zh_TW&amp;referrer=utm_source%3Dsupercodeide.app%26utm_medium%3Dweb_zhtw%26utm_campaign%3Dindex%26utm_content%3Dhero_cta" target="_blank" rel="noopener" aria-label="Code Editor: SuperCode IDE — Phoenix Global Studios">
           <svg class="sc-gp-app-icon" width="38" height="38" viewBox="16 12 76 76" aria-hidden="true"><rect x="16" y="12" width="76" height="76" rx="18" fill="#070A10" stroke="#3B82F6" stroke-width="2"/><path fill="#FFD700" d="M52,28 L56,28 L56,80 L52,80 Z"/><path fill="#FF4500" d="M48,54 L30,40 L30,46 L44,54 L30,62 L30,68 Z"/><path fill="#FF4500" d="M60,54 L78,40 L78,46 L64,54 L78,62 L78,68 Z"/><path fill="#FFF176" d="M54,22m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0"/></svg>
           <span class="sc-gp-app-meta">
             <span class="sc-gp-app-name">Code Editor: SuperCode IDE</span>
@@ -771,7 +630,7 @@
       <button type="button" class="sc-lb-arrow sc-lb-arrow--prev" id="scLbPrev" aria-label="上一張">
         <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
       </button>
-      <img class="sc-lb-img" id="scLbImg" src="" alt="SuperCode IDE Preview">
+      <img class="sc-lb-img" id="scLbImg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="SuperCode IDE Preview">
       <button type="button" class="sc-lb-arrow sc-lb-arrow--next" id="scLbNext" aria-label="下一張">
         <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
       </button>
@@ -949,7 +808,7 @@ GET /dsp.wasm       200   application/wasm
     <tr><td>Maya</td><td>APAC</td><td class="r">9400</td><td class="r sp-ok">1</td></tr>
     <tr><td>Ken</td><td>APAC</td><td class="r">9100</td><td class="r sp-ok">2</td></tr>
     <tr><td>Leo</td><td>EU</td><td class="r">8800</td><td class="r sp-ok">3</td></tr>
-  </tbody>
+</tbody>
 </table></div>
             <div class="card__foot">
               <span data-i18n="bc9_foot">離線 SQL · .db 檢視器 · CSV / JSON</span>
@@ -1023,30 +882,30 @@ GET /dsp.wasm       200   application/wasm
           </a>
         </div>
 <!-- SC_APK_EXPORT_SPOTLIGHT_START -->
-        <div class="sc-apk-spotlight" id="apk-export-spotlight">
+        <div class="sc-apk-spotlight" id="apk-export">
           <div class="sc-apk-spotlight__head">
             <div class="sc-apk-spotlight__copy">
-              <span class="sc-apk-pill">v1.55.18 重磅升級 · 5 大引擎離線打包 APK · 5 語言 120 FPS 3D · BYOK AI</span>
-              <h3 class="sc-apk-spotlight__title">Python / Kotlin / C++ / Java / HTML5 五引擎離線匯出獨立 APK，直跑 120 FPS 3D 舞台</h3>
-              <p class="sc-apk-spotlight__lead">免電腦與雲端排隊，在手機、平板與 Chromebook 本地編譯並雙簽獨立 Android APK，內建 5 語言 9 套 120 FPS 3D 舞台與自帶 Key 串流 AI 程式設計助手。</p>
+              <span class="sc-apk-pill">V1.55.18 · 5 引擎離線打包 APK · 120 幀 3D 舞台 · 私有 BYOK AI</span>
+              <h3 class="sc-apk-spotlight__title">手機離線簽名打包獨立 APK（Python / Kotlin / C++ / Java / HTML5）與 120 幀 3D</h3>
+              <p class="sc-apk-spotlight__lead">免電腦、免雲端排隊，直接在 Android 手機、平板或 Chromebook 上 100% 離線編譯並匯出 v1+v2 簽名獨立 APK；同步內建 5 語言 120 FPS 3D 舞台與私有 BYOK / 本地 Ollama AI 程式助手。</p>
             </div>
-            <a href="https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor&amp;hl=zh-TW&amp;listing=code-editor-pro&amp;referrer=utm_source%3Dsupercode_web%26utm_medium%3Dzh-tw%26utm_campaign%3Dcode-editor-pro%26utm_content%3Dindex" target="_blank" rel="noopener" class="btn btn--gold btn--sm">
-              <svg class="gp-prism" aria-hidden="true"><use href="#gp-prism"/></svg>
-              <span data-i18n="cta_btn">Get on Google Play</span>
+            <a href="guide/#export-apk" class="btn btn--gold btn--sm">
+              <span>使用說明</span>
+              <svg aria-hidden="true"><use href="#i-arrow"/></svg>
             </a>
           </div>
-          <div class="sc-apk-grid sc-apk-grid--five">
-            <a href="../build-apk-on-phone-offline.html" class="sc-apk-card">
+          <div class="sc-apk-grid">
+            <a href="guide/#export-apk" class="sc-apk-card">
               <div>
                 <div class="sc-apk-card__top">
-                  <span class="sc-apk-card__tag sc-apk-card__tag--py">Python 3.11/3.12</span>
-                  <span class="sc-apk-card__metric">離線打包 · Py 3.11/3.12 · 2D/3D 舞台</span>
+                  <span class="sc-apk-card__tag sc-apk-card__tag--py">Python 3.11 / 3.12</span>
+                  <span class="sc-apk-card__metric">6 PIP · 65+ Libs</span>
                 </div>
-                <h4>Python 3.11 / 3.12 → 獨立 Android APK</h4>
-                <p>手機本地離線打包 Python 腳本與 2D/3D 互動舞台，內建 6 大離線 PIP 套件與科學計算支援，免 Buildozer 與 Linux 電腦。</p>
+                <h4>Python 3.11 / 3.12 → 獨立簽名 APK</h4>
+                <p>內建 65+ 科學運算函式庫與 6 套離線 PIP 套件，免電腦與 Buildozer，手機一鍵將 Python 與 2D/3D 專案封裝為可安裝 APK。</p>
               </div>
               <span class="sc-apk-card__foot">
-                <span>查看 Python 離線打包指南</span>
+                <span>查看 Python 打包指南</span>
                 <svg aria-hidden="true"><use href="#i-arrow"/></svg>
               </span>
             </a>
@@ -1054,13 +913,13 @@ GET /dsp.wasm       200   application/wasm
               <div>
                 <div class="sc-apk-card__top">
                   <span class="sc-apk-card__tag sc-apk-card__tag--kt">Kotlin 2.2 · ART</span>
-                  <span class="sc-apk-card__metric">Kotlin 2.2 · Coroutines · 原生 ART</span>
+                  <span class="sc-apk-card__metric">Coroutines · DEX</span>
                 </div>
-                <h4>Kotlin 2.2 + 協程 → 原生 ART Android APK</h4>
-                <p>本地離線編譯 Kotlin 2.2 與 Coroutines 至原生 Android ART 位元組碼，一鍵生成 v1+v2 雙簽獨立應用程式。</p>
+                <h4>Kotlin 2.2 協程 → 原生 ART APK</h4>
+                <p>離線編譯現代 Kotlin 2.2 與 Coroutines，直出 Android 原生 ART DEX 獨立安裝檔與 120 FPS 3D 展示。</p>
               </div>
               <span class="sc-apk-card__foot">
-                <span>查看 Kotlin 離線打包指南</span>
+                <span>查看 Kotlin 打包指南</span>
                 <svg aria-hidden="true"><use href="#i-arrow"/></svg>
               </span>
             </a>
@@ -1068,13 +927,13 @@ GET /dsp.wasm       200   application/wasm
               <div>
                 <div class="sc-apk-card__top">
                   <span class="sc-apk-card__tag sc-apk-card__tag--cpp">C / C++20</span>
-                  <span class="sc-apk-card__metric">約 220 KB · Clang/LLD · 16 KB 對齊</span>
+                  <span class="sc-apk-card__metric">~220 KB · Clang/LLD</span>
                 </div>
-                <h4>C / C++20 → 獨立可安裝 Android APK</h4>
-                <p>離線編譯多檔案 C17/C++20 專案，支援 -Os/-O2、自訂圖示與硬體加速 Skia 2D / OpenGL ES 3 圖形。</p>
+                <h4>C / C++20 → 獨立原生 APK</h4>
+                <p>透過本機 Clang/LLD 離線編譯多檔 C17/C++20 專案（約 220 KB），支援自訂圖示與硬體加速 Skia 2D / OpenGL ES 3。</p>
               </div>
               <span class="sc-apk-card__foot">
-                <span>查看 C++ 匯出 APK 詳情</span>
+                <span>查看 C++ 打包指南</span>
                 <svg aria-hidden="true"><use href="#i-arrow"/></svg>
               </span>
             </a>
@@ -1082,13 +941,13 @@ GET /dsp.wasm       200   application/wasm
               <div>
                 <div class="sc-apk-card__top">
                   <span class="sc-apk-card__tag sc-apk-card__tag--java">Java 17 · ART</span>
-                  <span class="sc-apk-card__metric">約 45 KB · ECJ + D8 · 零 JRE</span>
+                  <span class="sc-apk-card__metric">~45 KB · ECJ + D8</span>
                 </div>
-                <h4>Java 17 → 原生 ART 獨立 Android APK</h4>
-                <p>內建 ECJ + Google D8 離線編譯為純淨原生 ART MultiDex，自動支援 Android Activity 介面與控制台/圖形應用。</p>
+                <h4>Java 17 → 極輕量 ART APK</h4>
+                <p>以 ECJ + Google D8 離線編譯 Java 17 多類專案與 Android SDK 介面，產出約 45 KB 原生 ART MultiDex APK，零 JRE 膨脹。</p>
               </div>
               <span class="sc-apk-card__foot">
-                <span>查看 Java 匯出 APK 詳情</span>
+                <span>查看 Java 打包指南</span>
                 <svg aria-hidden="true"><use href="#i-arrow"/></svg>
               </span>
             </a>
@@ -1096,26 +955,26 @@ GET /dsp.wasm       200   application/wasm
               <div>
                 <div class="sc-apk-card__top">
                   <span class="sc-apk-card__tag sc-apk-card__tag--web">HTML5 / JS</span>
-                  <span class="sc-apk-card__metric">約 35 KB · 系統 WebView · WebGL2</span>
+                  <span class="sc-apk-card__metric">~35 KB · WebView</span>
                 </div>
-                <h4>HTML5 / CSS3 / JS → 獨立 WebView APK</h4>
-                <p>將多檔案 HTML5、CSS3、JavaScript、Canvas 與 WebGL2 離線打包為約 35 KB 雙簽獨立 APK。</p>
+                <h4>HTML5 / CSS3 / JS → WebView APK</h4>
+                <p>離線打包多檔 HTML5、CSS3、JS、Canvas 與 WebGL2 應用，一鍵產出約 35 KB 原生系統 WebView 簽名 APK。</p>
               </div>
               <span class="sc-apk-card__foot">
-                <span>查看 HTML 匯出 APK 詳情</span>
+                <span>查看 HTML 打包指南</span>
                 <svg aria-hidden="true"><use href="#i-arrow"/></svg>
               </span>
             </a>
           </div>
           <div class="sc-stage3d-bar" id="native-3d-stage">
             <div class="sc-stage3d-bar__copy">
-              <span class="sc-stage3d-pill">5 語言 120 FPS 原生 3D 舞台</span>
-              <h4 class="sc-stage3d-bar__title">Python / Kotlin / C++ / Java / WebGL2 即時 3D 舞台（9 套演示）</h4>
-              <p class="sc-stage3d-bar__desc">在 IDE 內直跑 120 FPS 硬體加速 3D/2D 舞台，內建 72+ 可執行範例（含 9 套互動 3D 演示）與 200 套離線專案範本。</p>
+              <span class="sc-stage3d-pill">5 大語言 · 9 套即時展示 · 120 FPS 3D 舞台</span>
+              <h4 class="sc-stage3d-bar__title">橫跨 5 大語言的即時 OpenGL ES 3、Skia 2D 與 WebGL2 硬體加速舞台</h4>
+              <p class="sc-stage3d-bar__desc">在 SuperCode IDE 原生執行 Python、Kotlin、C++、Java 與 WebGL2 互動式 120 FPS 3D 圖形，內建 72+ 範例與 200 套離線專案範本。</p>
             </div>
             <div class="sc-ai-bar__actions">
               <a href="guide/#stage-3d" class="btn btn--ghost btn--sm">
-                <span>使用說明</span>
+                <span>3D 舞台說明</span>
                 <svg aria-hidden="true"><use href="#i-arrow"/></svg>
               </a>
               <a href="../3d/?lang=zh-tw" class="btn btn--ghost btn--sm">
@@ -1126,19 +985,16 @@ GET /dsp.wasm       200   application/wasm
           </div>
           <div class="sc-ai-bar" id="byok-ai-spotlight">
             <div class="sc-ai-bar__copy">
-              <span class="sc-ai-pill">全新 · 私有化 BYOK AI 程式設計助手</span>
-              <h4 class="sc-stage3d-bar__title">自帶 API Key 或本地大模型 — 零 Token 抽成、視覺化 Diff 安全合併</h4>
-              <p class="sc-stage3d-bar__desc">支援 6 大主流 AI 引擎與本地模型，Android KeyStore AES-256 硬體加密金鑰、建構/導師雙模式與 32 國母語回覆。</p>
+              <span class="sc-ai-pill">私有 BYOK 與本機離線 OLLAMA AI 程式助手</span>
+              <h4 class="sc-stage3d-bar__title">串流 AI 程式助手 — 自帶 API Key 或本機 Ollama（零抽成）</h4>
+              <p class="sc-stage3d-bar__desc">支援 6 大主流模型自有 API Key 或離線 Ollama，Android KeyStore AES-256 硬體加密，建構/導師雙模式 32 國母語回覆與視覺化 Diff 安全合併。</p>
             </div>
             <div class="sc-ai-bar__actions">
               <a href="guide/#ai-copilot" class="btn btn--gold btn--sm">
-                <span>AI 設定與使用說明</span>
+                <span>AI 設定與說明</span>
                 <svg aria-hidden="true"><use href="#i-arrow"/></svg>
               </a>
-              <a href="../ai-code-editor-android-byok.html" class="btn btn--ghost btn--sm">
-                <span>BYOK AI Details</span>
-                <svg aria-hidden="true"><use href="#i-arrow"/></svg>
-              </a>
+              <a href="guide/" class="btn btn--ghost btn--sm"><span>開啟完整手冊</span><svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
             </div>
           </div>
         </div>
@@ -1146,7 +1002,7 @@ GET /dsp.wasm       200   application/wasm
       </div>
 
       <div class="sec-foot">
-        <span data-i18n="meta_ver">專為手機、摺疊機與平板打造 · 輕量 45 MB</span>
+        <span data-i18n="meta_ver">專為手機、摺疊機與平板打造 · 輕量 50 MB</span>
         <a class="link-arrow" href="code-editor.html">
           <span data-i18n="nav_code_editor">程式碼編輯器</span>
           <svg aria-hidden="true"><use href="#i-arrow"/></svg>
@@ -1291,17 +1147,19 @@ GET /dsp.wasm       200   application/wasm
                 <td data-i18n="tr5_c3">未內建 Git 或 SFTP</td>
                 <td data-i18n="tr5_c4">需仰賴外部用戶端</td>
               </tr>
+                          <!-- SC_CMP_W18_START -->
+              <tr><th scope="row">離線打包獨立 APK</th><td><strong>5 引擎離線 v1+v2 簽名（Python / Kotlin 2.2 / C++20 / Java 17 / HTML5）</strong></td><td>需雲端排隊或付費</td><td>不支援打包 APK</td><td>不支援</td></tr>
+              <tr><th scope="row">120 FPS 3D 舞台</th><td><strong>5 大語言 · 9 套 OpenGL ES 3 / Skia 2D / WebGL2 硬體加速展示</strong></td><td>無原生 GPU 舞台</td><td>僅純文字終端機</td><td>不支援</td></tr>
+              <tr><th scope="row">私有 AI 程式助手</th><td><strong>6 大模型 BYOK + 本機 Ollama · AES-256 加密 · 視覺 Diff（零抽成）</strong></td><td>高價 AI 點數牆</td><td>無內建 AI</td><td>無內建 AI</td></tr>
+              <!-- SC_CMP_W18_END -->
             </tbody>
           </table>
         </div>
       </div>
 
       <div class="sec-foot">
-        <span data-i18n="meta_ver">專為手機、摺疊機與平板打造 · 輕量 45 MB</span>
-        <a class="link-arrow" href="https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor&amp;hl=zh-TW&amp;listing=code-editor-pro&amp;referrer=utm_source%3Dsupercode_web%26utm_medium%3Dzh-tw%26utm_campaign%3Dcode-editor-pro%26utm_content%3Dindex" target="_blank" rel="noopener">
-          <span>Google Play</span>
-          <svg aria-hidden="true"><use href="#i-ne"/></svg>
-        </a>
+        <span data-i18n="meta_ver">專為手機、摺疊機與平板打造 · 輕量 50 MB</span>
+        <a class="link-arrow" href="guide/"><span>使用說明</span><svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
       </div>
     </div>
   </section>
@@ -1361,6 +1219,16 @@ GET /dsp.wasm       200   application/wasm
       </button>
     </div>
     <div class="drawer-cols">
+      <!-- SC_DRAWER_FLAGSHIP_START -->
+      <div class="drawer-group">
+        <div class="drawer-group__title"><span>私有 AI · 離線 APK · 3D 舞台</span></div>
+        <div class="drawer-group__list">
+        <div class="drawer-node"><div class="drawer-node__row"><a class="menu-drawer__link" href="guide/#ai-copilot"><span class="drawer-link__title">私有 AI</span><svg class="drawer-link__arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a></div></div>
+        <div class="drawer-node"><div class="drawer-node__row"><a class="menu-drawer__link" href="guide/#export-apk"><span class="drawer-link__title">打包 APK</span><svg class="drawer-link__arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a></div></div>
+        <div class="drawer-node"><div class="drawer-node__row"><a class="menu-drawer__link" href="guide/#stage-3d"><span class="drawer-link__title">120幀 3D</span><svg class="drawer-link__arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a></div></div>
+        </div>
+      </div>
+      <!-- SC_DRAWER_FLAGSHIP_END -->
       <div class="drawer-group">
         <div class="drawer-group__title"><span data-i18n="grp_core">編輯器與大檔案</span></div>
         <div class="drawer-group__list">
@@ -1387,28 +1255,6 @@ GET /dsp.wasm       200   application/wasm
         <div class="drawer-node">
           <div class="drawer-node__row">
             <a class="menu-drawer__link" href="articles/"><span class="drawer-link__title" data-i18n="nav_articles">工程深度專題</span><svg class="drawer-link__arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-          </div>
-        </div>
-        <div class="drawer-node" data-hub="featured-topics">
-          <div class="drawer-node__row">
-            <a class="menu-drawer__link" href="../build-apk-on-phone-offline.html"><span class="drawer-link__title">核心專題與深度指南</span><span class="drawer-hub-count" aria-hidden="true">12</span></a>
-            <button type="button" class="drawer-expand-btn" aria-expanded="false" aria-controls="sub-featured-topics" aria-label="Toggle Featured Topics">
-              <svg class="drawer-plus-svg" viewBox="0 0 16 16" aria-hidden="true"><path class="plus-h" d="M3.5 8h9" stroke="currentColor" stroke-width="1.65" stroke-linecap="round"/><path class="plus-v" d="M8 3.5v9" stroke="currentColor" stroke-width="1.65" stroke-linecap="round"/></svg>
-            </button>
-          </div>
-          <div class="drawer-sub" id="sub-featured-topics" hidden>
-            <a class="drawer-sub__link" href="../build-apk-on-phone-offline.html"><span class="drawer-sub__code">T-01</span><span class="drawer-sub__title">Build Android APK on Phone Offline (5 Engines)</span></a>
-            <a class="drawer-sub__link" href="../code-on-chromebook-without-linux.html"><span class="drawer-sub__code">T-02</span><span class="drawer-sub__title">Code on School Chromebook Without Linux</span></a>
-            <a class="drawer-sub__link" href="../ai-code-editor-android-byok.html"><span class="drawer-sub__code">T-03</span><span class="drawer-sub__title">Private BYOK AI Code Editor &amp; Generator</span></a>
-            <a class="drawer-sub__link" href="../vscodroid-vs-supercode-android.html"><span class="drawer-sub__code">T-04</span><span class="drawer-sub__title">VSCodroid vs SuperCode (50MB vs 1GB)</span></a>
-            <a class="drawer-sub__link" href="../dcoder-alternative-android.html"><span class="drawer-sub__code">T-05</span><span class="drawer-sub__title">Offline Dcoder Alternative (No Login Wall)</span></a>
-            <a class="drawer-sub__link" href="../pydroid-3-alternative-android.html"><span class="drawer-sub__code">T-06</span><span class="drawer-sub__title">Pydroid 3 Alternative (Python 3.12 + Git + APK)</span></a>
-            <a class="drawer-sub__link" href="../acode-alternative-offline-compiler.html"><span class="drawer-sub__code">T-07</span><span class="drawer-sub__title">Acode Alternative with Offline Compilers</span></a>
-            <a class="drawer-sub__link" href="../samsung-dex-tablet-ide.html"><span class="drawer-sub__code">T-08</span><span class="drawer-sub__title">Samsung DeX &amp; Android Tablet Dual-Pane IDE</span></a>
-            <a class="drawer-sub__link" href="../local-php-server-sqlite-android.html"><span class="drawer-sub__code">T-09</span><span class="drawer-sub__title">Localhost PHP 8.2 + PDO SQLite Web Studio</span></a>
-            <a class="drawer-sub__link" href="../sqlite-viewer-sql-editor-android.html"><span class="drawer-sub__code">T-10</span><span class="drawer-sub__title">Offline SQLite .db Viewer &amp; SQL Editor</span></a>
-            <a class="drawer-sub__link" href="../large-file-editor.html"><span class="drawer-sub__code">T-11</span><span class="drawer-sub__title">Open 1GB+ Log &amp; CSV Files Without Crashing</span></a>
-            <a class="drawer-sub__link" href="../cpp-ide.html"><span class="drawer-sub__code">T-12</span><span class="drawer-sub__title">Offline C17 &amp; C++20 Compiler (STL &amp; Headers)</span></a>
           </div>
         </div>
         </div>
@@ -1582,11 +1428,11 @@ GET /dsp.wasm       200   application/wasm
         <p data-i18n="cta_desc">立即前往 Google Play 下載 SuperCode IDE，或在 Android 裝置上直接啟動 13 步驟互動導覽。</p>
       </div>
       <div class="footer-cta__btns">
-        <a href="https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor&amp;hl=zh-TW&amp;listing=code-editor-pro&amp;referrer=utm_source%3Dsupercode_web%26utm_medium%3Dzh-tw%26utm_campaign%3Dcode-editor-pro%26utm_content%3Dindex" target="_blank" rel="noopener" class="btn btn--gold">
+        <a href="https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor&amp;hl=zh_TW&amp;referrer=utm_source%3Dsupercodeide.app%26utm_medium%3Dweb_zhtw%26utm_campaign%3Dindex%26utm_content%3Dbottom_cta" target="_blank" rel="noopener" class="btn btn--gold">
           <svg class="gp-prism" aria-hidden="true"><use href="#gp-prism"/></svg>
           <span data-i18n="cta_btn">前往 Google Play 下載</span>
         </a>
-        <a href="https://supercodeide.app/tutorial/?lang=zh-tw&amp;ref=official_web" data-supercode-tutorial="true" class="btn btn--ghost">
+        <a href="../tutorial/?lang=zh-tw&amp;ref=official_web" data-supercode-tutorial="true" class="btn btn--ghost">
           <span data-i18n="cta_tutorial">使用指南</span>
           <svg class="icon-ne" aria-hidden="true"><use href="#i-ne"/></svg>
         </a>
@@ -1601,16 +1447,15 @@ GET /dsp.wasm       200   application/wasm
           <span class="brand__tag">IDE</span>
         </a>
         <p data-i18n="footer_tagline">專為全球 Android 工程師、學生與教育工作者打造的原生行動程式碼編輯器與離線開發工作室。</p>
-        <div class="footer-rating"><span data-play-rating>4.9</span> &#9733;&#9733;&#9733;&#9733;&#9733; &middot; Google Play</div>
+        <div class="footer-rating">v1.55.18 · 50 MB 原生離線 · Android 8.0+ 與 ChromeOS</div>
         <div style="margin-top:14px;display:flex;flex-wrap:wrap;gap:14px;font-size:0.8125rem;color:var(--fg-2)">
-          <a href="https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor&amp;hl=zh-TW&amp;listing=code-editor-pro&amp;referrer=utm_source%3Dsupercode_web%26utm_medium%3Dzh-tw%26utm_campaign%3Dcode-editor-pro%26utm_content%3Dindex" target="_blank" rel="noopener">Google Play &#8599;</a>
-          <a href="https://supercodeide.app/tutorial/?lang=zh-tw&amp;ref=official_web" data-supercode-tutorial="true"><span data-i18n="cta_tutorial">使用指南</span> &#8599;</a>
+          <a href="../tutorial/?lang=zh-tw&amp;ref=official_web" data-supercode-tutorial="true"><span data-i18n="cta_tutorial">使用指南</span> &#8599;</a>
           <a href="guide/">使用說明 &#8599;</a>
           <a href="mailto:support@supercodeide.app" data-contact-email="true">support@supercodeide.app</a>
           <button type="button" onclick="openLangModal()" style="color:var(--fg-2);font-size:0.8125rem"><span data-i18n="modal_title">選擇語言</span></button>
         </div>
         <div class="footer-ph-badge">
-          <a href="https://www.producthunt.com/products/supercode-ide?embed=true&amp;utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-supercode-ide" target="_blank" rel="noopener noreferrer" aria-label="SuperCode IDE on Product Hunt"><img src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1345144&amp;theme=dark" alt="SuperCode IDE — Offline 10-language IDE &amp; 1GB code editor for Android | Product Hunt" width="220" height="48" loading="lazy" decoding="async"></a>
+          <a href="https://www.producthunt.com/products/supercode-ide?embed=true&amp;utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-supercode-ide" target="_blank" rel="noopener noreferrer nofollow" aria-label="SuperCode IDE on Product Hunt"><img src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1345144&amp;theme=dark" alt="SuperCode IDE — Offline 10-language IDE &amp; 1GB code editor for Android | Product Hunt" width="220" height="48" loading="lazy" decoding="async"></a>
         </div>
       </div>
 
@@ -1650,6 +1495,23 @@ GET /dsp.wasm       200   application/wasm
     </div>
 
 
+    <div class="studio-ecosystem">
+      <div class="studio-promo-card">
+        <a class="studio-promo-main" data-radio-promo="true" href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;hl=zh-TW&amp;referrer=utm_source%3Dsupercode_web%26utm_medium%3Dzh-tw%26utm_campaign%3Dhifi_radio_showcase%26utm_content%3Dfooter_showcase" target="_blank" rel="noopener noreferrer nofollow" aria-label="FM Radio: HiFi Radio AM FM — 即時雙語電台字幕 · 32 段 HiFi DSP">
+          <svg class="studio-promo-icon" aria-hidden="true"><use href="#sc-radio-icon"/></svg>
+          <span class="studio-promo-meta">
+            <span class="studio-promo-eyebrow" data-i18n="radio_eyebrow">PHOENIX GLOBAL STUDIOS 旗下作品</span>
+            <span class="studio-promo-title">FM Radio: HiFi Radio AM FM</span>
+            <span class="studio-promo-sub" data-i18n="radio_subtitle">即時雙語電台字幕 · 32 段 HiFi DSP</span>
+          </span>
+        </a>
+        <div class="studio-promo-actions">
+          <a class="studio-promo-web" data-radio-web="true" href="https://hifiradio.app/zh-tw/" target="_blank" rel="noopener noreferrer nofollow" aria-label="官方網站 — FM Radio: HiFi Radio AM FM" title="官方網站"><svg class="sc-promo-mico" aria-hidden="true"><use href="#sc-web-mono"/></svg><span class="studio-lbl-full" data-i18n="radio_official_site">官方網站</span><span class="studio-lbl-short" data-i18n="radio_web_short">官網</span></a>
+          <a class="studio-promo-cta" data-radio-promo="true" href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;hl=zh-TW&amp;referrer=utm_source%3Dsupercode_web%26utm_medium%3Dzh-tw%26utm_campaign%3Dhifi_radio_showcase%26utm_content%3Dfooter_showcase" target="_blank" rel="noopener noreferrer nofollow" aria-label="Google Play — FM Radio: HiFi Radio AM FM" title="Google Play"><svg class="sc-promo-mico" aria-hidden="true"><use href="#gp-prism-mono"/></svg><span class="studio-lbl-full" data-i18n="nav_cta">Google Play</span><span class="studio-lbl-short">Play</span></a>
+        </div>
+      </div>
+    </div>
+
     <div class="footer-legal">
       <span>&copy; 2026 Phoenix Global Studios. All rights reserved.</span>
       <a href="../privacy.html" style="color:var(--fg-2)">隱私權政策</a>
@@ -1659,20 +1521,6 @@ GET /dsp.wasm       200   application/wasm
   </div>
 </footer>
 
-<aside class="mobile-bottom-bar" id="mobileBottomBar" aria-label="Quick App Actions">
-  <div class="dock-app-icon" aria-hidden="true"><svg><use href="#sc-logo"/></svg></div>
-  <div class="bottom-bar-info">
-    <div class="bottom-bar-title">SuperCode</div>
-    <div class="bottom-bar-sub"><span data-play-rating>4.9</span> &#9733;&#9733;&#9733;&#9733;&#9733;</div>
-  </div>
-  <div class="bottom-bar-actions">
-    <a href="https://supercodeide.app/tutorial/?lang=zh-tw&amp;ref=official_web" data-supercode-tutorial="true" class="btn-guide-mini" data-i18n="bottom_tutorial">使用指南</a>
-    <a href="https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor&amp;hl=zh-TW&amp;listing=code-editor-pro&amp;referrer=utm_source%3Dsupercode_web%26utm_medium%3Dzh-tw%26utm_campaign%3Dcode-editor-pro%26utm_content%3Dindex" target="_blank" rel="noopener" class="btn-play-mini">
-      <svg class="gp-prism" style="width:12px;height:12px" aria-hidden="true"><use href="#gp-prism"/></svg>
-      <span data-i18n="bottom_cta">下載</span>
-    </a>
-  </div>
-</aside>
 
 <div class="modal-overlay" id="langModal" role="dialog" aria-modal="true" aria-labelledby="langModalTitle">
   <div class="lang-modal">
@@ -1863,6 +1711,6 @@ GET /dsp.wasm       200   application/wasm
   })();
 </script>
 <script>window.__SUPERCODE_STATIC_LANG__="zh-tw";window.__SUPERCODE_STATIC_CANONICAL__="https://supercodeide.app/zh-tw/";</script>
-<script defer src="../i18n_extended.js?v=15528"></script>
+<script defer src="../i18n_extended.js?v=15533"></script>
 </body>
 </html>

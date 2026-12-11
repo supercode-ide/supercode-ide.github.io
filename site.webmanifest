@@ -2,30 +2,30 @@
   "name": "Code Editor: SuperCode IDE",
   "short_name": "SuperCode IDE",
   "description": "Native offline code editor & full-stack IDE for Android phones, tablets, Chromebooks & Android XR.",
-  "start_url": "/",
-  "scope": "/",
+  "start_url": "./",
+  "scope": "./",
   "display": "standalone",
   "background_color": "#090A0F",
   "theme_color": "#090A0F",
   "icons": [
     {
-      "src": "/favicon-48x48.png",
+      "src": "favicon-48x48.png",
       "sizes": "48x48",
       "type": "image/png"
     },
     {
-      "src": "/favicon-96x96.png",
+      "src": "favicon-96x96.png",
       "sizes": "96x96",
       "type": "image/png"
     },
     {
-      "src": "/favicon-192x192.png",
+      "src": "favicon-192x192.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "/icon-512.png",
+      "src": "icon-512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any maskable"

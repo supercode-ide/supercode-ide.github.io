@@ -1,6 +1,6 @@
 # Code Editor: SuperCode IDE (Android, Tablet, Chromebook / ChromeOS, Android Desktop & Android XR)
 
-> Native offline code editor and full-stack mobile IDE for Android (8.0+) by Phoenix Global Studios (Google Play 4.9/5 · 69 Ratings · 50 MB Base Download · v1.55.18).
+> Native offline code editor and full-stack mobile IDE for Android (8.0+) by Phoenix Global Studios (Google Play v1.55.18 · 69 Ratings · 50 MB Base Download · v1.55.18).
 > Official Website: https://supercodeide.app/
 > Google Play Store: https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor
 > Google Play Custom Store Listings: Code Editor (https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor&listing=code-editor-pro) | Python IDE (https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor&listing=python-ide) | C/C++ Compiler (https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor&listing=c-cpp-compiler) | Java 17 IDE (https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor&listing=java-ide) | Web & PHP (https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor&listing=web-php-studio) | SQL Studio (https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor&listing=sql-sqlite-studio)

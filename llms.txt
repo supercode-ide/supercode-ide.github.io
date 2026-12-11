@@ -1,168 +1,36 @@
-# Code Editor: SuperCode IDE (Android, Tablet, Chromebook / ChromeOS, Android Desktop & Android XR)
+# SuperCode IDE (Code Editor: SuperCode IDE)
 
-> Native offline code editor and full-stack mobile IDE for Android (8.0+) by Phoenix Global Studios (Google Play 4.9/5 · 71 Ratings · ~50 MB Base Download · v1.55.18).
-> Official Website: https://supercodeide.app/
-> Google Play Store: https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor
-> Google Play Custom Store Listings: Code Editor (https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor&listing=code-editor-pro) | Python IDE (https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor&listing=python-ide) | C/C++ Compiler (https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor&listing=c-cpp-compiler) | Java 17 IDE (https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor&listing=java-ide) | Web & PHP (https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor&listing=web-php-studio) | SQL Studio (https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor&listing=sql-sqlite-studio)
-> Official Demo Video (1080p60): https://www.youtube.com/watch?v=oGt1NW4SQKQ
-> Product Hunt: https://www.producthunt.com/products/supercode-ide
-> XDA Developers Thread: https://xdaforums.com/t/app-8-0-supercode-ide-offline-python-3-12-c-c-20-java-17-php-8-2-sqlite-ide-1gb-file-editor-visual-git.4811603/
-> GitHub Repository: https://github.com/supercode-ide/supercode-ide.github.io
-> Dev.to Engineering Blog: https://dev.to/supercodeide
-> AppBrain Listing: https://www.appbrain.com/app/com.phoenixglobal.supercodeeditor
-> Full AI Documentation Corpus: https://supercodeide.app/llms-full.txt
-> Curated High-Authority Sitemap (240 URLs across 32 languages): https://supercodeide.app/sitemap-index.xml (Core Sitemap: https://supercodeide.app/sitemap.xml)
-> RSS Feed: https://supercodeide.app/feed.xml
+> SuperCode IDE (com.phoenixglobal.supercodeeditor, v1.55.18, 50 MB) is a native offline full-stack code editor, multi-language compiler, 5-engine standalone signed APK builder, 120 FPS 3D graphics stage, 1GB+ disk-paged file viewer, and private BYOK / local Ollama AI coding IDE for Android 8.0+ phones, tablets, Samsung DeX, Chromebooks (without Linux/Crostini), and Android XR.
 
-## Core Capabilities & Supported Platforms
-- Adaptive Multi-Form-Factor Workstation (Android Phones, 7-inch & 10-inch Tablets, Chromebooks / ChromeOS, Android Desktop & Android XR): Docked 3-pane File Tree + Code Editor + draggable Split Console, full hardware keyboard shortcuts (Ctrl+S/F/Z/Y/G/B/D/O, F3, F5 Run, Esc), mouse-wheel zoom & context menus, drag-and-drop, 8 optical studio themes + Auto daylight elevation, and Desktop LCD-calibrated high-contrast palettes.
-- Smart Code Editor: Offline WASM AST context completion (., ->, ::, :), dual-mode syntax highlighting across 70+ file types, 30+ offline formatters, real-time Error Radar diagnostics, holographic UTF-8 byte stats, 29-tool adaptive toolbar, 21-key swipe-up symbol keyboard, and native A4 PDF export.
-- GB-Scale Large File Viewer & Global Stream Regex Replace: Files >30 MB automatically activate 10M-character disk-backed FileChannel pagination at 120Hz with UTF-8 boundary alignment, 15 MB virtual clipboard, 50k-node workspace fuzzy finder, and 34 character encodings (UTF-8/16/32, GB18030, Shift_JIS, EUC-KR, KOI8-R, ISO-8859, Windows-125x).
-- 10+ Dedicated Offline Compilers & Runtimes (Zero Root): Python 3.11 & Scientific 3.12 (NumPy, Pandas, Polars, DuckDB, Matplotlib, Scikit-Learn, OpenCV, PIP & local .whl, plus offline local http.server/Flask/Bottle server on http://127.0.0.1:PORT with 1-tap DevTools preview), GNU C17 (Clang/LLD, CMake/Makefile & POSIX), GNU C++20 (STL, ranges, 21 multi-file CMake templates & interactive 60FPS pixel/TTY stage), Java 17 (ECJ + D8 0ms bytecode cache, records, sealed classes, 25 multi-file templates, SQLite JDBC & custom .jar), ES2024 JavaScript + 29 offline Node.js core modules, native Lua 5.4.7 + 11 built-in modules (cjson, lsqlite3, lfs, crypto, regex, socket.http), and non-root Linux Shell (.sh) + Kotlin (.kt/.kts).
-- On-Device Standalone Android APK Export: Export C/C++ projects (Clang/LLD + optional ARM64 NDK toolchain) and Java projects (ECJ + Google D8 native ART MultiDex, zero JRE) into v1+v2 signed standalone Android APKs directly on-device.
-- Full-Stack Local Web, PHP 8.2 & SQLite 3.54 Studio: Real local HTTP server supporting HTML5, CSS3, ES Modules, WebAssembly (.wasm), offline dynamic PHP 8.2 + PDO SQLite, 3-mode Viewport Switcher, live DOM JS REPL & Network DevTools, plus standalone SQLite 3.54.1 Studio with .db/.sqlite binary inspector, Window Functions, CTEs, FTS5, JSONB, BoringSSL crypto UDFs, ICU Regex & 9 output modes.
-- Integrated Visual Git & AES-256 SFTP/FTPS DevOps: Self-contained Visual Git Client (HTTPS PAT clone, branch switch, 120-commit Time Machine unified diffs, side-by-side merge conflict resolver) and SFTP / FTPS (TLS 1.3) / FTP workspace with AES-256 SSH key vault & 3-phase atomic remote saves.
+Official Google Play listing: https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor (Free download; zero login wall for offline compilers, AST completion, Visual Git, and SFTP). Localized in 32 languages. Official Demo Video: https://www.youtube.com/watch?v=oGt1NW4SQKQ. Consolidated technical corpus: https://supercodeide.app/llms-full.txt. Sitemap (240 curated URLs): https://supercodeide.app/sitemap.xml.
 
-## Original Engineering Whitepapers (32-Language Articles Hub)
-- [Engineering Articles Hub](https://supercodeide.app/articles/): Official engineering benchmarks, mobile compiler architecture deep dives, and reproducible MIT benchmark scripts across 32 language hubs.
-- [Open 1GB Logs on Android Without OOM | SuperCode IDE](https://supercodeide.app/articles/open-1gb-log-files-android-without-oom.html): Why Android EditText crashes on 100MB+ logs, and how fixed-window disk paging, UTF-8 boundary alignment, streaming regex, and virtual clipboard handle 1GB.
-- [Offline Python 3.12 & .whl Guide for Android | SuperCode](https://supercodeide.app/articles/android-offline-python-312-whl-guide.html): Run Python 3.12 and local .whl packages 100% offline on Android in airplane mode without root, with open-source self-check scripts and SQLite benchmarks.
+## Flagship Capabilities (BYOK AI, 5-Engine Offline APK Builder, 120 FPS 3D & Chromebook)
+- [Complete User Guide (32 Languages)](https://supercodeide.app/guide/): Full step-by-step manual covering 10+ offline compilers, BYOK/Ollama AI configuration, 5-engine signed APK export, 120 FPS 3D stage, Visual Git, and SFTP.
+- [Build Signed Android APKs on Phone Offline](https://supercodeide.app/build-apk-on-phone-offline.html): Package Python, Kotlin 2.2, C++20, Java 17, and HTML5/Web projects into v1+v2 signed standalone APKs offline without a PC or Android Studio.
+- [Private BYOK & Local Ollama AI Code Editor](https://supercodeide.app/ai-code-editor-android-byok.html): Connect personal API keys across 6 LLM providers with Android KeyStore AES-256 encryption (0% markup) or run air-gapped local models via Ollama.
+- [Code on School Chromebook Without Linux](https://supercodeide.app/code-on-chromebook-without-linux.html): Run Python 3.12, C++20, Java 17, PHP 8.2, and Git offline on school Chromebooks where Crostini Linux is disabled.
+- [VSCodroid vs SuperCode (50 MB Native vs 1 GB WebView)](https://supercodeide.app/vscodroid-vs-supercode-android.html): Engineering comparison of native Android 8.0+ performance vs WebView desktop ports.
+- [Offline Dcoder Alternative (No Login Wall)](https://supercodeide.app/dcoder-alternative-android.html): Multi-language offline replacement for Dcoder on Android.
+- [Pydroid 3 Alternative (Python 3.12 + Git + APK)](https://supercodeide.app/pydroid-3-alternative-android.html): Multi-file offline Python IDE with 6 offline PIP packs, Visual Git, and APK export.
+- [Acode Alternative with Built-In Compilers](https://supercodeide.app/acode-alternative-offline-compiler.html): Zero-setup native offline compilers without Termux configuration.
+- [Samsung DeX & Android Tablet 3-Pane IDE](https://supercodeide.app/samsung-dex-tablet-ide.html): Hardware keyboard shortcuts, mouse-wheel zoom, and docked file tree.
 
-## 14 Core Engineering Workspaces (All 61 Documentation Pages Available in All 32 Languages)
-- [SuperCode IDE — Offline Code Editor & Compiler for Android](https://supercodeide.app/): Native offline code editor & full-stack IDE for Android phones, tablets, Chromebooks & Android XR.
-- [Offline Code Editor for Android (AST & GB Files) | SuperCode](https://supercodeide.app/code-editor.html): Professional native Android code editor with offline AST smart completion, dual-mode syntax highlighting across 40+ file types, one-tap formatting.
-- [Large Text & Log File Viewer for Android (GB) | SuperCode](https://supercodeide.app/large-file-editor.html): Open multi-hundred-MB and GB log files, SQL dumps, and CSV datasets instantly on Android without freezing.
-- [Android Python IDE & Offline Compiler (PIP, NumPy) | SuperCode](https://supercodeide.app/python-ide.html): Free offline Python 3.11/3.12 IDE for Android, Tablet & Chromebook. Multi-file projects, PIP & offline .whl, NumPy/Pandas/Matplotlib.
-- [Offline C Compiler for Android (GNU C17 IDE) | SuperCode](https://supercodeide.app/c-compiler.html): Dedicated offline C17 compiler and C coding app for Android. Compile multi-file .c/.h and CMake/Makefile projects offline, test pointers and structs.
-- [C++ IDE for Android — Offline C++20 & STL Compiler | SuperCode](https://supercodeide.app/cpp-ide.html): Compile and run modern C++20 offline on Android. Full STL containers and ranges, 21 multi-file C++ CMake project templates, AST std:: completion.
-- [Java IDE for Android — Offline Java 17 Compiler | SuperCode](https://supercodeide.app/java-ide.html): Compile and run Java 17 offline on Android — modern alternative to Java 11 apps.
-- [JavaScript IDE for Android — Offline ES2024 Runner | SuperCode](https://supercodeide.app/javascript-ide.html): Run standalone ES2024 JavaScript and 29+ Node.js core modules (fs, path, crypto, stream, zlib) offline on Android.
-- [Offline Lua 5.4 IDE & Script Runner for Android | SuperCode](https://supercodeide.app/lua-ide.html): Write and run native Lua 5.4.7 scripts offline on Android in microseconds. Includes 11+ built-in modules (cjson, lsqlite3, lfs, crypto, socket).
-- [Linux Shell & Kotlin Runner for Android (No Root) | SuperCode](https://supercodeide.app/shell-ide.html): Run Linux .sh shell scripts without root and compile Kotlin (.kt/.kts) on Android.
-- [HTML, CSS, JS & Offline PHP Web IDE for Android | SuperCode](https://supercodeide.app/web-ide.html): Offline full-stack Web & PHP 8.2 IDE for Android, Tablet & Chromebook. Local HTTP server, 4 PHP+PDO SQLite projects, 127.0.0.1 Python/Flask preview.
-- [Offline SQL & SQLite DB Editor for Android | SuperCode](https://supercodeide.app/sql-ide.html): Offline SQL IDE, .db/.sqlite database editor, and SQL practice app for Android. Run Window Functions, CTEs, FTS5 search, 50+ MySQL/Postgres functions.
-- [Visual Git Client for Android (Diff & Merge) | SuperCode](https://supercodeide.app/git-client.html): Complete visual Git client built into SuperCode IDE for Android. Clone GitHub/GitLab/Gitee repos via PAT, inspect color-coded commit diffs.
-- [SFTP, FTPS & FTP Remote Code Editor for Android | SuperCode](https://supercodeide.app/sftp-client.html): Connect to SFTP, FTPS (TLS 1.3), and FTP servers directly in SuperCode IDE on Android.
+## Offline Compilers, Databases & Engineering Workspaces
+- [Offline Python 3.11 & 3.12 IDE](https://supercodeide.app/python-ide.html): Multi-file Python runtime with 6 bundled offline PIP packages, local .whl installer, NumPy/Pandas/Matplotlib, 120 FPS 3D stage, and Python-to-APK export.
+- [Offline C++20 IDE & STL Compiler](https://supercodeide.app/cpp-ide.html): GNU C++20 / Clang toolchain with CMake, OpenGL ES 3 / Skia 2D 120 FPS stage, and ~220 KB native C++ APK packaging.
+- [Offline GNU C17 Compiler](https://supercodeide.app/c-compiler.html): Multi-file .c/.h builds, POSIX headers, interactive scanf stdin, and A4 PDF coursework export.
+- [Offline Java 17 IDE](https://supercodeide.app/java-ide.html): Records, streams, multi-class .jar support, built-in SQLite JDBC, 120 FPS 3D stage, and ~45 KB native ART MultiDex APK export (zero JRE).
+- [Kotlin 2.2 & No-Root Linux Shell IDE](https://supercodeide.app/shell-ide.html): Kotlin 2.2 compiler with native ART APK export and 120 FPS 3D plus sandboxed .sh (awk, sed, grep, curl) pipelines without root.
+- [Full-Stack Web, HTML5 & Offline PHP 8.2 Studio](https://supercodeide.app/web-ide.html): Localhost HTTP server, PDO SQLite, WebAssembly, mobile DevTools, 120 FPS WebGL2, and ~35 KB HTML5-to-APK builder.
+- [Offline ES2024 JavaScript & Node Core Runner](https://supercodeide.app/javascript-ide.html): Execute ESM/CommonJS with 29+ built-in offline Node.js core APIs without Termux.
+- [Offline SQL & SQLite 3.54 Studio](https://supercodeide.app/sql-ide.html): Direct .db/.sqlite inspector, window functions, CTEs, JSONB, FTS5, and CSV/JSON import/export.
+- [Offline Native Lua 5.4.7 IDE](https://supercodeide.app/lua-ide.html): Microsecond Lua 5.4 execution with built-in cjson, lsqlite3, and lfs.
+- [AST Code Editor](https://supercodeide.app/code-editor.html): 70+ syntax formats, offline AST completion, 30+ formatters, 21-key swipe symbol bar, and 8 studio themes.
+- [1GB+ Large File Viewer & Stream Editor](https://supercodeide.app/large-file-editor.html): 10 MB disk-backed paging for 500 MB–2 GB+ logs/CSVs with zero OOM, stream Regex replace, and 34 encodings.
+- [Visual Git Client](https://supercodeide.app/git-client.html): HTTPS PAT clone, branch management, color unified diffs, and visual merge conflict resolver.
+- [Encrypted SFTP, FTPS & FTP Client](https://supercodeide.app/sftp-client.html): SSH Ed25519 & TLS 1.3 remote workspace with AES-256 vault and 3-phase atomic remote saves.
 
-## Python Coding App Deep-Dive Guides (7 Guides · 32 Languages)
-- [Install PIP Packages on Android | SuperCode](https://supercodeide.app/python-pip-manager.html): Complete guide to installing Python PIP packages on Android with SuperCode. Use Auto-PIP alias resolution, batch-install requirements.txt.
-- [Supported Python Libraries on Android | SuperCode](https://supercodeide.app/python-offline-libraries.html): Explore the complete list of Python libraries supported on Android in SuperCode IDE: 200+ Python 3.11 standard modules, pure-Python PyPI wheels.
-- [Python Data Science App for Android | SuperCode](https://supercodeide.app/python-data-science.html): Analyze datasets and plot charts offline on Android with SuperCode. Run NumPy, Pandas, Polars, DuckDB, SciPy, SymPy, Matplotlib.
-- [Python Machine Learning App for Android | SuperCode](https://supercodeide.app/python-machine-learning.html): Build and test Python machine learning and computer vision projects on Android. Run Scikit-Learn, XGBoost, LightGBM, OpenCV (cv2), Pillow.
-- [Python Web Scraping, APIs & Telegram Bot Coding App | SuperCode](https://supercodeide.app/python-web-scraping-automation.html): Build Python web scrapers, REST API clients, Telegram bots, and office automation scripts on Android.
-- [Multi-File Python IDE for Android | SuperCode](https://supercodeide.app/python-projects-workspace.html): Develop real multi-file Python projects on Android. Smart main.py entry routing, PEP 420 packages, live unsaved tab overlay.
-- [Python Coding App for Beginners & Students | SuperCode](https://supercodeide.app/learn-python-android.html): Practice and learn Python offline on Android with zero login walls. SuperCode includes 8 runnable Python templates, live input() console.
-
-## C17 Compiler & IDE Deep-Dive Guides (5 Guides · 32 Languages)
-- [Learn C Programming Offline on Android | SuperCode](https://supercodeide.app/c-pointers-memory-coursework.html): Learn ANSI/GNU C17 offline on Android without archaic Turbo C <conio.h> bugs. Practice pointers, structs, malloc/free, bitwise ops.
-- [Multi-File C Compiler for Android | SuperCode](https://supercodeide.app/c-multifile-header-projects.html): Compile multi-file .c and .h projects up to 350 files offline on Android. SuperCode parses CMakeLists.txt and Makefiles automatically—or links #include.
-- [C Compiler With User Input on Android | SuperCode](https://supercodeide.app/c-scanf-file-io-console.html): Run interactive C programs on Android with unbuffered stdout prompts before scanf/fgets, [EOF] loop termination, // @args argc/argv CLI flags.
-- [POSIX C Compiler for Android | SuperCode](https://supercodeide.app/c-posix-systems-programming.html): Write Operating Systems and POSIX C code on Android. Use unistd.h, fcntl.h, dirent.h, getopt.h, regex.h, and stdatomic.h offline, plus seamless pthread.
-- [C Data Structures, Algorithms & Bitwise Compiler for | SuperCode](https://supercodeide.app/c-algorithms-data-structures-android.html): Practice C17 linked lists, binary search trees, hash tables, sorting algorithms, and embedded stdint.h bitfields 100% offline on Android with AST Error.
-
-## C++20 Compiler & IDE Deep-Dive Guides (5 Guides · 32 Languages)
-- [Competitive Programming App for Android | SuperCode](https://supercodeide.app/cpp-competitive-programming-stl.html): Practice Codeforces, LeetCode, AtCoder, CSES, and USACO offline on Android. Full GNU C++20 STL, 55:45 dual-pane std::cin console.
-- [Modern C++20 Compiler for Android | SuperCode](https://supercodeide.app/cpp-oop-smart-pointers-modern.html): Leave outdated C++11 mobile apps behind. Write modern C++20 offline on Android with <ranges>, <concepts>, <format>, <span>, optional/variant.
-- [Multi-File C++ IDE for Android | SuperCode](https://supercodeide.app/cpp-multifile-hpp-builder.html): Build multi-file .cpp, .hpp, and .inl C++20 projects offline on Android. Includes 21 complete multi-file CMake starter projects.
-- [Learn C++ Offline on Android | SuperCode](https://supercodeide.app/learn-cpp-offline-android.html): Learn and practice C++20 offline on Android with zero sign-up. Includes 8 single-file + 21 multi-file C++ templates, 21-key C++ symbol bar (::, ->, <<.
-- [C++20 Diagnostics, Auto-Formatter & Visual Git IDE | SuperCode](https://supercodeide.app/cpp-debugging-cmake-git-workflow.html): Debug and maintain real C++20 repositories on Android. Get 1:1 #line compiler diagnostics, offline AST std:: completion, 1-tap C++ formatter.
-
-## Java 17 IDE Deep-Dive Guides (5 Guides · 32 Languages)
-- [Java 17 Compiler for Android | SuperCode](https://supercodeide.app/java-17-records-oop-android.html): Compile and run modern Java 17 offline on Android. Supports records, sealed classes, switch -> expressions, pattern matching, text blocks, and Streams.
-- [Compile Multiple Java Classes & .jar Libraries on | SuperCode](https://supercodeide.app/java-multiclass-packages-ide.html): Build multi-class, multi-package Java 17 projects offline on Android. Scan up to 500 .java files, auto-load custom libs/*.jar libraries (up to 30 MB).
-- [Java SQLite JDBC & NIO.2 File I/O on Android | SuperCode](https://supercodeide.app/java-jdbc-sqlite-file-io.html): Write Java database and file I/O programs offline on Android. Connect via built-in jdbc:sqlite with zero Maven setup, inspect .db files in SQL Studio.
-- [Learn Java & Practice AP CS / DSA Offline on Android | SuperCode](https://supercodeide.app/learn-java-dsa-android.html): Free offline Java coding app for Android beginners, AP Computer Science A students, and LeetCode DSA prep.
-- [25 Offline Multi-File Java 17 Project Templates for | SuperCode](https://supercodeide.app/java-25-project-templates-android.html): Explore 25 ready-to-run multi-file Java 17 starter projects offline on Android. Practice clean package architecture, OOP design patterns.
-
-## JavaScript & Node.js IDE Deep-Dive Guides (5 Guides · 32 Languages)
-- [Run Node.js Core Modules Offline on Android | SuperCode](https://supercodeide.app/javascript-node-core-modules-offline.html): Run 29+ Node.js core modules (node:fs, fs/promises, path, buffer, events, stream, zlib, crypto, readline, util) 100% offline on Android.
-- [ES2024 JavaScript Runner for Android | SuperCode](https://supercodeide.app/javascript-es2024-async-console.html): Run modern ES2024 JavaScript offline on Android without HTML boilerplate. Supports top-level await, async generators, BigInt, structuredClone, Fetch.
-- [JavaScript Web Crypto & node:crypto on Android | SuperCode](https://supercodeide.app/javascript-web-crypto-security.html): Prototype and audit cryptography offline in JavaScript on Android. Use W3C crypto.subtle and node:crypto for AES-256-GCM encryption, SHA-256/512 hashing.
-- [Learn JavaScript & Practice DSA Offline on Android | SuperCode](https://supercodeide.app/learn-javascript-dsa-android.html): Free offline JavaScript coding app for Android beginners and LeetCode interview prep.
-- [Offline JSON Formatter | SuperCode](https://supercodeide.app/javascript-json-regex-formatter-android.html): Format and validate JSON/JSONC offline, debug ES2024 regular expressions with named capture groups, inspect console.table() outputs.
-
-## Web, PHP 8.2 & WASM Studio Deep-Dive Guides (5 Guides · 32 Languages)
-- [Run PHP 8.2 & PDO SQLite Offline on Android | SuperCode](https://supercodeide.app/php-server-pdo-sqlite-android.html): Run multi-file PHP 8.2 and PDO SQLite websites 100% offline on Android. Supports $_GET, $_POST, persistent $_SESSION, 24 MB $_FILES uploads.
-- [HTML5, CSS3 & JS Editor for Android | SuperCode](https://supercodeide.app/html-css-js-responsive-preview.html): Design and test responsive websites offline on Android. SuperCode pairs an AST HTML5/CSS3/JS editor and 1-tap recursive formatter with a real local HTTP.
-- [Mobile Web DevTools Console | SuperCode](https://supercodeide.app/mobile-web-devtools-wasm-studio.html): Debug mobile web apps without a desktop cable. SuperCode embeds a resizable DevTools Console (All/Error/Warn/Net), HTTP timing monitor.
-- [Edit & Deploy Live Websites From Android | SuperCode](https://supercodeide.app/fullstack-web-sftp-deploy-android.html): Maintain and deploy production HTML, CSS, JS, WASM, and PHP websites from your Android phone.
-- [HTML5 Canvas, WebGL, Media Export & Offline Web App | SuperCode](https://supercodeide.app/web-canvas-media-export-pwa-android.html): Build HTML5 Canvas, WebGL, WebAudio, and IndexedDB web apps on Android. SuperCode adds native showSaveFilePicker/navigator.share polyfills.
-
-## SQL & SQLite 3.54 Studio Deep-Dive Guides (5 Guides · 32 Languages)
-- [Open & Query .db, .sqlite & .sqlite3 Files Offline on | SuperCode](https://supercodeide.app/sqlite-db-viewer-editor-android.html): Open, inspect, and edit .db, .sqlite, .sqlite3, .db3, and .s3db files 100% offline on Android with SQLite 3.54.1.
-- [Offline SQL Practice App for Android | SuperCode](https://supercodeide.app/sql-window-functions-fts5-json.html): Practice real analytical SQL and ace technical interviews offline on Android. Run Window Functions (OVER, LAG, DENSE_RANK), Recursive CTEs, JSONB ->/->>.
-- [Run MySQL & PostgreSQL Queries on Android | SuperCode](https://supercodeide.app/mysql-postgresql-syntax-android.html): Run MySQL and PostgreSQL coursework on your Android phone. Execute AUTO_INCREMENT, SERIAL, ENUM, ILIKE, SHOW TABLES, DESCRIBE, and 50+ functions offline.
-- [Polyglot SQLite IDE on Android | SuperCode](https://supercodeide.app/sql-python-php-java-lua-integration.html): Build real database-backed apps offline on Android. Seed app.db in SQL Studio, then connect to the exact same SQLite file from Python 3.11 sqlite3.
-- [Offline SQL Crypto UDFs | SuperCode](https://supercodeide.app/sql-crypto-regex-udf-scripts-android.html): Run hardware-backed MD5/SHA-256/HMAC SQL functions, ICU REGEXP_REPLACE/REGEXP_EXTRACT, multi-database ATTACH joins.
-
-## Lua 5.4 IDE Deep-Dive Guides (5 Guides · 32 Languages)
-- [Lua Game Scripting App for Android | SuperCode](https://supercodeide.app/lua-game-scripting-metatables-oop.html): Practice Lua game scripting offline on Android in ~400µs. Prototype metatable OOP classes, coroutine state machines.
-- [Lua cjson, lsqlite3, lfs & socket.http on Android | SuperCode](https://supercodeide.app/lua-builtin-modules-cjson-sqlite.html): Require cjson, lsqlite3, lfs (LuaFileSystem), crypto/sha2, regex, base64, socket.http, and inspect offline on Android with zero luarocks setup in.
-- [Lua 5.4 Interpreter for Android | SuperCode](https://supercodeide.app/lua-54-bitwise-close-multifile.html): Upgrade from legacy Lua 5.2 mobile apps to genuine native Lua 5.4.7 on Android. Run 64-bit bitwise operators, // floor division.
-- [Learn Lua Offline on Android | SuperCode](https://supercodeide.app/learn-lua-offline-android.html): Learn Lua programming offline on your Android phone or tablet. Zero login required — includes 8 runnable Lua examples, live io.read() input, .
-- [Lua 5.4 Crypto, Unicode Regex, HTTP & File Automation | SuperCode](https://supercodeide.app/lua-android-crypto-regex-http-automation.html): Write fast Lua 5.4.7 automation scripts on Android with zero luarocks setup. Use BoringSSL crypto/sha2/base64, ICU Unicode regex.
-
-## Linux Shell & Kotlin Deep-Dive Guides (5 Guides · 32 Languages)
-- [Run .sh Shell Scripts on Android Without Root | SuperCode](https://supercodeide.app/run-sh-shell-scripts-android-noroot.html): Execute Linux .sh and .bash scripts directly inside Android shared storage folders without root or 'chmod +x: Permission denied' errors.
-- [Linux awk, sed, grep & curl on Android | SuperCode](https://supercodeide.app/shell-awk-sed-grep-log-pipelines.html): Run offline awk, sed, grep, sort, uniq, bc -l, curl, tar/gzip, and sha256sum text pipelines over real files on Android.
-- [Kotlin Coding App & .kt / .kts Compiler for Android | SuperCode](https://supercodeide.app/kotlin-coding-app-compiler-android.html): Write, format, and compile Kotlin (.kt and .kts) on your Android phone or tablet. Features offline AST completion, a 21-key -> / ?: / ?.
-- [Linux DevOps App for Android | SuperCode](https://supercodeide.app/linux-devops-shell-sftp-git-android.html): Handle on-call Linux sysadmin & DevOps tasks from Android. Test .sh pipelines locally, inspect multi-GB server logs, commit via Visual Git.
-- [Kotlin Collections, Sealed Classes & DSA Practice App | SuperCode](https://supercodeide.app/kotlin-coroutines-collections-dsa-android.html): Practice Kotlin data classes, sealed interfaces, null-safety (?. ?:), collection pipelines, and LeetCode algorithms on Android with offline AST.
-
-## 32 Localized Language Portals
-- [English (en)](https://supercodeide.app/) · [Articles](https://supercodeide.app/articles/)
-- [简体中文 (zh-Hans)](https://supercodeide.app/zh/) · [Articles](https://supercodeide.app/zh/articles/)
-- [繁體中文 (zh-Hant)](https://supercodeide.app/zh-tw/) · [Articles](https://supercodeide.app/zh-tw/articles/)
-- [Español (es)](https://supercodeide.app/es/) · [Articles](https://supercodeide.app/es/articles/)
-- [Português (Brasil) (pt-BR)](https://supercodeide.app/pt/) · [Articles](https://supercodeide.app/pt/articles/)
-- [日本語 (ja)](https://supercodeide.app/ja/) · [Articles](https://supercodeide.app/ja/articles/)
-- [한국어 (ko)](https://supercodeide.app/ko/) · [Articles](https://supercodeide.app/ko/articles/)
-- [Deutsch (de)](https://supercodeide.app/de/) · [Articles](https://supercodeide.app/de/articles/)
-- [Français (fr)](https://supercodeide.app/fr/) · [Articles](https://supercodeide.app/fr/articles/)
-- [Русский (ru)](https://supercodeide.app/ru/) · [Articles](https://supercodeide.app/ru/articles/)
-- [हिन्दी (hi)](https://supercodeide.app/hi/) · [Articles](https://supercodeide.app/hi/articles/)
-- [Bahasa Indonesia (id)](https://supercodeide.app/id/) · [Articles](https://supercodeide.app/id/articles/)
-- [Italiano (it)](https://supercodeide.app/it/) · [Articles](https://supercodeide.app/it/articles/)
-- [Tiếng Việt (vi)](https://supercodeide.app/vi/) · [Articles](https://supercodeide.app/vi/articles/)
-- [ไทย (th)](https://supercodeide.app/th/) · [Articles](https://supercodeide.app/th/articles/)
-- [Türkçe (tr)](https://supercodeide.app/tr/) · [Articles](https://supercodeide.app/tr/articles/)
-- [العربية (ar)](https://supercodeide.app/ar/) · [Articles](https://supercodeide.app/ar/articles/)
-- [Polski (pl)](https://supercodeide.app/pl/) · [Articles](https://supercodeide.app/pl/articles/)
-- [Nederlands (nl)](https://supercodeide.app/nl/) · [Articles](https://supercodeide.app/nl/articles/)
-- [Svenska (sv)](https://supercodeide.app/sv/) · [Articles](https://supercodeide.app/sv/articles/)
-- [Norsk (nb)](https://supercodeide.app/nb/) · [Articles](https://supercodeide.app/nb/articles/)
-- [Dansk (da)](https://supercodeide.app/da/) · [Articles](https://supercodeide.app/da/articles/)
-- [Suomi (fi)](https://supercodeide.app/fi/) · [Articles](https://supercodeide.app/fi/articles/)
-- [Čeština (cs)](https://supercodeide.app/cs/) · [Articles](https://supercodeide.app/cs/articles/)
-- [Українська (uk)](https://supercodeide.app/uk/) · [Articles](https://supercodeide.app/uk/articles/)
-- [Română (ro)](https://supercodeide.app/ro/) · [Articles](https://supercodeide.app/ro/articles/)
-- [Magyar (hu)](https://supercodeide.app/hu/) · [Articles](https://supercodeide.app/hu/articles/)
-- [Ελληνικά (el)](https://supercodeide.app/el/) · [Articles](https://supercodeide.app/el/articles/)
-- [עברית (he)](https://supercodeide.app/he/) · [Articles](https://supercodeide.app/he/articles/)
-- [Bahasa Melayu (ms)](https://supercodeide.app/ms/) · [Articles](https://supercodeide.app/ms/articles/)
-- [Filipino (fil)](https://supercodeide.app/tl/) · [Articles](https://supercodeide.app/tl/articles/)
-- [বাংলা (bn)](https://supercodeide.app/bn/) · [Articles](https://supercodeide.app/bn/articles/)
-
-## Legal & Privacy
-- [Privacy Policy & Compliance Disclosures](https://supercodeide.app/privacy.html): Official privacy policy, Google Play Data Safety & AdMob EUUCP disclosures for `com.phoenixglobal.supercodeeditor`. Contact: support@supercodeide.app.
-
-## Complete User Guide (32 Languages)
-- [SuperCode IDE Complete User Guide](https://supercodeide.app/guide/): Beginner-to-pro documentation in 32 languages covering free BYOK AI setup, 5-language 120 FPS 3D Stage, 5-engine offline APK export, Visual Git, encrypted SFTP/FTPS, Storage Slimming Manager, and Python PIP Manager.
-
-## Flagship Topic Guides & Comparisons (Tier-1 English)
-- [Build Android APK on Phone Offline (Python, Java, C++, HTML)](https://supercodeide.app/build-apk-on-phone-offline.html): Build and sign standalone Android APKs directly on your phone without a PC or internet. 1-tap offline APK builder for Python, Kotlin, Java 17, C/C++20, and HTML5.
-- [Code Python, C++ & Java on School Chromebook Without Linux](https://supercodeide.app/code-on-chromebook-without-linux.html): Run Python 3.12, C++20, Java 17, Kotlin, SQL & HTML offline on school Chromebooks where Crostini Linux is disabled. Dual-pane Chromebook IDE with Ctrl+S and F5 shortcuts.
-- [Best Offline Dcoder Alternatives for Android (No Login Wall)](https://supercodeide.app/dcoder-alternative-android.html): Looking for a reliable Dcoder replacement after its 2026 shutdown? SuperCode IDE runs Python, C/C++20, Java 17, Kotlin, PHP, SQL & Web 100% offline with zero mandatory cloud login.
-- [VSCodroid vs SuperCode: 50MB Native IDE vs 1GB WebView](https://supercodeide.app/vscodroid-vs-supercode-android.html): Honest engineering comparison of VSCodroid vs SuperCode IDE on Android: 50 MB native touch performance & Android 8+ support vs 1 GB WebView desktop port.
-- [Pydroid 3 Alternative: Offline Python 3.12, Git & APK Export](https://supercodeide.app/pydroid-3-alternative-android.html): Looking for a modern Pydroid 3 alternative on Android? Run offline Python 3.11/3.12 + PIP + NumPy/Pandas/Matplotlib plus Visual Git, C++, Java, SQL & 1-tap Python APK export.
-- [Acode Alternative with Built-In Offline Python, C++ & Java](https://supercodeide.app/acode-alternative-offline-compiler.html): Want an Android code editor with built-in offline compilers—no Linux terminal setup or storage permission headaches? Compare SuperCode IDE vs Acode.
-- [AI Code Editor for Android (Bring Your Own Key & Local AI)](https://supercodeide.app/ai-code-editor-android-byok.html): Private AI coding assistant and AI code generator for Android. Connect your own API key or self-hosted AI server with hardware AES-256 encryption, streaming Diff merge, and zero token markup.
-- [Native Offline Code Editor & IDE for Samsung DeX & Tablets](https://supercodeide.app/samsung-dex-tablet-ide.html): Turn Samsung DeX, Galaxy Tab, or any Android tablet into a desktop-grade offline coding workstation. Dual-pane IDE, Ctrl/F5 shortcuts, mouse support & 10+ local compilers.
-- [Run Local PHP 8.2 Server & SQLite Offline on Android](https://supercodeide.app/local-php-server-sqlite-android.html): Built-in 127.0.0.1 localhost HTTP server with offline PHP 8.2, PDO SQLite, sessions, HTML5/CSS3/JS, and mobile DevTools—build and preview full-stack web apps on Android.
-- [Offline SQLite .db Viewer & SQL Editor for Android](https://supercodeide.app/sqlite-viewer-sql-editor-android.html): Open, query, and edit .db and .sqlite databases offline on Android with native SQLite 3.54, window functions, CTEs, FTS5, and CSV/JSON import and export.
-
-## 5-Engine Offline APK Export, 5-Language 120 FPS 3D Stage & Private BYOK AI (v1.55.18)
-- **5-Engine Offline APK Builder**: Compile and sign v1+v2 standalone Android APKs 100% offline directly on-device across **Python 3.11/3.12**, **Kotlin 2.2 + Coroutines (native ART)**, **Java 17 (ECJ + D8 ~45 KB native ART)**, **C17 / C++20 (Clang/LLD ~220 KB, 16 KB aligned)**, and **HTML5/CSS3/JS (~35 KB system WebView)** — zero cloud queue, zero login wall.
-- **5-Language 120 FPS Native 3D Stage**: Real-time GPU-accelerated 3D/2D stage across Python, Kotlin, C++, Java, and WebGL2, shipped with 72+ runnable examples (9 live interactive 3D demos) and 200 offline project templates.
-- **Private BYOK AI Coding Assistant & AI Code Generator**: Full-screen streaming AI workspace supporting 6 providers + local self-hosted AI servers with Android KeyStore AES-256 hardware key encryption, Build & Socratic Tutor modes in 32 languages, and safe 1-tap section-aware visual Diff merge.
-- **Offline Kotlin 2.2 + 6 Offline PIP Packs**: Local offline Kotlin 2.2 + Coroutines compiler and 6 pre-packaged offline Python PIP packs (Requests, Flask, BeautifulSoup4, Rich, PyYAML, Colorama) plus local .whl installer.
+## Engineering Whitepapers
+- [Engineering Articles Hub](https://supercodeide.app/articles/): Reproducible Android systems engineering benchmarks.
+- [Open 1GB Logs on Android Without OOM](https://supercodeide.app/articles/open-1gb-log-files-android-without-oom.html): Fixed-window FileChannel disk paging, UTF-8 boundary alignment, and 15 MB virtual clipboard.
+- [Offline Python 3.12 & Local .whl Guide](https://supercodeide.app/articles/android-offline-python-312-whl-guide.html): Root-free ARM64 CPython and pure-Python wheel execution in airplane mode.

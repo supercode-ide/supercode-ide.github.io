@@ -1,7 +1,12 @@
-# SuperCode IDE Official Website — Search & AI Crawler Directives
+# SuperCode IDE Official Website — Search & AI Crawler Directives (Wave-18)
+User-agent: *
+Allow: /
+Allow: /.well-known/assetlinks.json
+Disallow: /index-blueprint.html
+
 User-agent: Googlebot
 Allow: /
-Allow: /.well-known/
+Allow: /.well-known/assetlinks.json
 Disallow: /index-blueprint.html
 
 User-agent: Googlebot-Image
@@ -15,18 +20,22 @@ Disallow: /index-blueprint.html
 User-agent: OAI-SearchBot
 Allow: /
 
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
 User-agent: PerplexityBot
 Allow: /
 
-User-agent: ClaudeBot
+User-agent: Perplexity-User
 Allow: /
 
 User-agent: Applebot
 Allow: /
-
-User-agent: *
-Allow: /
-Allow: /.well-known/
-Disallow: /index-blueprint.html
 
 Sitemap: https://supercodeide.app/sitemap.xml

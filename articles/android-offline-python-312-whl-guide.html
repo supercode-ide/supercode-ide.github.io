@@ -164,11 +164,11 @@
 }
   </script>
 
-  <link rel="preload" as="style" href="../assets/site.css?v=15529">
-  <link rel="stylesheet" href="../assets/site.css?v=15529">
-  <link rel="stylesheet" href="../assets/articles.css?v=15528">
+  <link rel="preload" as="style" href="../assets/site.css?v=15533">
+  <link rel="stylesheet" href="../assets/site.css?v=15533">
+  <link rel="stylesheet" href="../assets/articles.css?v=15533">
 </head>
-<body data-page="article_detail" data-art-lang="en" data-root-prefix="../">
+<body data-page="article_detail" data-art-lang="en" data-root-prefix="../" data-site-root="../" data-section="articles/">
 <div class="art-progress" aria-hidden="true"><div class="art-progress__bar" id="artProgressBar"></div></div>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
   <symbol id="sc-logo" viewBox="20 14 68 72">
@@ -225,24 +225,47 @@
 </svg>
 <header class="topbar">
   <div class="container topbar__inner">
-    <a href="/" class="brand" aria-label="SuperCode IDE">
+    <a href="../" class="brand" aria-label="SuperCode IDE">
       <span class="brand__icon"><svg aria-hidden="true"><use href="#sc-logo"/></svg></span>
       <span>SuperCode</span>
       <span class="brand__tag">IDE</span>
     </a>
 
     <nav class="nav" aria-label="Primary Workspaces">
-      <a href="../code-editor.html">Code Editor</a>
-      <a href="../large-file-editor.html">GB Large Files</a>
-      <a href="../python-ide.html">Python IDE</a>
-      <a href="../c-compiler.html">C17 Compiler</a>
-      <a href="../cpp-ide.html">C++20 IDE</a>
-      <a href="../java-ide.html">Java 17 IDE</a>
-      <a href="../javascript-ide.html">JavaScript</a>
-      <a href="../web-ide.html">Web &amp; PHP</a>
-      <a href="../sql-ide.html">SQL Studio</a>
-      <a href="../git-client.html">Visual Git</a>
-      <a href="./" class="is-current">Articles</a>
+      <div class="nav-group">
+        <button type="button" class="nav-btn" aria-expanded="false"><span>Compilers</span><span class="nav-chev" aria-hidden="true">&#9662;</span></button>
+        <div class="nav-mega">
+          <div class="nav-mega__col">
+            <span class="nav-mega__head">Compiled &amp; Systems</span>
+            <a href="../python-ide.html">Python IDE<small>Python 3.12 · PIP · APK</small></a>
+            <a href="../c-compiler.html">C17 Compiler<small>GNU C17 · .c/.h</small></a>
+            <a href="../cpp-ide.html">C++20 IDE<small>STL · 3D · APK</small></a>
+            <a href="../java-ide.html">Java 17 IDE<small>ART · ~45 KB APK</small></a>
+            <a href="../shell-ide.html">Shell &amp; Kotlin<small>Kotlin 2.2 · .sh</small></a>
+          </div>
+          <div class="nav-mega__col">
+            <span class="nav-mega__head">Web, Scripting &amp; SQL</span>
+            <a href="../web-ide.html">Web &amp; PHP<small>PHP 8.2 · HTML5 APK</small></a>
+            <a href="../javascript-ide.html">JavaScript<small>ES2024 · Node Core</small></a>
+            <a href="../sql-ide.html">SQL Studio<small>SQLite 3.54 · .db</small></a>
+            <a href="../lua-ide.html">Lua 5.4<small>Lua 5.4.7 Native</small></a>
+          </div>
+        </div>
+      </div>
+      <a href="../ai-code-editor-android-byok.html">Private AI</a>
+      <a href="../build-apk-on-phone-offline.html">Build APK</a>
+      <a href="../guide/#stage-3d" class="hide-at-1024">120Hz 3D</a>
+      <div class="nav-group">
+        <button type="button" class="nav-btn" aria-expanded="false"><span>Tools</span><span class="nav-chev" aria-hidden="true">&#9662;</span></button>
+        <div class="nav-drop">
+          <a href="../code-editor.html">Code Editor</a>
+          <a href="../large-file-editor.html">GB Large Files</a>
+          <a href="../git-client.html">Visual Git</a>
+          <a href="../sftp-client.html">SFTP &amp; FTPS</a>
+          <a href="../code-on-chromebook-without-linux.html">Chromebook (No Linux)</a>
+          <a href="../guide/#stage-3d" class="only-at-1024">120Hz 3D</a>
+        </div>
+      </div>
       <a href="../guide/" class="nav-guide-link">User Guide</a>
     </nav>
 
@@ -254,9 +277,9 @@
         <span id="langTriggerText">EN</span>
         <span class="lang-chevron" aria-hidden="true">&#9662;</span>
       </button>
-      <a href="https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor&hl=en-US&listing=code-editor-pro&referrer=utm_source%3Dsupercode_web%26utm_medium%3Den%26utm_campaign%3Dengineering_articles" target="_blank" rel="noopener" class="btn btn--gold btn--sm topbar__play">
+      <a href="https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor&amp;hl=en&amp;referrer=utm_source%3Dsupercodeide.app%26utm_medium%3Dweb_en%26utm_campaign%3Darticles_android-offline-python-312-whl-guide%26utm_content%3Dnav_cta" target="_blank" rel="noopener" class="btn btn--gold btn--sm topbar__play">
         <svg class="gp-prism" aria-hidden="true"><use href="#gp-prism"/></svg>
-        <span>Google Play</span>
+        <span class="topbar__play-full">Google Play</span><span class="topbar__play-short">Play</span>
       </a>
       <button type="button" class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="siteDrawer" aria-label="Full Site Map">
         <svg class="i-menu" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M4 8.5h16M4 15.5h16"/></svg>
@@ -271,7 +294,7 @@
     <div class="container">
       <div class="art-hero__top">
         <nav class="py-hub-crumb" aria-label="Breadcrumb">
-          <a href="/">SuperCode IDE</a>
+          <a href="../">SuperCode IDE</a>
           <span class="sep">/</span>
           <a href="./">Engineering Articles</a>
           <span class="sep">/</span>
@@ -550,9 +573,9 @@ conn.close()</code></pre>
           </div>
 
           <div class="art-side-card">
-            <div class="art-side-card__title">SUPERCODE IDE · <span data-play-rating>4.9</span> &#9733;</div>
+            <div class="art-side-card__title">SUPERCODE IDE · v1.55.18 &#9733;</div>
             <p style="font-size:0.83rem;color:var(--fg-3);line-height:1.58;margin-bottom:14px">Test GB-scale disk paging, offline Python 3.12 + .whl installs, C/C++20, Java 17, SQL, Git, and SFTP inside one 50 MB native Android IDE.</p>
-            <a href="https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor&hl=en-US&listing=code-editor-pro&referrer=utm_source%3Dsupercode_web%26utm_medium%3Den%26utm_campaign%3Dengineering_articles" target="_blank" rel="noopener" class="btn btn--gold btn--sm" style="width:100%">
+            <a href="https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor&amp;hl=en&amp;referrer=utm_source%3Dsupercodeide.app%26utm_medium%3Dweb_en%26utm_campaign%3Darticles_android-offline-python-312-whl-guide%26utm_content%3Dhero_cta" target="_blank" rel="noopener" class="btn btn--gold btn--sm" style="width:100%">
               <svg class="gp-prism" aria-hidden="true"><use href="#gp-prism"/></svg>
               <span>Get on Google Play</span>
             </a>
@@ -603,6 +626,16 @@ conn.close()</code></pre>
       </div>
     </div>
     <div class="drawer-cols">
+      <!-- SC_DRAWER_FLAGSHIP_START -->
+      <div class="drawer-group">
+        <div class="drawer-group__title"><span>AI, Offline APK &amp; 3D Stage</span></div>
+        <div class="drawer-group__list">
+        <div class="drawer-node"><div class="drawer-node__row"><a class="menu-drawer__link" href="../ai-code-editor-android-byok.html"><span class="drawer-link__title">Private AI</span><svg class="drawer-link__arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a></div></div>
+        <div class="drawer-node"><div class="drawer-node__row"><a class="menu-drawer__link" href="../build-apk-on-phone-offline.html"><span class="drawer-link__title">Build APK</span><svg class="drawer-link__arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a></div></div>
+        <div class="drawer-node"><div class="drawer-node__row"><a class="menu-drawer__link" href="../guide/#stage-3d"><span class="drawer-link__title">120Hz 3D</span><svg class="drawer-link__arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a></div></div>
+        </div>
+      </div>
+      <!-- SC_DRAWER_FLAGSHIP_END -->
       <div class="drawer-group">
         <div class="drawer-group__title"><span>Editor, Large Files &amp; Articles</span></div>
         <div class="drawer-group__list">
@@ -611,7 +644,7 @@ conn.close()</code></pre>
             <a class="menu-drawer__link" href="../guide/"><span class="drawer-link__title">User Guide</span><svg class="drawer-link__arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a>
           </div>
         </div>
-          <div class="drawer-node"><div class="drawer-node__row"><a class="menu-drawer__link" href="/"><span class="drawer-link__title">Overview</span><svg class="drawer-link__arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a></div></div>
+          <div class="drawer-node"><div class="drawer-node__row"><a class="menu-drawer__link" href="../"><span class="drawer-link__title">Overview</span><svg class="drawer-link__arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a></div></div>
           <div class="drawer-node"><div class="drawer-node__row"><a class="menu-drawer__link" href="../code-editor.html"><span class="drawer-link__title">Code Editor</span><svg class="drawer-link__arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a></div></div>
           <div class="drawer-node"><div class="drawer-node__row"><a class="menu-drawer__link" href="../large-file-editor.html"><span class="drawer-link__title">GB Large Files</span><svg class="drawer-link__arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a></div></div>
           <div class="drawer-node"><div class="drawer-node__row"><a class="menu-drawer__link is-current" href="./"><span class="drawer-link__title">Engineering Articles</span><svg class="drawer-link__arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a></div></div>
@@ -672,11 +705,11 @@ conn.close()</code></pre>
         <p>Test GB-scale disk paging, offline Python 3.12 + .whl installs, C/C++20, Java 17, SQL, Git, and SFTP inside one 50 MB native Android IDE.</p>
       </div>
       <div class="footer-cta__btns">
-        <a href="https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor&hl=en-US&listing=code-editor-pro&referrer=utm_source%3Dsupercode_web%26utm_medium%3Den%26utm_campaign%3Dengineering_articles" target="_blank" rel="noopener" class="btn btn--gold">
+        <a href="https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor&amp;hl=en&amp;referrer=utm_source%3Dsupercodeide.app%26utm_medium%3Dweb_en%26utm_campaign%3Darticles_android-offline-python-312-whl-guide%26utm_content%3Dbottom_cta" target="_blank" rel="noopener" class="btn btn--gold">
           <svg class="gp-prism" aria-hidden="true"><use href="#gp-prism"/></svg>
           <span>Get on Google Play</span>
         </a>
-        <a href="https://supercodeide.app/tutorial/?lang=en&amp;ref=official_web" data-supercode-tutorial="true" class="btn btn--ghost">
+        <a href="../tutorial/?lang=en&amp;ref=official_web" data-supercode-tutorial="true" class="btn btn--ghost">
           <span>App Guide</span>
           <svg class="icon-ne" aria-hidden="true"><use href="#i-ne"/></svg>
         </a>
@@ -685,22 +718,18 @@ conn.close()</code></pre>
 
     <div class="footer-cols">
       <div class="footer-brand">
-        <a href="/" class="brand">
+        <a href="../" class="brand">
           <span class="brand__icon"><svg aria-hidden="true"><use href="#sc-logo"/></svg></span>
           <span>SuperCode</span>
           <span class="brand__tag">IDE</span>
         </a>
         <p>Native mobile code editor and offline development studio crafted for Android engineers, students, and educators worldwide.</p>
-        <div class="footer-rating"><span data-play-rating>4.9</span> &#9733;&#9733;&#9733;&#9733;&#9733; &middot; Google Play</div>
+        <div class="footer-rating">v1.55.18 · 50 MB Native · Android 8.0+ &amp; ChromeOS</div>
         <div style="margin-top:14px;display:flex;flex-wrap:wrap;gap:14px;font-size:0.8125rem;color:var(--fg-2)">
-          <a href="https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor&hl=en-US&listing=code-editor-pro&referrer=utm_source%3Dsupercode_web%26utm_medium%3Den%26utm_campaign%3Dengineering_articles" target="_blank" rel="noopener">Google Play &#8599;</a>
-          <a href="https://supercodeide.app/tutorial/?lang=en&amp;ref=official_web" data-supercode-tutorial="true">App Guide &#8599;</a>
+          <a href="../tutorial/?lang=en&amp;ref=official_web" data-supercode-tutorial="true">App Guide &#8599;</a>
           <a href="../guide/">User Guide &#8599;</a>
           <a href="mailto:support@supercodeide.app" data-contact-email="true">support@supercodeide.app</a>
           <button type="button" onclick="openLangModal()" style="color:var(--fg-2);font-size:0.8125rem">Select Language</button>
-        </div>
-        <div class="footer-ph-badge">
-          <a href="https://www.producthunt.com/products/supercode-ide?embed=true&amp;utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-supercode-ide" target="_blank" rel="noopener noreferrer" aria-label="SuperCode IDE on Product Hunt"><img src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1345144&amp;theme=dark" alt="SuperCode IDE — Offline 10-language IDE &amp; 1GB code editor for Android | Product Hunt" width="220" height="48" loading="lazy" decoding="async"></a>
         </div>
       </div>
 
@@ -708,7 +737,7 @@ conn.close()</code></pre>
         <h4>Editor, Large Files &amp; Articles</h4>
         <ul>
           <li><a href="../guide/" style="color:var(--gold)">User Guide</a></li>
-          <li><a href="/">Overview</a></li>
+          <li><a href="../">Overview</a></li>
           <li><a href="./" class="is-current">Engineering Articles</a></li>
           <li><a href="../code-editor.html">Code Editor</a></li>
           <li><a href="../large-file-editor.html">GB Large Files</a></li>
@@ -749,20 +778,6 @@ conn.close()</code></pre>
   </div>
 </footer>
 
-<aside class="mobile-bottom-bar" id="mobileBottomBar" aria-label="Quick App Actions">
-  <div class="dock-app-icon" aria-hidden="true"><svg><use href="#sc-logo"/></svg></div>
-  <div class="bottom-bar-info">
-    <div class="bottom-bar-title">SuperCode</div>
-    <div class="bottom-bar-sub"><span data-play-rating>4.9</span> &#9733;&#9733;&#9733;&#9733;&#9733;</div>
-  </div>
-  <div class="bottom-bar-actions">
-    <a href="https://supercodeide.app/tutorial/?lang=en&amp;ref=official_web" data-supercode-tutorial="true" class="btn-guide-mini">App Guide</a>
-    <a href="https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor&hl=en-US&listing=code-editor-pro&referrer=utm_source%3Dsupercode_web%26utm_medium%3Den%26utm_campaign%3Dengineering_articles" target="_blank" rel="noopener" class="btn-play-mini">
-      <svg class="gp-prism" style="width:12px;height:12px" aria-hidden="true"><use href="#gp-prism"/></svg>
-      <span>Get</span>
-    </a>
-  </div>
-</aside>
 
 <div class="modal-overlay" id="langModal" role="dialog" aria-modal="true" aria-labelledby="langModalTitle">
   <div class="lang-modal">
@@ -809,6 +824,6 @@ conn.close()</code></pre>
   </div>
 </div>
 
-<script defer src="../assets/articles.js?v=15528"></script>
+<script defer src="../assets/articles.js?v=15533"></script>
 </body>
 </html>

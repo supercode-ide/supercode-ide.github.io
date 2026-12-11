@@ -48,15 +48,14 @@
   <meta property="og:title" content="Pełny Poradnik SuperCode IDE — Asystent AI, Scena 3D, Eksport APK, Git i SFTP">
   <meta property="og:description" content="Szczegółowy poradnik krok po kroku dla początkujących w SuperCode IDE na Androida: darmowe klucze AI w 60s, Scena 3D 120 FPS w 5 językach, eksport APK offline bez PC, wizualny Git i FTP/SFTP/FTPS.">
   <meta property="og:url" content="https://supercodeide.app/pl/guide/">
-  <meta property="og:image" content="https://supercodeide.app/assets/media/og-hero-en.png">
+  <meta property="og:image" content="https://supercodeide.app/assets/media/og-hero-pl.png">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Pełny Poradnik SuperCode IDE — Asystent AI, Scena 3D, Eksport APK, Git i SFTP">
   <meta name="twitter:description" content="Szczegółowy poradnik krok po kroku dla początkujących w SuperCode IDE na Androida: darmowe klucze AI w 60s, Scena 3D 120 FPS w 5 językach, eksport APK offline bez PC, wizualny Git i FTP/SFTP/FTPS.">
-  <meta name="twitter:image" content="https://supercodeide.app/assets/media/og-hero-en.png">
+  <meta name="twitter:image" content="https://supercodeide.app/assets/media/og-hero-pl.png">
   <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
   <link rel="icon" type="image/png" sizes="48x48" href="../../favicon-48x48.png">
   <link rel="apple-touch-icon" sizes="180x180" href="../../apple-touch-icon.png">
-  <script>if(/SamsungBrowser/i.test(navigator.userAgent)){document.documentElement.classList.add('is-samsung');}</script>
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -83,384 +82,321 @@
   }
 }
   </script>
+  <script>if(/SamsungBrowser/i.test(navigator.userAgent)){document.documentElement.classList.add('is-samsung');}(function(){var h=new Date().getHours();if(h>=9&&h<18){document.documentElement.classList.add('sc-daylight');}})();</script>
+  <link rel="preload" as="style" href="../../assets/site.css?v=15533">
+  <link rel="stylesheet" href="../../assets/site.css?v=15533">
+
   <style>
-:root {
-  color-scheme: only dark;
-  forced-color-adjust: none;
-  --bg: #090A0F;
-  --bg-alt: #0D1018;
-  --surface: #141824;
-  --card: #171C2A;
-  --card-hover: #1E2436;
-  --well: #0E111A;
-  --elev: #1A2030;
-  --line: #262D40;
-  --line-strong: #37415C;
-  --fg: #F5F7FA;
-  --fg-2: #C8D0DF;
-  --fg-3: #99A3B8;
-  --fg-4: #727D95;
-  --gold: #F5C451;
-  --gold-border: rgba(245, 196, 81, 0.36);
-  --gold-border-hover: rgba(245, 196, 81, 0.65);
-  --gold-soft: rgba(245, 196, 81, 0.10);
-  --emerald: #34D399;
-  --emerald-soft: rgba(52, 211, 153, 0.12);
-  --sky: #38BDF8;
-  --sky-soft: rgba(56, 189, 248, 0.12);
-  --violet: #A78BFA;
-  --violet-soft: rgba(167, 139, 250, 0.12);
-  --amber: #FBBF24;
-  --rose: #FB7185;
-  --rose-soft: rgba(251, 113, 133, 0.12);
-  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "PingFang TC", "Hiragino Sans GB", "Microsoft YaHei UI", "Noto Sans SC", "Noto Sans TC", "Noto Sans JP", "Noto Sans KR", "Noto Sans Arabic", "Noto Sans Hebrew", "Noto Sans Thai", "Noto Sans Devanagari", "Noto Sans Bengali", system-ui, sans-serif;
-  --font-mono: "JetBrains Mono", "SF Mono", "Cascadia Code", ui-monospace, Menlo, Consolas, monospace;
-  --topbar-h: 58px;
-  --maxw: 1080px;
-  --r-sm: 10px;
-  --r-md: 14px;
-  --r-lg: 20px;
-}
-html.is-samsung { --surface: #171D2C; --card: #1C2336; --line: #333D58; --line-strong: #485578; }
-*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
-html {
-  scroll-behavior: smooth;
-  scroll-padding-top: 118px;
-  background: var(--bg);
-  color: var(--fg-2);
-  font-family: var(--font-sans);
-  font-size: 16px;
-  line-height: 1.68;
-  -webkit-font-smoothing: antialiased;
-  overflow-x: clip;
-  max-width: 100%;
-}
-body {
-  min-height: 100vh;
-  max-width: 100%;
-  overflow-x: clip;
-  background:
-    radial-gradient(65% 36% at 50% 0%, rgba(245, 196, 81, 0.08), transparent 72%),
-    radial-gradient(45% 28% at 92% 18%, rgba(56, 189, 248, 0.06), transparent 70%),
-    var(--bg);
-}
-a { color: var(--gold); text-decoration: none; }
-a:hover { text-decoration: underline; }
-code {
-  font-family: var(--font-mono);
-  font-size: 0.85em;
-  background: var(--well);
-  color: #FCE39A;
-  border: 1px solid var(--line);
-  border-radius: 6px;
-  padding: 2px 6px;
-  word-break: break-word;
-}
-.read-bar { position: fixed; top: 0; inset-inline: 0; height: 2.5px; z-index: 200; pointer-events: none; }
-.read-bar__fill { width: 0; height: 100%; background: linear-gradient(90deg, #C89E36, #F5C451, #FFF176); transition: width 0.08s linear; }
-
-/* Sticky Topbar */
-.topbar {
-  position: sticky; top: 0; z-index: 120;
-  height: var(--topbar-h);
-  background: rgba(9, 10, 15, 0.86);
-  backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);
-  border-bottom: 1px solid var(--line);
-}
-.topbar__inner {
-  max-width: var(--maxw); margin: 0 auto; height: 100%;
-  padding: 0 clamp(14px, 3.5vw, 28px);
-  display: flex; align-items: center; justify-content: space-between; gap: 10px;
-}
-.brand { display: inline-flex; align-items: center; gap: 10px; color: var(--fg); font-weight: 700; font-size: 0.98rem; letter-spacing: -0.02em; text-decoration: none; }
-.brand:hover { text-decoration: none; color: var(--gold); }
-.brand__icon {
-  width: 34px; height: 34px; border-radius: 9px;
-  background: linear-gradient(180deg, #1B1E29, #11131A);
-  border: 1px solid var(--gold-border);
-  display: grid; place-items: center; flex: none;
-}
-.brand__icon svg { width: 21px; height: 21px; }
-.topbar__right { display: flex; align-items: center; gap: 6px; min-width: 0; flex-shrink: 1; }
-.brand { min-width: 0; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
-.lang-select {
-  appearance: none; -webkit-appearance: none;
-  background: var(--elev); color: var(--fg);
-  border: 1px solid var(--line-strong); border-radius: 9px;
-  padding: 6px 10px; font-size: 0.82rem; font-weight: 500;
-  font-family: var(--font-sans); cursor: pointer; max-width: 132px; min-width: 0;
-}
-@media (max-width: 440px) {
-  .topbar__inner { padding: 0 10px; gap: 6px; }
-  .brand { font-size: 0.86rem; gap: 7px; }
-  .brand__icon { width: 28px; height: 28px; border-radius: 8px; }
-  .brand__icon svg { width: 17px; height: 17px; }
-  .lang-select { max-width: 96px; padding: 5px 7px; font-size: 0.76rem; }
-  .btn-play-top { height: 30px; padding: 0 9px; font-size: 0.75rem; }
-}
-.lang-select:focus { outline: none; border-color: var(--gold); }
-.btn-play-top {
-  display: inline-flex; align-items: center; gap: 6px;
-  height: 34px; padding: 0 12px; border-radius: 9px;
-  background: linear-gradient(180deg, #252013, #17140C);
-  border: 1px solid var(--gold-border); color: var(--gold);
-  font-size: 0.82rem; font-weight: 600; white-space: nowrap; text-decoration: none;
-}
-.btn-play-top:hover { border-color: var(--gold-border-hover); text-decoration: none; }
-
-/* Sticky Chapter Strip */
-.subnav {
-  position: sticky; top: var(--topbar-h); z-index: 105;
-  background: rgba(13, 16, 24, 0.90);
-  backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
-  border-bottom: 1px solid var(--line);
-}
-.subnav__inner {
-  max-width: var(--maxw); margin: 0 auto;
-  padding: 9px clamp(14px, 3.5vw, 28px);
-  display: flex; align-items: center; gap: 8px;
-  overflow-x: auto; scrollbar-width: none;
-}
-.subnav__inner::-webkit-scrollbar { display: none; }
-.nav-pill {
-  flex: none; display: inline-flex; align-items: center; gap: 6px;
-  padding: 6px 13px; border-radius: 999px;
-  background: var(--surface); border: 1px solid var(--line);
-  color: var(--fg-2); font-size: 0.82rem; font-weight: 600;
-  text-decoration: none; transition: all 0.18s ease;
-}
-.nav-pill:hover, .nav-pill.is-active {
-  background: var(--gold-soft); border-color: var(--gold-border);
-  color: var(--gold); text-decoration: none;
-}
-
-/* Main Container */
-.wrap { max-width: var(--maxw); margin: 0 auto; padding: 0 clamp(14px, 3.5vw, 28px); }
-
-/* Hero */
-.hero { padding: clamp(28px, 5vw, 54px) 0 clamp(24px, 4vw, 38px); }
-.hero__eyebrow {
-  display: inline-flex; align-items: center; gap: 8px;
-  padding: 5px 12px; border-radius: 999px;
-  background: var(--gold-soft); border: 1px solid var(--gold-border);
-  color: var(--gold); font-size: 0.78rem; font-weight: 700; letter-spacing: 0.02em;
-  margin-bottom: 16px;
-}
-.hero h1 {
-  color: var(--fg); font-size: clamp(1.75rem, 4.4vw, 2.75rem);
-  font-weight: 800; line-height: 1.18; letter-spacing: -0.028em; margin-bottom: 14px;
-}
-.hero__sub { font-size: clamp(0.96rem, 1.8vw, 1.12rem); color: var(--fg-3); max-width: 780px; margin-bottom: 24px; }
-.quick-grid {
-  display: grid; grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
-  gap: 12px;
-}
-.qcard {
-  display: flex; flex-direction: column; gap: 5px;
-  padding: 15px 16px; border-radius: var(--r-md);
-  background: var(--card); border: 1px solid var(--line);
-  color: var(--fg); text-decoration: none; transition: all 0.2s ease;
-}
-.qcard:hover { border-color: var(--gold-border); background: var(--card-hover); transform: translateY(-2px); text-decoration: none; }
-.qcard__ico { font-size: 1.35rem; line-height: 1; margin-bottom: 2px; }
-.qcard__title { font-weight: 700; font-size: 0.94rem; color: var(--fg); }
-.qcard__desc { font-size: 0.80rem; color: var(--fg-3); line-height: 1.45; }
-
-/* Section Blocks */
-.chapter {
-  padding: clamp(28px, 4.5vw, 44px) 0;
-  border-top: 1px solid var(--line);
-}
-.chapter__head { margin-bottom: 22px; }
-.chapter__tag {
-  display: inline-flex; align-items: center; gap: 6px;
-  padding: 3px 10px; border-radius: 6px;
-  font-family: var(--font-mono); font-size: 0.75rem; font-weight: 700;
-  background: var(--surface); border: 1px solid var(--line-strong); color: var(--gold);
-  margin-bottom: 10px;
-}
-.chapter h2 {
-  color: var(--fg); font-size: clamp(1.38rem, 3vw, 1.95rem);
-  font-weight: 800; letter-spacing: -0.022em; line-height: 1.25; margin-bottom: 8px;
-}
-.chapter__lead { color: var(--fg-3); font-size: 0.97rem; max-width: 820px; }
-
-/* Callout Banner */
-.callout {
-  padding: 15px 18px; border-radius: var(--r-md);
-  border: 1px solid var(--line-strong);
-  border-inline-start: 4px solid var(--gold);
-  background: linear-gradient(135deg, rgba(245, 196, 81, 0.08), rgba(20, 24, 36, 0.95));
-  margin: 18px 0;
-}
-.callout--green { border-inline-start-color: var(--emerald); background: linear-gradient(135deg, rgba(52, 211, 153, 0.08), rgba(20, 24, 36, 0.95)); }
-.callout--sky { border-inline-start-color: var(--sky); background: linear-gradient(135deg, rgba(56, 189, 248, 0.08), rgba(20, 24, 36, 0.95)); }
-.callout--rose { border-inline-start-color: var(--rose); background: linear-gradient(135deg, rgba(251, 113, 133, 0.08), rgba(20, 24, 36, 0.95)); }
-.callout__title { font-weight: 700; color: var(--fg); font-size: 0.95rem; margin-bottom: 4px; }
-.callout p { font-size: 0.89rem; color: var(--fg-2); line-height: 1.62; }
-
-/* Step Cards */
-.steps { display: grid; gap: 12px; margin: 18px 0; }
-.step {
-  display: grid; grid-template-columns: 38px 1fr; gap: 14px; align-items: start;
-  padding: 16px 18px; border-radius: var(--r-md);
-  background: var(--card); border: 1px solid var(--line);
-}
-.step__num {
-  width: 38px; height: 38px; border-radius: 11px;
-  background: var(--gold-soft); border: 1px solid var(--gold-border);
-  color: var(--gold); font-weight: 800; font-size: 0.95rem;
-  display: grid; place-items: center; font-family: var(--font-mono);
-}
-.step__body h3 { color: var(--fg); font-size: 1rem; font-weight: 700; margin-bottom: 5px; }
-.step__body p { font-size: 0.91rem; color: var(--fg-2); line-height: 1.64; }
-
-/* Provider Grid & Copy Box */
-.subhead { color: var(--fg); font-size: 1.15rem; font-weight: 700; margin: 26px 0 12px; display: flex; align-items: center; gap: 8px; }
-.provider-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(295px, 1fr)); gap: 14px; margin: 14px 0 20px; }
-.pcard {
-  display: flex; flex-direction: column; gap: 10px;
-  padding: 18px; border-radius: var(--r-md);
-  background: var(--card); border: 1px solid var(--line);
-}
-.pcard--highlight { border-color: var(--gold-border); box-shadow: 0 0 0 1px rgba(245, 196, 81, 0.14) inset; }
-.pcard__top { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
-.pcard__name { font-size: 1.03rem; font-weight: 800; color: var(--fg); }
-.badge {
-  display: inline-flex; align-items: center; padding: 2px 9px; border-radius: 999px;
-  font-size: 0.72rem; font-weight: 700; font-family: var(--font-mono);
-}
-.badge--free { background: var(--emerald-soft); color: var(--emerald); border: 1px solid rgba(52, 211, 153, 0.32); }
-.badge--coder { background: var(--sky-soft); color: var(--sky); border: 1px solid rgba(56, 189, 248, 0.32); }
-.badge--pro { background: var(--violet-soft); color: var(--violet); border: 1px solid rgba(167, 139, 250, 0.32); }
-.badge--local { background: var(--gold-soft); color: var(--gold); border: 1px solid var(--gold-border); }
-.pcard__desc { font-size: 0.87rem; color: var(--fg-3); line-height: 1.56; }
-.pcard__kv {
-  background: var(--well); border: 1px solid var(--line); border-radius: 10px;
-  padding: 10px 12px; display: flex; flex-direction: column; gap: 7px; font-size: 0.81rem;
-}
-.kv-row { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
-.kv-label { color: var(--fg-4); font-weight: 600; font-size: 0.74rem; text-transform: uppercase; letter-spacing: 0.03em; }
-.kv-val { font-family: var(--font-mono); color: #FCE39A; font-size: 0.80rem; word-break: break-all; }
-.copy-btn {
-  background: var(--elev); color: var(--fg-2); border: 1px solid var(--line-strong);
-  border-radius: 7px; padding: 3px 9px; font-size: 0.73rem; font-weight: 600; cursor: pointer;
-}
-.copy-btn:hover { border-color: var(--gold-border); color: var(--gold); }
-.pcard__steps { padding-inline-start: 18px; font-size: 0.86rem; color: var(--fg-2); display: flex; flex-direction: column; gap: 4px; }
-.pcard__link {
-  margin-top: auto; display: inline-flex; align-items: center; justify-content: center; gap: 6px;
-  height: 36px; border-radius: 9px; background: var(--elev); border: 1px solid var(--line-strong);
-  color: var(--gold); font-size: 0.83rem; font-weight: 700; text-decoration: none;
-}
-.pcard__link:hover { border-color: var(--gold-border-hover); background: var(--gold-soft); text-decoration: none; }
-
-/* Feature Cards & Matrices */
-.card-grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px; margin: 16px 0; }
-.fcard {
-  padding: 18px; border-radius: var(--r-md);
-  background: var(--card); border: 1px solid var(--line);
-}
-.fcard h3 { color: var(--fg); font-size: 0.98rem; font-weight: 700; margin-bottom: 6px; }
-.fcard p { font-size: 0.88rem; color: var(--fg-3); line-height: 1.6; }
-
-/* Responsive Table */
-.table-wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: var(--r-md); background: var(--card); margin: 16px 0; }
-table { width: 100%; border-collapse: collapse; min-width: 560px; font-size: 0.87rem; }
-th, td { padding: 12px 14px; text-align: start; border-bottom: 1px solid var(--line); vertical-align: top; }
-th { background: var(--surface); color: var(--fg); font-weight: 700; font-size: 0.82rem; letter-spacing: 0.02em; }
-tr:last-child td { border-bottom: none; }
-td strong { color: var(--fg); }
-
-/* FAQ Accordion */
-.faq-list { display: grid; gap: 10px; margin: 16px 0; }
-details.faq {
-  border-radius: var(--r-md); background: var(--card); border: 1px solid var(--line);
-  padding: 14px 18px; transition: border-color 0.2s ease;
-}
-details.faq[open] { border-color: var(--gold-border); }
-details.faq summary {
-  cursor: pointer; list-style: none; font-weight: 700; color: var(--fg); font-size: 0.96rem;
-  display: flex; align-items: center; justify-content: space-between; gap: 12px;
-}
-details.faq summary::-webkit-details-marker { display: none; }
-details.faq summary::after { content: "+"; color: var(--gold); font-family: var(--font-mono); font-size: 1.2rem; font-weight: 700; flex: none; }
-details.faq[open] summary::after { content: "−"; }
-details.faq p { margin-top: 10px; font-size: 0.90rem; color: var(--fg-2); line-height: 1.66; }
-
-/* Footer */
-.footer {
-  margin-top: 32px; padding: 30px 0 48px; border-top: 1px solid var(--line);
-  text-align: center; color: var(--fg-4); font-size: 0.84rem;
-}
-.footer__links { display: flex; flex-wrap: wrap; justify-content: center; gap: 16px; margin-bottom: 12px; }
-.footer__links a { color: var(--fg-3); font-weight: 600; }
-.footer__links a:hover { color: var(--gold); }
-
-@media (max-width: 560px) {
-  .step { grid-template-columns: 32px 1fr; padding: 14px; gap: 11px; }
-  .step__num { width: 32px; height: 32px; font-size: 0.85rem; }
-  .brand span { font-size: 0.9rem; }
-}
-</style>
+    /* Scoped User Guide styles harmonizing 100% with site.css (dark + daylight + RTL) */
+    :root {
+      --g-maxw: 1120px;
+      --g-r-md: 14px;
+      --g-emerald: #34D399; --g-emerald-soft: rgba(52, 211, 153, 0.12);
+      --g-sky: #38BDF8; --g-sky-soft: rgba(56, 189, 248, 0.12);
+      --g-violet: #A78BFA; --g-violet-soft: rgba(167, 139, 250, 0.12);
+      --g-rose: #FB7185; --g-rose-soft: rgba(251, 113, 133, 0.12);
+    }
+    html { scroll-padding-top: 124px; }
+    .read-bar { position: fixed; top: 0; inset-inline: 0; height: 2.5px; z-index: 220; pointer-events: none; }
+    .read-bar__fill { width: 0; height: 100%; background: linear-gradient(90deg, #C89E36, #F5C451, #FFF176); transition: width 0.08s linear; }
+    .subnav {
+      position: sticky; top: 64px; z-index: 90;
+      background: rgba(13, 16, 24, 0.92);
+      backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--line);
+    }
+    html.sc-daylight .subnav { background: rgba(16, 22, 34, 0.92); }
+    @media (max-width: 720px) { .subnav { top: 58px; } }
+    .subnav__inner {
+      max-width: var(--g-maxw); margin: 0 auto;
+      padding: 9px clamp(14px, 3.5vw, 28px);
+      display: flex; align-items: center; gap: 8px;
+      overflow-x: auto; scrollbar-width: none;
+    }
+    .subnav__inner::-webkit-scrollbar { display: none; }
+    .nav-pill {
+      flex: none; display: inline-flex; align-items: center; gap: 6px;
+      padding: 6px 13px; border-radius: 999px;
+      background: var(--surface); border: 1px solid var(--line);
+      color: var(--fg-2); font-size: 0.82rem; font-weight: 600;
+      text-decoration: none; transition: all 0.18s ease;
+    }
+    .nav-pill:hover, .nav-pill.is-active {
+      background: rgba(245, 196, 81, 0.12); border-color: rgba(245, 196, 81, 0.45);
+      color: var(--gold); text-decoration: none;
+    }
+    .sc-guide-main { max-width: var(--g-maxw); margin: 0 auto; padding: 0 clamp(14px, 3.5vw, 28px) 24px; }
+    .sc-guide-main code {
+      font-family: var(--font-mono); font-size: 0.85em;
+      background: var(--well, var(--surface)); color: var(--gold);
+      border: 1px solid var(--line); border-radius: 6px; padding: 2px 6px; word-break: break-word;
+    }
+    .guide-hero { padding: clamp(28px, 4.8vw, 52px) 0 clamp(22px, 3.8vw, 36px); }
+    .guide-hero .hero__eyebrow {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 5px 12px; border-radius: 999px;
+      background: rgba(245, 196, 81, 0.10); border: 1px solid rgba(245, 196, 81, 0.36);
+      color: var(--gold); font-size: 0.78rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 16px;
+    }
+    .guide-hero h1 {
+      color: var(--fg); font-size: clamp(1.75rem, 4.2vw, 2.7rem);
+      font-weight: 800; line-height: 1.18; letter-spacing: -0.028em; margin-bottom: 14px;
+    }
+    .guide-hero .hero__sub { font-size: clamp(0.96rem, 1.8vw, 1.1rem); color: var(--fg-2); max-width: 780px; margin-bottom: 24px; line-height: 1.65; }
+    .quick-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(185px, 1fr)); gap: 12px; }
+    .qcard {
+      display: flex; flex-direction: column; gap: 5px; padding: 15px 16px; border-radius: var(--g-r-md);
+      background: var(--surface); border: 1px solid var(--line);
+      color: var(--fg); text-decoration: none; transition: all 0.2s ease;
+    }
+    .qcard:hover { border-color: rgba(245, 196, 81, 0.45); transform: translateY(-2px); text-decoration: none; }
+    .qcard__ico { font-size: 1.35rem; line-height: 1; margin-bottom: 2px; }
+    .qcard__title { font-weight: 700; font-size: 0.94rem; color: var(--fg); }
+    .qcard__desc { font-size: 0.80rem; color: var(--fg-2); line-height: 1.48; }
+    .chapter { padding: clamp(28px, 4.5vw, 44px) 0; border-top: 1px solid var(--line); }
+    .chapter__head { margin-bottom: 22px; }
+    .chapter__tag {
+      display: inline-flex; align-items: center; gap: 6px; padding: 3px 10px; border-radius: 6px;
+      font-family: var(--font-mono); font-size: 0.75rem; font-weight: 700;
+      background: var(--surface); border: 1px solid var(--line-strong); color: var(--gold); margin-bottom: 10px;
+    }
+    .chapter h2 { color: var(--fg); font-size: clamp(1.38rem, 3vw, 1.92rem); font-weight: 800; letter-spacing: -0.022em; line-height: 1.25; margin-bottom: 8px; }
+    .chapter__lead { color: var(--fg-2); font-size: 0.97rem; max-width: 820px; line-height: 1.65; }
+    .callout {
+      padding: 15px 18px; border-radius: var(--g-r-md); border: 1px solid var(--line-strong);
+      border-inline-start: 4px solid var(--gold);
+      background: linear-gradient(135deg, rgba(245, 196, 81, 0.08), var(--surface)); margin: 18px 0;
+    }
+    .callout--green { border-inline-start-color: var(--g-emerald); background: linear-gradient(135deg, rgba(52, 211, 153, 0.09), var(--surface)); }
+    .callout--sky { border-inline-start-color: var(--g-sky); background: linear-gradient(135deg, rgba(56, 189, 248, 0.09), var(--surface)); }
+    .callout--rose { border-inline-start-color: var(--g-rose); background: linear-gradient(135deg, rgba(251, 113, 133, 0.09), var(--surface)); }
+    .callout__title { font-weight: 700; color: var(--fg); font-size: 0.95rem; margin-bottom: 4px; }
+    .callout p { font-size: 0.89rem; color: var(--fg-2); line-height: 1.64; margin: 0; }
+    .steps { display: grid; gap: 12px; margin: 18px 0; }
+    .step {
+      display: grid; grid-template-columns: 38px 1fr; gap: 14px; align-items: start;
+      padding: 16px 18px; border-radius: var(--g-r-md); background: var(--surface); border: 1px solid var(--line);
+    }
+    .step__num {
+      width: 38px; height: 38px; border-radius: 11px;
+      background: rgba(245, 196, 81, 0.10); border: 1px solid rgba(245, 196, 81, 0.36);
+      color: var(--gold); font-weight: 800; font-size: 0.95rem; display: grid; place-items: center; font-family: var(--font-mono);
+    }
+    .step__body h3 { color: var(--fg); font-size: 1rem; font-weight: 700; margin-bottom: 5px; }
+    .step__body p { font-size: 0.91rem; color: var(--fg-2); line-height: 1.64; margin: 0; }
+    .subhead { color: var(--fg); font-size: 1.15rem; font-weight: 700; margin: 26px 0 12px; display: flex; align-items: center; gap: 8px; }
+    .provider-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(295px, 1fr)); gap: 14px; margin: 14px 0 20px; }
+    .pcard { display: flex; flex-direction: column; gap: 10px; padding: 18px; border-radius: var(--g-r-md); background: var(--surface); border: 1px solid var(--line); }
+    .pcard--highlight { border-color: rgba(245, 196, 81, 0.42); box-shadow: 0 0 0 1px rgba(245, 196, 81, 0.14) inset; }
+    .pcard__top { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
+    .pcard__name { font-size: 1.03rem; font-weight: 800; color: var(--fg); }
+    .sc-guide-main .badge { display: inline-flex; align-items: center; padding: 2px 9px; border-radius: 999px; font-size: 0.72rem; font-weight: 700; font-family: var(--font-mono); }
+    .badge--free { background: var(--g-emerald-soft); color: var(--g-emerald); border: 1px solid rgba(52, 211, 153, 0.32); }
+    .badge--coder { background: var(--g-sky-soft); color: var(--g-sky); border: 1px solid rgba(56, 189, 248, 0.32); }
+    .badge--pro { background: var(--g-violet-soft); color: var(--g-violet); border: 1px solid rgba(167, 139, 250, 0.32); }
+    .badge--local { background: rgba(245, 196, 81, 0.10); color: var(--gold); border: 1px solid rgba(245, 196, 81, 0.36); }
+    .pcard__desc { font-size: 0.87rem; color: var(--fg-2); line-height: 1.56; margin: 0; }
+    .pcard__kv { background: var(--bg); border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; display: flex; flex-direction: column; gap: 7px; font-size: 0.81rem; }
+    .kv-row { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
+    .kv-label { color: var(--fg-3, var(--fg-2)); font-weight: 600; font-size: 0.74rem; text-transform: uppercase; letter-spacing: 0.03em; }
+    .kv-val { font-family: var(--font-mono); color: var(--gold); font-size: 0.80rem; word-break: break-all; }
+    .copy-btn { background: var(--surface); color: var(--fg-2); border: 1px solid var(--line-strong); border-radius: 7px; padding: 3px 9px; font-size: 0.73rem; font-weight: 600; cursor: pointer; }
+    .copy-btn:hover { border-color: rgba(245, 196, 81, 0.5); color: var(--gold); }
+    .pcard__steps { padding-inline-start: 18px; font-size: 0.86rem; color: var(--fg-2); display: flex; flex-direction: column; gap: 4px; margin: 0; }
+    .pcard__link {
+      margin-top: auto; display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+      height: 36px; border-radius: 9px; background: var(--bg); border: 1px solid var(--line-strong);
+      color: var(--gold); font-size: 0.83rem; font-weight: 700; text-decoration: none;
+    }
+    .pcard__link:hover { border-color: rgba(245, 196, 81, 0.65); background: rgba(245, 196, 81, 0.10); text-decoration: none; }
+    .card-grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px; margin: 16px 0; }
+    .fcard { padding: 18px; border-radius: var(--g-r-md); background: var(--surface); border: 1px solid var(--line); }
+    .fcard h3 { color: var(--fg); font-size: 0.98rem; font-weight: 700; margin-bottom: 6px; }
+    .fcard p { font-size: 0.88rem; color: var(--fg-2); line-height: 1.6; margin: 0; }
+    .sc-guide-main .table-wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: var(--g-r-md); background: var(--surface); margin: 16px 0; }
+    .sc-guide-main table { width: 100%; border-collapse: collapse; min-width: 560px; font-size: 0.87rem; }
+    .sc-guide-main th, .sc-guide-main td { padding: 12px 14px; text-align: start; border-bottom: 1px solid var(--line); vertical-align: top; }
+    .sc-guide-main th { background: var(--bg); color: var(--fg); font-weight: 700; font-size: 0.82rem; letter-spacing: 0.02em; }
+    .sc-guide-main tr:last-child td { border-bottom: none; }
+    .sc-guide-main td strong { color: var(--fg); }
+    .sc-guide-main .faq-list { display: grid; gap: 10px; margin: 16px 0; }
+    details.faq { border-radius: var(--g-r-md); background: var(--surface); border: 1px solid var(--line); padding: 14px 18px; transition: border-color 0.2s ease; }
+    details.faq[open] { border-color: rgba(245, 196, 81, 0.45); }
+    details.faq summary { cursor: pointer; list-style: none; font-weight: 700; color: var(--fg); font-size: 0.96rem; display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+    details.faq summary::-webkit-details-marker { display: none; }
+    details.faq summary::after { content: "+"; color: var(--gold); font-family: var(--font-mono); font-size: 1.2rem; font-weight: 700; flex: none; }
+    details.faq[open] summary::after { content: "\2212"; }
+    details.faq p { margin: 10px 0 0; font-size: 0.90rem; color: var(--fg-2); line-height: 1.66; }
+    @media (max-width: 560px) {
+      .step { grid-template-columns: 32px 1fr; padding: 14px; gap: 11px; }
+      .step__num { width: 32px; height: 32px; font-size: 0.85rem; }
+    }
+  </style>
 </head>
-<body>
-  <div class="read-bar" aria-hidden="true"><div class="read-bar__fill" id="readFill"></div></div>
+<body data-page="guide" data-site-root="../../" data-section="guide/">
 
-  <header class="topbar">
-    <div class="topbar__inner">
-      <a class="brand" href="https://supercodeide.app/pl/">
-        <span class="brand__icon" aria-hidden="true">
-          <svg viewBox="16 12 76 76">
-            <path fill="#FFD700" d="M52,28 L56,28 L56,80 L52,80 Z"/>
-            <path fill="#FF4500" d="M48,54 L30,40 L30,46 L44,54 L30,62 L30,68 Z"/>
-            <path fill="#FF4500" d="M60,54 L78,40 L78,46 L64,54 L78,62 L78,68 Z"/>
-            <path fill="#FFF176" d="M54,22m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0"/>
-          </svg>
-        </span>
-        <span>SuperCode IDE</span>
-      </a>
-      <div class="topbar__right">
-        <select class="lang-select" id="langSwitcher" aria-label="Language">
-          <option value="/guide/">English</option>
-          <option value="/zh/guide/">简体中文</option>
-          <option value="/zh-tw/guide/">繁體中文</option>
-          <option value="/ja/guide/">日本語</option>
-          <option value="/ko/guide/">한국어</option>
-          <option value="/es/guide/">Español</option>
-          <option value="/pt/guide/">Português</option>
-          <option value="/fr/guide/">Français</option>
-          <option value="/de/guide/">Deutsch</option>
-          <option value="/ru/guide/">Русский</option>
-          <option value="/it/guide/">Italiano</option>
-          <option value="/hi/guide/">हिन्दी</option>
-          <option value="/id/guide/">Bahasa Indonesia</option>
-          <option value="/vi/guide/">Tiếng Việt</option>
-          <option value="/th/guide/">ไทย</option>
-          <option value="/tr/guide/">Türkçe</option>
-          <option value="/ar/guide/">العربية</option>
-          <option value="/pl/guide/" selected>Polski</option>
-          <option value="/nl/guide/">Nederlands</option>
-          <option value="/sv/guide/">Svenska</option>
-          <option value="/nb/guide/">Norsk Bokmål</option>
-          <option value="/da/guide/">Dansk</option>
-          <option value="/fi/guide/">Suomi</option>
-          <option value="/cs/guide/">Čeština</option>
-          <option value="/uk/guide/">Українська</option>
-          <option value="/ro/guide/">Română</option>
-          <option value="/hu/guide/">Magyar</option>
-          <option value="/el/guide/">Ελληνικά</option>
-          <option value="/he/guide/">עברית</option>
-          <option value="/ms/guide/">Bahasa Melayu</option>
-          <option value="/tl/guide/">Filipino</option>
-          <option value="/bn/guide/">বাংলা</option>
-        </select>
-        <a class="btn-play-top" href="https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor&amp;hl=pl-PL" target="_blank" rel="noopener noreferrer">Google Play</a>
+<div class="read-bar" aria-hidden="true"><div class="read-bar__fill" id="readFill"></div></div>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="sc-logo" viewBox="20 14 68 72">
+    <path fill="#FFD700" d="M52,28 L56,28 L56,80 L52,80 Z"/>
+    <path fill="#FF4500" d="M48,54 L30,40 L30,46 L44,54 L30,62 L30,68 Z"/>
+    <path fill="#FF4500" d="M60,54 L78,40 L78,46 L64,54 L78,62 L78,68 Z"/>
+    <path fill="#FFF176" d="M54,22m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0"/>
+  </symbol>
+  <symbol id="gp-prism" viewBox="0 0 24 24">
+    <path fill="#4285F4" d="M3.6,2.4C3.3,2.7,3.1,3.2,3.1,3.8v16.4c0,0.6,0.2,1.1,0.5,1.4l0.1,0.1L12.9,12v-0.2L3.7,2.3L3.6,2.4z"/>
+    <path fill="#34A853" d="M16,15.1l-3.1-3.1v-0.2L16,8.7l0.1,0.1l3.6,2.1c1,0.6,1,1.5,0,2.1l-3.6,2.1L16,15.1z"/>
+    <path fill="#FBBC05" d="M16.1,15.1L12.9,12L3.6,21.3c0.3,0.4,0.9,0.4,1.6,0.1L16.1,15.1z"/>
+    <path fill="#EA4335" d="M16.1,8.9L5.2,2.6C4.5,2.2,3.9,2.3,3.6,2.7L12.9,12L16.1,8.9z"/>
+  </symbol>
+  <symbol id="i-ne" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M9 7h8v8"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-cube" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><path d="M12 2.8 20 7.2v9.6L12 21.2 4 16.8V7.2z"/><path d="M4 7.2l8 4.4 8-4.4M12 11.6v9.6"/></g></symbol>
+  <symbol id="i-chip" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><rect x="6" y="6" width="12" height="12" rx="2"/><rect x="9.5" y="9.5" width="5" height="5" rx="1"/><path d="M9 2.8v3.2M15 2.8v3.2M9 18v3.2M15 18v3.2M2.8 9H6M2.8 15H6M18 9h3.2M18 15h3.2"/></g></symbol>
+  <symbol id="i-layers" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"><path d="M12 3 2.8 7.8 12 12.6l9.2-4.8z"/><path d="m2.8 12 9.2 4.8 9.2-4.8"/><path d="m2.8 16.2 9.2 4.8 9.2-4.8"/></g></symbol>
+  <symbol id="i-web" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2.8" y="4" width="18.4" height="16" rx="2.5"/><path d="M2.8 8.5h18.4"/><path d="m9.5 12.5-2.2 2.2 2.2 2.2M14.5 12.5l2.2 2.2-2.2 2.2"/></g></symbol>
+  <symbol id="i-db" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5"><ellipse cx="12" cy="5.6" rx="7.6" ry="2.8"/><path d="M4.4 5.6v12.8c0 1.55 3.4 2.8 7.6 2.8s7.6-1.25 7.6-2.8V5.6"/><path d="M4.4 12c0 1.55 3.4 2.8 7.6 2.8s7.6-1.25 7.6-2.8"/></g></symbol>
+  <symbol id="i-term" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2.8" y="4" width="18.4" height="16" rx="2.5"/><path d="m7.2 9.5 3 2.5-3 2.5M12.8 15h4"/></g></symbol>
+  <symbol id="i-git" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="2.3"/><circle cx="6" cy="18" r="2.3"/><circle cx="18" cy="12" r="2.3"/><path d="M6 8.3v7.4M8.3 6h4.2a3.5 3.5 0 0 1 3.5 3.5v.2"/></g></symbol>
+  <symbol id="i-cloud" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6.5 18.5h11a4 4 0 0 0 .7-7.94A5.5 5.5 0 0 0 7.4 9.2 3.8 3.8 0 0 0 6.5 18.5z"/></g></symbol>
+  <symbol id="i-bolt" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M13 2.8 4.8 13.2h6.3L10.2 21.2 19.2 10.6h-6.4z"/></symbol>
+  <defs>
+    <radialGradient id="sc-rf-bg" cx="54" cy="54" r="76" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1C1C24"/>
+      <stop offset="100%" stop-color="#09090B"/>
+    </radialGradient>
+    <linearGradient id="sc-rf-ring" x1="24" y1="24" x2="84" y2="84" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00E5FF"/>
+      <stop offset="50%" stop-color="#8A2BE2"/>
+      <stop offset="100%" stop-color="#FF0055"/>
+    </linearGradient>
+    <linearGradient id="sc-rf-wl" x1="40" y1="48" x2="40" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00E5FF"/>
+      <stop offset="100%" stop-color="#29B6F6"/>
+    </linearGradient>
+    <linearGradient id="sc-rf-wc" x1="54" y1="30" x2="54" y2="78" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#8A2BE2"/>
+      <stop offset="100%" stop-color="#E040FB"/>
+    </linearGradient>
+    <linearGradient id="sc-rf-wr" x1="68" y1="45" x2="68" y2="63" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FF0055"/>
+      <stop offset="100%" stop-color="#FF8A80"/>
+    </linearGradient>
+    <linearGradient id="sc-web-ring" x1="3" y1="3" x2="21" y2="21" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="55%" stop-color="#818CF8"/>
+      <stop offset="100%" stop-color="#E879F9"/>
+    </linearGradient>
+    <radialGradient id="sc-web-glow" cx="11.5" cy="12.5" r="8.5" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.24"/>
+      <stop offset="70%" stop-color="#818CF8" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#090A0F" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sc-web-gold" x1="16" y1="3" x2="22" y2="9" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFF176"/>
+      <stop offset="100%" stop-color="#F5C451"/>
+    </linearGradient>
+  </defs>
+  <symbol id="sc-radio-icon" viewBox="10 10 88 88">
+    <rect x="10" y="10" width="88" height="88" rx="22" fill="url(#sc-rf-bg)"/>
+    <circle cx="54" cy="54" r="42" fill="none" stroke="rgba(255,255,255,0.10)" stroke-width="0.9"/>
+    <circle cx="54" cy="54" r="34" fill="none" stroke="rgba(255,255,255,0.06)" stroke-width="0.9"/>
+    <path fill-rule="evenodd" fill="url(#sc-rf-ring)" d="M54,24 A30,30 0 1,0 54,84 A30,30 0 1,0 54,24 Z M54,32 A22,22 0 1,1 54,76 A22,22 0 1,1 54,32 Z"/>
+    <circle cx="54" cy="54" r="4" fill="#E0E0E0"/>
+    <line x1="40" y1="48" x2="40" y2="60" stroke="url(#sc-rf-wl)" stroke-width="5" stroke-linecap="round"/>
+    <line x1="54" y1="30" x2="54" y2="44" stroke="url(#sc-rf-wc)" stroke-width="5" stroke-linecap="round"/>
+    <line x1="54" y1="64" x2="54" y2="78" stroke="url(#sc-rf-wc)" stroke-width="5" stroke-linecap="round"/>
+    <line x1="68" y1="45" x2="68" y2="63" stroke="url(#sc-rf-wr)" stroke-width="5" stroke-linecap="round"/>
+    <rect x="11" y="11" width="86" height="86" rx="21" fill="none" stroke="rgba(148,163,184,0.34)" stroke-width="1.6"/>
+  </symbol>
+  <symbol id="sc-web-icon" viewBox="0 0 24 24">
+    <circle cx="11.5" cy="12.5" r="8.4" fill="url(#sc-web-glow)"/>
+    <circle cx="11.5" cy="12.5" r="8.4" fill="none" stroke="url(#sc-web-ring)" stroke-width="1.75"/>
+    <ellipse cx="11.5" cy="12.5" rx="3.8" ry="8.4" fill="none" stroke="url(#sc-web-ring)" stroke-width="1.35" stroke-opacity="0.90"/>
+    <path d="M3.6 10.2 Q11.5 11.9 19.4 10.2" fill="none" stroke="url(#sc-web-ring)" stroke-width="1.25" stroke-linecap="round" stroke-opacity="0.82"/>
+    <path d="M3.6 14.8 Q11.5 13.1 19.4 14.8" fill="none" stroke="url(#sc-web-ring)" stroke-width="1.25" stroke-linecap="round" stroke-opacity="0.82"/>
+    <circle cx="18.6" cy="5.4" r="3.9" fill="#0E1320"/>
+    <circle cx="18.6" cy="5.4" r="3.4" fill="none" stroke="#F5C451" stroke-width="1.15" stroke-opacity="0.48"/>
+    <circle cx="18.6" cy="5.4" r="2.0" fill="url(#sc-web-gold)"/>
+  </symbol>
+  <symbol id="sc-web-mono" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3.4 12h17.2"/><path d="M12 3a13.5 13.5 0 0 1 3.6 9 13.5 13.5 0 0 1-3.6 9 13.5 13.5 0 0 1-3.6-9A13.5 13.5 0 0 1 12 3z"/></g></symbol>
+  <symbol id="gp-prism-mono" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3.8c0-.8.9-1.3 1.6-.9l13.2 7.6c.7.4.7 1.4 0 1.8L6.6 19.9c-.7.4-1.6-.1-1.6-.9V3.8z"/><path d="M5.4 3.5l10.2 10.2" stroke-opacity="0.82"/><path d="M5.4 19.3l10.2-10.2" stroke-opacity="0.82"/></g></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M12 2.8 4.8 5.8v5.6c0 5 3.1 8.5 7.2 9.8 4.1-1.3 7.2-4.8 7.2-9.8V5.8z"/></symbol>
+</svg>
+
+<header class="topbar">
+  <div class="container topbar__inner">
+    <a href="../" class="brand" aria-label="SuperCode IDE Home">
+      <span class="brand__icon"><svg aria-hidden="true"><use href="#sc-logo"/></svg></span>
+      <span>SuperCode</span>
+      <span class="brand__tag">IDE</span>
+    </a>
+
+    <nav class="nav" aria-label="Primary Workspaces">
+      <div class="nav-group">
+        <button type="button" class="nav-btn" aria-expanded="false"><span>Kompilatory</span><span class="nav-chev" aria-hidden="true">&#9662;</span></button>
+        <div class="nav-mega">
+          <div class="nav-mega__col">
+            <span class="nav-mega__head">Kompilowane i Systemowe</span>
+            <a href="../python-ide.html" >Python IDE<small>Python 3.12 · PIP · APK</small></a>
+            <a href="../c-compiler.html">Kompilator C17<small>GNU C17 · .c/.h</small></a>
+            <a href="../cpp-ide.html">C++20 IDE<small>STL · 3D · APK</small></a>
+            <a href="../java-ide.html">Java 17 IDE<small>ART · ~45 KB APK</small></a>
+            <a href="../shell-ide.html">Shell i Kotlin<small>Kotlin 2.2 · .sh</small></a>
+          </div>
+          <div class="nav-mega__col">
+            <span class="nav-mega__head">Web, Skrypty i SQL</span>
+            <a href="../web-ide.html">Web i PHP<small>PHP 8.2 · HTML5 APK</small></a>
+            <a href="../javascript-ide.html">JavaScript<small>ES2024 · Node Core</small></a>
+            <a href="../sql-ide.html">SQL Studio<small>SQLite 3.54 · .db</small></a>
+            <a href="../lua-ide.html">Lua 5.4<small>Lua 5.4.7 Native</small></a>
+          </div>
+        </div>
       </div>
-    </div>
-  </header>
+      <a href="#ai-copilot">Prywatne AI</a>
+      <a href="#export-apk">Buduj APK</a>
+      <a href="#stage-3d" class="hide-at-1024">120Hz 3D</a>
+      <div class="nav-group">
+        <button type="button" class="nav-btn" aria-expanded="false"><span>Narzędzia</span><span class="nav-chev" aria-hidden="true">&#9662;</span></button>
+        <div class="nav-drop">
+          <a href="../code-editor.html">Edytor kodu</a>
+          <a href="../large-file-editor.html">Duże pliki GB</a>
+          <a href="../git-client.html">Wizualny Git</a>
+          <a href="../sftp-client.html">SFTP i FTPS</a>
+          <a href="#stage-3d" class="only-at-1024">120Hz 3D</a>
+        </div>
+      </div>
+      <a href="./" class="nav-guide-link is-current">Poradnik</a>
+    </nav>
 
-  <nav class="subnav" aria-label="Chapters">
+    <div class="topbar__actions">
+      <button id="langModalBtn" class="btn-lang-trigger" type="button" onclick="openLangModal()" aria-label="Select Language">
+        <svg class="lang-globe-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+        </svg>
+        <span id="langTriggerText">PL</span>
+        <span class="lang-chevron" aria-hidden="true">&#9662;</span>
+      </button>
+      <a href="https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor&amp;hl=pl&amp;referrer=utm_source%3Dsupercodeide.app%26utm_medium%3Dweb_pl%26utm_campaign%3Dguide_index%26utm_content%3Dnav_cta" target="_blank" rel="noopener" class="btn btn--gold btn--sm topbar__play">
+        <svg class="gp-prism" aria-hidden="true"><use href="#gp-prism"/></svg>
+        <span class="topbar__play-full">Google Play</span><span class="topbar__play-short">Play</span>
+      </a>
+      <a href="../" class="btn-home-icon" aria-label="Home" title="Home">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M3 10.5L12 3l9 7.5"/>
+          <path d="M5 9.5V20a1 1 0 0 0 1 1h4.5v-6h3v6H18a1 1 0 0 0 1-1V9.5"/>
+        </svg>
+      </a>
+      <button type="button" class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="siteDrawer" aria-label="Pełna mapa strony">
+        <svg class="i-menu" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M4 8.5h16M4 15.5h16"/></svg>
+        <svg class="i-close" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<nav class="subnav" aria-label="Chapters">
     <div class="subnav__inner">
       <a class="nav-pill" href="#ai-copilot">✨ Asystent AI</a>
       <a class="nav-pill" href="#stage-3d">🎮 Scena 3D</a>
@@ -473,8 +409,8 @@ details.faq p { margin-top: 10px; font-size: 0.90rem; color: var(--fg-2); line-h
     </div>
   </nav>
 
-  <main class="wrap">
-    <section class="hero">
+<main class="sc-guide-main" id="top">
+    <section class="guide-hero">
       <div class="hero__eyebrow">OFICJALNY PORADNIK · AKTUALIZACJA GRU 2026</div>
       <h1>Pełny Poradnik SuperCode IDE</h1>
       <p class="hero__sub">Prosty przewodnik krok po kroku: skonfiguruj darmowy klucz AI w 60 sekund, uruchom Scenę 3D 120 FPS w 5 językach, buduj podpisane pliki APK offline, korzystaj z wizualnego Git i edytuj serwery FTP/SFTP.</p>
@@ -832,108 +768,384 @@ details.faq p { margin-top: 10px; font-size: 0.90rem; color: var(--fg-2); line-h
     </section>
   </main>
 
-  <footer class="footer">
-    <div class="wrap">
-      <div class="footer__links">
-        <a href="https://supercodeide.app/pl/">Strona Główna</a>
-        <a href="https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor&amp;hl=pl-PL" target="_blank" rel="noopener noreferrer">Google Play</a>
-        
-        <a href="https://supercodeide.app/pl/articles/">Articles</a>
-        <a href="https://supercodeide.app/build-apk-on-phone-offline.html">APK Builder</a>
-        <a href="https://supercodeide.app/code-on-chromebook-without-linux.html">Chromebook IDE</a>
-        <a href="https://supercodeide.app/ai-code-editor-android-byok.html">AI Code Editor</a>
-        <a href="https://supercodeide.app/vscodroid-vs-supercode-android.html">VSCodroid vs SuperCode</a>
-        <a href="https://supercodeide.app/privacy.html">Polityka Prywatności</a>
+<div class="menu-drawer" id="siteDrawer" hidden>
+  <nav class="container menu-drawer__inner" aria-label="Pełna mapa strony">
+    <div class="drawer-top">
+      <div class="drawer-top__left">
+        <span class="drawer-top__dot" aria-hidden="true"></span>
+        <span class="drawer-top__title" data-i18n="sitemap_title">Pełna mapa strony</span>
+        <span class="drawer-top__badge" data-i18n="sitemap_badge">61 stron · 32 języki</span>
       </div>
-      <p>© 2026 Phoenix Global Studios · SuperCode IDE</p>
+      <button type="button" class="drawer-toggle-all" id="drawerToggleAll" data-expanded="false" data-expand-label="Rozwiń wszystko" data-collapse-label="Zwiń wszystko">
+        <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8h9M8 3.5v9" stroke="currentColor" stroke-width="1.65" stroke-linecap="round"/></svg>
+        <span data-i18n="sitemap_expand_all">Rozwiń wszystko</span>
+      </button>
     </div>
-  </footer>
+    <div class="drawer-cols">
+      <!-- SC_DRAWER_FLAGSHIP_START -->
+      <div class="drawer-group">
+        <div class="drawer-group__title"><span>AI, APK Offline i Scena 3D</span></div>
+        <div class="drawer-group__list">
+        <div class="drawer-node"><div class="drawer-node__row"><a class="menu-drawer__link" href="#ai-copilot"><span class="drawer-link__title">Prywatne AI</span><svg class="drawer-link__arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a></div></div>
+        <div class="drawer-node"><div class="drawer-node__row"><a class="menu-drawer__link" href="#export-apk"><span class="drawer-link__title">Buduj APK</span><svg class="drawer-link__arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a></div></div>
+        <div class="drawer-node"><div class="drawer-node__row"><a class="menu-drawer__link" href="#stage-3d"><span class="drawer-link__title">120Hz 3D</span><svg class="drawer-link__arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a></div></div>
+        </div>
+      </div>
+      <!-- SC_DRAWER_FLAGSHIP_END -->
+      <div class="drawer-group">
+        <div class="drawer-group__title"><span data-i18n="grp_core">Edytor i duże pliki</span></div>
+        <div class="drawer-group__list">
+        <div class="drawer-node">
+          <div class="drawer-node__row">
+            <a class="menu-drawer__link is-current" href="./"><span class="drawer-link__title">Poradnik</span><svg class="drawer-link__arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          </div>
+        </div>
+        <div class="drawer-node">
+          <div class="drawer-node__row">
+            <a class="menu-drawer__link" href="../"><span class="drawer-link__title" data-i18n="nav_home">Przegląd</span><svg class="drawer-link__arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          </div>
+        </div>
+        <div class="drawer-node">
+          <div class="drawer-node__row">
+            <a class="menu-drawer__link" href="../code-editor.html"><span class="drawer-link__title" data-i18n="nav_code_editor">Edytor kodu</span><svg class="drawer-link__arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          </div>
+        </div>
+        <div class="drawer-node">
+          <div class="drawer-node__row">
+            <a class="menu-drawer__link" href="../large-file-editor.html"><span class="drawer-link__title" data-i18n="nav_large_file">Duże pliki GB</span><svg class="drawer-link__arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          </div>
+        </div>
+        <div class="drawer-node">
+          <div class="drawer-node__row">
+            <a class="menu-drawer__link" href="../articles/"><span class="drawer-link__title" data-i18n="nav_articles">Artykuły techniczne</span><svg class="drawer-link__arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          </div>
+        </div>
+        </div>
+      </div>
+      <div class="drawer-group">
+        <div class="drawer-group__title"><span data-i18n="grp_lang">Kompilatory offline i języki</span></div>
+        <div class="drawer-group__list">
+        <div class="drawer-node is-open" data-hub="python-ide.html">
+          <div class="drawer-node__row">
+            <a class="menu-drawer__link" href="../python-ide.html"><span class="drawer-link__title" data-i18n="nav_python_ide">Python IDE</span><span class="drawer-hub-count" aria-hidden="true">7</span></a>
+            <button type="button" class="drawer-expand-btn" aria-expanded="true" aria-controls="sub-python-ide" aria-label="Przełącz podstrony: Python IDE">
+              <svg class="drawer-plus-svg" viewBox="0 0 16 16" aria-hidden="true"><path class="plus-h" d="M3.5 8h9" stroke="currentColor" stroke-width="1.65" stroke-linecap="round"/><path class="plus-v" d="M8 3.5v9" stroke="currentColor" stroke-width="1.65" stroke-linecap="round"/></svg>
+            </button>
+          </div>
+          <div class="drawer-sub" id="sub-python-ide">
+            <a class="drawer-sub__link" href="../python-pip-manager.html"><span class="drawer-sub__code">PY-01</span><span class="drawer-sub__title">Poradnik PIP i pakietów .whl offline</span></a>
+            <a class="drawer-sub__link" href="../python-offline-libraries.html"><span class="drawer-sub__code">PY-02</span><span class="drawer-sub__title">Obsługiwane biblioteki Python</span></a>
+            <a class="drawer-sub__link" href="../python-data-science.html"><span class="drawer-sub__code">PY-03</span><span class="drawer-sub__title">NumPy, Pandas i Matplotlib</span></a>
+            <a class="drawer-sub__link" href="../python-machine-learning.html"><span class="drawer-sub__code">PY-04</span><span class="drawer-sub__title">Scikit-Learn, OpenCV i AI</span></a>
+            <a class="drawer-sub__link" href="../python-web-scraping-automation.html"><span class="drawer-sub__code">PY-05</span><span class="drawer-sub__title">Web Scraping, API i boty</span></a>
+            <a class="drawer-sub__link" href="../python-projects-workspace.html"><span class="drawer-sub__code">PY-06</span><span class="drawer-sub__title">Projekty wieloplikowe i Git</span></a>
+            <a class="drawer-sub__link" href="../learn-python-android.html"><span class="drawer-sub__code">PY-07</span><span class="drawer-sub__title">Nauka Python offline</span></a>
+          </div>
+        </div>
+        <div class="drawer-node" data-hub="c-compiler.html">
+          <div class="drawer-node__row">
+            <a class="menu-drawer__link" href="../c-compiler.html"><span class="drawer-link__title" data-i18n="nav_c_compiler">Kompilator C17</span><span class="drawer-hub-count" aria-hidden="true">5</span></a>
+            <button type="button" class="drawer-expand-btn" aria-expanded="false" aria-controls="sub-c-compiler" aria-label="Przełącz podstrony: Kompilator C17">
+              <svg class="drawer-plus-svg" viewBox="0 0 16 16" aria-hidden="true"><path class="plus-h" d="M3.5 8h9" stroke="currentColor" stroke-width="1.65" stroke-linecap="round"/><path class="plus-v" d="M8 3.5v9" stroke="currentColor" stroke-width="1.65" stroke-linecap="round"/></svg>
+            </button>
+          </div>
+          <div class="drawer-sub" id="sub-c-compiler" hidden>
+            <a class="drawer-sub__link" href="../c-pointers-memory-coursework.html"><span class="drawer-sub__code">C-01</span><span class="drawer-sub__title">Wskaźniki, struktury i pamięć</span></a>
+            <a class="drawer-sub__link" href="../c-multifile-header-projects.html"><span class="drawer-sub__code">C-02</span><span class="drawer-sub__title">Wieloplikowe projekty .c/.h i CMake</span></a>
+            <a class="drawer-sub__link" href="../c-scanf-file-io-console.html"><span class="drawer-sub__code">C-03</span><span class="drawer-sub__title">Interaktywne scanf i operacje na plikach</span></a>
+            <a class="drawer-sub__link" href="../c-posix-systems-programming.html"><span class="drawer-sub__code">C-04</span><span class="drawer-sub__title">Nagłówki POSIX, wątki i gniazda</span></a>
+            <a class="drawer-sub__link" href="../c-algorithms-data-structures-android.html"><span class="drawer-sub__code">C-05</span><span class="drawer-sub__title">Algorytmy, struktury danych i operacje bitowe w C</span></a>
+          </div>
+        </div>
+        <div class="drawer-node" data-hub="cpp-ide.html">
+          <div class="drawer-node__row">
+            <a class="menu-drawer__link" href="../cpp-ide.html"><span class="drawer-link__title" data-i18n="nav_cpp_ide">C++20 IDE</span><span class="drawer-hub-count" aria-hidden="true">5</span></a>
+            <button type="button" class="drawer-expand-btn" aria-expanded="false" aria-controls="sub-cpp-ide" aria-label="Przełącz podstrony: C++20 IDE">
+              <svg class="drawer-plus-svg" viewBox="0 0 16 16" aria-hidden="true"><path class="plus-h" d="M3.5 8h9" stroke="currentColor" stroke-width="1.65" stroke-linecap="round"/><path class="plus-v" d="M8 3.5v9" stroke="currentColor" stroke-width="1.65" stroke-linecap="round"/></svg>
+            </button>
+          </div>
+          <div class="drawer-sub" id="sub-cpp-ide" hidden>
+            <a class="drawer-sub__link" href="../cpp-competitive-programming-stl.html"><span class="drawer-sub__code">CPP-01</span><span class="drawer-sub__title">Programowanie sportowe i STL</span></a>
+            <a class="drawer-sub__link" href="../cpp-oop-smart-pointers-modern.html"><span class="drawer-sub__code">CPP-02</span><span class="drawer-sub__title">Nowoczesny C++20, Ranges i OOP</span></a>
+            <a class="drawer-sub__link" href="../cpp-multifile-hpp-builder.html"><span class="drawer-sub__code">CPP-03</span><span class="drawer-sub__title">21 wieloplikowych projektów C++ i CMake</span></a>
+            <a class="drawer-sub__link" href="../learn-cpp-offline-android.html"><span class="drawer-sub__code">CPP-04</span><span class="drawer-sub__title">Nauka C++ offline na Androidzie</span></a>
+            <a class="drawer-sub__link" href="../cpp-debugging-cmake-git-workflow.html"><span class="drawer-sub__code">CPP-05</span><span class="drawer-sub__title">Diagnostyka C++, formater i wizualny Git</span></a>
+          </div>
+        </div>
+        <div class="drawer-node" data-hub="java-ide.html">
+          <div class="drawer-node__row">
+            <a class="menu-drawer__link" href="../java-ide.html"><span class="drawer-link__title" data-i18n="nav_java_ide">Java 17 IDE</span><span class="drawer-hub-count" aria-hidden="true">5</span></a>
+            <button type="button" class="drawer-expand-btn" aria-expanded="false" aria-controls="sub-java-ide" aria-label="Przełącz podstrony: Java 17 IDE">
+              <svg class="drawer-plus-svg" viewBox="0 0 16 16" aria-hidden="true"><path class="plus-h" d="M3.5 8h9" stroke="currentColor" stroke-width="1.65" stroke-linecap="round"/><path class="plus-v" d="M8 3.5v9" stroke="currentColor" stroke-width="1.65" stroke-linecap="round"/></svg>
+            </button>
+          </div>
+          <div class="drawer-sub" id="sub-java-ide" hidden>
+            <a class="drawer-sub__link" href="../java-17-records-oop-android.html"><span class="drawer-sub__code">JV-01</span><span class="drawer-sub__title">Java 17: Records, Sealed i Streams</span></a>
+            <a class="drawer-sub__link" href="../java-multiclass-packages-ide.html"><span class="drawer-sub__code">JV-02</span><span class="drawer-sub__title">Wieloklasowe pakiety i biblioteki .jar</span></a>
+            <a class="drawer-sub__link" href="../java-jdbc-sqlite-file-io.html"><span class="drawer-sub__code">JV-03</span><span class="drawer-sub__title">Java SQLite JDBC i NIO.2 offline</span></a>
+            <a class="drawer-sub__link" href="../learn-java-dsa-android.html"><span class="drawer-sub__code">JV-04</span><span class="drawer-sub__title">Nauka Java, AP CS i DSA offline</span></a>
+            <a class="drawer-sub__link" href="../java-25-project-templates-android.html"><span class="drawer-sub__code">JV-05</span><span class="drawer-sub__title">25 wieloplikowych szablonów projektów Java</span></a>
+          </div>
+        </div>
+        <div class="drawer-node" data-hub="javascript-ide.html">
+          <div class="drawer-node__row">
+            <a class="menu-drawer__link" href="../javascript-ide.html"><span class="drawer-link__title" data-i18n="nav_js_ide">JavaScript</span><span class="drawer-hub-count" aria-hidden="true">5</span></a>
+            <button type="button" class="drawer-expand-btn" aria-expanded="false" aria-controls="sub-javascript-ide" aria-label="Przełącz podstrony: JavaScript">
+              <svg class="drawer-plus-svg" viewBox="0 0 16 16" aria-hidden="true"><path class="plus-h" d="M3.5 8h9" stroke="currentColor" stroke-width="1.65" stroke-linecap="round"/><path class="plus-v" d="M8 3.5v9" stroke="currentColor" stroke-width="1.65" stroke-linecap="round"/></svg>
+            </button>
+          </div>
+          <div class="drawer-sub" id="sub-javascript-ide" hidden>
+            <a class="drawer-sub__link" href="../javascript-node-core-modules-offline.html"><span class="drawer-sub__code">JS-01</span><span class="drawer-sub__title">29+ modułów rdzenia Node.js offline</span></a>
+            <a class="drawer-sub__link" href="../javascript-es2024-async-console.html"><span class="drawer-sub__code">JS-02</span><span class="drawer-sub__title">ES2024 Async, Top-Level Await i Fetch</span></a>
+            <a class="drawer-sub__link" href="../javascript-web-crypto-security.html"><span class="drawer-sub__code">JS-03</span><span class="drawer-sub__title">Node i Web Crypto (AES-GCM / SHA)</span></a>
+            <a class="drawer-sub__link" href="../learn-javascript-dsa-android.html"><span class="drawer-sub__code">JS-04</span><span class="drawer-sub__title">Nauka JS i trening DSA offline</span></a>
+            <a class="drawer-sub__link" href="../javascript-json-regex-formatter-android.html"><span class="drawer-sub__code">JS-05</span><span class="drawer-sub__title">Formater JSON/JSONC, Regex i REST Fetch</span></a>
+          </div>
+        </div>
+        <div class="drawer-node" data-hub="lua-ide.html">
+          <div class="drawer-node__row">
+            <a class="menu-drawer__link" href="../lua-ide.html"><span class="drawer-link__title" data-i18n="nav_lua_ide">Lua 5.4</span><span class="drawer-hub-count" aria-hidden="true">5</span></a>
+            <button type="button" class="drawer-expand-btn" aria-expanded="false" aria-controls="sub-lua-ide" aria-label="Przełącz podstrony: Lua 5.4">
+              <svg class="drawer-plus-svg" viewBox="0 0 16 16" aria-hidden="true"><path class="plus-h" d="M3.5 8h9" stroke="currentColor" stroke-width="1.65" stroke-linecap="round"/><path class="plus-v" d="M8 3.5v9" stroke="currentColor" stroke-width="1.65" stroke-linecap="round"/></svg>
+            </button>
+          </div>
+          <div class="drawer-sub" id="sub-lua-ide" hidden>
+            <a class="drawer-sub__link" href="../lua-game-scripting-metatables-oop.html"><span class="drawer-sub__code">LUA-01</span><span class="drawer-sub__title">Skrypty gier, metatablice i korutyny</span></a>
+            <a class="drawer-sub__link" href="../lua-builtin-modules-cjson-sqlite.html"><span class="drawer-sub__code">LUA-02</span><span class="drawer-sub__title">11+ wbudowanych modułów (cjson, lsqlite3, lfs)</span></a>
+            <a class="drawer-sub__link" href="../lua-54-bitwise-close-multifile.html"><span class="drawer-sub__code">LUA-03</span><span class="drawer-sub__title">Operacje bitowe Lua 5.4, &lt;close&gt; i pakiety</span></a>
+            <a class="drawer-sub__link" href="../learn-lua-offline-android.html"><span class="drawer-sub__code">LUA-04</span><span class="drawer-sub__title">Nauka Lua offline na Androidzie</span></a>
+            <a class="drawer-sub__link" href="../lua-android-crypto-regex-http-automation.html"><span class="drawer-sub__code">LUA-05</span><span class="drawer-sub__title">Kryptografia, Regex, HTTP i automatyzacja plików</span></a>
+          </div>
+        </div>
+        <div class="drawer-node" data-hub="shell-ide.html">
+          <div class="drawer-node__row">
+            <a class="menu-drawer__link" href="../shell-ide.html"><span class="drawer-link__title" data-i18n="nav_shell_ide">Shell i Kotlin</span><span class="drawer-hub-count" aria-hidden="true">5</span></a>
+            <button type="button" class="drawer-expand-btn" aria-expanded="false" aria-controls="sub-shell-ide" aria-label="Przełącz podstrony: Shell i Kotlin">
+              <svg class="drawer-plus-svg" viewBox="0 0 16 16" aria-hidden="true"><path class="plus-h" d="M3.5 8h9" stroke="currentColor" stroke-width="1.65" stroke-linecap="round"/><path class="plus-v" d="M8 3.5v9" stroke="currentColor" stroke-width="1.65" stroke-linecap="round"/></svg>
+            </button>
+          </div>
+          <div class="drawer-sub" id="sub-shell-ide" hidden>
+            <a class="drawer-sub__link" href="../run-sh-shell-scripts-android-noroot.html"><span class="drawer-sub__code">SH-01</span><span class="drawer-sub__title">Uruchamianie .sh na Androidzie (bez roota)</span></a>
+            <a class="drawer-sub__link" href="../shell-awk-sed-grep-log-pipelines.html"><span class="drawer-sub__code">SH-02</span><span class="drawer-sub__title">Potoki tekstowe awk, sed, grep i curl</span></a>
+            <a class="drawer-sub__link" href="../kotlin-coding-app-compiler-android.html"><span class="drawer-sub__code">SH-03</span><span class="drawer-sub__title">Kompilator Kotlin i runner .kt/.kts</span></a>
+            <a class="drawer-sub__link" href="../linux-devops-shell-sftp-git-android.html"><span class="drawer-sub__code">SH-04</span><span class="drawer-sub__title">Kieszonkowy DevOps: Shell + SFTP + Git</span></a>
+            <a class="drawer-sub__link" href="../kotlin-coroutines-collections-dsa-android.html"><span class="drawer-sub__code">SH-05</span><span class="drawer-sub__title">Kolekcje Kotlin, OOP i trening DSA</span></a>
+          </div>
+        </div>
+        </div>
+      </div>
+      <div class="drawer-group">
+        <div class="drawer-group__title"><span data-i18n="grp_devops">Web, SQL i zdalny DevOps</span></div>
+        <div class="drawer-group__list">
+        <div class="drawer-node" data-hub="web-ide.html">
+          <div class="drawer-node__row">
+            <a class="menu-drawer__link" href="../web-ide.html"><span class="drawer-link__title" data-i18n="nav_web_ide">Web i PHP</span><span class="drawer-hub-count" aria-hidden="true">5</span></a>
+            <button type="button" class="drawer-expand-btn" aria-expanded="false" aria-controls="sub-web-ide" aria-label="Przełącz podstrony: Web i PHP">
+              <svg class="drawer-plus-svg" viewBox="0 0 16 16" aria-hidden="true"><path class="plus-h" d="M3.5 8h9" stroke="currentColor" stroke-width="1.65" stroke-linecap="round"/><path class="plus-v" d="M8 3.5v9" stroke="currentColor" stroke-width="1.65" stroke-linecap="round"/></svg>
+            </button>
+          </div>
+          <div class="drawer-sub" id="sub-web-ide" hidden>
+            <a class="drawer-sub__link" href="../php-server-pdo-sqlite-android.html"><span class="drawer-sub__code">WEB-01</span><span class="drawer-sub__title">Serwer PHP 8.2 i PDO SQLite offline</span></a>
+            <a class="drawer-sub__link" href="../html-css-js-responsive-preview.html"><span class="drawer-sub__code">WEB-02</span><span class="drawer-sub__title">HTML5, CSS3 i podgląd 3 rozdzielczości</span></a>
+            <a class="drawer-sub__link" href="../mobile-web-devtools-wasm-studio.html"><span class="drawer-sub__code">WEB-03</span><span class="drawer-sub__title">Mobilne Web DevTools, JS REPL i WASM</span></a>
+            <a class="drawer-sub__link" href="../fullstack-web-sftp-deploy-android.html"><span class="drawer-sub__code">WEB-04</span><span class="drawer-sub__title">Zdalne wdrażanie Web przez FTP/SFTP</span></a>
+            <a class="drawer-sub__link" href="../web-canvas-media-export-pwa-android.html"><span class="drawer-sub__code">WEB-05</span><span class="drawer-sub__title">Canvas, eksport mediów i aplikacje webowe offline</span></a>
+          </div>
+        </div>
+        <div class="drawer-node" data-hub="sql-ide.html">
+          <div class="drawer-node__row">
+            <a class="menu-drawer__link" href="../sql-ide.html"><span class="drawer-link__title" data-i18n="nav_sql_ide">SQL Studio</span><span class="drawer-hub-count" aria-hidden="true">5</span></a>
+            <button type="button" class="drawer-expand-btn" aria-expanded="false" aria-controls="sub-sql-ide" aria-label="Przełącz podstrony: SQL Studio">
+              <svg class="drawer-plus-svg" viewBox="0 0 16 16" aria-hidden="true"><path class="plus-h" d="M3.5 8h9" stroke="currentColor" stroke-width="1.65" stroke-linecap="round"/><path class="plus-v" d="M8 3.5v9" stroke="currentColor" stroke-width="1.65" stroke-linecap="round"/></svg>
+            </button>
+          </div>
+          <div class="drawer-sub" id="sub-sql-ide" hidden>
+            <a class="drawer-sub__link" href="../sqlite-db-viewer-editor-android.html"><span class="drawer-sub__code">SQL-01</span><span class="drawer-sub__title">Inspektor .db / .sqlite i 9 trybów</span></a>
+            <a class="drawer-sub__link" href="../sql-window-functions-fts5-json.html"><span class="drawer-sub__code">SQL-02</span><span class="drawer-sub__title">Funkcje okna, CTE, JSONB i FTS5</span></a>
+            <a class="drawer-sub__link" href="../mysql-postgresql-syntax-android.html"><span class="drawer-sub__code">SQL-03</span><span class="drawer-sub__title">Zgodność z MySQL i PostgreSQL</span></a>
+            <a class="drawer-sub__link" href="../sql-python-php-java-lua-integration.html"><span class="drawer-sub__code">SQL-04</span><span class="drawer-sub__title">Wspólny plik .db w SQL, Python, PHP i Java</span></a>
+            <a class="drawer-sub__link" href="../sql-crypto-regex-udf-scripts-android.html"><span class="drawer-sub__code">SQL-05</span><span class="drawer-sub__title">Kryptografia, funkcje UDF Regex i wieloplikowe .read</span></a>
+          </div>
+        </div>
+        <div class="drawer-node">
+          <div class="drawer-node__row">
+            <a class="menu-drawer__link" href="../git-client.html"><span class="drawer-link__title" data-i18n="nav_git_client">Wizualny Git</span><svg class="drawer-link__arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          </div>
+        </div>
+        <div class="drawer-node">
+          <div class="drawer-node__row">
+            <a class="menu-drawer__link" href="../sftp-client.html"><span class="drawer-link__title" data-i18n="nav_sftp_client">SFTP i FTPS</span><svg class="drawer-link__arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          </div>
+        </div>
+        </div>
+      </div>
+    </div>
+  </nav>
+</div>
 
-  <script>
-    (function () {
-      var SUP = ["en","zh","zh-tw","es","pt","ja","ko","de","fr","ru","hi","id","it","vi","th","tr","ar","pl","nl","sv","nb","da","fi","cs","uk","ro","hu","el","he","ms","tl","bn"];
-      function norm(raw) {
-        if (!raw) return '';
-        var l = String(raw).toLowerCase().trim().replace(/_/g, '-');
-        if (SUP.indexOf(l) !== -1) return l;
-        if (l.indexOf('zh-tw') === 0 || l.indexOf('zh-hk') === 0 || l.indexOf('zh-mo') === 0 || l.indexOf('zh-hant') === 0) return 'zh-tw';
-        if (l.indexOf('zh') === 0) return 'zh';
-        if (l.indexOf('iw') === 0 || l.indexOf('he') === 0) return 'he';
-        if (l.indexOf('no') === 0 || l.indexOf('nb') === 0 || l.indexOf('nn') === 0) return 'nb';
-        if (l.indexOf('fil') === 0 || l.indexOf('tl') === 0) return 'tl';
-        if (l.indexOf('in') === 0 || l.indexOf('id') === 0) return 'id';
-        var p = l.split('-')[0];
-        return SUP.indexOf(p) !== -1 ? p : '';
-      }
-      function sysLang() {
-        var ls = (navigator && (navigator.languages || [navigator.language])) || ['en'];
-        for (var i = 0; i < ls.length; i++) { var m = norm(ls[i]); if (m) return m; }
-        return 'en';
-      }
-      function syncGuideLang(fromEvt) {
-        if (window.location.protocol.indexOf('http') !== 0) return;
-        var sw = document.getElementById('langSwitcher');
-        var curPath = window.location.pathname || '/guide/';
-        var isRootGuide = (curPath === '/guide/' || curPath === '/guide' || curPath === '/guide/index.html');
-        var sl = sysLang();
-        var savedMan = '', savedOs = '';
-        try { savedMan = norm(localStorage.getItem('supercode_user_lang_v4')); savedOs = norm(localStorage.getItem('supercode_os_lang_v5')); } catch (e) {}
-        var changed = Boolean(fromEvt || (savedOs && savedOs !== sl));
-        if (changed) { try { localStorage.removeItem('supercode_user_lang_v4'); localStorage.setItem('supercode_os_lang_v5', sl); } catch (e) {} savedMan = ''; }
-        else if (!savedOs) { try { localStorage.setItem('supercode_os_lang_v5', sl); } catch (e) {} }
-        var target = (savedMan && !changed) ? savedMan : sl;
-        var targetUrl = (target === 'en' ? '/guide/' : '/' + target + '/guide/') + (window.location.hash || '');
-        if ((changed || isRootGuide) && curPath !== (target === 'en' ? '/guide/' : '/' + target + '/guide/')) {
-          if (target !== 'en' || changed) window.location.replace(targetUrl);
-        }
-      }
-      syncGuideLang(false);
-      window.addEventListener('languagechange', function () { syncGuideLang(true); });
-      var sw = document.getElementById('langSwitcher');
-      if (sw) {
-        sw.addEventListener('change', function () {
-          if (sw.value) {
-            var seg = sw.value.replace(/^\//, '').split('/')[0];
-            var chosen = (seg === 'guide') ? 'en' : (norm(seg) || 'en');
-            try { localStorage.setItem('supercode_user_lang_v4', chosen); localStorage.setItem('supercode_os_lang_v5', sysLang()); } catch (e) {}
-            window.location.href = sw.value;
-          }
-        });
-      }
-      var fill = document.getElementById('readFill');
-      var pills = Array.prototype.slice.call(document.querySelectorAll('.nav-pill'));
-      var secs = pills.map(function (p) { return document.querySelector(p.getAttribute('href')); });
-      function onScroll() {
-        var h = document.documentElement;
-        var max = Math.max(1, h.scrollHeight - h.clientHeight);
-        if (fill) fill.style.width = Math.min(100, (window.scrollY / max) * 100) + '%';
-        var cur = 0;
-        for (var i = 0; i < secs.length; i++) {
-          if (secs[i] && secs[i].getBoundingClientRect().top <= 145) cur = i;
-        }
-        pills.forEach(function (p, idx) { p.classList.toggle('is-active', idx === cur); });
-      }
-      window.addEventListener('scroll', onScroll, { passive: true });
-      onScroll();
+<footer class="site-footer" id="siteFooter">
+  <div class="container">
+    <div class="footer-cta" id="footerCta">
+      <div>
+        <h2 class="h2" data-i18n="cta_h2">Jedna natywna aplikacja. Czternaście środowisk inżynierskich w kieszeni.</h2>
+        <p data-i18n="cta_desc">Pobierz SuperCode IDE z Google Play lub uruchom 13-etapowy interaktywny przewodnik bezpośrednio na urządzeniu Android.</p>
+      </div>
+      <div class="footer-cta__btns">
+        <a href="https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor&amp;hl=pl&amp;referrer=utm_source%3Dsupercodeide.app%26utm_medium%3Dweb_pl%26utm_campaign%3Dguide_index%26utm_content%3Dbottom_cta" target="_blank" rel="noopener" class="btn btn--gold">
+          <svg class="gp-prism" aria-hidden="true"><use href="#gp-prism"/></svg>
+          <span data-i18n="cta_btn">Pobierz z Google Play</span>
+        </a>
+        <a href="../../tutorial/?lang=pl&amp;ref=official_web" data-supercode-tutorial="true" class="btn btn--ghost">
+          <span data-i18n="cta_tutorial">Przewodnik</span>
+          <svg class="icon-ne" aria-hidden="true"><use href="#i-ne"/></svg>
+        </a>
+      </div>
+    </div>
 
-      var COPY_TXT = "Kopiuj";
-      var COPIED_TXT = "Skopiowano ✓";
-      document.querySelectorAll('.copy-btn').forEach(function (btn) {
-        btn.addEventListener('click', function () {
-          var val = btn.getAttribute('data-copy') || '';
-          if (navigator.clipboard && navigator.clipboard.writeText) {
-            navigator.clipboard.writeText(val).catch(function () {});
-          } else {
-            var ta = document.createElement('textarea');
-            ta.value = val; document.body.appendChild(ta); ta.select();
-            try { document.execCommand('copy'); } catch (e) {}
-            document.body.removeChild(ta);
-          }
-          btn.textContent = COPIED_TXT;
-          setTimeout(function () { btn.textContent = COPY_TXT; }, 1400);
-        });
+    <div class="footer-cols">
+      <div class="footer-brand">
+        <a href="../" class="brand">
+          <span class="brand__icon"><svg aria-hidden="true"><use href="#sc-logo"/></svg></span>
+          <span>SuperCode</span>
+          <span class="brand__tag">IDE</span>
+        </a>
+        <p data-i18n="footer_tagline">Natywny mobilny edytor kodu i studio programistyczne offline stworzone dla inżynierów Android, studentów i edukatorów na całym świecie.</p>
+        <div class="footer-rating">v1.55.18 · 50 MB Natywne · Android 8.0+ i ChromeOS</div>
+        <div style="margin-top:14px;display:flex;flex-wrap:wrap;gap:14px;font-size:0.8125rem;color:var(--fg-2)">
+          <a href="../../tutorial/?lang=pl&amp;ref=official_web" data-supercode-tutorial="true"><span data-i18n="cta_tutorial">Przewodnik</span> &#8599;</a>
+          <a href="./" class="is-current">Poradnik &#8599;</a>
+          <a href="mailto:support@supercodeide.app" data-contact-email="true">support@supercodeide.app</a>
+          <button type="button" onclick="openLangModal()" style="color:var(--fg-2);font-size:0.8125rem"><span data-i18n="modal_title">Wybierz język</span></button>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4 data-i18n="grp_core">Edytor i duże pliki</h4>
+        <ul>
+          <li><a href="./" class="is-current" style="color:var(--gold)">Poradnik</a></li>
+          <li><a href="../" data-i18n="nav_home">Przegląd</a></li>
+          <li><a href="../code-editor.html" data-i18n="nav_code_editor">Edytor kodu</a></li>
+          <li><a href="../large-file-editor.html" data-i18n="nav_large_file">Duże pliki GB</a></li>
+          <li><a href="../articles/" data-i18n="nav_articles">Artykuły techniczne</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4 data-i18n="grp_lang">Kompilatory offline i języki</h4>
+        <ul>
+          <li><a href="../python-ide.html"  data-i18n="nav_python_ide">Python IDE</a></li>
+          <li><a href="../c-compiler.html" data-i18n="nav_c_compiler">Kompilator C17</a></li>
+          <li><a href="../cpp-ide.html" data-i18n="nav_cpp_ide">C++20 IDE</a></li>
+          <li><a href="../java-ide.html" data-i18n="nav_java_ide">Java 17 IDE</a></li>
+          <li><a href="../javascript-ide.html" data-i18n="nav_js_ide">JavaScript</a></li>
+          <li><a href="../lua-ide.html" data-i18n="nav_lua_ide">Lua 5.4</a></li>
+          <li><a href="../shell-ide.html" data-i18n="nav_shell_ide">Shell i Kotlin</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4 data-i18n="grp_devops">Web, SQL i zdalny DevOps</h4>
+        <ul>
+          <li><a href="../web-ide.html" data-i18n="nav_web_ide">Web i PHP</a></li>
+          <li><a href="../sql-ide.html" data-i18n="nav_sql_ide">SQL Studio</a></li>
+          <li><a href="../git-client.html" data-i18n="nav_git_client">Wizualny Git</a></li>
+          <li><a href="../sftp-client.html" data-i18n="nav_sftp_client">SFTP i FTPS</a></li>
+        </ul>
+      </div>
+    </div>
+
+
+    <div class="footer-legal">
+      <span>&copy; 2026 Phoenix Global Studios. All rights reserved.</span>
+      <a href="../../privacy.html" style="color:var(--fg-2)">Polityka prywatności</a>
+      <a href="mailto:support@supercodeide.app" class="mono" style="color:var(--fg-2)">support@supercodeide.app</a>
+      <span class="mono">com.phoenixglobal.supercodeeditor</span>
+    </div>
+  </div>
+</footer>
+
+<div class="modal-overlay" id="langModal" role="dialog" aria-modal="true" aria-labelledby="langModalTitle">
+  <div class="lang-modal">
+    <div class="sheet-handle" aria-hidden="true"></div>
+    <div class="modal-header">
+      <h3 id="langModalTitle"><span data-i18n="modal_title">Wybierz język</span><span class="modal-lang-count">32</span></h3>
+      <button type="button" class="btn-close-modal" onclick="closeLangModal()" aria-label="Zamknij">&#10005;</button>
+    </div>
+    <div class="lang-grid">
+      <button type="button" class="lang-option" data-code="en" onclick="setLanguage('en')"><span class="lang-option__name">English</span><span class="lang-option__code">EN</span></button>
+      <button type="button" class="lang-option" data-code="zh" onclick="setLanguage('zh')"><span class="lang-option__name">简体中文</span><span class="lang-option__code">简中</span></button>
+      <button type="button" class="lang-option" data-code="zh-tw" onclick="setLanguage('zh-tw')"><span class="lang-option__name">繁體中文</span><span class="lang-option__code">繁中</span></button>
+      <button type="button" class="lang-option" data-code="es" onclick="setLanguage('es')"><span class="lang-option__name">Español</span><span class="lang-option__code">ES</span></button>
+      <button type="button" class="lang-option" data-code="pt" onclick="setLanguage('pt')"><span class="lang-option__name">Português</span><span class="lang-option__code">PT</span></button>
+      <button type="button" class="lang-option" data-code="ja" onclick="setLanguage('ja')"><span class="lang-option__name">日本語</span><span class="lang-option__code">日本語</span></button>
+      <button type="button" class="lang-option" data-code="ko" onclick="setLanguage('ko')"><span class="lang-option__name">한국어</span><span class="lang-option__code">한국어</span></button>
+      <button type="button" class="lang-option" data-code="de" onclick="setLanguage('de')"><span class="lang-option__name">Deutsch</span><span class="lang-option__code">DE</span></button>
+      <button type="button" class="lang-option" data-code="fr" onclick="setLanguage('fr')"><span class="lang-option__name">Français</span><span class="lang-option__code">FR</span></button>
+      <button type="button" class="lang-option" data-code="ru" onclick="setLanguage('ru')"><span class="lang-option__name">Русский</span><span class="lang-option__code">RU</span></button>
+      <button type="button" class="lang-option" data-code="hi" onclick="setLanguage('hi')"><span class="lang-option__name">हिन्दी</span><span class="lang-option__code">HI</span></button>
+      <button type="button" class="lang-option" data-code="id" onclick="setLanguage('id')"><span class="lang-option__name">Bahasa Indonesia</span><span class="lang-option__code">ID</span></button>
+      <button type="button" class="lang-option" data-code="it" onclick="setLanguage('it')"><span class="lang-option__name">Italiano</span><span class="lang-option__code">IT</span></button>
+      <button type="button" class="lang-option" data-code="vi" onclick="setLanguage('vi')"><span class="lang-option__name">Tiếng Việt</span><span class="lang-option__code">VI</span></button>
+      <button type="button" class="lang-option" data-code="th" onclick="setLanguage('th')"><span class="lang-option__name">ไทย</span><span class="lang-option__code">ไทย</span></button>
+      <button type="button" class="lang-option" data-code="tr" onclick="setLanguage('tr')"><span class="lang-option__name">Türkçe</span><span class="lang-option__code">TR</span></button>
+      <button type="button" class="lang-option" data-code="ar" onclick="setLanguage('ar')"><span class="lang-option__name">العربية</span><span class="lang-option__code">AR</span></button>
+      <button type="button" class="lang-option active" data-code="pl" onclick="setLanguage('pl')"><span class="lang-option__name">Polski</span><span class="lang-option__code">PL</span></button>
+      <button type="button" class="lang-option" data-code="nl" onclick="setLanguage('nl')"><span class="lang-option__name">Nederlands</span><span class="lang-option__code">NL</span></button>
+      <button type="button" class="lang-option" data-code="sv" onclick="setLanguage('sv')"><span class="lang-option__name">Svenska</span><span class="lang-option__code">SV</span></button>
+      <button type="button" class="lang-option" data-code="nb" onclick="setLanguage('nb')"><span class="lang-option__name">Norsk Bokmål</span><span class="lang-option__code">NB</span></button>
+      <button type="button" class="lang-option" data-code="da" onclick="setLanguage('da')"><span class="lang-option__name">Dansk</span><span class="lang-option__code">DA</span></button>
+      <button type="button" class="lang-option" data-code="fi" onclick="setLanguage('fi')"><span class="lang-option__name">Suomi</span><span class="lang-option__code">FI</span></button>
+      <button type="button" class="lang-option" data-code="cs" onclick="setLanguage('cs')"><span class="lang-option__name">Čeština</span><span class="lang-option__code">CS</span></button>
+      <button type="button" class="lang-option" data-code="uk" onclick="setLanguage('uk')"><span class="lang-option__name">Українська</span><span class="lang-option__code">UK</span></button>
+      <button type="button" class="lang-option" data-code="ro" onclick="setLanguage('ro')"><span class="lang-option__name">Română</span><span class="lang-option__code">RO</span></button>
+      <button type="button" class="lang-option" data-code="hu" onclick="setLanguage('hu')"><span class="lang-option__name">Magyar</span><span class="lang-option__code">HU</span></button>
+      <button type="button" class="lang-option" data-code="el" onclick="setLanguage('el')"><span class="lang-option__name">Ελληνικά</span><span class="lang-option__code">EL</span></button>
+      <button type="button" class="lang-option" data-code="he" onclick="setLanguage('he')"><span class="lang-option__name">עברית</span><span class="lang-option__code">HE</span></button>
+      <button type="button" class="lang-option" data-code="ms" onclick="setLanguage('ms')"><span class="lang-option__name">Bahasa Melayu</span><span class="lang-option__code">MS</span></button>
+      <button type="button" class="lang-option" data-code="tl" onclick="setLanguage('tl')"><span class="lang-option__name">Filipino</span><span class="lang-option__code">FIL</span></button>
+      <button type="button" class="lang-option" data-code="bn" onclick="setLanguage('bn')"><span class="lang-option__name">বাংলা</span><span class="lang-option__code">BN</span></button>
+    </div>
+  </div>
+</div>
+
+<script>
+  (function () {
+    var fill = document.getElementById('readFill');
+    var pills = Array.prototype.slice.call(document.querySelectorAll('.nav-pill'));
+    var secs = pills.map(function (p) { return document.querySelector(p.getAttribute('href')); });
+    function onScroll() {
+      var h = document.documentElement;
+      var max = Math.max(1, h.scrollHeight - h.clientHeight);
+      if (fill) fill.style.width = Math.min(100, (window.scrollY / max) * 100) + '%';
+      var cur = 0;
+      for (var i = 0; i < secs.length; i++) {
+        if (secs[i] && secs[i].getBoundingClientRect().top <= 160) cur = i;
+      }
+      pills.forEach(function (p, idx) { p.classList.toggle('is-active', idx === cur); });
+    }
+    window.addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
+
+    var COPY_TXT = "Kopiuj";
+    var COPIED_TXT = "Skopiowano ✓";
+    document.querySelectorAll('.copy-btn').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var val = btn.getAttribute('data-copy') || '';
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(val).catch(function () {});
+        } else {
+          var ta = document.createElement('textarea');
+          ta.value = val; document.body.appendChild(ta); ta.select();
+          try { document.execCommand('copy'); } catch (e) {}
+          document.body.removeChild(ta);
+        }
+        btn.textContent = COPIED_TXT;
+        setTimeout(function () { btn.textContent = COPY_TXT; }, 1400);
       });
-    })();
-  </script>
+    });
+  })();
+</script>
+<script>window.__SUPERCODE_STATIC_LANG__="pl";window.__SUPERCODE_STATIC_CANONICAL__="https://supercodeide.app/pl/guide/";</script>
+<script defer src="../../i18n_extended.js?v=15533"></script>
 </body>
 </html>

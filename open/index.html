@@ -85,10 +85,10 @@
     <h1 id="lp-title">Opening SuperCode IDE…</h1>
     <p id="lp-desc">Launching your offline mobile coding workspace inside SuperCode IDE. Don't have the app yet? Get it on Google Play.</p>
     <div class="actions">
-      <a id="btnOpenApp" class="btn-gold" href="https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor">
+      <a id="btnOpenApp" class="btn-gold" href="https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor&amp;hl=en&amp;referrer=utm_source%3Dsupercodeide.app%26utm_medium%3Dweb_en%26utm_campaign%3Dopen_index%26utm_content%3Dnav_cta">
         <span id="lp-open-text">Open in SuperCode IDE</span>
       </a>
-      <a id="btnPlayStore" class="btn-ghost" href="https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor" target="_blank" rel="noopener">
+      <a id="btnPlayStore" class="btn-ghost" href="https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor&amp;hl=en&amp;referrer=utm_source%3Dsupercodeide.app%26utm_medium%3Dweb_en%26utm_campaign%3Dopen_index%26utm_content%3Dhero_cta" target="_blank" rel="noopener">
         <svg class="gp-prism" viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M3.61 1.814L13.793 12 3.61 22.186a1.7 1.7 0 0 1-.61-1.31V3.124c0-.517.226-.982.61-1.31z"/><path fill="#34A853" d="M17.242 8.551L13.793 12 3.61 1.814c.406-.342.987-.43 1.545-.118l12.087 6.855z"/><path fill="#FBBC05" d="M20.382 10.332c.99.561.99 1.775 0 2.336l-3.14 1.781L13.793 12l3.449-3.449 3.14 1.781z"/><path fill="#EA4335" d="M13.793 12l3.449 3.449-12.087 6.855c-.558.312-1.139.224-1.545-.118L13.793 12z"/></svg>
         <span id="lp-play-text">Get on Google Play</span>
       </a>
@@ -127,14 +127,16 @@
       document.getElementById('lp-open-text').textContent = d.open;
       document.getElementById('lp-play-text').textContent = d.play;
       var homeLink = document.getElementById('lp-home-link');
-      homeLink.setAttribute('href', lang === 'en' ? '../' : ('../' + lang + '/'));
+      var isFile = (window.location.protocol === 'file:');
+      homeLink.setAttribute('href', (lang === 'en' ? '../' : ('../' + lang + '/')) + (isFile ? 'index.html' : ''));
       homeLink.setAttribute('aria-label', d.home);
       homeLink.setAttribute('title', d.home);
       var fallback = 'https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor&hl=' + d.playHl + '&referrer=utm_source%3Dofficial_web%26utm_medium%3Dopen_workspace_launchpad';
       var intentUrl = 'intent://supercodeide.app/open?ref=launchpad#Intent;scheme=https;package=com.phoenixglobal.supercodeeditor;S.browser_fallback_url=' + encodeURIComponent(fallback) + ';end';
       document.getElementById('btnPlayStore').setAttribute('href', fallback);
       var openBtn = document.getElementById('btnOpenApp');
-      if (/Android/i.test(navigator.userAgent || '')) {
+      var isLiveHttps = (window.location.protocol === 'https:');
+      if (isLiveHttps && /Android/i.test(navigator.userAgent || '')) {
         openBtn.setAttribute('href', intentUrl);
         window.location.replace(intentUrl);
       } else {
