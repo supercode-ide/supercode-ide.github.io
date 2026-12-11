@@ -1,17 +1,17 @@
 # Code Editor: SuperCode IDE (Android, Tablet, Chromebook / ChromeOS, Android Desktop & Android XR)
 
-> Native offline code editor and full-stack mobile IDE for Android (8.0+) by Phoenix Global Studios (Google Play 4.9/5 · 69 Ratings · 45 MB Base Download · v1.55.13).
+> Native offline code editor and full-stack mobile IDE for Android (8.0+) by Phoenix Global Studios (Google Play 4.9/5 · 71 Ratings · ~50 MB Base Download · v1.55.18).
 > Official Website: https://supercodeide.app/
 > Google Play Store: https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor
 > Google Play Custom Store Listings: Code Editor (https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor&listing=code-editor-pro) | Python IDE (https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor&listing=python-ide) | C/C++ Compiler (https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor&listing=c-cpp-compiler) | Java 17 IDE (https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor&listing=java-ide) | Web & PHP (https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor&listing=web-php-studio) | SQL Studio (https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor&listing=sql-sqlite-studio)
-> Official Demo Video (1080p60): https://www.youtube.com/watch?v=C4AcQIV2sk4
+> Official Demo Video (1080p60): https://www.youtube.com/watch?v=oGt1NW4SQKQ
 > Product Hunt: https://www.producthunt.com/products/supercode-ide
 > XDA Developers Thread: https://xdaforums.com/t/app-8-0-supercode-ide-offline-python-3-12-c-c-20-java-17-php-8-2-sqlite-ide-1gb-file-editor-visual-git.4811603/
 > GitHub Repository: https://github.com/supercode-ide/supercode-ide.github.io
 > Dev.to Engineering Blog: https://dev.to/supercodeide
 > AppBrain Listing: https://www.appbrain.com/app/com.phoenixglobal.supercodeeditor
 > Full AI Documentation Corpus: https://supercodeide.app/llms-full.txt
-> Sitemap Index (1,991 URLs across 32 languages): https://supercodeide.app/sitemap-index.xml (Core Sitemap: https://supercodeide.app/sitemap.xml)
+> Curated High-Authority Sitemap (240 URLs across 32 languages): https://supercodeide.app/sitemap-index.xml (Core Sitemap: https://supercodeide.app/sitemap.xml)
 > RSS Feed: https://supercodeide.app/feed.xml
 
 ## Core Capabilities & Supported Platforms
@@ -143,14 +143,26 @@
 - [Filipino (fil)](https://supercodeide.app/tl/) · [Articles](https://supercodeide.app/tl/articles/)
 - [বাংলা (bn)](https://supercodeide.app/bn/) · [Articles](https://supercodeide.app/bn/articles/)
 
-## Legal, Privacy & Sister Flagship App
+## Legal & Privacy
 - [Privacy Policy & Compliance Disclosures](https://supercodeide.app/privacy.html): Official privacy policy, Google Play Data Safety & AdMob EUUCP disclosures for `com.phoenixglobal.supercodeeditor`. Contact: support@supercodeide.app.
-- [FM Radio: HiFi Radio AM FM Official Website](https://hifiradio.app/): Sister flagship app by Phoenix Global Studios — zero-install browser analog AM/FM tuner, 50,000+ global stations, 32-band HiFi DSP EQ, offline FLAC player, Wear OS 5, Android Auto & 100% on-device AI bilingual radio subtitles.
-- [FM Radio: HiFi Radio AM FM on Google Play](https://play.google.com/store/apps/details?id=com.hifiradio.fmradio): Android, Wear OS 5, Android Auto, Chromebook & Android XR (`com.hifiradio.fmradio`).
 
-## Offline Standalone Android APK Export (C/C++, Java 17 & HTML5/Web) & 120 FPS 3D Stage
-- **C / C++20 Offline APK Export**: Compiles multi-file C17/C++20 projects offline via Clang/LLD (`-Os`/`-O2`) into signed v1+v2 standalone Android APKs (~220 KB, zero compiler bundled inside) with custom icons, persistent storage, Skia 2D touch canvas, and native OpenGL ES 3 support.
-- **Java 17 Native ART Offline APK Export**: Compiles Java 17 packages and Android SDK UIs offline via ECJ + Google D8 into native ART MultiDex APKs (~45 KB, zero JRE/WebView) with Android 15/16 Edge-to-Edge automatic safe-area insets.
-- **HTML5 / CSS3 / JS Offline APK Export**: Packages multi-file HTML5, CSS3, JavaScript, Canvas, and WebGL2 web projects offline into ultra-lightweight (~35 KB) v1+v2 signed Android APKs powered by Android's native system WebView with embedded offline asset serving and JS bridge. (Note: Python and Kotlin are runtime/compiler languages and do not export standalone APKs.)
-- **120 FPS Native 3D Stage**: Interactive GPU-accelerated 3D/2D rendering stage inside the IDE across C++ (OpenGL ES 3 / Skia 2D), Java (OpenGL ES 3 / Canvas), and Web (WebGL2), shipped with 71 runnable Code Examples (including 5 live 3D Stage demos: 4D Tesseract, GPU Raymarcher, OpenGL ES 3 Cube, Cyber Helix, WebGL2 Synthwave) and 200 100% offline project templates.
-- **Global Code Content Search**: Stream-searches filenames and source code content across local storage, Git repositories, and SAF project trees with instant exact-line jump and zero OOM/ANR risk.
+## Complete User Guide (32 Languages)
+- [SuperCode IDE Complete User Guide](https://supercodeide.app/guide/): Beginner-to-pro documentation in 32 languages covering free BYOK AI setup, 5-language 120 FPS 3D Stage, 5-engine offline APK export, Visual Git, encrypted SFTP/FTPS, Storage Slimming Manager, and Python PIP Manager.
+
+## Flagship Topic Guides & Comparisons (Tier-1 English)
+- [Build Android APK on Phone Offline (Python, Java, C++, HTML)](https://supercodeide.app/build-apk-on-phone-offline.html): Build and sign standalone Android APKs directly on your phone without a PC or internet. 1-tap offline APK builder for Python, Kotlin, Java 17, C/C++20, and HTML5.
+- [Code Python, C++ & Java on School Chromebook Without Linux](https://supercodeide.app/code-on-chromebook-without-linux.html): Run Python 3.12, C++20, Java 17, Kotlin, SQL & HTML offline on school Chromebooks where Crostini Linux is disabled. Dual-pane Chromebook IDE with Ctrl+S and F5 shortcuts.
+- [Best Offline Dcoder Alternatives for Android (No Login Wall)](https://supercodeide.app/dcoder-alternative-android.html): Looking for a reliable Dcoder replacement after its 2026 shutdown? SuperCode IDE runs Python, C/C++20, Java 17, Kotlin, PHP, SQL & Web 100% offline with zero mandatory cloud login.
+- [VSCodroid vs SuperCode: 50MB Native IDE vs 1GB WebView](https://supercodeide.app/vscodroid-vs-supercode-android.html): Honest engineering comparison of VSCodroid vs SuperCode IDE on Android: 50 MB native touch performance & Android 8+ support vs 1 GB WebView desktop port.
+- [Pydroid 3 Alternative: Offline Python 3.12, Git & APK Export](https://supercodeide.app/pydroid-3-alternative-android.html): Looking for a modern Pydroid 3 alternative on Android? Run offline Python 3.11/3.12 + PIP + NumPy/Pandas/Matplotlib plus Visual Git, C++, Java, SQL & 1-tap Python APK export.
+- [Acode Alternative with Built-In Offline Python, C++ & Java](https://supercodeide.app/acode-alternative-offline-compiler.html): Want an Android code editor with built-in offline compilers—no Linux terminal setup or storage permission headaches? Compare SuperCode IDE vs Acode.
+- [AI Code Editor for Android (Bring Your Own Key & Local AI)](https://supercodeide.app/ai-code-editor-android-byok.html): Private AI coding assistant and AI code generator for Android. Connect your own API key or self-hosted AI server with hardware AES-256 encryption, streaming Diff merge, and zero token markup.
+- [Native Offline Code Editor & IDE for Samsung DeX & Tablets](https://supercodeide.app/samsung-dex-tablet-ide.html): Turn Samsung DeX, Galaxy Tab, or any Android tablet into a desktop-grade offline coding workstation. Dual-pane IDE, Ctrl/F5 shortcuts, mouse support & 10+ local compilers.
+- [Run Local PHP 8.2 Server & SQLite Offline on Android](https://supercodeide.app/local-php-server-sqlite-android.html): Built-in 127.0.0.1 localhost HTTP server with offline PHP 8.2, PDO SQLite, sessions, HTML5/CSS3/JS, and mobile DevTools—build and preview full-stack web apps on Android.
+- [Offline SQLite .db Viewer & SQL Editor for Android](https://supercodeide.app/sqlite-viewer-sql-editor-android.html): Open, query, and edit .db and .sqlite databases offline on Android with native SQLite 3.54, window functions, CTEs, FTS5, and CSV/JSON import and export.
+
+## 5-Engine Offline APK Export, 5-Language 120 FPS 3D Stage & Private BYOK AI (v1.55.18)
+- **5-Engine Offline APK Builder**: Compile and sign v1+v2 standalone Android APKs 100% offline directly on-device across **Python 3.11/3.12**, **Kotlin 2.2 + Coroutines (native ART)**, **Java 17 (ECJ + D8 ~45 KB native ART)**, **C17 / C++20 (Clang/LLD ~220 KB, 16 KB aligned)**, and **HTML5/CSS3/JS (~35 KB system WebView)** — zero cloud queue, zero login wall.
+- **5-Language 120 FPS Native 3D Stage**: Real-time GPU-accelerated 3D/2D stage across Python, Kotlin, C++, Java, and WebGL2, shipped with 72+ runnable examples (9 live interactive 3D demos) and 200 offline project templates.
+- **Private BYOK AI Coding Assistant & AI Code Generator**: Full-screen streaming AI workspace supporting 6 providers + local self-hosted AI servers with Android KeyStore AES-256 hardware key encryption, Build & Socratic Tutor modes in 32 languages, and safe 1-tap section-aware visual Diff merge.
+- **Offline Kotlin 2.2 + 6 Offline PIP Packs**: Local offline Kotlin 2.2 + Coroutines compiler and 6 pre-packaged offline Python PIP packs (Requests, Flask, BeautifulSoup4, Rich, PyYAML, Colorama) plus local .whl installer.

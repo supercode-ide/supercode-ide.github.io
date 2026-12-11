@@ -3406,3 +3406,184 @@
     background: linear-gradient(135deg, rgba(56, 189, 248, 0.14) 0%, rgba(167, 139, 250, 0.12) 55%, rgba(245, 196, 81, 0.10) 100%), #1D2537;
     border-color: rgba(56, 189, 248, 0.42);
   }
+
+  /* ==================== WAVE-16 5-ENGINE APK, AI & FLAGSHIP TOPICS ==================== */
+  .nav-guide-link {
+    color: var(--gold) !important;
+    font-weight: 600;
+  }
+  .nav-guide-link:hover {
+    color: #FFF176 !important;
+  }
+  .sc-apk-grid--five {
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 285px), 1fr));
+  }
+  .sc-apk-card__tag--py {
+    color: #38BDF8;
+    background: rgba(56, 189, 248, 0.14);
+    border: 1px solid rgba(56, 189, 248, 0.36);
+  }
+  .sc-apk-card__tag--kt {
+    color: #C4B5FD;
+    background: rgba(139, 92, 246, 0.16);
+    border: 1px solid rgba(167, 139, 250, 0.38);
+  }
+  html.sc-daylight .sc-apk-card__tag--py {
+    color: #E0F2FE;
+    background: rgba(56, 189, 248, 0.30);
+  }
+  html.sc-daylight .sc-apk-card__tag--kt {
+    color: #EDE9FE;
+    background: rgba(139, 92, 246, 0.32);
+  }
+  .sc-ai-bar {
+    margin-top: 14px;
+    padding: 18px 20px;
+    border-radius: 14px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px 20px;
+    background: linear-gradient(135deg, rgba(167, 139, 250, 0.12) 0%, rgba(245, 196, 81, 0.10) 100%), var(--elev);
+    border: 1px solid rgba(167, 139, 250, 0.34);
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.06);
+  }
+  .sc-ai-bar__copy { flex: 1 1 460px; min-width: 0; }
+  .sc-ai-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    padding: 3px 10px;
+    border-radius: 999px;
+    font-family: var(--font-mono);
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #C4B5FD;
+    background: rgba(167, 139, 250, 0.14);
+    border: 1px solid rgba(167, 139, 250, 0.38);
+    margin-bottom: 8px;
+  }
+  .sc-ai-pill::before {
+    content: "";
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: #A78BFA;
+    box-shadow: 0 0 8px rgba(167, 139, 250, 0.90);
+  }
+  .sc-ai-bar__actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    flex: none;
+  }
+  html.sc-daylight .sc-ai-bar {
+    background: linear-gradient(135deg, rgba(167, 139, 250, 0.16) 0%, rgba(245, 196, 81, 0.12) 100%), #1D2537;
+    border-color: rgba(167, 139, 250, 0.46);
+  }
+  /* Flagship Topic Landing Pages & Featured Topics Directory */
+  .sc-topics-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 290px), 1fr));
+    gap: 16px;
+  }
+  .sc-topic-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 20px;
+    border-radius: 14px;
+    background: var(--card);
+    border: 1px solid var(--line);
+    color: inherit;
+    text-decoration: none;
+    transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+  }
+  .sc-topic-card:hover {
+    transform: translateY(-2px);
+    border-color: var(--gold-border-hover);
+    box-shadow: 0 14px 32px rgba(0, 0, 0, 0.42);
+  }
+  .sc-topic-card__eyebrow {
+    font-family: var(--font-mono);
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--gold);
+  }
+  .sc-topic-card h3 {
+    margin: 6px 0 6px;
+    font-size: 1.02rem;
+    font-weight: 700;
+    line-height: 1.32;
+    color: var(--fg);
+  }
+  .sc-topic-card p {
+    margin: 0;
+    font-size: 0.875rem;
+    line-height: 1.56;
+    color: var(--fg-2);
+  }
+  .sc-topic-card__go {
+    display: inline-flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 0.82rem;
+    font-weight: 600;
+    color: var(--gold);
+    padding-top: 8px;
+    border-top: 1px solid var(--line);
+  }
+  .sc-flagship-steps {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
+    gap: 16px;
+  }
+  .sc-flagship-step {
+    padding: 20px;
+    border-radius: 14px;
+    background: var(--card);
+    border: 1px solid var(--line);
+  }
+  .sc-flagship-step__num {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 30px;
+    height: 30px;
+    border-radius: 8px;
+    font-family: var(--font-mono);
+    font-size: 0.78rem;
+    font-weight: 700;
+    color: var(--gold);
+    background: var(--gold-soft);
+    border: 1px solid var(--gold-border);
+    margin-bottom: 12px;
+  }
+  .sc-flagship-step p {
+    margin: 0;
+    font-size: 0.92rem;
+    line-height: 1.62;
+    color: var(--fg-2);
+  }
+  .sc-flagship-crumb {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.82rem;
+    color: var(--fg-3);
+    margin-bottom: 16px;
+  }
+  .sc-flagship-crumb a {
+    color: var(--fg-2);
+    text-decoration: none;
+  }
+  .sc-flagship-crumb a:hover {
+    color: var(--gold);
+  }
+  /* ==================== WAVE-16 END ==================== */

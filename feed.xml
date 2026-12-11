@@ -6,7 +6,103 @@
     <atom:link href="https://supercodeide.app/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Official offline Android IDE guides across Python, C17, C++20, Java 17, JavaScript ES2024, Web/PHP 8.2, SQLite 3.54, Lua 5.4, Linux Shell, Kotlin, Visual Git, and SFTP — available in 32 languages.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 06 Dec 2026 18:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 22:30:00 +0000</lastBuildDate>
+    <item>
+      <title>SuperCode IDE v1.55.18 — 5-Engine Offline APK Builder, 5-Language 120 FPS 3D Stage &amp; Private BYOK AI Code Editor</title>
+      <link>https://supercodeide.app/#apk-export-spotlight</link>
+      <guid isPermaLink="false">supercode-ide-wave16-master-release</guid>
+      <category>Major Release</category>
+      <pubDate>Thu, 10 Dec 2026 22:30:00 +0000</pubDate>
+      <description>Build signed standalone Android APKs 100% offline across 5 engines (Python 3.11/3.12, Kotlin 2.2 + Coroutines, Java 17 ART, C/C++20 Clang, HTML5 WebView), run 9 interactive 120 FPS 3D Stage demos, and code with a streaming private BYOK AI Coding Assistant in 32 languages.</description>
+    </item>
+    <item>
+      <title>SuperCode IDE Complete User Guide (32 Languages) — AI Copilot, 3D Stage, APK Export, Git &amp; SFTP</title>
+      <link>https://supercodeide.app/guide/</link>
+      <guid isPermaLink="true">https://supercodeide.app/guide/</guid>
+      <category>Official Manual</category>
+      <pubDate>Thu, 10 Dec 2026 22:30:00 +0000</pubDate>
+      <description>Complete beginner-to-pro documentation in 32 languages covering free BYOK AI key setup, 5-language 3D Stage, offline APK building, Visual Git, SFTP/FTPS, Storage Slimming Manager, and Python PIP Manager.</description>
+    </item>
+    <item>
+      <title>Build Android APK on Phone Offline (Python, Java, C++, HTML) | SuperCode IDE</title>
+      <link>https://supercodeide.app/build-apk-on-phone-offline.html</link>
+      <guid isPermaLink="true">https://supercodeide.app/build-apk-on-phone-offline.html</guid>
+      <category>Flagship Guide</category>
+      <pubDate>Thu, 10 Dec 2026 22:30:00 +0000</pubDate>
+      <description>Build and sign standalone Android APKs directly on your phone without a PC or internet. 1-tap offline APK builder for Python, Kotlin, Java 17, C/C++20, and HTML5.</description>
+    </item>
+    <item>
+      <title>Code Python, C++ &amp; Java on School Chromebook Without Linux | SuperCode IDE</title>
+      <link>https://supercodeide.app/code-on-chromebook-without-linux.html</link>
+      <guid isPermaLink="true">https://supercodeide.app/code-on-chromebook-without-linux.html</guid>
+      <category>Flagship Guide</category>
+      <pubDate>Thu, 10 Dec 2026 22:30:00 +0000</pubDate>
+      <description>Run Python 3.12, C++20, Java 17, Kotlin, SQL &amp; HTML offline on school Chromebooks where Crostini Linux is disabled. Dual-pane Chromebook IDE with Ctrl+S and F5 shortcuts.</description>
+    </item>
+    <item>
+      <title>Best Offline Dcoder Alternatives for Android (No Login Wall) | SuperCode IDE</title>
+      <link>https://supercodeide.app/dcoder-alternative-android.html</link>
+      <guid isPermaLink="true">https://supercodeide.app/dcoder-alternative-android.html</guid>
+      <category>Flagship Guide</category>
+      <pubDate>Thu, 10 Dec 2026 22:30:00 +0000</pubDate>
+      <description>Looking for a reliable Dcoder replacement after its 2026 shutdown? SuperCode IDE runs Python, C/C++20, Java 17, Kotlin, PHP, SQL &amp; Web 100% offline with zero mandatory cloud login.</description>
+    </item>
+    <item>
+      <title>VSCodroid vs SuperCode: 50MB Native IDE vs 1GB WebView | SuperCode IDE</title>
+      <link>https://supercodeide.app/vscodroid-vs-supercode-android.html</link>
+      <guid isPermaLink="true">https://supercodeide.app/vscodroid-vs-supercode-android.html</guid>
+      <category>Flagship Guide</category>
+      <pubDate>Thu, 10 Dec 2026 22:30:00 +0000</pubDate>
+      <description>Honest engineering comparison of VSCodroid vs SuperCode IDE on Android: 50 MB native touch performance &amp; Android 8+ support vs 1 GB WebView desktop port.</description>
+    </item>
+    <item>
+      <title>Pydroid 3 Alternative: Offline Python 3.12, Git &amp; APK Export | SuperCode IDE</title>
+      <link>https://supercodeide.app/pydroid-3-alternative-android.html</link>
+      <guid isPermaLink="true">https://supercodeide.app/pydroid-3-alternative-android.html</guid>
+      <category>Flagship Guide</category>
+      <pubDate>Thu, 10 Dec 2026 22:30:00 +0000</pubDate>
+      <description>Looking for a modern Pydroid 3 alternative on Android? Run offline Python 3.11/3.12 + PIP + NumPy/Pandas/Matplotlib plus Visual Git, C++, Java, SQL &amp; 1-tap Python APK export.</description>
+    </item>
+    <item>
+      <title>Acode Alternative with Built-In Offline Python, C++ &amp; Java | SuperCode IDE</title>
+      <link>https://supercodeide.app/acode-alternative-offline-compiler.html</link>
+      <guid isPermaLink="true">https://supercodeide.app/acode-alternative-offline-compiler.html</guid>
+      <category>Flagship Guide</category>
+      <pubDate>Thu, 10 Dec 2026 22:30:00 +0000</pubDate>
+      <description>Want an Android code editor with built-in offline compilers—no Linux terminal setup or storage permission headaches? Compare SuperCode IDE vs Acode.</description>
+    </item>
+    <item>
+      <title>AI Code Editor for Android (Bring Your Own Key &amp; Local AI) | SuperCode IDE</title>
+      <link>https://supercodeide.app/ai-code-editor-android-byok.html</link>
+      <guid isPermaLink="true">https://supercodeide.app/ai-code-editor-android-byok.html</guid>
+      <category>Flagship Guide</category>
+      <pubDate>Thu, 10 Dec 2026 22:30:00 +0000</pubDate>
+      <description>Private AI coding assistant and AI code generator for Android. Connect your own API key or self-hosted AI server with hardware AES-256 encryption, streaming Diff merge, and zero token markup.</description>
+    </item>
+    <item>
+      <title>Native Offline Code Editor &amp; IDE for Samsung DeX &amp; Tablets | SuperCode IDE</title>
+      <link>https://supercodeide.app/samsung-dex-tablet-ide.html</link>
+      <guid isPermaLink="true">https://supercodeide.app/samsung-dex-tablet-ide.html</guid>
+      <category>Flagship Guide</category>
+      <pubDate>Thu, 10 Dec 2026 22:30:00 +0000</pubDate>
+      <description>Turn Samsung DeX, Galaxy Tab, or any Android tablet into a desktop-grade offline coding workstation. Dual-pane IDE, Ctrl/F5 shortcuts, mouse support &amp; 10+ local compilers.</description>
+    </item>
+    <item>
+      <title>Run Local PHP 8.2 Server &amp; SQLite Offline on Android | SuperCode IDE</title>
+      <link>https://supercodeide.app/local-php-server-sqlite-android.html</link>
+      <guid isPermaLink="true">https://supercodeide.app/local-php-server-sqlite-android.html</guid>
+      <category>Flagship Guide</category>
+      <pubDate>Thu, 10 Dec 2026 22:30:00 +0000</pubDate>
+      <description>Built-in 127.0.0.1 localhost HTTP server with offline PHP 8.2, PDO SQLite, sessions, HTML5/CSS3/JS, and mobile DevTools—build and preview full-stack web apps on Android.</description>
+    </item>
+    <item>
+      <title>Offline SQLite .db Viewer &amp; SQL Editor for Android | SuperCode IDE</title>
+      <link>https://supercodeide.app/sqlite-viewer-sql-editor-android.html</link>
+      <guid isPermaLink="true">https://supercodeide.app/sqlite-viewer-sql-editor-android.html</guid>
+      <category>Flagship Guide</category>
+      <pubDate>Thu, 10 Dec 2026 22:30:00 +0000</pubDate>
+      <description>Open, query, and edit .db and .sqlite databases offline on Android with native SQLite 3.54, window functions, CTEs, FTS5, and CSV/JSON import and export.</description>
+    </item>
     <item>
       <title>Offline Standalone APK Export (C/C++, Java 17 &amp; HTML5/Web) + 120 FPS Native 3D Stage | SuperCode IDE</title>
       <link>https://supercodeide.app/#apk-export-spotlight</link>

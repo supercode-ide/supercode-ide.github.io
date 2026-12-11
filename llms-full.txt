@@ -1,10 +1,10 @@
 # Code Editor: SuperCode IDE (Android, Tablet, Chromebook / ChromeOS, Android Desktop & Android XR)
 
-> Native offline code editor and full-stack mobile IDE for Android (8.0+) by Phoenix Global Studios (Google Play 4.9/5 · 69 Ratings · 45 MB Base Download · v1.55.13).
+> Native offline code editor and full-stack mobile IDE for Android (8.0+) by Phoenix Global Studios (Google Play 4.9/5 · 69 Ratings · 50 MB Base Download · v1.55.18).
 > Official Website: https://supercodeide.app/
 > Google Play Store: https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor
 > Google Play Custom Store Listings: Code Editor (https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor&listing=code-editor-pro) | Python IDE (https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor&listing=python-ide) | C/C++ Compiler (https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor&listing=c-cpp-compiler) | Java 17 IDE (https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor&listing=java-ide) | Web & PHP (https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor&listing=web-php-studio) | SQL Studio (https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor&listing=sql-sqlite-studio)
-> Official Demo Video (1080p60): https://www.youtube.com/watch?v=C4AcQIV2sk4
+> Official Demo Video (1080p60): https://www.youtube.com/watch?v=oGt1NW4SQKQ
 > Product Hunt: https://www.producthunt.com/products/supercode-ide
 > XDA Developers Thread: https://xdaforums.com/t/app-8-0-supercode-ide-offline-python-3-12-c-c-20-java-17-php-8-2-sqlite-ide-1gb-file-editor-visual-git.4811603/
 > GitHub Repository: https://github.com/supercode-ide/supercode-ide.github.io
@@ -145,8 +145,6 @@
 
 ## Legal, Privacy & Sister Flagship App
 - [Privacy Policy & Compliance Disclosures](https://supercodeide.app/privacy.html): Official privacy policy, Google Play Data Safety & AdMob EUUCP disclosures for `com.phoenixglobal.supercodeeditor`. Contact: support@supercodeide.app.
-- [FM Radio: HiFi Radio AM FM Official Website](https://hifiradio.app/): Sister flagship app by Phoenix Global Studios — zero-install browser analog AM/FM tuner, 50,000+ global stations, 32-band HiFi DSP EQ, offline FLAC player, Wear OS 5, Android Auto & 100% on-device AI bilingual radio subtitles.
-- [FM Radio: HiFi Radio AM FM on Google Play](https://play.google.com/store/apps/details?id=com.hifiradio.fmradio): Android, Wear OS 5, Android Auto, Chromebook & Android XR (`com.hifiradio.fmradio`).
 
 ---
 
@@ -491,7 +489,7 @@ SuperCode is a free offline C++20 coding app for Android beginners, high-school 
   - **Q: Do I need a laptop or coding experience to start learning C++ in SuperCode?** — No laptop or setup experience is needed. SuperCode configures the entire C++20 compiler automatically—just tap one of the 8 beginner C++ snippets, press Run, and experiment with modifying lines one step at a time.
   - **Q: Can I practice university data structures (linked lists, trees, graphs, hash maps) on my phone?** — Yes! Both raw pointer/class data structures (linked lists, binary search trees, heaps, tries) and full C++20 STL containers (`vector`, `stack`, `queue`, `unordered_map`, `priority_queue`) run 100% offline.
   - **Q: How do I turn in my `.cpp` homework to Canvas, Blackboard, or Google Classroom?** — You can either share the `.cpp`/`.hpp` files directly from your Android project folder, push your folder to GitHub via Visual Git, or tap Export PDF to generate a clean, syntax-highlighted A4 PDF document.
-  - **Q: Can I also run C, Python, Java, and SQL in the same app for my other CS classes?** — Yes. SuperCode includes dedicated offline environments for C17, C++20, Python 3.11/3.12, Java 17, JavaScript, Lua 5.4, PHP/Web, and SQLite inside one lightweight 45 MB Android studio.
+  - **Q: Can I also run C, Python, Java, and SQL in the same app for my other CS classes?** — Yes. SuperCode includes dedicated offline environments for C17, C++20, Python 3.11/3.12, Java 17, JavaScript, Lua 5.4, PHP/Web, and SQLite inside one lightweight 50 MB Android studio.
 
 ### C++20 Diagnostics, Auto-Formatter & Visual Git IDE | SuperCode (https://supercodeide.app/cpp-debugging-cmake-git-workflow.html)
 SuperCode's C++20 Diagnostics & Visual Git Studio pairs offline GNU C++20 compilation with WASM AST autocomplete, exact #line 1 multi-file error mapping, a lexer-safe C++ formatter, Web Worker loop isolation, and a full built-in Visual Git client on Android.

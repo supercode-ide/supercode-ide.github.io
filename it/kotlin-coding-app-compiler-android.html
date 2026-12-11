@@ -6,7 +6,7 @@
   <meta name="theme-color" content="#090A0F">
   <meta name="color-scheme" content="only dark">
   <meta name="supported-color-schemes" content="dark">
-  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <meta name="robots" content="noindex, follow">
 
   <title>App per programmare in Kotlin &amp; compilatore .kt | SuperCode</title>
   <meta name="description" content="Scrivi, formatta e compila Kotlin (.kt e .kts) su smartphone o tablet Android. Completamento AST offline, barra simboli a 21 tasti -&gt; / ?: / ?..">
@@ -97,14 +97,14 @@
       "applicationCategory": "DeveloperApplication",
       "applicationSubCategory": "Kotlin Coding App, .kt / .kts Compiler & DSA Practice IDE for Android",
       "inLanguage": "it",
-      "fileSize": "45MB",
-      "softwareVersion": "1.55.15",
+      "fileSize": "50MB",
+      "softwareVersion": "1.55.18",
       "installUrl": "https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor&hl=it-IT&listing=js-lua-coding",
       "downloadUrl": "https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor&hl=it-IT&listing=js-lua-coding",
       "sameAs": [
         "https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor",
         "https://www.producthunt.com/products/supercode-ide",
-        "https://www.youtube.com/watch?v=C4AcQIV2sk4",
+        "https://www.youtube.com/watch?v=oGt1NW4SQKQ",
         "https://github.com/supercode-ide/supercode-ide.github.io",
         "https://xdaforums.com/t/app-8-0-supercode-ide-offline-python-3-12-c-c-20-java-17-php-8-2-sqlite-ide-1gb-file-editor-visual-git.4811603/",
         "https://dev.to/supercodeide",
@@ -159,7 +159,7 @@
         "Offline Python local web backend server (http.server / Flask / Bottle on 127.0.0.1) with 1-tap WebRunActivity DevTools preview"
       ],
       "image": "https://supercodeide.app/assets/media/og-hero-it.png",
-      "dateModified": "2026-12-06"
+      "dateModified": "2026-12-10"
     },
     {
       "@type": "BreadcrumbList",
@@ -288,8 +288,8 @@
 }
   </script>
 
-  <link rel="preload" as="style" href="../assets/site.css?v=15526">
-  <link rel="stylesheet" href="../assets/site.css?v=15526">
+  <link rel="preload" as="style" href="../assets/site.css?v=15527">
+  <link rel="stylesheet" href="../assets/site.css?v=15527">
 </head>
 <body data-page="sh_kotlin_ide">
 
@@ -401,6 +401,7 @@
       <a href="sql-ide.html" data-i18n="nav_sql_ide">Studio SQL</a>
       <a href="git-client.html" data-i18n="nav_git_client">Git visuale</a>
       <a href="sftp-client.html" data-i18n="nav_sftp_client">SFTP e FTPS</a>
+      <a href="guide/" class="nav-guide-link">Guida</a>
     </nav>
 
     <div class="topbar__actions">
@@ -615,7 +616,7 @@
     </div>
     <div class="sc-lb-dots" id="scLbDots"></div>
   </div>
-  <script defer src="../assets/gallery.js?v=15526"></script>
+  <script defer src="../assets/gallery.js?v=15527"></script>
 <!-- SC_REAL_GALLERY_END -->
 
 
@@ -1000,6 +1001,11 @@
         <div class="drawer-group__list">
         <div class="drawer-node">
           <div class="drawer-node__row">
+            <a class="menu-drawer__link" href="guide/"><span class="drawer-link__title">Guida</span><svg class="drawer-link__arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          </div>
+        </div>
+        <div class="drawer-node">
+          <div class="drawer-node__row">
             <a class="menu-drawer__link" href="./"><span class="drawer-link__title" data-i18n="nav_home">Panoramica</span><svg class="drawer-link__arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a>
           </div>
         </div>
@@ -1016,6 +1022,28 @@
         <div class="drawer-node">
           <div class="drawer-node__row">
             <a class="menu-drawer__link" href="articles/"><span class="drawer-link__title" data-i18n="nav_articles">Articoli tecnici</span><svg class="drawer-link__arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          </div>
+        </div>
+        <div class="drawer-node" data-hub="featured-topics">
+          <div class="drawer-node__row">
+            <a class="menu-drawer__link" href="../build-apk-on-phone-offline.html"><span class="drawer-link__title">Guide e Confronti</span><span class="drawer-hub-count" aria-hidden="true">12</span></a>
+            <button type="button" class="drawer-expand-btn" aria-expanded="false" aria-controls="sub-featured-topics" aria-label="Toggle Featured Topics">
+              <svg class="drawer-plus-svg" viewBox="0 0 16 16" aria-hidden="true"><path class="plus-h" d="M3.5 8h9" stroke="currentColor" stroke-width="1.65" stroke-linecap="round"/><path class="plus-v" d="M8 3.5v9" stroke="currentColor" stroke-width="1.65" stroke-linecap="round"/></svg>
+            </button>
+          </div>
+          <div class="drawer-sub" id="sub-featured-topics" hidden>
+            <a class="drawer-sub__link" href="../build-apk-on-phone-offline.html"><span class="drawer-sub__code">T-01</span><span class="drawer-sub__title">Build Android APK on Phone Offline (5 Engines)</span></a>
+            <a class="drawer-sub__link" href="../code-on-chromebook-without-linux.html"><span class="drawer-sub__code">T-02</span><span class="drawer-sub__title">Code on School Chromebook Without Linux</span></a>
+            <a class="drawer-sub__link" href="../ai-code-editor-android-byok.html"><span class="drawer-sub__code">T-03</span><span class="drawer-sub__title">Private BYOK AI Code Editor &amp; Generator</span></a>
+            <a class="drawer-sub__link" href="../vscodroid-vs-supercode-android.html"><span class="drawer-sub__code">T-04</span><span class="drawer-sub__title">VSCodroid vs SuperCode (50MB vs 1GB)</span></a>
+            <a class="drawer-sub__link" href="../dcoder-alternative-android.html"><span class="drawer-sub__code">T-05</span><span class="drawer-sub__title">Offline Dcoder Alternative (No Login Wall)</span></a>
+            <a class="drawer-sub__link" href="../pydroid-3-alternative-android.html"><span class="drawer-sub__code">T-06</span><span class="drawer-sub__title">Pydroid 3 Alternative (Python 3.12 + Git + APK)</span></a>
+            <a class="drawer-sub__link" href="../acode-alternative-offline-compiler.html"><span class="drawer-sub__code">T-07</span><span class="drawer-sub__title">Acode Alternative with Offline Compilers</span></a>
+            <a class="drawer-sub__link" href="../samsung-dex-tablet-ide.html"><span class="drawer-sub__code">T-08</span><span class="drawer-sub__title">Samsung DeX &amp; Android Tablet Dual-Pane IDE</span></a>
+            <a class="drawer-sub__link" href="../local-php-server-sqlite-android.html"><span class="drawer-sub__code">T-09</span><span class="drawer-sub__title">Localhost PHP 8.2 + PDO SQLite Web Studio</span></a>
+            <a class="drawer-sub__link" href="../sqlite-viewer-sql-editor-android.html"><span class="drawer-sub__code">T-10</span><span class="drawer-sub__title">Offline SQLite .db Viewer &amp; SQL Editor</span></a>
+            <a class="drawer-sub__link" href="../large-file-editor.html"><span class="drawer-sub__code">T-11</span><span class="drawer-sub__title">Open 1GB+ Log &amp; CSV Files Without Crashing</span></a>
+            <a class="drawer-sub__link" href="../cpp-ide.html"><span class="drawer-sub__code">T-12</span><span class="drawer-sub__title">Offline C17 &amp; C++20 Compiler (STL &amp; Headers)</span></a>
           </div>
         </div>
         </div>
@@ -1212,6 +1240,7 @@
         <div style="margin-top:14px;display:flex;flex-wrap:wrap;gap:14px;font-size:0.8125rem;color:var(--fg-2)">
           <a href="https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor&amp;hl=it-IT&amp;listing=js-lua-coding&amp;referrer=utm_source%3Dsupercode_web%26utm_medium%3Dit%26utm_campaign%3Djs-lua-coding%26utm_content%3Dkotlin-coding-app-compiler-android" target="_blank" rel="noopener">Google Play &#8599;</a>
           <a href="https://supercodeide.app/tutorial/?lang=it&amp;ref=official_web" data-supercode-tutorial="true"><span data-i18n="cta_tutorial">Guida dell'app</span> &#8599;</a>
+          <a href="guide/">Guida &#8599;</a>
           <a href="mailto:support@supercodeide.app" data-contact-email="true">support@supercodeide.app</a>
           <button type="button" onclick="openLangModal()" style="color:var(--fg-2);font-size:0.8125rem"><span data-i18n="modal_title">Seleziona lingua</span></button>
         </div>
@@ -1223,6 +1252,7 @@
       <div class="footer-col">
         <h4 data-i18n="grp_core">Editor e file grandi</h4>
         <ul>
+          <li><a href="guide/" style="color:var(--gold)">Guida</a></li>
           <li><a href="./" data-i18n="nav_home">Panoramica</a></li>
           <li><a href="code-editor.html" data-i18n="nav_code_editor">Editor di codice</a></li>
           <li><a href="large-file-editor.html" data-i18n="nav_large_file">File grandi (GB)</a></li>
@@ -1254,22 +1284,6 @@
       </div>
     </div>
 
-    <div class="studio-ecosystem">
-      <div class="studio-promo-card">
-        <a class="studio-promo-main" data-radio-promo="true" href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;hl=it-IT&amp;referrer=utm_source%3Dsupercode_web%26utm_medium%3Dit%26utm_campaign%3Dhifi_radio_showcase%26utm_content%3Dfooter_showcase" target="_blank" rel="noopener noreferrer nofollow" aria-label="FM Radio: HiFi Radio AM FM — Sottotitoli radio bilingue live · DSP HiFi a 32 bande">
-          <svg class="studio-promo-icon" aria-hidden="true"><use href="#sc-radio-icon"/></svg>
-          <span class="studio-promo-meta">
-            <span class="studio-promo-eyebrow" data-i18n="radio_eyebrow">DA PHOENIX GLOBAL STUDIOS</span>
-            <span class="studio-promo-title">FM Radio: HiFi Radio AM FM</span>
-            <span class="studio-promo-sub" data-i18n="radio_subtitle">Sottotitoli radio bilingue live · DSP HiFi a 32 bande</span>
-          </span>
-        </a>
-        <div class="studio-promo-actions">
-          <a class="studio-promo-web" data-radio-web="true" href="https://hifiradio.app/it/" target="_blank" rel="noopener noreferrer nofollow" aria-label="Sito ufficiale — FM Radio: HiFi Radio AM FM" title="Sito ufficiale"><svg class="sc-promo-mico" aria-hidden="true"><use href="#sc-web-mono"/></svg><span class="studio-lbl-full" data-i18n="radio_official_site">Sito ufficiale</span><span class="studio-lbl-short" data-i18n="radio_web_short">Sito</span></a>
-          <a class="studio-promo-cta" data-radio-promo="true" href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;hl=it-IT&amp;referrer=utm_source%3Dsupercode_web%26utm_medium%3Dit%26utm_campaign%3Dhifi_radio_showcase%26utm_content%3Dfooter_showcase" target="_blank" rel="noopener noreferrer nofollow" aria-label="Google Play — FM Radio: HiFi Radio AM FM" title="Google Play"><svg class="sc-promo-mico" aria-hidden="true"><use href="#gp-prism-mono"/></svg><span class="studio-lbl-full" data-i18n="nav_cta">Google Play</span><span class="studio-lbl-short">Play</span></a>
-        </div>
-      </div>
-    </div>
 
     <div class="footer-legal">
       <span>&copy; 2026 Phoenix Global Studios. All rights reserved.</span>
@@ -1501,6 +1515,6 @@
   })();
 </script>
 <script>window.__SUPERCODE_STATIC_LANG__="it";window.__SUPERCODE_STATIC_CANONICAL__="https://supercodeide.app/it/kotlin-coding-app-compiler-android.html";</script>
-<script defer src="../i18n_extended.js?v=15526"></script>
+<script defer src="../i18n_extended.js?v=15527"></script>
 </body>
 </html>

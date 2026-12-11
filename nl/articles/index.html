@@ -6,7 +6,7 @@
   <meta name="theme-color" content="#090A0F">
   <meta name="color-scheme" content="only dark">
   <meta name="supported-color-schemes" content="dark">
-  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <meta name="robots" content="noindex, follow">
 
   <title>Technische artikelen &amp; benchmarks | SuperCode IDE</title>
   <meta name="description" content="Android-architectuurartikelen over 1GB-logs openen zonder OOM via disk-paging en 100% offline Python 3.12 met lokale .whl-pakketten.">
@@ -157,9 +157,9 @@
 }
   </script>
 
-  <link rel="preload" as="style" href="../../assets/site.css?v=15526">
-  <link rel="stylesheet" href="../../assets/site.css?v=15526">
-  <link rel="stylesheet" href="../../assets/articles.css?v=15526">
+  <link rel="preload" as="style" href="../../assets/site.css?v=15527">
+  <link rel="stylesheet" href="../../assets/site.css?v=15527">
+  <link rel="stylesheet" href="../../assets/articles.css?v=15527">
 </head>
 <body data-page="articles_index" data-art-lang="nl" data-root-prefix="../../">
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
@@ -235,6 +235,7 @@
       <a href="../sql-ide.html">SQL Studio</a>
       <a href="../git-client.html">Visuele Git</a>
       <a href="./" class="is-current">Technische artikelen</a>
+      <a href="../guide/" class="nav-guide-link">Handleiding</a>
     </nav>
 
     <div class="topbar__actions">
@@ -361,10 +362,37 @@
       <div class="drawer-group">
         <div class="drawer-group__title"><span>Editor &amp; Grote bestanden</span></div>
         <div class="drawer-group__list">
+        <div class="drawer-node">
+          <div class="drawer-node__row">
+            <a class="menu-drawer__link" href="../guide/"><span class="drawer-link__title">Handleiding</span><svg class="drawer-link__arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          </div>
+        </div>
           <div class="drawer-node"><div class="drawer-node__row"><a class="menu-drawer__link" href="../"><span class="drawer-link__title">Overzicht</span><svg class="drawer-link__arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a></div></div>
           <div class="drawer-node"><div class="drawer-node__row"><a class="menu-drawer__link" href="../code-editor.html"><span class="drawer-link__title">Code-editor</span><svg class="drawer-link__arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a></div></div>
           <div class="drawer-node"><div class="drawer-node__row"><a class="menu-drawer__link" href="../large-file-editor.html"><span class="drawer-link__title">GB Grote bestanden</span><svg class="drawer-link__arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a></div></div>
           <div class="drawer-node"><div class="drawer-node__row"><a class="menu-drawer__link is-current" href="./"><span class="drawer-link__title">Technische artikelen</span><svg class="drawer-link__arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a></div></div>
+        <div class="drawer-node" data-hub="featured-topics">
+          <div class="drawer-node__row">
+            <a class="menu-drawer__link" href="../../build-apk-on-phone-offline.html"><span class="drawer-link__title">Uitgelichte gidsen</span><span class="drawer-hub-count" aria-hidden="true">12</span></a>
+            <button type="button" class="drawer-expand-btn" aria-expanded="false" aria-controls="sub-featured-topics" aria-label="Toggle Featured Topics">
+              <svg class="drawer-plus-svg" viewBox="0 0 16 16" aria-hidden="true"><path class="plus-h" d="M3.5 8h9" stroke="currentColor" stroke-width="1.65" stroke-linecap="round"/><path class="plus-v" d="M8 3.5v9" stroke="currentColor" stroke-width="1.65" stroke-linecap="round"/></svg>
+            </button>
+          </div>
+          <div class="drawer-sub" id="sub-featured-topics" hidden>
+            <a class="drawer-sub__link" href="../../build-apk-on-phone-offline.html"><span class="drawer-sub__code">T-01</span><span class="drawer-sub__title">Build Android APK on Phone Offline (5 Engines)</span></a>
+            <a class="drawer-sub__link" href="../../code-on-chromebook-without-linux.html"><span class="drawer-sub__code">T-02</span><span class="drawer-sub__title">Code on School Chromebook Without Linux</span></a>
+            <a class="drawer-sub__link" href="../../ai-code-editor-android-byok.html"><span class="drawer-sub__code">T-03</span><span class="drawer-sub__title">Private BYOK AI Code Editor &amp; Generator</span></a>
+            <a class="drawer-sub__link" href="../../vscodroid-vs-supercode-android.html"><span class="drawer-sub__code">T-04</span><span class="drawer-sub__title">VSCodroid vs SuperCode (50MB vs 1GB)</span></a>
+            <a class="drawer-sub__link" href="../../dcoder-alternative-android.html"><span class="drawer-sub__code">T-05</span><span class="drawer-sub__title">Offline Dcoder Alternative (No Login Wall)</span></a>
+            <a class="drawer-sub__link" href="../../pydroid-3-alternative-android.html"><span class="drawer-sub__code">T-06</span><span class="drawer-sub__title">Pydroid 3 Alternative (Python 3.12 + Git + APK)</span></a>
+            <a class="drawer-sub__link" href="../../acode-alternative-offline-compiler.html"><span class="drawer-sub__code">T-07</span><span class="drawer-sub__title">Acode Alternative with Offline Compilers</span></a>
+            <a class="drawer-sub__link" href="../../samsung-dex-tablet-ide.html"><span class="drawer-sub__code">T-08</span><span class="drawer-sub__title">Samsung DeX &amp; Android Tablet Dual-Pane IDE</span></a>
+            <a class="drawer-sub__link" href="../../local-php-server-sqlite-android.html"><span class="drawer-sub__code">T-09</span><span class="drawer-sub__title">Localhost PHP 8.2 + PDO SQLite Web Studio</span></a>
+            <a class="drawer-sub__link" href="../../sqlite-viewer-sql-editor-android.html"><span class="drawer-sub__code">T-10</span><span class="drawer-sub__title">Offline SQLite .db Viewer &amp; SQL Editor</span></a>
+            <a class="drawer-sub__link" href="../../large-file-editor.html"><span class="drawer-sub__code">T-11</span><span class="drawer-sub__title">Open 1GB+ Log &amp; CSV Files Without Crashing</span></a>
+            <a class="drawer-sub__link" href="../../cpp-ide.html"><span class="drawer-sub__code">T-12</span><span class="drawer-sub__title">Offline C17 &amp; C++20 Compiler (STL &amp; Headers)</span></a>
+          </div>
+        </div>
         </div>
       </div>
       <div class="drawer-group">
@@ -406,6 +434,7 @@
         <div style="margin-top:14px;display:flex;flex-wrap:wrap;gap:14px;font-size:0.8125rem;color:var(--fg-2)">
           <a href="https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor&amp;hl=nl-NL&amp;listing=code-editor-pro&amp;referrer=utm_source%3Dsupercode_web%26utm_medium%3Dnl%26utm_campaign%3Dengineering_articles" target="_blank" rel="noopener">Google Play &#8599;</a>
           <a href="https://supercodeide.app/tutorial/?lang=nl&amp;ref=official_web" data-supercode-tutorial="true">App-gids &#8599;</a>
+          <a href="../guide/">Handleiding &#8599;</a>
           <a href="mailto:support@supercodeide.app" data-contact-email="true">support@supercodeide.app</a>
           <button type="button" onclick="openLangModal()" style="color:var(--fg-2);font-size:0.8125rem">Taal kiezen</button>
         </div>
@@ -417,6 +446,7 @@
       <div class="footer-col">
         <h4>Editor &amp; Grote bestanden</h4>
         <ul>
+          <li><a href="../guide/" style="color:var(--gold)">Handleiding</a></li>
           <li><a href="../">Overzicht</a></li>
           <li><a href="../code-editor.html">Code-editor</a></li>
           <li><a href="../large-file-editor.html">GB Grote bestanden</a></li>
@@ -448,22 +478,6 @@
       </div>
     </div>
 
-    <div class="studio-ecosystem">
-      <div class="studio-promo-card">
-        <a class="studio-promo-main" href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;hl=nl-NL&amp;referrer=utm_source%3Dsupercode_web%26utm_medium%3Dnl%26utm_campaign%3Dhifi_radio_showcase%26utm_content%3Darticles_footer" target="_blank" rel="noopener noreferrer nofollow" aria-label="FM Radio: HiFi Radio AM FM">
-          <svg class="studio-promo-icon" aria-hidden="true"><use href="#sc-radio-icon"/></svg>
-          <span class="studio-promo-meta">
-            <span class="studio-promo-eyebrow">VAN PHOENIX GLOBAL STUDIOS</span>
-            <span class="studio-promo-title">FM Radio: HiFi Radio AM FM</span>
-            <span class="studio-promo-sub">Live tweetalige radio-ondertiteling · 32-bands HiFi DSP</span>
-          </span>
-        </a>
-        <div class="studio-promo-actions">
-          <a class="studio-promo-web" href="https://hifiradio.app/nl/" target="_blank" rel="noopener noreferrer nofollow" title="Officiële website"><svg class="sc-promo-mico" aria-hidden="true"><use href="#sc-web-mono"/></svg><span class="studio-lbl-full">Officiële website</span><span class="studio-lbl-short">Web</span></a>
-          <a class="studio-promo-cta" href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;hl=nl-NL&amp;referrer=utm_source%3Dsupercode_web%26utm_medium%3Dnl%26utm_campaign%3Dhifi_radio_showcase%26utm_content%3Darticles_footer" target="_blank" rel="noopener noreferrer nofollow" title="Google Play"><svg class="sc-promo-mico" aria-hidden="true"><use href="#gp-prism-mono"/></svg><span class="studio-lbl-full">Google Play</span><span class="studio-lbl-short">Play</span></a>
-        </div>
-      </div>
-    </div>
 
     <div class="footer-legal">
       <span>&copy; 2026 Phoenix Global Studios. All rights reserved.</span>
@@ -533,6 +547,6 @@
   </div>
 </div>
 
-<script defer src="../../assets/articles.js?v=15526"></script>
+<script defer src="../../assets/articles.js?v=15527"></script>
 </body>
 </html>
