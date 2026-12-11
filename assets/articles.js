@@ -137,18 +137,7 @@
       var drawerOpen = Boolean(drawer && !drawer.hasAttribute('hidden'));
       var modalEl = document.getElementById('langModal');
       var modalOpen = Boolean(modalEl && modalEl.classList.contains('show'));
-      var vh = window.innerHeight || 800;
-      var heroInView = false;
-      if (heroEl) {
-        var hr = heroEl.getBoundingClientRect();
-        heroInView = hr.bottom > 120;
-      }
-      var footerInView = false;
-      if (footerEl) {
-        var fr = footerEl.getBoundingClientRect();
-        footerInView = fr.top < vh + 24;
-      }
-      bar.classList.toggle('is-visible', !drawerOpen && !modalOpen && !heroInView && !footerInView);
+      bar.classList.toggle('is-obscured', drawerOpen || modalOpen);
     }
 
     function setDrawer(open) {
@@ -181,8 +170,6 @@
     }
 
     if (bar) {
-      window.addEventListener('scroll', syncBar, { passive: true });
-      window.addEventListener('resize', syncBar);
       syncBar();
     }
 
@@ -231,10 +218,10 @@
     window.fetch(rootPrefix + 'play-stats.json', { cache: 'no-cache' })
       .then(function (r) { return r.ok ? r.json() : null; })
       .then(function (data) {
-        if (!data || !data.ratingValue) { return; }
+        if (!data || !(data.ratingDisplay || data.ratingValue)) { return; }
         var els = document.querySelectorAll('[data-play-rating]');
         for (var i = 0; i < els.length; i++) {
-          els[i].textContent = String(data.ratingValue);
+          els[i].textContent = String(data.ratingDisplay || data.ratingValue);
         }
       })
       .catch(function () {});

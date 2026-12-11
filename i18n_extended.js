@@ -12,6 +12,7 @@
   var PRERENDER_URLS = ["./","code-editor.html","large-file-editor.html","python-ide.html","c-compiler.html","cpp-ide.html","java-ide.html","javascript-ide.html","lua-ide.html","shell-ide.html","web-ide.html","sql-ide.html","git-client.html","sftp-client.html"];
   var ENABLE_DEVICE_LANG_AUTO_DETECT = true;
   var STORAGE_KEY = 'supercode_user_lang_v4';
+  var STORAGE_OS_KEY = 'supercode_os_lang_v5';
   var BASE_DOMAIN = 'https://supercodeide.app';
   var pendingLoads = {};
 
@@ -66,19 +67,30 @@
     return normalizeLangCode(window.__SUPERCODE_STATIC_LANG__) || 'en';
   }
 
-  function detectBrowserPreferredLang() {
-    try {
-      var saved = normalizeLangCode(window.localStorage.getItem(STORAGE_KEY));
-      if (saved) { return saved; }
-    } catch (e) {}
-    if (ENABLE_DEVICE_LANG_AUTO_DETECT && window.navigator) {
-      var navLangs = window.navigator.languages || [window.navigator.language || window.navigator.userLanguage];
-      for (var i = 0; i < navLangs.length; i++) {
-        var matched = normalizeLangCode(navLangs[i]);
-        if (matched) { return matched; }
-      }
+  function detectDeviceSystemLang() {
+    if (!ENABLE_DEVICE_LANG_AUTO_DETECT || !window.navigator) { return 'en'; }
+    var navLangs = window.navigator.languages || [window.navigator.language || window.navigator.userLanguage];
+    for (var i = 0; i < navLangs.length; i++) {
+      var matched = normalizeLangCode(navLangs[i]);
+      if (matched) { return matched; }
     }
-    return '';
+    return 'en';
+  }
+
+  function detectBrowserPreferredLang() {
+    var sysLang = detectDeviceSystemLang();
+    try {
+      var savedOs = normalizeLangCode(window.localStorage.getItem(STORAGE_OS_KEY));
+      var savedManual = normalizeLangCode(window.localStorage.getItem(STORAGE_KEY));
+      if (savedManual && savedOs && savedOs === sysLang) {
+        return savedManual;
+      }
+      if (savedOs && savedOs !== sysLang) {
+        window.localStorage.removeItem(STORAGE_KEY);
+      }
+      window.localStorage.setItem(STORAGE_OS_KEY, sysLang);
+    } catch (e) {}
+    return sysLang;
   }
 
   function buildCanonicalUrl(filename, lang) {
@@ -141,7 +153,7 @@
     pendingDictLoads = [cb];
     var s = document.createElement('script');
     var pfx = window.__SUPERCODE_STATIC_LANG__ ? '../assets/' : 'assets/';
-    s.src = pfx + 'i18n-dict.js?v=15527';
+    s.src = pfx + 'i18n-dict.js?v=15528';
     s.async = true;
     s.onload = s.onerror = function () {
       if (window.__SUPERCODE_I18N_DICT__) {
@@ -236,7 +248,6 @@
       var sp = toggleAll.querySelector('span');
       if (sp) { sp.textContent = toggleAll.getAttribute('data-expanded') === 'true' ? commonDict.sitemap_collapse_all : commonDict.sitemap_expand_all; }
     }
-    }
 
     if (window.history && window.history.replaceState && !window.__SUPERCODE_STATIC_LANG__) {
       var newUrl = window.location.pathname + (validLang === 'en' ? '' : '?lang=' + validLang) + window.location.hash;
@@ -268,84 +279,54 @@
     return true;
   }
 
-  // Zero-cloaking smart root language entry (identical code for all clients & crawlers — ZERO UA sniffing!):
-  // - Only activates on bare English root '/' when user has NOT explicitly pinned 'en' in localStorage.
-  // - Googlebot US (navigator.language='en-US') & English browsers stay on '/' with 0 redirect.
-  // - Non-English browsers (e.g. zh-CN, ja, ko, es, ru) opening bare '/' seamlessly enter '/zh/', '/ja/', etc.
-  // - Never redirects away from any localized '/<lang>/' subdirectory (100% safe for cross-locale crawling).
-  function trySmartRootLocaleEntry() {
+  // Real-time device system language auto-sync (ZERO UA sniffing, English fallback):
+  // - Reads navigator.languages in real time; falls back to 'en' if unsupported.
+  // - If user manually picks a language in the modal, remembers it alongside current OS language.
+  // - If user later switches their device OS language (or on 'languagechange'), automatically re-syncs!
+  // - On English root pages (no __SUPERCODE_STATIC_LANG__), redirects seamlessly to /<sysLang>/... when sysLang !== 'en'.
+  // - On localized /<lang>/ pages, respects explicit direct URLs UNLESS user switched OS language after prior visit.
+  function syncWithDeviceSystemLanguage(fromEvent) {
     if (window.location.protocol.indexOf('http') !== 0) { return false; }
-    if (window.__SUPERCODE_STATIC_LANG__) { return false; }
-    var path = window.location.pathname || '/';
-    if (path !== '/' && path !== '/index.html') { return false; }
     var params = new URLSearchParams(window.location.search);
     if (params.has('lang')) { return false; }
-    var saved = '';
-    try { saved = normalizeLangCode(window.localStorage.getItem(STORAGE_KEY)); } catch (e) {}
-    if (saved === 'en') { return false; }
-    var targetLang = saved || detectBrowserPreferredLang();
-    if (targetLang && targetLang !== 'en') {
-      return navigateToStaticLang({ filename: 'index.html', pageKey: 'index' }, targetLang, true);
+    var info = getCurrentPageInfo();
+    if (!PAGE_KEY_MAP[info.filename]) { return false; }
+    var currentStatic = normalizeLangCode(window.__SUPERCODE_STATIC_LANG__) || 'en';
+    var sysLang = detectDeviceSystemLang();
+    var savedManual = '';
+    var savedOs = '';
+    try {
+      savedManual = normalizeLangCode(window.localStorage.getItem(STORAGE_KEY));
+      savedOs = normalizeLangCode(window.localStorage.getItem(STORAGE_OS_KEY));
+    } catch (e) {}
+
+    var osChanged = Boolean(fromEvent || (savedOs && savedOs !== sysLang));
+    if (osChanged) {
+      try {
+        window.localStorage.removeItem(STORAGE_KEY);
+        window.localStorage.setItem(STORAGE_OS_KEY, sysLang);
+      } catch (e) {}
+      savedManual = '';
+    } else if (!savedOs) {
+      try { window.localStorage.setItem(STORAGE_OS_KEY, sysLang); } catch (e) {}
+    }
+
+    // If user manually locked a language for this OS language, never override it on page load
+    if (savedManual && !osChanged) {
+      if (!window.__SUPERCODE_STATIC_LANG__ && savedManual !== currentStatic) {
+        return navigateToStaticLang(info, savedManual, true);
+      }
+      return false;
+    }
+
+    // Auto-sync when entering bare English URLs (or whenever OS language just changed!)
+    if (osChanged && sysLang !== currentStatic) {
+      return navigateToStaticLang(info, sysLang, true);
+    }
+    if (!window.__SUPERCODE_STATIC_LANG__ && sysLang !== 'en') {
+      return navigateToStaticLang(info, sysLang, true);
     }
     return false;
-  }
-
-  // Google Search Central compliant non-intrusive language suggestion pill for cross-locale visits
-  // Waits until user scrolls past initial first-fold hero so it never obscures the video card at y=0
-  function maybeShowLanguageSuggestion() {
-    if (window.location.protocol.indexOf('http') !== 0) { return; }
-    try {
-      if (window.sessionStorage && window.sessionStorage.getItem('sc_lang_suggest_dismissed') === '1') { return; }
-    } catch (e) {}
-    var currentStatic = normalizeLangCode(window.__SUPERCODE_STATIC_LANG__) || 'en';
-    var pref = detectBrowserPreferredLang();
-    if (!pref || pref === currentStatic) { return; }
-    var targetName = NATIVE_LANG_NAMES[pref];
-    if (!targetName) { return; }
-    var shown = false;
-    function showPill() {
-      if (shown) { return; }
-      shown = true;
-      window.removeEventListener('scroll', onScroll);
-      var info = getCurrentPageInfo();
-      var targetHref = buildStaticTargetPath(info, pref);
-      var pill = document.createElement('aside');
-      pill.className = 'sc-lang-suggest';
-      pill.setAttribute('aria-label', 'Language suggestion');
-      var label = document.createElement('span');
-      label.textContent = targetName;
-      var go = document.createElement('a');
-      go.className = 'sc-lang-suggest__go';
-      go.href = targetHref;
-      go.textContent = (pref === 'zh') ? '切换中文 →' : ((pref === 'zh-tw') ? '切換繁中 →' : ('Switch →'));
-      go.addEventListener('click', function () {
-        try { window.localStorage.setItem(STORAGE_KEY, pref); } catch (e) {}
-      });
-      var closeBtn = document.createElement('button');
-      closeBtn.type = 'button';
-      closeBtn.className = 'sc-lang-suggest__close';
-      closeBtn.setAttribute('aria-label', 'Dismiss');
-      closeBtn.textContent = '×';
-      closeBtn.addEventListener('click', function () {
-        pill.remove();
-        try {
-          if (window.sessionStorage) { window.sessionStorage.setItem('sc_lang_suggest_dismissed', '1'); }
-          window.localStorage.setItem(STORAGE_KEY, currentStatic);
-        } catch (e) {}
-      });
-      pill.appendChild(label);
-      pill.appendChild(go);
-      pill.appendChild(closeBtn);
-      document.body.appendChild(pill);
-    }
-    function onScroll() {
-      if ((window.scrollY || window.pageYOffset || 0) > 140) { showPill(); }
-    }
-    if ((window.scrollY || window.pageYOffset || 0) > 140) {
-      showPill();
-    } else {
-      window.addEventListener('scroll', onScroll, { passive: true });
-    }
   }
 
   function applyUniversalLanguage(lang, isManual) {
@@ -355,7 +336,10 @@
 
     var hasLangQuery = (new URLSearchParams(window.location.search)).has('lang');
     if (isManual || hasLangQuery) {
-      try { window.localStorage.setItem(STORAGE_KEY, validLang); } catch (e) {}
+      try {
+        window.localStorage.setItem(STORAGE_KEY, validLang);
+        window.localStorage.setItem(STORAGE_OS_KEY, detectDeviceSystemLang());
+      } catch (e) {}
     }
 
     // Only navigate when explicitly requested (manual click or explicit legacy ?lang=xx query param)
@@ -499,8 +483,11 @@
   function bootRouter() {
     syncDaylightTheme();
     window.setInterval(syncDaylightTheme, 60000);
-    // Wave-15 Google Search Essentials compliance: NEVER auto-redirect root '/' by browser language;
-    // keep root '/' 100% stable for all users & crawlers and rely on non-intrusive maybeShowLanguageSuggestion().
+    // Real-time system language auto-sync (English fallback, zero floating popup, zero UA sniffing)
+    if (syncWithDeviceSystemLanguage(false)) { return; }
+    window.addEventListener('languagechange', function () {
+      syncWithDeviceSystemLanguage(true);
+    });
     var initialLang = detectInitialLanguage();
     injectSeo20Booster();
     bindAndroidTutorialDeepLinks(initialLang);
@@ -526,7 +513,6 @@
       applyUniversalLanguage(lang, true);
     };
     applyUniversalLanguage(initialLang, false);
-    maybeShowLanguageSuggestion();
   }
 
   window.SuperCodeI18nRouter = {

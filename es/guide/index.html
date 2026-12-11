@@ -53,9 +53,9 @@
   <meta name="twitter:title" content="Guía Completa de SuperCode IDE — Copiloto IA, Escenario 3D, Exportar APK, Git y SFTP">
   <meta name="twitter:description" content="Manual paso a paso para principiantes de SuperCode IDE en Android: configura claves IA gratis en 60s, Escenario 3D en 5 lenguajes, exporta APK sin PC, Git visual y FTP/SFTP/FTPS.">
   <meta name="twitter:image" content="https://supercodeide.app/assets/media/og-hero-en.png">
-  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-  <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48x48.png">
-  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+  <link rel="icon" type="image/png" sizes="48x48" href="../../favicon-48x48.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="../../apple-touch-icon.png">
   <script>if(/SamsungBrowser/i.test(navigator.userAgent)){document.documentElement.classList.add('is-samsung');}</script>
   <script type="application/ld+json">
 {
@@ -132,9 +132,13 @@ html {
   font-size: 16px;
   line-height: 1.68;
   -webkit-font-smoothing: antialiased;
+  overflow-x: clip;
+  max-width: 100%;
 }
 body {
   min-height: 100vh;
+  max-width: 100%;
+  overflow-x: clip;
   background:
     radial-gradient(65% 36% at 50% 0%, rgba(245, 196, 81, 0.08), transparent 72%),
     radial-gradient(45% 28% at 92% 18%, rgba(56, 189, 248, 0.06), transparent 70%),
@@ -177,13 +181,22 @@ code {
   display: grid; place-items: center; flex: none;
 }
 .brand__icon svg { width: 21px; height: 21px; }
-.topbar__right { display: flex; align-items: center; gap: 8px; }
+.topbar__right { display: flex; align-items: center; gap: 6px; min-width: 0; flex-shrink: 1; }
+.brand { min-width: 0; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
 .lang-select {
   appearance: none; -webkit-appearance: none;
   background: var(--elev); color: var(--fg);
   border: 1px solid var(--line-strong); border-radius: 9px;
   padding: 6px 10px; font-size: 0.82rem; font-weight: 500;
-  font-family: var(--font-sans); cursor: pointer; max-width: 140px;
+  font-family: var(--font-sans); cursor: pointer; max-width: 132px; min-width: 0;
+}
+@media (max-width: 440px) {
+  .topbar__inner { padding: 0 10px; gap: 6px; }
+  .brand { font-size: 0.86rem; gap: 7px; }
+  .brand__icon { width: 28px; height: 28px; border-radius: 8px; }
+  .brand__icon svg { width: 17px; height: 17px; }
+  .lang-select { max-width: 96px; padding: 5px 7px; font-size: 0.76rem; }
+  .btn-play-top { height: 30px; padding: 0 9px; font-size: 0.75rem; }
 }
 .lang-select:focus { outline: none; border-color: var(--gold); }
 .btn-play-top {
@@ -838,10 +851,53 @@ details.faq p { margin-top: 10px; font-size: 0.90rem; color: var(--fg-2); line-h
 
   <script>
     (function () {
+      var SUP = ["en","zh","zh-tw","es","pt","ja","ko","de","fr","ru","hi","id","it","vi","th","tr","ar","pl","nl","sv","nb","da","fi","cs","uk","ro","hu","el","he","ms","tl","bn"];
+      function norm(raw) {
+        if (!raw) return '';
+        var l = String(raw).toLowerCase().trim().replace(/_/g, '-');
+        if (SUP.indexOf(l) !== -1) return l;
+        if (l.indexOf('zh-tw') === 0 || l.indexOf('zh-hk') === 0 || l.indexOf('zh-mo') === 0 || l.indexOf('zh-hant') === 0) return 'zh-tw';
+        if (l.indexOf('zh') === 0) return 'zh';
+        if (l.indexOf('iw') === 0 || l.indexOf('he') === 0) return 'he';
+        if (l.indexOf('no') === 0 || l.indexOf('nb') === 0 || l.indexOf('nn') === 0) return 'nb';
+        if (l.indexOf('fil') === 0 || l.indexOf('tl') === 0) return 'tl';
+        if (l.indexOf('in') === 0 || l.indexOf('id') === 0) return 'id';
+        var p = l.split('-')[0];
+        return SUP.indexOf(p) !== -1 ? p : '';
+      }
+      function sysLang() {
+        var ls = (navigator && (navigator.languages || [navigator.language])) || ['en'];
+        for (var i = 0; i < ls.length; i++) { var m = norm(ls[i]); if (m) return m; }
+        return 'en';
+      }
+      function syncGuideLang(fromEvt) {
+        if (window.location.protocol.indexOf('http') !== 0) return;
+        var sw = document.getElementById('langSwitcher');
+        var curPath = window.location.pathname || '/guide/';
+        var isRootGuide = (curPath === '/guide/' || curPath === '/guide' || curPath === '/guide/index.html');
+        var sl = sysLang();
+        var savedMan = '', savedOs = '';
+        try { savedMan = norm(localStorage.getItem('supercode_user_lang_v4')); savedOs = norm(localStorage.getItem('supercode_os_lang_v5')); } catch (e) {}
+        var changed = Boolean(fromEvt || (savedOs && savedOs !== sl));
+        if (changed) { try { localStorage.removeItem('supercode_user_lang_v4'); localStorage.setItem('supercode_os_lang_v5', sl); } catch (e) {} savedMan = ''; }
+        else if (!savedOs) { try { localStorage.setItem('supercode_os_lang_v5', sl); } catch (e) {} }
+        var target = (savedMan && !changed) ? savedMan : sl;
+        var targetUrl = (target === 'en' ? '/guide/' : '/' + target + '/guide/') + (window.location.hash || '');
+        if ((changed || isRootGuide) && curPath !== (target === 'en' ? '/guide/' : '/' + target + '/guide/')) {
+          if (target !== 'en' || changed) window.location.replace(targetUrl);
+        }
+      }
+      syncGuideLang(false);
+      window.addEventListener('languagechange', function () { syncGuideLang(true); });
       var sw = document.getElementById('langSwitcher');
       if (sw) {
         sw.addEventListener('change', function () {
-          if (sw.value) window.location.href = sw.value;
+          if (sw.value) {
+            var seg = sw.value.replace(/^\//, '').split('/')[0];
+            var chosen = (seg === 'guide') ? 'en' : (norm(seg) || 'en');
+            try { localStorage.setItem('supercode_user_lang_v4', chosen); localStorage.setItem('supercode_os_lang_v5', sysLang()); } catch (e) {}
+            window.location.href = sw.value;
+          }
         });
       }
       var fill = document.getElementById('readFill');

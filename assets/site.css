@@ -86,16 +86,25 @@
       -webkit-font-smoothing: antialiased;
       -moz-osx-font-smoothing: grayscale;
       text-rendering: optimizeLegibility;
+      overflow-x: clip;
+      max-width: 100%;
     }
 
     html[lang^="zh"] body, html[lang="ja"] body, html[lang="ko"] body { line-height: 1.72; }
     html[lang="ar"] body, html[lang="he"] body, html[lang="th"] body, html[lang="bn"] body, html[lang="hi"] body { line-height: 1.76; }
 
     body {
-      min-width: 320px;
+      min-width: 0;
+      max-width: 100%;
       background: var(--bg);
       color: var(--fg-3);
-      overflow-x: hidden;
+      overflow-x: clip;
+    }
+
+    .hero__grid > *, .sec-grid > *, .bento > *, .faq-grid > *, .footer-cols > *,
+    .sc-apk-spotlight, .sc-apk-spotlight__copy, .sc-stage3d-bar__copy, .sc-ai-bar__copy {
+      min-width: 0;
+      max-width: 100%;
     }
 
     img, svg { display: block; }
@@ -1394,12 +1403,12 @@
       .py-cluster-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
     }
 
-    /* ==================== SMART AUTO-HIDING MOBILE APP BAR ==================== */
+    /* ==================== PERMANENTLY FIXED MOBILE APP BAR ==================== */
     .mobile-bottom-bar {
       position: fixed;
       left: 12px;
       right: 12px;
-      bottom: calc(12px + env(safe-area-inset-bottom, 0px));
+      bottom: calc(10px + env(safe-area-inset-bottom, 0px));
       z-index: 55;
       display: flex;
       align-items: center;
@@ -1409,14 +1418,22 @@
       padding: 8px 9px 8px 10px;
       border: 1px solid var(--line-strong);
       border-radius: 14px;
-      background: #121622;
-      box-shadow: 0 18px 42px -10px rgba(0, 0, 0, 0.92);
-      transform: translateY(calc(100% + 28px));
-      opacity: 0;
-      pointer-events: none;
-      transition: transform 0.32s var(--ease), opacity 0.24s var(--ease);
+      background: rgba(18, 22, 34, 0.96);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      box-shadow: 0 14px 36px -8px rgba(0, 0, 0, 0.92);
+      transform: translateY(0);
+      opacity: 1;
+      pointer-events: auto;
+      transition: transform 0.22s var(--ease), opacity 0.18s var(--ease);
     }
     .mobile-bottom-bar.is-visible { transform: translateY(0); opacity: 1; pointer-events: auto; }
+    .mobile-bottom-bar.is-obscured { transform: translateY(calc(100% + 28px)); opacity: 0; pointer-events: none; }
+    @media (max-width: 919px) {
+      .site-footer {
+        padding-bottom: calc(92px + env(safe-area-inset-bottom, 0px)) !important;
+      }
+    }
     .dock-app-icon {
       display: grid; place-items: center; flex: none;
       width: 34px; height: 34px; border-radius: 8px;
@@ -2559,66 +2576,6 @@
     background: rgba(245, 196, 81, 0.18);
     border-color: rgba(245, 196, 81, 0.65);
   }
-  /* Google-Compliant Non-Intrusive Language Suggestion Pill (Zero Auto-Redirect, Zero CLS) */
-  .sc-lang-suggest {
-    position: fixed;
-    right: 16px;
-    bottom: 20px;
-    z-index: 88;
-    display: inline-flex;
-    align-items: center;
-    gap: 10px;
-    padding: 9px 12px 9px 14px;
-    border-radius: 999px;
-    background: rgba(13, 17, 28, 0.94);
-    backdrop-filter: blur(14px);
-    -webkit-backdrop-filter: blur(14px);
-    border: 1px solid rgba(245, 196, 81, 0.36);
-    box-shadow: 0 14px 36px rgba(0, 0, 0, 0.62);
-    color: #F1F5F9;
-    font-size: 0.80rem;
-    line-height: 1.25;
-    max-width: calc(100vw - 32px);
-    animation: scLangSlide 0.28s cubic-bezier(.22, 1, .36, 1);
-  }
-  html[dir="rtl"] .sc-lang-suggest { right: auto; left: 16px; }
-  @keyframes scLangSlide {
-    from { opacity: 0; transform: translateY(12px); }
-    to { opacity: 1; transform: translateY(0); }
-  }
-  .sc-lang-suggest__go {
-    display: inline-flex;
-    align-items: center;
-    padding: 4px 11px;
-    border-radius: 999px;
-    background: var(--gold);
-    color: #0B0F19;
-    font-weight: 700;
-    font-size: 0.76rem;
-    text-decoration: none;
-    white-space: nowrap;
-  }
-  .sc-lang-suggest__go:hover { filter: brightness(1.08); }
-  .sc-lang-suggest__close {
-    width: 24px;
-    height: 24px;
-    border-radius: 50%;
-    border: none;
-    background: rgba(148, 163, 184, 0.14);
-    color: #CBD5E1;
-    font-size: 15px;
-    line-height: 1;
-    cursor: pointer;
-    display: grid;
-    place-items: center;
-    padding: 0;
-  }
-  .sc-lang-suggest__close:hover { background: rgba(148, 163, 184, 0.28); color: #FFF; }
-  @media (max-width: 760px) {
-    .sc-lang-suggest { bottom: 14px; right: 12px; font-size: 0.75rem; padding: 7px 10px 7px 12px; }
-    html[dir="rtl"] .sc-lang-suggest { left: 12px; }
-  }
-
   /* ==================== WAVE-2 LUXURY VISUAL CRAFT & RESPONSIVE PERFECTION ==================== */
   /* 1. Ambient architectural mesh lighting + subtle studio grid fade in Hero */
   .hero::before {
@@ -2941,6 +2898,7 @@
     margin-top: 22px;
     width: 100%;
     max-width: 100%;
+    contain: inline-size;
     overflow: hidden;
     padding: 8px 0;
     border-top: 1px solid rgba(148, 163, 184, 0.14);
@@ -3478,6 +3436,17 @@
     display: flex;
     flex-wrap: wrap;
     gap: 10px;
+    flex: 0 1 auto;
+    max-width: 100%;
+  }
+  .sc-ai-bar .btn,
+  .sc-stage3d-bar .btn {
+    max-width: 100%;
+    flex: 0 1 auto;
+  }
+  .sc-ai-bar .btn svg {
+    width: 15px;
+    height: 15px;
     flex: none;
   }
   html.sc-daylight .sc-ai-bar {

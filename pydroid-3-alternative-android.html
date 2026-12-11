@@ -32,14 +32,14 @@
   <meta name="twitter:title" content="Pydroid 3 Alternative: Offline Python 3.12, Git &amp; APK Export | SuperCode IDE">
   <meta name="twitter:description" content="Looking for a modern Pydroid 3 alternative on Android? Run offline Python 3.11/3.12 + PIP + NumPy/Pandas/Matplotlib plus Visual Git, C++, Java, SQL &amp; 1-tap Python APK export.">
 
-  <link rel="icon" href="/favicon.ico" sizes="any">
-  <link rel="shortcut icon" href="/favicon.ico" type="image/x-icon">
-  <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48x48.png">
-  <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
-  <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192x192.png">
-  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-  <link rel="manifest" href="/site.webmanifest">
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+  <link rel="icon" type="image/png" sizes="48x48" href="favicon-48x48.png">
+  <link rel="icon" type="image/png" sizes="96x96" href="favicon-96x96.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="favicon-192x192.png">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
 
   <script>if(/SamsungBrowser/i.test(navigator.userAgent)){document.documentElement.classList.add('is-samsung');}(function(){var h=new Date().getHours();if(h>=9&&h<18){document.documentElement.classList.add('sc-daylight');}})();</script>
   <script type="application/ld+json">
@@ -138,8 +138,8 @@
 }
   </script>
 
-  <link rel="preload" as="style" href="assets/site.css?v=15527">
-  <link rel="stylesheet" href="assets/site.css?v=15527">
+  <link rel="preload" as="style" href="assets/site.css?v=15528">
+  <link rel="stylesheet" href="assets/site.css?v=15528">
 </head>
 <body data-page="flagship">
 
@@ -677,10 +677,7 @@
     if (!bar) return;
     var dOpen = Boolean(drawer && !drawer.hasAttribute('hidden'));
     var mOpen = Boolean(modal && modal.classList.contains('show'));
-    var vh = window.innerHeight || 800;
-    var hIn = heroCta ? (heroCta.getBoundingClientRect().bottom > 0 && heroCta.getBoundingClientRect().top < vh) : false;
-    var fIn = footer ? (footer.getBoundingClientRect().top < vh + 24) : false;
-    bar.classList.toggle('is-visible', !dOpen && !mOpen && !hIn && !fIn);
+    bar.classList.toggle('is-obscured', dOpen || mOpen);
   }
   function setDrawer(open) {
     if (!menuBtn || !drawer) return;
@@ -734,8 +731,6 @@
     });
   }
   if (bar) {
-    window.addEventListener('scroll', syncBar, { passive: true });
-    window.addEventListener('resize', syncBar);
     syncBar();
   }
   if (window.fetch) {

@@ -67,14 +67,14 @@
   <meta name="twitter:title" content="Linux awk, sed, grep &amp; curl op Android | SuperCode">
   <meta name="twitter:description" content="Draai offline awk-, sed-, grep-, sort-, uniq-, bc -l-, curl-, tar/gzip- en sha256sum-tekstpipelines op echte bestanden op Android.">
 
-  <link rel="icon" href="/favicon.ico" sizes="any">
-  <link rel="shortcut icon" href="/favicon.ico" type="image/x-icon">
-  <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48x48.png">
-  <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
-  <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192x192.png">
-  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-  <link rel="manifest" href="/site.webmanifest">
+  <link rel="icon" href="../favicon.ico" sizes="any">
+  <link rel="shortcut icon" href="../favicon.ico" type="image/x-icon">
+  <link rel="icon" type="image/png" sizes="48x48" href="../favicon-48x48.png">
+  <link rel="icon" type="image/png" sizes="96x96" href="../favicon-96x96.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="../favicon-192x192.png">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png">
+  <link rel="manifest" href="../site.webmanifest">
 
   <script>if(/SamsungBrowser/i.test(navigator.userAgent)){document.documentElement.classList.add('is-samsung');}(function(){var h=new Date().getHours();if(h>=9&&h<18){document.documentElement.classList.add('sc-daylight');}})();</script>
   <script type="application/ld+json">
@@ -288,8 +288,8 @@
 }
   </script>
 
-  <link rel="preload" as="style" href="../assets/site.css?v=15527">
-  <link rel="stylesheet" href="../assets/site.css?v=15527">
+  <link rel="preload" as="style" href="../assets/site.css?v=15528">
+  <link rel="stylesheet" href="../assets/site.css?v=15528">
 </head>
 <body data-page="sh_awk_sed_grep">
 
@@ -616,7 +616,7 @@
     </div>
     <div class="sc-lb-dots" id="scLbDots"></div>
   </div>
-  <script defer src="../assets/gallery.js?v=15527"></script>
+  <script defer src="../assets/gallery.js?v=15528"></script>
 <!-- SC_REAL_GALLERY_END -->
 
 
@@ -1441,22 +1441,7 @@
         var drawerOpen = Boolean(drawer && !drawer.hasAttribute('hidden'));
         var modalEl = document.getElementById('langModal');
         var modalOpen = Boolean(modalEl && modalEl.classList.contains('show'));
-        var vh = window.innerHeight || document.documentElement.clientHeight || 800;
-        var heroInView = false;
-        if (heroCta) {
-          var hr = heroCta.getBoundingClientRect();
-          heroInView = (hr.bottom > 0 && hr.top < vh);
-        }
-        var footerInView = false;
-        if (siteFooter) {
-          var fr = siteFooter.getBoundingClientRect();
-          footerInView = (fr.top < vh + 24);
-        }
-        var scrollYVal = window.pageYOffset || window.scrollY || 0;
-        var docH = Math.max(document.body ? document.body.scrollHeight : 0, document.documentElement ? document.documentElement.scrollHeight : 0);
-        var nearBottom = (vh + scrollYVal) >= (docH - 120);
-        var shouldShow = !drawerOpen && !modalOpen && !heroInView && !footerInView && !nearBottom;
-        bar.classList.toggle('is-visible', shouldShow);
+        bar.classList.toggle('is-obscured', drawerOpen || modalOpen);
       }
 
       window.__supercodeSyncMobileBar = syncBar;
@@ -1487,8 +1472,6 @@
       }
 
       if (bar) {
-        window.addEventListener('scroll', syncBar, { passive: true });
-        window.addEventListener('resize', syncBar);
         syncBar();
       }
     }
@@ -1515,6 +1498,6 @@
   })();
 </script>
 <script>window.__SUPERCODE_STATIC_LANG__="nl";window.__SUPERCODE_STATIC_CANONICAL__="https://supercodeide.app/nl/shell-awk-sed-grep-log-pipelines.html";</script>
-<script defer src="../i18n_extended.js?v=15527"></script>
+<script defer src="../i18n_extended.js?v=15528"></script>
 </body>
 </html>
