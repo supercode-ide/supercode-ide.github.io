@@ -6,7 +6,7 @@
   <meta name="theme-color" content="#090A0F">
   <meta name="color-scheme" content="only dark">
   <meta name="supported-color-schemes" content="dark">
-  <meta name="robots" content="noindex, follow">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 
   <title>Lua cjson, lsqlite3 &amp; socket.http för Android | SuperCode</title>
   <meta name="description" content="Kör require på cjson, lsqlite3, lfs (LuaFileSystem), crypto/sha2, regex, base64, socket.http och inspect offline på Android helt utan luarocks i.">
@@ -16,6 +16,38 @@
   <link id="canonical-link" rel="canonical" href="https://supercodeide.app/sv/lua-builtin-modules-cjson-sqlite.html">
   <link rel="alternate" hreflang="x-default" href="https://supercodeide.app/lua-builtin-modules-cjson-sqlite.html">
   <link rel="alternate" hreflang="en" href="https://supercodeide.app/lua-builtin-modules-cjson-sqlite.html">
+  <link rel="alternate" hreflang="zh-Hans" href="https://supercodeide.app/zh/lua-builtin-modules-cjson-sqlite.html">
+  <link rel="alternate" hreflang="zh-Hant" href="https://supercodeide.app/zh-tw/lua-builtin-modules-cjson-sqlite.html">
+  <link rel="alternate" hreflang="es" href="https://supercodeide.app/es/lua-builtin-modules-cjson-sqlite.html">
+  <link rel="alternate" hreflang="pt" href="https://supercodeide.app/pt/lua-builtin-modules-cjson-sqlite.html">
+  <link rel="alternate" hreflang="pt-BR" href="https://supercodeide.app/pt/lua-builtin-modules-cjson-sqlite.html">
+  <link rel="alternate" hreflang="ja" href="https://supercodeide.app/ja/lua-builtin-modules-cjson-sqlite.html">
+  <link rel="alternate" hreflang="ko" href="https://supercodeide.app/ko/lua-builtin-modules-cjson-sqlite.html">
+  <link rel="alternate" hreflang="de" href="https://supercodeide.app/de/lua-builtin-modules-cjson-sqlite.html">
+  <link rel="alternate" hreflang="fr" href="https://supercodeide.app/fr/lua-builtin-modules-cjson-sqlite.html">
+  <link rel="alternate" hreflang="ru" href="https://supercodeide.app/ru/lua-builtin-modules-cjson-sqlite.html">
+  <link rel="alternate" hreflang="hi" href="https://supercodeide.app/hi/lua-builtin-modules-cjson-sqlite.html">
+  <link rel="alternate" hreflang="id" href="https://supercodeide.app/id/lua-builtin-modules-cjson-sqlite.html">
+  <link rel="alternate" hreflang="it" href="https://supercodeide.app/it/lua-builtin-modules-cjson-sqlite.html">
+  <link rel="alternate" hreflang="vi" href="https://supercodeide.app/vi/lua-builtin-modules-cjson-sqlite.html">
+  <link rel="alternate" hreflang="th" href="https://supercodeide.app/th/lua-builtin-modules-cjson-sqlite.html">
+  <link rel="alternate" hreflang="tr" href="https://supercodeide.app/tr/lua-builtin-modules-cjson-sqlite.html">
+  <link rel="alternate" hreflang="ar" href="https://supercodeide.app/ar/lua-builtin-modules-cjson-sqlite.html">
+  <link rel="alternate" hreflang="pl" href="https://supercodeide.app/pl/lua-builtin-modules-cjson-sqlite.html">
+  <link rel="alternate" hreflang="nl" href="https://supercodeide.app/nl/lua-builtin-modules-cjson-sqlite.html">
+  <link rel="alternate" hreflang="sv" href="https://supercodeide.app/sv/lua-builtin-modules-cjson-sqlite.html">
+  <link rel="alternate" hreflang="nb" href="https://supercodeide.app/nb/lua-builtin-modules-cjson-sqlite.html">
+  <link rel="alternate" hreflang="da" href="https://supercodeide.app/da/lua-builtin-modules-cjson-sqlite.html">
+  <link rel="alternate" hreflang="fi" href="https://supercodeide.app/fi/lua-builtin-modules-cjson-sqlite.html">
+  <link rel="alternate" hreflang="cs" href="https://supercodeide.app/cs/lua-builtin-modules-cjson-sqlite.html">
+  <link rel="alternate" hreflang="uk" href="https://supercodeide.app/uk/lua-builtin-modules-cjson-sqlite.html">
+  <link rel="alternate" hreflang="ro" href="https://supercodeide.app/ro/lua-builtin-modules-cjson-sqlite.html">
+  <link rel="alternate" hreflang="hu" href="https://supercodeide.app/hu/lua-builtin-modules-cjson-sqlite.html">
+  <link rel="alternate" hreflang="el" href="https://supercodeide.app/el/lua-builtin-modules-cjson-sqlite.html">
+  <link rel="alternate" hreflang="he" href="https://supercodeide.app/he/lua-builtin-modules-cjson-sqlite.html">
+  <link rel="alternate" hreflang="ms" href="https://supercodeide.app/ms/lua-builtin-modules-cjson-sqlite.html">
+  <link rel="alternate" hreflang="fil" href="https://supercodeide.app/tl/lua-builtin-modules-cjson-sqlite.html">
+  <link rel="alternate" hreflang="bn" href="https://supercodeide.app/bn/lua-builtin-modules-cjson-sqlite.html">
   <link rel="alternate" type="application/rss+xml" title="SuperCode IDE Guides &amp; Releases" href="https://supercodeide.app/feed.xml">
 
   <meta property="og:type" content="article">
@@ -203,8 +235,8 @@
 }
   </script>
 
-  <link rel="preload" as="style" href="../assets/site.css?v=15533">
-  <link rel="stylesheet" href="../assets/site.css?v=15533">
+  <link rel="preload" as="style" href="../assets/site.css?v=15534">
+  <link rel="stylesheet" href="../assets/site.css?v=15534">
 </head>
 <body data-page="lua_ext_mods">
 
@@ -1402,6 +1434,6 @@
   })();
 </script>
 <script>window.__SUPERCODE_STATIC_LANG__="sv";window.__SUPERCODE_STATIC_CANONICAL__="https://supercodeide.app/sv/lua-builtin-modules-cjson-sqlite.html";</script>
-<script defer src="../i18n_extended.js?v=15533"></script>
+<script defer src="../i18n_extended.js?v=15534"></script>
 </body>
 </html>

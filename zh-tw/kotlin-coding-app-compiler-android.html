@@ -6,7 +6,7 @@
   <meta name="theme-color" content="#090A0F">
   <meta name="color-scheme" content="only dark">
   <meta name="supported-color-schemes" content="dark">
-  <meta name="robots" content="noindex, follow">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 
   <title>Android 版 Kotlin 寫程式與 .kt / .kts 編譯器 — OOP 與資料結構演算法 | SuperCode</title>
   <meta name="description" content="在 Android 手機或平板編寫、格式化與編譯 Kotlin (.kt 與 .kts)。內建離線 AST 自動補全、21 鍵 -&gt; / ?: / ?. 符號列、一鍵 Kotlin 格式化、多行 stdin 與高速執行。">
@@ -16,6 +16,38 @@
   <link id="canonical-link" rel="canonical" href="https://supercodeide.app/zh-tw/kotlin-coding-app-compiler-android.html">
   <link rel="alternate" hreflang="x-default" href="https://supercodeide.app/kotlin-coding-app-compiler-android.html">
   <link rel="alternate" hreflang="en" href="https://supercodeide.app/kotlin-coding-app-compiler-android.html">
+  <link rel="alternate" hreflang="zh-Hans" href="https://supercodeide.app/zh/kotlin-coding-app-compiler-android.html">
+  <link rel="alternate" hreflang="zh-Hant" href="https://supercodeide.app/zh-tw/kotlin-coding-app-compiler-android.html">
+  <link rel="alternate" hreflang="es" href="https://supercodeide.app/es/kotlin-coding-app-compiler-android.html">
+  <link rel="alternate" hreflang="pt" href="https://supercodeide.app/pt/kotlin-coding-app-compiler-android.html">
+  <link rel="alternate" hreflang="pt-BR" href="https://supercodeide.app/pt/kotlin-coding-app-compiler-android.html">
+  <link rel="alternate" hreflang="ja" href="https://supercodeide.app/ja/kotlin-coding-app-compiler-android.html">
+  <link rel="alternate" hreflang="ko" href="https://supercodeide.app/ko/kotlin-coding-app-compiler-android.html">
+  <link rel="alternate" hreflang="de" href="https://supercodeide.app/de/kotlin-coding-app-compiler-android.html">
+  <link rel="alternate" hreflang="fr" href="https://supercodeide.app/fr/kotlin-coding-app-compiler-android.html">
+  <link rel="alternate" hreflang="ru" href="https://supercodeide.app/ru/kotlin-coding-app-compiler-android.html">
+  <link rel="alternate" hreflang="hi" href="https://supercodeide.app/hi/kotlin-coding-app-compiler-android.html">
+  <link rel="alternate" hreflang="id" href="https://supercodeide.app/id/kotlin-coding-app-compiler-android.html">
+  <link rel="alternate" hreflang="it" href="https://supercodeide.app/it/kotlin-coding-app-compiler-android.html">
+  <link rel="alternate" hreflang="vi" href="https://supercodeide.app/vi/kotlin-coding-app-compiler-android.html">
+  <link rel="alternate" hreflang="th" href="https://supercodeide.app/th/kotlin-coding-app-compiler-android.html">
+  <link rel="alternate" hreflang="tr" href="https://supercodeide.app/tr/kotlin-coding-app-compiler-android.html">
+  <link rel="alternate" hreflang="ar" href="https://supercodeide.app/ar/kotlin-coding-app-compiler-android.html">
+  <link rel="alternate" hreflang="pl" href="https://supercodeide.app/pl/kotlin-coding-app-compiler-android.html">
+  <link rel="alternate" hreflang="nl" href="https://supercodeide.app/nl/kotlin-coding-app-compiler-android.html">
+  <link rel="alternate" hreflang="sv" href="https://supercodeide.app/sv/kotlin-coding-app-compiler-android.html">
+  <link rel="alternate" hreflang="nb" href="https://supercodeide.app/nb/kotlin-coding-app-compiler-android.html">
+  <link rel="alternate" hreflang="da" href="https://supercodeide.app/da/kotlin-coding-app-compiler-android.html">
+  <link rel="alternate" hreflang="fi" href="https://supercodeide.app/fi/kotlin-coding-app-compiler-android.html">
+  <link rel="alternate" hreflang="cs" href="https://supercodeide.app/cs/kotlin-coding-app-compiler-android.html">
+  <link rel="alternate" hreflang="uk" href="https://supercodeide.app/uk/kotlin-coding-app-compiler-android.html">
+  <link rel="alternate" hreflang="ro" href="https://supercodeide.app/ro/kotlin-coding-app-compiler-android.html">
+  <link rel="alternate" hreflang="hu" href="https://supercodeide.app/hu/kotlin-coding-app-compiler-android.html">
+  <link rel="alternate" hreflang="el" href="https://supercodeide.app/el/kotlin-coding-app-compiler-android.html">
+  <link rel="alternate" hreflang="he" href="https://supercodeide.app/he/kotlin-coding-app-compiler-android.html">
+  <link rel="alternate" hreflang="ms" href="https://supercodeide.app/ms/kotlin-coding-app-compiler-android.html">
+  <link rel="alternate" hreflang="fil" href="https://supercodeide.app/tl/kotlin-coding-app-compiler-android.html">
+  <link rel="alternate" hreflang="bn" href="https://supercodeide.app/bn/kotlin-coding-app-compiler-android.html">
   <link rel="alternate" type="application/rss+xml" title="SuperCode IDE Guides &amp; Releases" href="https://supercodeide.app/feed.xml">
 
   <meta property="og:type" content="article">
@@ -203,8 +235,8 @@
 }
   </script>
 
-  <link rel="preload" as="style" href="../assets/site.css?v=15533">
-  <link rel="stylesheet" href="../assets/site.css?v=15533">
+  <link rel="preload" as="style" href="../assets/site.css?v=15534">
+  <link rel="stylesheet" href="../assets/site.css?v=15534">
 </head>
 <body data-page="sh_kotlin_ide">
 
@@ -1402,6 +1434,6 @@
   })();
 </script>
 <script>window.__SUPERCODE_STATIC_LANG__="zh-tw";window.__SUPERCODE_STATIC_CANONICAL__="https://supercodeide.app/zh-tw/kotlin-coding-app-compiler-android.html";</script>
-<script defer src="../i18n_extended.js?v=15533"></script>
+<script defer src="../i18n_extended.js?v=15534"></script>
 </body>
 </html>

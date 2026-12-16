@@ -10,7 +10,7 @@
   var SUPPORTED_LANGS = ["en", "zh", "zh-tw", "es", "pt", "ja", "ko", "de", "fr", "ru", "hi", "id", "it", "vi", "th", "tr", "ar", "pl", "nl", "sv", "nb", "da", "fi", "cs", "uk", "ro", "hu", "el", "he", "ms", "tl", "bn"];
   var PAGE_KEY_MAP = {"index.html":"index","code-editor.html":"code_editor","large-file-editor.html":"large_file","python-ide.html":"python_ide","c-compiler.html":"c_compiler","cpp-ide.html":"cpp_ide","java-ide.html":"java_ide","javascript-ide.html":"js_ide","lua-ide.html":"lua_ide","shell-ide.html":"shell_ide","web-ide.html":"web_ide","sql-ide.html":"sql_ide","git-client.html":"git_client","sftp-client.html":"sftp_client","python-pip-manager.html":"py_pip_manager","python-offline-libraries.html":"py_libraries","python-data-science.html":"py_data_science","python-machine-learning.html":"py_machine_learning","python-web-scraping-automation.html":"py_automation","python-projects-workspace.html":"py_workspace","learn-python-android.html":"py_learn","c-pointers-memory-coursework.html":"c_pointers_lab","c-multifile-header-projects.html":"c_multifile","c-scanf-file-io-console.html":"c_scanf_io","c-posix-systems-programming.html":"c_posix_sys","c-algorithms-data-structures-android.html":"c_dsa_lab","cpp-competitive-programming-stl.html":"cpp_comp_stl","cpp-oop-smart-pointers-modern.html":"cpp_modern_20","cpp-multifile-hpp-builder.html":"cpp_multifile","learn-cpp-offline-android.html":"cpp_learn","cpp-debugging-cmake-git-workflow.html":"cpp_debug_git","java-17-records-oop-android.html":"jv_records_17","java-multiclass-packages-ide.html":"jv_multiclass","java-jdbc-sqlite-file-io.html":"jv_jdbc_sqlite","learn-java-dsa-android.html":"jv_learn_apcs","java-25-project-templates-android.html":"jv_templates_25","javascript-node-core-modules-offline.html":"js_node_core","javascript-es2024-async-console.html":"js_es2024_async","javascript-web-crypto-security.html":"js_crypto_sec","learn-javascript-dsa-android.html":"js_learn_dsa","javascript-json-regex-formatter-android.html":"js_json_regex","php-server-pdo-sqlite-android.html":"web_php_pdo","html-css-js-responsive-preview.html":"web_html_preview","mobile-web-devtools-wasm-studio.html":"web_devtools_wasm","fullstack-web-sftp-deploy-android.html":"web_sftp_deploy","web-canvas-media-export-pwa-android.html":"web_media_pwa","sqlite-db-viewer-editor-android.html":"sql_db_viewer","sql-window-functions-fts5-json.html":"sql_analytics","mysql-postgresql-syntax-android.html":"sql_mysql_compat","sql-python-php-java-lua-integration.html":"sql_polyglot_db","sql-crypto-regex-udf-scripts-android.html":"sql_udf_scripts","lua-game-scripting-metatables-oop.html":"lua_game_oop","lua-builtin-modules-cjson-sqlite.html":"lua_ext_mods","lua-54-bitwise-close-multifile.html":"lua_54_modern","learn-lua-offline-android.html":"lua_learn","lua-android-crypto-regex-http-automation.html":"lua_automation","run-sh-shell-scripts-android-noroot.html":"sh_noroot_runner","shell-awk-sed-grep-log-pipelines.html":"sh_awk_sed_grep","kotlin-coding-app-compiler-android.html":"sh_kotlin_ide","linux-devops-shell-sftp-git-android.html":"sh_devops_sftp","kotlin-coroutines-collections-dsa-android.html":"sh_kotlin_dsa"};
   var PRERENDER_URLS = ["./","code-editor.html","large-file-editor.html","python-ide.html","c-compiler.html","cpp-ide.html","java-ide.html","javascript-ide.html","lua-ide.html","shell-ide.html","web-ide.html","sql-ide.html","git-client.html","sftp-client.html"];
-  var ENABLE_DEVICE_LANG_AUTO_DETECT = true;
+  var ENABLE_DEVICE_LANG_AUTO_DETECT = false;
   var STORAGE_KEY = 'supercode_user_lang_v4';
   var STORAGE_OS_KEY = 'supercode_os_lang_v5';
   var BASE_DOMAIN = 'https://supercodeide.app';
@@ -193,7 +193,7 @@
     pendingDictLoads = [cb];
     var s = document.createElement('script');
     var pfx = getSiteContext().siteRoot + 'assets/';
-    s.src = pfx + 'i18n-dict.js?v=15533';
+    s.src = pfx + 'i18n-dict.js?v=15534';
     s.async = true;
     s.onload = s.onerror = function () {
       if (window.__SUPERCODE_I18N_DICT__) {
@@ -321,54 +321,10 @@
     return true;
   }
 
-  // Real-time device system language auto-sync (ZERO UA sniffing, English fallback):
-  // - Reads navigator.languages in real time; falls back to 'en' if unsupported.
-  // - If user manually picks a language in the modal, remembers it alongside current OS language.
-  // - If user later switches their device OS language (or on 'languagechange'), automatically re-syncs!
-  // - On English root pages (no __SUPERCODE_STATIC_LANG__), redirects seamlessly to <lang>/... when sysLang !== 'en'.
-  // - On localized <lang>/ pages, respects explicit direct URLs UNLESS user switched OS language after prior visit.
-  function syncWithDeviceSystemLanguage(fromEvent) {
-    if (window.location.protocol.indexOf('http') !== 0) { return false; }
-    var params = new URLSearchParams(window.location.search);
-    if (params.has('lang')) { return false; }
-    var info = getCurrentPageInfo();
-    var isMultilingualPage = Boolean(PAGE_KEY_MAP[info.filename] || info.section === 'guide/' || info.section === 'articles/');
-    if (!isMultilingualPage) { return false; }
-    var currentStatic = normalizeLangCode(window.__SUPERCODE_STATIC_LANG__) || 'en';
-    var sysLang = detectDeviceSystemLang();
-    var savedManual = '';
-    var savedOs = '';
-    try {
-      savedManual = normalizeLangCode(window.localStorage.getItem(STORAGE_KEY));
-      savedOs = normalizeLangCode(window.localStorage.getItem(STORAGE_OS_KEY));
-    } catch (e) {}
-
-    var osChanged = Boolean(fromEvent || (savedOs && savedOs !== sysLang));
-    if (osChanged) {
-      try {
-        window.localStorage.removeItem(STORAGE_KEY);
-        window.localStorage.setItem(STORAGE_OS_KEY, sysLang);
-      } catch (e) {}
-      savedManual = '';
-    } else if (!savedOs) {
-      try { window.localStorage.setItem(STORAGE_OS_KEY, sysLang); } catch (e) {}
-    }
-
-    // If user manually locked a language for this OS language, never override it on page load
-    if (savedManual && !osChanged) {
-      if (!window.__SUPERCODE_STATIC_LANG__ && savedManual !== currentStatic) {
-        return navigateToStaticLang(info, savedManual, true);
-      }
-      return false;
-    }
-
-    // Auto-sync when entering bare English URLs (or whenever OS language just changed!)
-    if (osChanged && sysLang !== currentStatic) {
-      return navigateToStaticLang(info, sysLang, true);
-    }
-    if (!window.__SUPERCODE_STATIC_LANG__ && sysLang !== 'en') {
-      return navigateToStaticLang(info, sysLang, true);
-    }
+  // Wave-18.2 Google Multilingual SEO Compliance:
+  // NEVER auto-redirect URLs based on navigator.languages on page load (Google Search Central rule).
+  // Every canonical language URL renders its own static HTML with 0ms redirect delay; users switch freely via #langModal.
+  function syncWithDeviceSystemLanguage() {
     return false;
   }
 
@@ -578,17 +534,7 @@
   function bootRouter() {
     syncDaylightTheme();
     window.setInterval(syncDaylightTheme, 60000);
-    // Real-time system language auto-sync (32 languages, English fallback, zero floating popup, zero UA sniffing)
-    if (syncWithDeviceSystemLanguage(false)) { return; }
-    window.addEventListener('languagechange', function () {
-      syncWithDeviceSystemLanguage(true);
-    });
-    document.addEventListener('visibilitychange', function () {
-      if (document.visibilityState === 'visible') { syncWithDeviceSystemLanguage(false); }
-    });
-    window.addEventListener('pageshow', function (e) {
-      if (e && e.persisted) { syncWithDeviceSystemLanguage(false); }
-    });
+    // Wave-18.2: Zero auto-redirect on load/focus (100% Google Multilingual SEO compliant; manual #langModal preserved)
     var initialLang = detectInitialLanguage();
     injectSeo20Booster();
     bindAndroidTutorialDeepLinks(initialLang);

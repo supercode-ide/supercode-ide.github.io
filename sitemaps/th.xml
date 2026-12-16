@@ -1,11 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://supercodeide.app/th/</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://supercodeide.app/th/guide/</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://supercodeide.app/th/code-editor.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://supercodeide.app/th/python-ide.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://supercodeide.app/th/cpp-ide.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://supercodeide.app/th/java-ide.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://supercodeide.app/th/c-compiler.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://supercodeide.app/th/sql-ide.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://supercodeide.app/th/</loc><lastmod>2026-12-16</lastmod><changefreq>weekly</changefreq><priority>0.95</priority></url>
+  <url><loc>https://supercodeide.app/th/guide/</loc><lastmod>2026-12-16</lastmod><changefreq>weekly</changefreq><priority>0.85</priority></url>
+  <url><loc>https://supercodeide.app/th/code-editor.html</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
+  <url><loc>https://supercodeide.app/th/large-file-editor.html</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
+  <url><loc>https://supercodeide.app/th/python-ide.html</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
+  <url><loc>https://supercodeide.app/th/c-compiler.html</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
+  <url><loc>https://supercodeide.app/th/cpp-ide.html</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
+  <url><loc>https://supercodeide.app/th/java-ide.html</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
+  <url><loc>https://supercodeide.app/th/javascript-ide.html</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
+  <url><loc>https://supercodeide.app/th/lua-ide.html</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
+  <url><loc>https://supercodeide.app/th/shell-ide.html</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
+  <url><loc>https://supercodeide.app/th/web-ide.html</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
+  <url><loc>https://supercodeide.app/th/sql-ide.html</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
+  <url><loc>https://supercodeide.app/th/git-client.html</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
+  <url><loc>https://supercodeide.app/th/sftp-client.html</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
+  <url><loc>https://supercodeide.app/th/learn-lua-offline-android.html</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.75</priority></url>
 </urlset>

@@ -1,5 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://supercodeide.app/uk/</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://supercodeide.app/uk/guide/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://supercodeide.app/uk/</loc><lastmod>2026-12-16</lastmod><changefreq>weekly</changefreq><priority>0.95</priority></url>
+  <url><loc>https://supercodeide.app/uk/guide/</loc><lastmod>2026-12-16</lastmod><changefreq>weekly</changefreq><priority>0.85</priority></url>
+  <url><loc>https://supercodeide.app/uk/code-editor.html</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
+  <url><loc>https://supercodeide.app/uk/large-file-editor.html</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
+  <url><loc>https://supercodeide.app/uk/python-ide.html</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
+  <url><loc>https://supercodeide.app/uk/c-compiler.html</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
+  <url><loc>https://supercodeide.app/uk/cpp-ide.html</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
+  <url><loc>https://supercodeide.app/uk/java-ide.html</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
+  <url><loc>https://supercodeide.app/uk/javascript-ide.html</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
+  <url><loc>https://supercodeide.app/uk/lua-ide.html</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
+  <url><loc>https://supercodeide.app/uk/shell-ide.html</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
+  <url><loc>https://supercodeide.app/uk/web-ide.html</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
+  <url><loc>https://supercodeide.app/uk/sql-ide.html</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
+  <url><loc>https://supercodeide.app/uk/git-client.html</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
+  <url><loc>https://supercodeide.app/uk/sftp-client.html</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
 </urlset>

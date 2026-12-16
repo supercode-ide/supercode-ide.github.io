@@ -50,51 +50,8 @@
     return rootPfx + langDir + 'articles/' + file + (window.location.hash || '');
   }
 
-  function syncWithDeviceSystemLanguage(fromEvent) {
-    if (window.location.protocol.indexOf('http') !== 0) { return false; }
-    var params = new URLSearchParams(window.location.search);
-    if (params.has('lang')) { return false; }
-    var body = document.body;
-    var pageType = body ? (body.getAttribute('data-page') || '') : '';
-    var currentLang = normalizeLangCode(body ? body.getAttribute('data-art-lang') : '') || 'en';
-    var sysLang = detectDeviceSystemLang();
-    var targetForPage = (pageType === 'article_detail' && ARTICLE_DETAIL_LANGS.indexOf(sysLang) === -1) ? 'en' : sysLang;
-
-    var savedManual = '';
-    var savedOs = '';
-    try {
-      savedManual = normalizeLangCode(window.localStorage.getItem(STORAGE_KEY));
-      savedOs = normalizeLangCode(window.localStorage.getItem(STORAGE_OS_KEY));
-    } catch (e) {}
-
-    var osChanged = Boolean(fromEvent || (savedOs && savedOs !== sysLang));
-    if (osChanged) {
-      try {
-        window.localStorage.removeItem(STORAGE_KEY);
-        window.localStorage.setItem(STORAGE_OS_KEY, sysLang);
-      } catch (e) {}
-      savedManual = '';
-    } else if (!savedOs) {
-      try { window.localStorage.setItem(STORAGE_OS_KEY, sysLang); } catch (e) {}
-    }
-
-    if (savedManual && !osChanged) {
-      var manualTarget = (pageType === 'article_detail' && ARTICLE_DETAIL_LANGS.indexOf(savedManual) === -1) ? 'en' : savedManual;
-      if (currentLang === 'en' && manualTarget !== currentLang) {
-        window.location.replace(buildArticleTargetUrl(manualTarget));
-        return true;
-      }
-      return false;
-    }
-
-    if (osChanged && targetForPage !== currentLang) {
-      window.location.replace(buildArticleTargetUrl(targetForPage));
-      return true;
-    }
-    if (currentLang === 'en' && targetForPage !== 'en') {
-      window.location.replace(buildArticleTargetUrl(targetForPage));
-      return true;
-    }
+  // Wave-18.2 Google Multilingual SEO Compliance: never auto-redirect article URLs on page load.
+  function syncWithDeviceSystemLanguage() {
     return false;
   }
 
@@ -446,16 +403,7 @@
   document.addEventListener('DOMContentLoaded', function () {
     syncDaylightTheme();
     window.setInterval(syncDaylightTheme, 60000);
-    if (syncWithDeviceSystemLanguage(false)) { return; }
-    window.addEventListener('languagechange', function () {
-      syncWithDeviceSystemLanguage(true);
-    });
-    document.addEventListener('visibilitychange', function () {
-      if (document.visibilityState === 'visible') { syncWithDeviceSystemLanguage(false); }
-    });
-    window.addEventListener('pageshow', function (e) {
-      if (e && e.persisted) { syncWithDeviceSystemLanguage(false); }
-    });
+    // Wave-18.2: Zero auto-redirect on load/focus (100% Google Multilingual SEO compliant; manual #langModal preserved)
     initProgressBar();
     initCopyButtons();
     initTocSpy();
