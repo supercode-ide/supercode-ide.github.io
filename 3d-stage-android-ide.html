@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover">
+  <meta name="theme-color" content="#090A0F">
+  <meta name="color-scheme" content="only dark">
+  <meta name="supported-color-schemes" content="dark">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+
+  <title>120 FPS Native 3D Stage &amp; OpenGL Coding IDE for Android | SuperCode IDE</title>
+  <meta name="description" content="Run interactive 120 FPS OpenGL ES 3, WebGL2, Skia 2D &amp; native Python Turtle graphics offline on Android in C++20, Java 17, Kotlin 2.2, Python &amp; HTML5—plus 1-tap APK export.">
+  <meta name="author" content="Phoenix Global Studios">
+  <meta name="google-play-app" content="app-id=com.phoenixglobal.supercodeeditor">
+
+  <link id="canonical-link" rel="canonical" href="https://supercodeide.app/3d-stage-android-ide.html">
+  <link rel="alternate" type="application/rss+xml" title="SuperCode IDE Guides &amp; Releases" href="https://supercodeide.app/feed.xml">
+
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="SuperCode IDE">
+  <meta property="og:title" content="120 FPS Native 3D Stage &amp; OpenGL Coding IDE for Android | SuperCode IDE">
+  <meta property="og:description" content="Run interactive 120 FPS OpenGL ES 3, WebGL2, Skia 2D &amp; native Python Turtle graphics offline on Android in C++20, Java 17, Kotlin 2.2, Python &amp; HTML5—plus 1-tap APK export.">
+  <meta property="og:url" content="https://supercodeide.app/3d-stage-android-ide.html">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://supercodeide.app/assets/media/og-hero-en.png">
+  <meta property="og:image:secure_url" content="https://supercodeide.app/assets/media/og-hero-en.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://supercodeide.app/assets/media/og-hero-en.png">
+  <meta name="twitter:title" content="120 FPS Native 3D Stage &amp; OpenGL Coding IDE for Android | SuperCode IDE">
+  <meta name="twitter:description" content="Run interactive 120 FPS OpenGL ES 3, WebGL2, Skia 2D &amp; native Python Turtle graphics offline on Android in C++20, Java 17, Kotlin 2.2, Python &amp; HTML5—plus 1-tap APK export.">
+
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="48x48" href="favicon-48x48.png">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+
+  <script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://supercodeide.app/#organization","name":"Phoenix Global Studios","url":"https://supercodeide.app/","logo":{"@type":"ImageObject","url":"https://supercodeide.app/icon-512.png","width":512,"height":512}},{"@type":"TechArticle","headline":"120 FPS Native 3D Stage & OpenGL Coding IDE for Android","description":"Run interactive 120 FPS OpenGL ES 3, WebGL2, Skia 2D and native Python Turtle graphics offline on Android across 5 languages, and package projects into standalone signed APKs.","inLanguage":"en","url":"https://supercodeide.app/3d-stage-android-ide.html","image":"https://supercodeide.app/assets/media/og-hero-en.png","datePublished":"2026-12-17","dateModified":"2026-12-17","author":{"@id":"https://supercodeide.app/#organization"},"publisher":{"@id":"https://supercodeide.app/#organization"},"about":{"@type":"SoftwareApplication","name":"Code Editor: SuperCode IDE","applicationCategory":"DeveloperApplication","operatingSystem":"Android 8.0+, ChromeOS (Chromebook), Samsung DeX","softwareVersion":"1.56.02","fileSize":"50MB","installUrl":"https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor","offers":{"@type":"Offer","price":0,"priceCurrency":"USD"}}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"SuperCode IDE","item":"https://supercodeide.app/"},{"@type":"ListItem","position":2,"name":"120 FPS Native 3D Stage","item":"https://supercodeide.app/3d-stage-android-ide.html"}]}]}
+  </script>
+
+  <link rel="preload" as="style" href="assets/site.css?v=15602">
+  <link rel="stylesheet" href="assets/site.css?v=15602">
+</head>
+<body data-page="flagship">
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="sc-logo" viewBox="20 14 68 72"><path fill="#FFD700" d="M52,28 L56,28 L56,80 L52,80 Z"/><path fill="#FF4500" d="M48,54 L30,40 L30,46 L44,54 L30,62 L30,68 Z"/><path fill="#FF4500" d="M60,54 L78,40 L78,46 L64,54 L78,62 L78,68 Z"/><path fill="#FFF176" d="M54,22m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0"/></symbol>
+  <symbol id="gp-prism" viewBox="0 0 24 24"><path fill="#4285F4" d="M3.6,2.4C3.3,2.7,3.1,3.2,3.1,3.8v16.4c0,0.6,0.2,1.1,0.5,1.4l0.1,0.1L12.9,12v-0.2L3.7,2.3L3.6,2.4z"/><path fill="#34A853" d="M16,15.1l-3.1-3.1v-0.2L16,8.7l0.1,0.1l3.6,2.1c1,0.6,1,1.5,0,2.1l-3.6,2.1L16,15.1z"/><path fill="#FBBC05" d="M16.1,15.1L12.9,12L3.6,21.3c0.3,0.4,0.9,0.4,1.6,0.1L16.1,15.1z"/><path fill="#EA4335" d="M16.1,8.9L5.2,2.6C4.5,2.2,3.9,2.3,3.6,2.7L12.9,12L16.1,8.9z"/></symbol>
+  <symbol id="i-ne" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M9 7h8v8"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></symbol>
+</svg>
+
+<header class="topbar">
+  <div class="container topbar__inner">
+    <a href="./" class="brand" aria-label="SuperCode IDE Home">
+      <span class="brand__icon"><svg aria-hidden="true"><use href="#sc-logo"/></svg></span>
+      <span>SuperCode</span>
+      <span class="brand__tag">IDE</span>
+    </a>
+
+    <nav class="nav" aria-label="Primary Workspaces">
+      <div class="nav-group">
+        <button type="button" class="nav-btn" aria-expanded="false"><span>Compilers</span><span class="nav-chev" aria-hidden="true">&#9662;</span></button>
+        <div class="nav-mega">
+          <div class="nav-mega__col">
+            <span class="nav-mega__head">Compiled &amp; Systems</span>
+            <a href="python-ide.html">Python IDE<small>Python 3.12 · PIP · APK</small></a>
+            <a href="c-compiler.html">C17 Compiler<small>GNU C17 · .c/.h</small></a>
+            <a href="cpp-ide.html">C++20 IDE<small>STL · 3D · APK</small></a>
+            <a href="java-ide.html">Java 17 IDE<small>ART · ~45 KB APK</small></a>
+            <a href="shell-ide.html">Shell &amp; Kotlin<small>Kotlin 2.2 · .sh</small></a>
+          </div>
+          <div class="nav-mega__col">
+            <span class="nav-mega__head">Web, Scripting &amp; SQL</span>
+            <a href="web-ide.html">Web &amp; PHP<small>PHP 8.2 · HTML5 APK</small></a>
+            <a href="javascript-ide.html">JavaScript<small>ES2024 · Node Core</small></a>
+            <a href="sql-ide.html">SQL Studio<small>SQLite 3.54 · .db</small></a>
+            <a href="lua-ide.html">Lua 5.4<small>Lua 5.4.7 Native</small></a>
+          </div>
+        </div>
+      </div>
+      <a href="ai-code-editor-android-byok.html">Private AI</a>
+      <a href="build-apk-on-phone-offline.html">Build APK</a>
+      <a href="3d-stage-android-ide.html" class="is-current hide-at-1024">120Hz 3D</a>
+      <div class="nav-group">
+        <button type="button" class="nav-btn" aria-expanded="false"><span>Tools</span><span class="nav-chev" aria-hidden="true">&#9662;</span></button>
+        <div class="nav-drop">
+          <a href="code-editor.html">Code Editor</a>
+          <a href="large-file-editor.html">GB Large Files</a>
+          <a href="git-client.html">Visual Git</a>
+          <a href="sftp-client.html">SFTP &amp; FTPS</a>
+          <a href="code-on-chromebook-without-linux.html">Chromebook (No Linux)</a>
+          <a href="3d-stage-android-ide.html" class="only-at-1024">120Hz 3D</a>
+        </div>
+      </div>
+      <a href="guide/" class="nav-guide-link">User Guide</a>
+    </nav>
+
+    <div class="topbar__actions">
+      <button id="langModalBtn" class="btn-lang-trigger" type="button" onclick="openLangModal()" aria-label="Select Language">
+        <svg class="lang-globe-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+        </svg>
+        <span id="langTriggerText">EN</span>
+        <span class="lang-chevron" aria-hidden="true">&#9662;</span>
+      </button>
+      <a href="https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor&amp;hl=en&amp;referrer=utm_source%3Dsupercodeide.app%26utm_medium%3Dweb_en%26utm_campaign%3D3d-stage-android-ide%26utm_content%3Dnav_cta" target="_blank" rel="noopener" class="btn btn--gold btn--sm topbar__play">
+        <svg class="gp-prism" aria-hidden="true"><use href="#gp-prism"/></svg>
+        <span class="topbar__play-full">Google Play</span><span class="topbar__play-short">Play</span>
+      </a>
+      <button type="button" class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="siteDrawer" aria-label="Site Navigation">
+        <svg class="i-menu" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M4 8.5h16M4 15.5h16"/></svg>
+        <svg class="i-close" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="container">
+      <nav class="sc-flagship-crumb" aria-label="Breadcrumb">
+        <a href="./">SuperCode IDE</a>
+        <span>/</span>
+        <span>120 FPS NATIVE 3D STAGE &amp; GRAPHICS IDE</span>
+      </nav>
+      <div class="hero__grid">
+        <div class="hero__copy">
+          <div class="trust-pill">
+            <span class="trust-pill__score">v1.56.02</span>
+            <span>5 LANGUAGES · 9 INTERACTIVE 3D DEMOS · OPENGL ES 3 &amp; WEBGL2</span>
+          </div>
+
+          <h1 class="hero-h1">Code &amp; Run 120 FPS Native 3D Graphics Offline on Android</h1>
+          <p class="hero-lead">Write interactive OpenGL ES 3, Skia 2D, WebGL2, and GPU-accelerated Python scenes directly on your Android phone, tablet, or Chromebook—with live touch camera controls, zero X11 server setup, and 1-tap standalone APK export.</p>
+
+          <div class="hero__cta" id="heroCta">
+            <a href="https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor&amp;hl=en&amp;referrer=utm_source%3Dsupercodeide.app%26utm_medium%3Dweb_en%26utm_campaign%3D3d-stage-android-ide%26utm_content%3Dhero_cta" target="_blank" rel="noopener" class="btn btn--gold">
+              <svg class="gp-prism" aria-hidden="true"><use href="#gp-prism"/></svg>
+              <span>Get SuperCode IDE on Google Play</span>
+            </a>
+            <a href="build-apk-on-phone-offline.html" class="btn btn--ghost">
+              <span>Export 3D Scene to APK</span>
+              <svg class="icon-ne" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <dl class="specs" aria-label="Key Specifications">
+          <div class="spec"><dt>120<small>FPS</small></dt><dd>Choreographer Sync</dd></div>
+          <div class="spec"><dt>5</dt><dd>3D Languages</dd></div>
+          <div class="spec"><dt>9</dt><dd>Built-In 3D Demos</dd></div>
+          <div class="spec"><dt><span data-play-size>50</span> <small>MB</small></dt><dd>Lightweight APK</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--alt" id="engines">
+    <div class="container">
+      <div class="sec-index">
+        <span class="num">01</span>
+        <span class="rule"></span>
+        <span>5-LANGUAGE GRAPHICS PIPELINE</span>
+      </div>
+      <div class="sec-grid">
+        <h2>Hardware-Accelerated 2D &amp; 3D Rendering Without Termux or X11</h2>
+        <p class="sec-lead">Traditional mobile coding apps only offer stdout text consoles. SuperCode IDE exposes a direct native GPU rendering surface bridged to 5 offline languages.</p>
+      </div>
+      <div class="sec-body">
+        <div class="sc-topics-grid">
+          <div class="sc-topic-card">
+            <div>
+              <div class="sc-topic-card__eyebrow">01.01 · C17 / C++20</div>
+              <h3>Native OpenGL ES 3 &amp; EGL Surface</h3>
+              <p>Compile real C++20 shaders, VBO/VAO pipelines, and touch-driven 3D cameras with on-device Clang/LLD and export ~220 KB native ARM64 APKs.</p>
+            </div>
+          </div>
+          <div class="sc-topic-card">
+            <div>
+              <div class="sc-topic-card__eyebrow">01.02 · PYTHON 3.11 / 3.12</div>
+              <h3>Python 3D Stage &amp; Native 120 FPS Graphics</h3>
+              <p>Render smooth interactive 3D geometry, particle physics, and GPU-paced 2D canvas animations straight from Python without desktop PyGame or X11 display forwarding.</p>
+            </div>
+          </div>
+          <div class="sc-topic-card">
+            <div>
+              <div class="sc-topic-card__eyebrow">01.03 · KOTLIN 2.2</div>
+              <h3>Kotlin + Coroutines OpenGL &amp; Canvas</h3>
+              <p>Write modern Kotlin 2.2 graphics engines with structured coroutines and native Android ART bytecode compilation directly on your device.</p>
+            </div>
+          </div>
+          <div class="sc-topic-card">
+            <div>
+              <div class="sc-topic-card__eyebrow">01.04 · JAVA 17</div>
+              <h3>Java 17 GLSurfaceView &amp; Skia 2D</h3>
+              <p>Build hardware-accelerated Java 17 graphics simulations and package them into ultra-light ~45 KB signed ART APKs.</p>
+            </div>
+          </div>
+          <div class="sc-topic-card">
+            <div>
+              <div class="sc-topic-card__eyebrow">01.05 · HTML5 / JS</div>
+              <h3>WebGL2, Three.js &amp; Canvas 2D</h3>
+              <p>Develop offline WebGL2 shaders and interactive HTML5 games served over local 127.0.0.1 with mobile DevTools inspection and ~35 KB APK export.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="matrix">
+    <div class="container">
+      <div class="sec-index">
+        <span class="num">02</span>
+        <span class="rule"></span>
+        <span>BACKEND &amp; APK COMPARISON</span>
+      </div>
+      <div class="sec-grid">
+        <h2>5-Language 3D Rendering Matrix (v1.56.02)</h2>
+        <p class="sec-lead">Every rendering backend supports interactive multi-touch orbit/zoom gestures, real-time frame-rate display, and 100% offline execution.</p>
+      </div>
+      <div class="sec-body">
+        <div class="table-wrap">
+          <table class="obsidian-benchmark-table">
+            <thead>
+              <tr><th scope="col">Language</th><th scope="col">Graphics Backend</th><th scope="col">Target Frame Pacing</th><th scope="col">Standalone APK Output</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">C17 / C++20</th><td>OpenGL ES 3.0 + Native Window / EGL</td><td>Up to 120 FPS (VSync)</td><td>~220 KB ARM64 Native APK (16 KB aligned)</td></tr>
+              <tr><th scope="row">Kotlin 2.2</th><td>Android OpenGL ES 3 / Hardware Canvas</td><td>Up to 120 FPS (VSync)</td><td>~90–250 KB ART MultiDex APK</td></tr>
+              <tr><th scope="row">Java 17</th><td>Android OpenGL ES 3 / Skia 2D Canvas</td><td>Up to 120 FPS (VSync)</td><td>~45–120 KB ART MultiDex APK</td></tr>
+              <tr><th scope="row">Python 3.11 / 3.12</th><td>SuperCode Native GPU Stage Bridge</td><td>Up to 120 FPS (Choreographer)</td><td>Standalone Offline Python APK</td></tr>
+              <tr><th scope="row">HTML5 / JS</th><td>WebGL2 / Canvas 2D (System WebView)</td><td>Up to 120 FPS</td><td>~35–75 KB WebView APK</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--alt" id="quickstart">
+    <div class="container">
+      <div class="sec-index">
+        <span class="num">03</span>
+        <span class="rule"></span>
+        <span>RUN IN 30 SECONDS</span>
+      </div>
+      <div class="sec-grid">
+        <h2>Launch a Built-In 3D Demo &amp; Edit Live Shaders</h2>
+        <p class="sec-lead">No SDK download, no external NDK wiring, and no internet connection required to start experimenting.</p>
+      </div>
+      <div class="sec-body">
+        <div class="sc-topics-grid">
+          <div class="sc-topic-card">
+            <div>
+              <div class="sc-topic-card__eyebrow">STEP 1</div>
+              <h3>Pick Any of 9 Built-In 3D Demos</h3>
+              <p>Open the Templates hub inside SuperCode IDE and select an interactive 3D starter in Python, C++20, Java 17, Kotlin 2.2, or HTML5 WebGL2.</p>
+            </div>
+          </div>
+          <div class="sc-topic-card">
+            <div>
+              <div class="sc-topic-card__eyebrow">STEP 2</div>
+              <h3>Tap Run for Fullscreen 120 FPS Stage</h3>
+              <p>Drag to orbit the 3D camera, pinch to zoom, inspect real-time FPS telemetry, and edit vertices, lighting, or physics loops directly in the split editor.</p>
+            </div>
+          </div>
+          <div class="sc-topic-card">
+            <div>
+              <div class="sc-topic-card__eyebrow">STEP 3</div>
+              <h3>Package as a Standalone Signed APK</h3>
+              <p>Tap Export APK to sign and save a standalone installable Android app straight to your Downloads folder—100% locally on your CPU.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq">
+    <div class="container">
+      <div class="faq-grid">
+        <div class="faq-head">
+          <div class="sec-index">
+            <span class="num">04</span>
+            <span class="rule"></span>
+            <span>TECHNICAL FAQ</span>
+          </div>
+          <h2 class="h2">Frequently Asked Questions</h2>
+          <p class="sec-lead">Honest engineering specifications on GPU acceleration, device compatibility, and offline limits.</p>
+        </div>
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary><span>Does the 120 FPS 3D Stage require Termux, X11, or root access?</span><span class="faq-icon" aria-hidden="true">+</span></summary>
+            <div class="faq-answer">No. SuperCode IDE binds directly to Android's native SurfaceView / OpenGL ES 3 and WebGL2 surfaces without root, Termux X11 servers, or external VNC clients.</div>
+          </details>
+          <details class="faq-item">
+            <summary><span>What refresh rate will I get on a 60 Hz phone vs a 120 Hz device?</span><span class="faq-icon" aria-hidden="true">+</span></summary>
+            <div class="faq-answer">Frame pacing automatically locks to your display's native VSync via Android Choreographer—running at 60 FPS on standard screens and up to 90/120 FPS on high-refresh-rate phones, tablets, and Chromebooks.</div>
+          </details>
+          <details class="faq-item">
+            <summary><span>Can I export my 3D graphics project as a real installable APK?</span><span class="faq-icon" aria-hidden="true">+</span></summary>
+            <div class="faq-answer">Yes. All 5 3D-capable engines (C++20, Kotlin 2.2, Java 17, Python, and HTML5/WebGL2) support offline v1+v2 signed standalone APK export directly on your device.</div>
+          </details>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--alt" id="related">
+    <div class="container">
+      <div class="sec-index">
+        <span class="num">05</span>
+        <span class="rule"></span>
+        <span>RELATED GUIDES</span>
+      </div>
+      <div class="sec-body">
+        <div class="sc-topics-grid">
+          <a href="build-apk-on-phone-offline.html" class="sc-topic-card"><div><div class="sc-topic-card__eyebrow">APK BUILDER</div><h3>Build Signed APK on Phone Offline</h3><p>5 offline engines with v1+v2 signing &amp; 16 KB page alignment.</p></div></a>
+          <a href="cpp-ide.html" class="sc-topic-card"><div><div class="sc-topic-card__eyebrow">C++20 IDE</div><h3>Offline C++20 &amp; OpenGL ES 3 Compiler</h3><p>Native Clang/LLD multi-file builds and 3D shader stage.</p></div></a>
+          <a href="python-ide.html" class="sc-topic-card"><div><div class="sc-topic-card__eyebrow">PYTHON IDE</div><h3>Offline Python 3.11 / 3.12 &amp; PIP Studio</h3><p>Run scientific Python, 2D/3D graphics, and local .whl packs.</p></div></a>
+          <a href="3d-stage-android-ide.html" class="sc-topic-card"><div><div class="sc-topic-card__eyebrow">USER GUIDE</div><h3>Complete 3D Stage Step-by-Step Manual</h3><p>Detailed controls, templates, and troubleshooting in 32 languages.</p></div></a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div class="menu-drawer" id="siteDrawer" hidden>
+  <nav class="container menu-drawer__inner" aria-label="Site Navigation">
+    <div class="drawer-top"><div class="drawer-top__left"><span class="drawer-top__dot" aria-hidden="true"></span><span class="drawer-top__title">SuperCode IDE</span><span class="drawer-top__badge">v1.56.02 · 32 Languages</span></div></div>
+    <div class="drawer-cols">
+      <div class="drawer-group"><div class="drawer-group__title"><span>Flagship &amp; Guides</span></div><div class="drawer-group__list"><div class="drawer-node"><div class="drawer-node__row"><a class="menu-drawer__link" href="./"><span class="drawer-link__title">Overview</span><svg class="drawer-link__arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a></div></div><div class="drawer-node"><div class="drawer-node__row"><a class="menu-drawer__link" href="guide/"><span class="drawer-link__title">Complete User Guide</span><svg class="drawer-link__arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a></div></div><div class="drawer-node"><div class="drawer-node__row"><a class="menu-drawer__link" href="build-apk-on-phone-offline.html"><span class="drawer-link__title">Offline APK Builder</span><svg class="drawer-link__arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a></div></div><div class="drawer-node"><div class="drawer-node__row"><a class="menu-drawer__link is-current" href="3d-stage-android-ide.html"><span class="drawer-link__title">120 FPS 3D Stage</span><svg class="drawer-link__arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a></div></div><div class="drawer-node"><div class="drawer-node__row"><a class="menu-drawer__link" href="ai-code-editor-android-byok.html"><span class="drawer-link__title">Private BYOK &amp; Local AI</span><svg class="drawer-link__arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a></div></div><div class="drawer-node"><div class="drawer-node__row"><a class="menu-drawer__link" href="code-on-chromebook-without-linux.html"><span class="drawer-link__title">Chromebook (No Linux)</span><svg class="drawer-link__arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a></div></div><div class="drawer-node"><div class="drawer-node__row"><a class="menu-drawer__link" href="articles/"><span class="drawer-link__title">Engineering Articles</span><svg class="drawer-link__arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a></div></div></div></div>
+      <div class="drawer-group"><div class="drawer-group__title"><span>Offline Compilers</span></div><div class="drawer-group__list"><div class="drawer-node"><div class="drawer-node__row"><a class="menu-drawer__link" href="python-ide.html"><span class="drawer-link__title">Python IDE</span><svg class="drawer-link__arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a></div></div><div class="drawer-node"><div class="drawer-node__row"><a class="menu-drawer__link" href="c-compiler.html"><span class="drawer-link__title">C17 Compiler</span><svg class="drawer-link__arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a></div></div><div class="drawer-node"><div class="drawer-node__row"><a class="menu-drawer__link" href="cpp-ide.html"><span class="drawer-link__title">C++20 IDE</span><svg class="drawer-link__arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a></div></div><div class="drawer-node"><div class="drawer-node__row"><a class="menu-drawer__link" href="java-ide.html"><span class="drawer-link__title">Java 17 IDE</span><svg class="drawer-link__arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a></div></div><div class="drawer-node"><div class="drawer-node__row"><a class="menu-drawer__link" href="kotlin-coding-app-compiler-android.html"><span class="drawer-link__title">Kotlin 2.2 IDE</span><svg class="drawer-link__arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a></div></div><div class="drawer-node"><div class="drawer-node__row"><a class="menu-drawer__link" href="javascript-ide.html"><span class="drawer-link__title">JavaScript &amp; Node</span><svg class="drawer-link__arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a></div></div><div class="drawer-node"><div class="drawer-node__row"><a class="menu-drawer__link" href="web-ide.html"><span class="drawer-link__title">Web &amp; PHP 8.2</span><svg class="drawer-link__arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a></div></div></div></div>
+      <div class="drawer-group"><div class="drawer-group__title"><span>Editor, SQL &amp; DevOps</span></div><div class="drawer-group__list"><div class="drawer-node"><div class="drawer-node__row"><a class="menu-drawer__link" href="code-editor.html"><span class="drawer-link__title">Code Editor</span><svg class="drawer-link__arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a></div></div><div class="drawer-node"><div class="drawer-node__row"><a class="menu-drawer__link" href="large-file-editor.html"><span class="drawer-link__title">GB Large Files</span><svg class="drawer-link__arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a></div></div><div class="drawer-node"><div class="drawer-node__row"><a class="menu-drawer__link" href="sql-ide.html"><span class="drawer-link__title">SQL Studio</span><svg class="drawer-link__arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a></div></div><div class="drawer-node"><div class="drawer-node__row"><a class="menu-drawer__link" href="lua-ide.html"><span class="drawer-link__title">Lua 5.4</span><svg class="drawer-link__arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a></div></div><div class="drawer-node"><div class="drawer-node__row"><a class="menu-drawer__link" href="shell-ide.html"><span class="drawer-link__title">Linux Shell</span><svg class="drawer-link__arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a></div></div><div class="drawer-node"><div class="drawer-node__row"><a class="menu-drawer__link" href="git-client.html"><span class="drawer-link__title">Visual Git</span><svg class="drawer-link__arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a></div></div><div class="drawer-node"><div class="drawer-node__row"><a class="menu-drawer__link" href="sftp-client.html"><span class="drawer-link__title">SFTP &amp; FTPS</span><svg class="drawer-link__arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a></div></div></div></div>
+    </div>
+  </nav>
+</div>
+
+<footer class="site-footer" id="siteFooter">
+  <div class="container">
+    <div class="footer-cta" id="footerCta">
+      <div>
+        <h2 class="h2">Build 120 FPS Graphics &amp; Signed APKs Directly on Android</h2>
+        <p>Download Code Editor: SuperCode IDE on Google Play — 50 MB native offline studio with zero login wall.</p>
+      </div>
+      <div class="footer-cta__btns">
+        <a href="https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor&amp;hl=en&amp;referrer=utm_source%3Dsupercodeide.app%26utm_medium%3Dweb_en%26utm_campaign%3D3d-stage-android-ide%26utm_content%3Dbottom_cta" target="_blank" rel="noopener" class="btn btn--gold">
+          <svg class="gp-prism" aria-hidden="true"><use href="#gp-prism"/></svg>
+          <span>Get on Google Play</span>
+        </a>
+        <a href="guide/" class="btn btn--ghost">
+          <span>User Guide</span>
+          <svg class="icon-ne" aria-hidden="true"><use href="#i-arrow"/></svg>
+        </a>
+      </div>
+    </div>
+    <div class="footer-legal">
+      <span>&copy; 2026 Phoenix Global Studios. All rights reserved.</span>
+      <a href="privacy.html" style="color:var(--fg-2)">Privacy Policy</a>
+      <a href="mailto:support@supercodeide.app" class="mono" style="color:var(--fg-2)">support@supercodeide.app</a>
+      <span class="mono">com.phoenixglobal.supercodeeditor</span>
+    </div>
+  </div>
+</footer>
+
+<div class="modal-overlay" id="langModal" role="dialog" aria-modal="true" aria-labelledby="langModalTitle" data-title="Select Language"></div>
+<script>window.__SUPERCODE_STATIC_CANONICAL__="https://supercodeide.app/3d-stage-android-ide.html";</script>
+<script defer src="assets/page-runtime.js?v=15602"></script>
+<script defer src="i18n_extended.js?v=15602"></script>
+</body>
+</html>

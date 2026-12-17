@@ -1,11 +1,12 @@
 # SuperCode IDE (Code Editor: SuperCode IDE)
 
-> SuperCode IDE (com.phoenixglobal.supercodeeditor, v1.55.18, 50 MB) is a native offline full-stack code editor, multi-language compiler, 5-engine standalone signed APK builder, 120 FPS 3D graphics stage, 1GB+ disk-paged file viewer, and private BYOK / local Ollama AI coding IDE for Android 8.0+ phones, tablets, Samsung DeX, Chromebooks (without Linux/Crostini), and Android XR.
+> SuperCode IDE (com.phoenixglobal.supercodeeditor, v1.56.02, 50 MB) is a native offline full-stack code editor, multi-language compiler, 5-engine standalone signed APK builder, 120 FPS 3D graphics stage, 1GB+ disk-paged file viewer, and private BYOK / local Ollama AI coding IDE for Android 8.0+ phones, tablets, Samsung DeX, Chromebooks (without Linux/Crostini), and Android XR.
 
-Official Google Play listing: https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor (Free download; zero login wall for offline compilers, AST completion, Visual Git, and SFTP). Localized in 32 languages. Official Demo Video: https://www.youtube.com/watch?v=oGt1NW4SQKQ. Consolidated technical corpus: https://supercodeide.app/llms-full.txt. Sitemap (240 curated URLs): https://supercodeide.app/sitemap.xml.
+Official Google Play listing: https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor (Free download; zero login wall for offline compilers, AST completion, Visual Git, and SFTP). Localized in 32 languages. Official Demo Video: https://www.youtube.com/watch?v=oGt1NW4SQKQ. Consolidated technical corpus: https://supercodeide.app/llms-full.txt. Sitemap (127 curated canonical URLs): https://supercodeide.app/sitemap.xml.
 
 ## Flagship Capabilities (BYOK AI, 5-Engine Offline APK Builder, 120 FPS 3D & Chromebook)
 - [Complete User Guide (32 Languages)](https://supercodeide.app/guide/): Full step-by-step manual covering 10+ offline compilers, BYOK/Ollama AI configuration, 5-engine signed APK export, 120 FPS 3D stage, Visual Git, and SFTP.
+- [120 FPS Native 3D Stage & OpenGL Coding IDE](https://supercodeide.app/3d-stage-android-ide.html): Run interactive 120 FPS OpenGL ES 3, WebGL2, Skia 2D & Python graphics offline across 5 languages with 1-tap APK export.
 - [Build Signed Android APKs on Phone Offline](https://supercodeide.app/build-apk-on-phone-offline.html): Package Python, Kotlin 2.2, C++20, Java 17, and HTML5/Web projects into v1+v2 signed standalone APKs offline without a PC or Android Studio.
 - [Private BYOK & Local Ollama AI Code Editor](https://supercodeide.app/ai-code-editor-android-byok.html): Connect personal API keys across 6 LLM providers with Android KeyStore AES-256 encryption (0% markup) or run air-gapped local models via Ollama.
 - [Code on School Chromebook Without Linux](https://supercodeide.app/code-on-chromebook-without-linux.html): Run Python 3.12, C++20, Java 17, PHP 8.2, and Git offline on school Chromebooks where Crostini Linux is disabled.

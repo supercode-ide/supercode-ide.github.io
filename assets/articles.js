@@ -242,8 +242,41 @@
     window.__supercodeSyncMobileBar = syncBar;
   }
 
-  function openLangModal() {
+  var ART_LANG_META = [
+    ['en','English','EN'],['zh','简体中文','简中'],['zh-tw','繁體中文','繁中'],
+    ['es','Español','ES'],['pt','Português','PT'],['ja','日本語','日本語'],
+    ['ko','한국어','한국어'],['de','Deutsch','DE'],['fr','Français','FR'],
+    ['ru','Русский','RU'],['hi','हिन्दी','HI'],['id','Bahasa Indonesia','ID'],
+    ['it','Italiano','IT'],['vi','Tiếng Việt','VI'],['th','ไทย','ไทย'],
+    ['tr','Türkçe','TR'],['ar','العربية','AR'],['pl','Polski','PL'],
+    ['nl','Nederlands','NL'],['sv','Svenska','SV'],['nb','Norsk Bokmål','NB'],
+    ['da','Dansk','DA'],['fi','Suomi','FI'],['cs','Čeština','CS'],
+    ['uk','Українська','UK'],['ro','Română','RO'],['hu','Magyar','HU'],
+    ['el','Ελληνικά','EL'],['he','עברית','HE'],['ms','Bahasa Melayu','MS'],
+    ['tl','Filipino','FIL'],['bn','বাংলা','BN']
+  ];
+  function ensureArtLangModal() {
     var modal = document.getElementById('langModal');
+    if (!modal || modal.getAttribute('data-sc-rendered') === '1' || modal.querySelector('.lang-grid')) { return modal; }
+    modal.setAttribute('data-sc-rendered', '1');
+    var cur = document.body ? (document.body.getAttribute('data-art-lang') || 'en') : 'en';
+    var titleText = modal.getAttribute('data-title') || 'Select Language';
+    var items = [];
+    for (var i = 0; i < ART_LANG_META.length; i++) {
+      var c = ART_LANG_META[i][0], n = ART_LANG_META[i][1], b = ART_LANG_META[i][2];
+      var href = buildArticleTargetUrl(c);
+      var cls = 'lang-option' + (c === cur ? ' active' : '');
+      items.push('<a class="' + cls + '" href="' + href + '"><span class="lang-option__name">' + n + '</span><span class="lang-option__code">' + b + '</span></a>');
+    }
+    modal.innerHTML =
+      '<div class="lang-modal"><div class="sheet-handle" aria-hidden="true"></div>' +
+      '<div class="modal-header"><h3 id="langModalTitle"><span>' + titleText + '</span><span class="modal-lang-count">32</span></h3>' +
+      '<button type="button" class="btn-close-modal" onclick="closeLangModal()" aria-label="Close">&#10005;</button></div>' +
+      '<div class="lang-grid">' + items.join('') + '</div></div>';
+    return modal;
+  }
+  function openLangModal() {
+    var modal = ensureArtLangModal();
     if (modal) {
       modal.classList.add('show');
       if (window.__supercodeSyncMobileBar) { window.__supercodeSyncMobileBar(); }
@@ -266,6 +299,7 @@
     var links = document.querySelectorAll('[data-supercode-tutorial]');
     for (var i = 0; i < links.length; i++) {
       links[i].setAttribute('href', relTarget);
+      links[i].setAttribute('rel', 'nofollow');
       links[i].removeAttribute('target');
     }
   }
